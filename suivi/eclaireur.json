@@ -1,15 +1,15 @@
 {
- "date": "2026-11-28T15:12-04:00",
+ "date": "2026-11-28T17:54-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-11-21T20:11:13+00:00",
-    "2026-11-22T13:40:05+00:00"
+    "2026-11-22T13:40:05+00:00",
+    "2026-11-22T17:06:59+00:00"
    ],
    [
-    "2026-11-28T16:16:32+00:00",
+    "2026-11-28T16:46:31+00:00",
     "2026-11-28T16:54:34+00:00"
    ]
   ],
@@ -17,17 +17,17 @@
    44,
    44,
    [
-    "2026-11-21T20:11:31+00:00",
-    "2026-11-21T20:42:42+00:00"
+    "2026-11-22T04:29:21+00:00",
+    "2026-11-22T13:03:40+00:00"
    ],
    [
-    "2026-11-27T20:30:28+00:00",
-    "2026-11-28T16:46:31+00:00"
+    "2026-11-28T00:01:29+00:00",
+    "2026-11-28T03:51:54+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   19,
+   18,
    [
     "2026-11-27T03:51:58+00:00",
     "2026-11-27T08:30:46+00:00"
@@ -63,7 +63,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
-   31,
+   32,
    [
     "2026-11-21T06:43:13+00:00",
     "2026-11-21T13:07:14+00:00"
@@ -86,7 +86,7 @@
    ]
   ],
   "avant_filtre_date": 146,
-  "apres_filtre_date": 103
+  "apres_filtre_date": 100
  },
  "items": [
   {
@@ -112,7 +112,7 @@
    "title": "[Amazon] $100 Apple Gift Card w/ $15 Amazon Promo Credit w/ code APPLEBFCA",
    "price": 100.0,
    "was": 100.0,
-   "votes": 45,
+   "votes": 49,
    "posts": 24,
    "time": "2026-11-28T04:27:55+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-100-apple-gift-card-w-15-amazon-promo-credit-w-code-applebfca-2834526/",
@@ -202,8 +202,8 @@
    "title": "ASUS ExpertBook P5 G2 Laptop with AMD Ryzen AI 7, 16-Inch OLED Display, 32 GB DDR5, 1 TB SSD -$1592",
    "price": 1592.0,
    "was": 1900.0,
-   "votes": 24,
-   "posts": 20,
+   "votes": 25,
+   "posts": 34,
    "time": "2026-11-28T06:52:16+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-asus-expertbook-p5-g2-laptop-amd-ryzen-ai-7-16-inch-oled-display-32-gb-ddr5-1-tb-ssd-1592-2834536/",
    "asin": "B0HBYBF7TX",
@@ -324,6 +324,24 @@
    "img": "/img/p/B0FYFDD1WW.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-casio-ae-1500whx-watch-33-45-2834591/",
+   "title": "Casio AE-1500WHX watch - $33.45",
+   "price": 33.45,
+   "was": 43.44,
+   "votes": 14,
+   "posts": 8,
+   "time": "2026-11-28T16:54:34+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-casio-ae-1500whx-watch-33-45-2834591/",
+   "asin": "B0053HDR78",
+   "pct": 23,
+   "cat": "mode",
+   "link": "https://www.amazon.ca/dp/B0053HDR78?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0053HDR78.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-mikasa-v200w-volleyball-official-blue-yellow-77-99-2833723/",
    "title": "MIKASA V200W, Volleyball Official, Blue/Yellow @ $77.99",
    "price": 77.99,
@@ -340,24 +358,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07S5PH3H9.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-babylisspro-foilfx-cord-cordless-metal-double-foil-shaver-black-93-30-2833326/",
-   "title": "BaBylissPRO FoilFX Cord Cordless Metal Double Foil Shaver Black [93.30]",
-   "price": 93.3,
-   "was": 169.99,
-   "votes": 12,
-   "posts": 9,
-   "time": "2026-11-21T20:11:13+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-babylisspro-foilfx-cord-cordless-metal-double-foil-shaver-black-93-30-2833326/",
-   "asin": "B097QRFR7G",
-   "pct": 45,
-   "cat": "beaute",
-   "link": "https://www.amazon.ca/dp/B097QRFR7G?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B097QRFR7G.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-anker-soundcore-p31i-wireless-anc-earbuds-c-37-99-c-atl-2833406/",
@@ -401,7 +401,7 @@
    "price": 19.99,
    "was": 24.99,
    "votes": 12,
-   "posts": 9,
+   "posts": 10,
    "time": "2026-11-24T07:33:09+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-19-96-ps5-final-fantasy-vii-remake-integrade-2833678/",
    "asin": "B0CH1XTC52",
@@ -540,24 +540,6 @@
    "img": "/img/p/B0DK7X77NK.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-casio-ae-1500whx-watch-33-45-2834591/",
-   "title": "Casio AE-1500WHX watch - $33.45",
-   "price": 33.45,
-   "was": 43.44,
-   "votes": 10,
-   "posts": 4,
-   "time": "2026-11-28T16:54:34+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-casio-ae-1500whx-watch-33-45-2834591/",
-   "asin": "B0053HDR78",
-   "pct": 23,
-   "cat": "mode",
-   "link": "https://www.amazon.ca/dp/B0053HDR78?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0053HDR78.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-brooks-b17-special-brown-bike-saddle-copper-rivets-191-59-2833402/",
    "title": "Brooks B17 special Brown Bike Saddle with copper rivets $191.59",
    "price": 191.59,
@@ -635,7 +617,7 @@
    "price": 150.0,
    "was": null,
    "votes": 9,
-   "posts": 4,
+   "posts": 5,
    "time": "2026-11-27T03:51:58+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-edifier-m60-multimedia-speakers-150-whole-edifier-lineup-sale-2834240/",
    "asin": "B0DJVRZYTP",
@@ -738,6 +720,24 @@
    "img": "/img/p/B0H3977ZD5.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-pc-cases-corsair-frame-4000x-rs-atx-114-88-asus-ap201-mesh-matx-69-99-2834586/",
+   "title": "PC Cases: Corsair Frame 4000X RS ATX - $114.88 | Asus AP201 Mesh mATX - $69.99",
+   "price": 114.88,
+   "was": 194.99,
+   "votes": 8,
+   "posts": 6,
+   "time": "2026-11-28T16:16:32+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-pc-cases-corsair-frame-4000x-rs-atx-114-88-asus-ap201-mesh-matx-69-99-2834586/",
+   "asin": "B0GF9K188H",
+   "pct": 41,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0GF9K188H?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0GF9K188H.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-switch-2-donkey-kong-bananza-74-95-tax-84-69-2834077/",
    "title": "[Switch 2] - Donkey kong Bananza - $74.95 - with tax - $84.69",
    "price": 74.95,
@@ -828,40 +828,22 @@
    "img": "/img/p/B0DLQ7CG9N.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-pc-cases-corsair-frame-4000x-rs-atx-114-88-asus-ap201-mesh-matx-69-99-2834586/",
-   "title": "PC Cases: Corsair Frame 4000X RS ATX - $114.88 | Asus AP201 Mesh mATX - $69.99",
-   "price": 114.88,
-   "was": 194.99,
+   "url": "https://forums.redflagdeals.com/amazon-ca-shokz-openrun-pro-2-rose-gold-149-95-early-cyber-monday-deal-2834589/",
+   "title": "Shokz OpenRun Pro 2 (Rose Gold) - $149.95 (Early Cyber Monday Deal)",
+   "price": 149.95,
+   "was": 199.95,
    "votes": 7,
-   "posts": 6,
-   "time": "2026-11-28T16:16:32+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-pc-cases-corsair-frame-4000x-rs-atx-114-88-asus-ap201-mesh-matx-69-99-2834586/",
-   "asin": "B0GF9K188H",
-   "pct": 41,
+   "posts": 5,
+   "time": "2026-11-28T16:46:31+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-shokz-openrun-pro-2-rose-gold-149-95-early-cyber-monday-deal-2834589/",
+   "asin": "B0GGBQPG9C",
+   "pct": 25,
    "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0GF9K188H?tag=coupdecoeurqc-20",
+   "link": "https://www.amazon.ca/dp/B0GGBQPG9C?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B0GF9K188H.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-asus-rt-be92u-wifi-7-router-w-6ghz-269-99-2833327/",
-   "title": "Asus RT-BE92U WiFi 7 Router w/ 6GHz $269.99",
-   "price": 269.99,
-   "was": null,
-   "votes": 6,
-   "posts": 15,
-   "time": "2026-11-21T20:11:31+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-asus-rt-be92u-wifi-7-router-w-6ghz-269-99-2833327/",
-   "asin": "B0GL28YMNT",
-   "pct": null,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0GL28YMNT?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 1,
-   "doute": true,
-   "img": "/img/p/B0GL28YMNT.jpg"
+   "img": "/img/p/B0GGBQPG9C.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-hothands-hand-warmers-40-pairs-37-28-54-2833490/",
@@ -1024,24 +1006,6 @@
    "morts": 2,
    "doute": true,
    "img": "/img/p/B0G4XFZ8TF.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-shokz-openrun-pro-2-rose-gold-149-95-early-cyber-monday-deal-2834589/",
-   "title": "Shokz OpenRun Pro 2 (Rose Gold) - $149.95 (Early Cyber Monday Deal)",
-   "price": 149.95,
-   "was": 199.95,
-   "votes": 6,
-   "posts": 2,
-   "time": "2026-11-28T16:46:31+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-shokz-openrun-pro-2-rose-gold-149-95-early-cyber-monday-deal-2834589/",
-   "asin": "B0GGBQPG9C",
-   "pct": 25,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0GGBQPG9C?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0GGBQPG9C.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-reeses-lovers-gift-box-8-bars-variety-pack-535-g-sale-13-64-18-19-2833635/",
@@ -1386,22 +1350,22 @@
    "img": "/img/p/B00GOE7XHE.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-snow-joe-324e-10-amp-corded-electric-snow-shovel-96-200-hd-2833331/",
-   "title": "Snow Joe 324E 10 amp Corded Electric Snow Shovel $96 ($200 at HD)",
-   "price": null,
-   "was": null,
-   "votes": 2,
-   "posts": 18,
-   "time": "2026-11-21T20:42:42+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-snow-joe-324e-10-amp-corded-electric-snow-shovel-96-200-hd-2833331/",
-   "asin": "B008U2LRDY",
-   "pct": null,
+   "url": "https://forums.redflagdeals.com/amazon-ca-playmat-stitched-magic-gathering-marvels-spider-man-spider-14-24-51-off-2834524/",
+   "title": "Playmat: Stitched: Magic: The Gathering - Marvel's Spider-Man: Spider $14.24 (51% off)",
+   "price": 14.24,
+   "was": 28.91,
+   "votes": 3,
+   "posts": 0,
+   "time": "2026-11-28T03:51:54+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-playmat-stitched-magic-gathering-marvels-spider-man-spider-14-24-51-off-2834524/",
+   "asin": "B0FQG8JM6M",
+   "pct": 51,
    "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B008U2LRDY?tag=coupdecoeurqc-20",
+   "link": "https://www.amazon.ca/dp/B0FQG8JM6M?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B008U2LRDY.jpg"
+   "img": "/img/p/B0FQG8JM6M.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-asus-tuf-a15-gaming-laptop-15-6-c-144hz-fhd-display-amd-ryzen-i-7-170-sale-1-097-98-1-597-98-2833632/",
@@ -1530,24 +1494,6 @@
    "img": null
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-orico-7-port-5gbps-usb-hub-3-0-3-28ft-extension-cable-2834286/",
-   "title": "ORICO 7-Port 5Gbps USB Hub 3.0 with 3.28ft Extension Cable",
-   "price": 12.46,
-   "was": 22.99,
-   "votes": 2,
-   "posts": 5,
-   "time": "2026-11-27T08:56:56+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-orico-7-port-5gbps-usb-hub-3-0-3-28ft-extension-cable-2834286/",
-   "asin": "B0CQNBY9R8",
-   "pct": 46,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0CQNBY9R8?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0CQNBY9R8.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-thermomaven-g2-bluetooth-meat-thermometer-79-99-2834305/",
    "title": "ThermoMaven G2 Bluetooth Meat Thermometer -$79.99",
    "price": 79.99,
@@ -1620,24 +1566,6 @@
    "img": "/img/p/B0HL8D6FMT.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-playmat-stitched-magic-gathering-marvels-spider-man-spider-14-24-51-off-2834524/",
-   "title": "Playmat: Stitched: Magic: The Gathering - Marvel's Spider-Man: Spider $14.24 (51% off)",
-   "price": 14.24,
-   "was": 28.91,
-   "votes": 2,
-   "posts": 0,
-   "time": "2026-11-28T03:51:54+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-playmat-stitched-magic-gathering-marvels-spider-man-spider-14-24-51-off-2834524/",
-   "asin": "B0FQG8JM6M",
-   "pct": 51,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0FQG8JM6M?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FQG8JM6M.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-lego-friends-heartlake-city-ice-cream-truck-toy-14-38-2834497/",
    "title": "LEGO Friends Heartlake City Ice Cream Truck Toy $14.38",
    "price": 14.38,
@@ -1654,6 +1582,78 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0DJ17HW5V.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-anker-eufy-security-wired-cam-indoor-outdoor-360-pan-tilt-24-7-continuous-recording-59-99-2833361/",
+   "title": "Anker eufy Security Wired Cam Indoor / Outdoor 360° Pan and Tilt 24/7 continuous recording $59.99",
+   "price": 59.99,
+   "was": 79.99,
+   "votes": 1,
+   "posts": 7,
+   "time": "2026-11-22T04:29:21+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-anker-eufy-security-wired-cam-indoor-outdoor-360-pan-tilt-24-7-continuous-recording-59-99-2833361/",
+   "asin": "B0FR8CPD7F",
+   "pct": 25,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0FR8CPD7F?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FR8CPD7F.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-ninja-sip-perfect-12oz-travel-mug-24-99-2833377/",
+   "title": "Ninja Sip Perfect 12oz Travel Mug $24.99",
+   "price": 24.99,
+   "was": null,
+   "votes": 1,
+   "posts": 12,
+   "time": "2026-11-22T13:03:40+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-ninja-sip-perfect-12oz-travel-mug-24-99-2833377/",
+   "asin": "B0DLWYGNHR",
+   "pct": null,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0DLWYGNHR?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0DLWYGNHR.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-audioengine-a2-wireless-computer-speakers-white-369-492-16-2834392/",
+   "title": "Audioengine A2+ Wireless Computer Speakers, White - $369 (Was $492.16)",
+   "price": 369.0,
+   "was": 492.16,
+   "votes": 1,
+   "posts": 0,
+   "time": "2026-11-27T17:02:04+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-audioengine-a2-wireless-computer-speakers-white-369-492-16-2834392/",
+   "asin": "B07MYW4Q8S",
+   "pct": 25,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B07MYW4Q8S?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B07MYW4Q8S.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-rapoo-vt7-vt3-vt2-wireless-gaming-mouse-53g-lightweight-paw3398-sensor-35-99-cad-59-99-cad-2834385/",
+   "title": "RAPOO VT7/VT3/VT2 Wireless Gaming Mouse, 53g Lightweight, PAW3398 Sensor - $35.99 CAD (was $59.99 CAD)",
+   "price": 35.99,
+   "was": 59.99,
+   "votes": 1,
+   "posts": 4,
+   "time": "2026-11-27T16:41:47+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-rapoo-vt7-vt3-vt2-wireless-gaming-mouse-53g-lightweight-paw3398-sensor-35-99-cad-59-99-cad-2834385/",
+   "asin": "B0FQND6BDL",
+   "pct": 40,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0FQND6BDL?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FQND6BDL.jpg"
   }
  ]
 }
