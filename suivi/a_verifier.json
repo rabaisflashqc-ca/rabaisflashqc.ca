@@ -1,6 +1,511 @@
 {
- "genere": "2026-11-28T20:20+00:00",
+ "genere": "2026-11-28T21:20+00:00",
  "produits": [
+  {
+   "asin": "B0F7K67DY2",
+   "titre": "Amazon Fire TV Stick HD",
+   "prix_affiche": 22.99
+  },
+  {
+   "asin": "B0DHLV4PG6",
+   "titre": "Blink Outdoor 4 pack de 3 caméras",
+   "prix_affiche": 90.99
+  },
+  {
+   "asin": "B0GSHCSJ4R",
+   "titre": "Amazon Fire TV Stick 4K",
+   "prix_affiche": 29.99
+  },
+  {
+   "asin": "B0F7Z43QKK",
+   "titre": "Amazon Fire TV Stick 4K Plus",
+   "prix_affiche": 39.99
+  },
+  {
+   "asin": "B0HL35QGZ9",
+   "titre": "ASUS Vivobook Go 15",
+   "prix_affiche": 259.0
+  },
+  {
+   "asin": "B09B8V1LZ3",
+   "titre": "Amazon Echo Dot 3e génération",
+   "prix_affiche": 44.99
+  },
+  {
+   "asin": "B0BFC7WQ6R",
+   "titre": "Amazon Echo Spot",
+   "prix_affiche": 69.99
+  },
+  {
+   "asin": "B082Y114TB",
+   "titre": "Pistolet de massage musculaire",
+   "prix_affiche": 66.49
+  },
+  {
+   "asin": "B0B5VQHL6N",
+   "titre": "Philips Sonicare DiamondClean 9000",
+   "prix_affiche": 124.95
+  },
+  {
+   "asin": "B0FHJ8XWWL",
+   "titre": "Sonnette à batterie Ring 2K",
+   "prix_affiche": 69.99
+  },
+  {
+   "asin": "B0DLLGG2Z8",
+   "titre": "Oral-B iO2 brosse à dents électrique",
+   "prix_affiche": 59.99
+  },
+  {
+   "asin": "B0DN45YMP6",
+   "titre": "JBL Vibe Beam 2 écouteurs antibruit",
+   "prix_affiche": 49.98
+  },
+  {
+   "asin": "B0FLYG9C4N",
+   "titre": "Bose QuietComfort casque Bluetooth",
+   "prix_affiche": 249.0
+  },
+  {
+   "asin": "B0BLJTJ38M",
+   "titre": "Barbie Dreamhouse maison de poupée",
+   "prix_affiche": 129.99
+  },
+  {
+   "asin": "B0H2WPRPT1",
+   "titre": "Ninja mixeur professionnel 2.0",
+   "prix_affiche": 79.99
+  },
+  {
+   "asin": "B0H37CJ4N3",
+   "titre": "Lenovo IdeaPad Slim 3i 15,3\"",
+   "prix_affiche": 1199.0
+  },
+  {
+   "asin": "B0C7XDKZPD",
+   "titre": "Echo Show 15 d'Amazon",
+   "prix_affiche": 274.99
+  },
+  {
+   "asin": "B0CTBCDD6D",
+   "titre": "JBL Tune 720BT casque sans fil",
+   "prix_affiche": 59.98
+  },
+  {
+   "asin": "B0H7CSMXT9",
+   "titre": "Ninja DualZone friteuse à air 9,5 l",
+   "prix_affiche": 179.99
+  },
+  {
+   "asin": "B0DBN87GQJ",
+   "titre": "Ninja friteuse à air Pro 4,7 l",
+   "prix_affiche": 99.99
+  },
+  {
+   "asin": "B07F82X5HH",
+   "titre": "Cuisinart machine à pain automatique",
+   "prix_affiche": 99.99
+  },
+  {
+   "asin": "B0C8PR4W22",
+   "titre": "Beats Studio Pro casque antibruit",
+   "prix_affiche": 229.95
+  },
+  {
+   "asin": "B0DXRKTZKF",
+   "titre": "Samsung barre de son HW-B750F",
+   "prix_affiche": 348.0
+  },
+  {
+   "asin": "B0FQQTN6L7",
+   "titre": "Keurig K-Mini Go cafetière",
+   "prix_affiche": 69.99
+  },
+  {
+   "asin": "B07649SXQ8",
+   "titre": "Cuisinart robot de cuisine 14 tasses",
+   "prix_affiche": 199.99
+  },
+  {
+   "asin": "B0GFPX4WHV",
+   "titre": "Oral-B iO Deep Clean + Protect",
+   "prix_affiche": 159.97
+  },
+  {
+   "asin": "B0B38KRTV6",
+   "titre": "De'Longhi Magnifica Evo expresso",
+   "prix_affiche": 599.98
+  },
+  {
+   "asin": "B0DC96PPZK",
+   "titre": "Amazon Echo Show 11",
+   "prix_affiche": 214.99
+  },
+  {
+   "asin": "B0CX8MQF7R",
+   "titre": "Kindle Colorsoft 16 Go",
+   "prix_affiche": 209.99
+  },
+  {
+   "asin": "B0FL9TBVT3",
+   "titre": "Tablette Amazon Kids 8 pour 6 à 12 ans",
+   "prix_affiche": 179.99
+  },
+  {
+   "asin": "B0FL9LS1QL",
+   "titre": "Tablette Amazon Kids 8 pour 3 à 5 ans",
+   "prix_affiche": 179.99
+  },
+  {
+   "asin": "B0FL84HYWM",
+   "titre": "BISSELL PowerClean 4173B",
+   "prix_affiche": 149.99
+  },
+  {
+   "asin": "B0CD7NT4Y9",
+   "titre": "Sonnette vidéo eufy E340",
+   "prix_affiche": 137.99
+  },
+  {
+   "asin": "B0C3HCD34R",
+   "titre": "Anker Soundcore Q20i casque ANC",
+   "prix_affiche": 41.98
+  },
+  {
+   "asin": "B0DCBB2YTR",
+   "titre": "Anker batterie externe 25 000 mAh",
+   "prix_affiche": 109.99
+  },
+  {
+   "asin": "B0GMS1NBXM",
+   "titre": "HP OmniBook 3 17,3\" tactile",
+   "prix_affiche": 999.0
+  },
+  {
+   "asin": "B00FZPRUTY",
+   "titre": "Dyson V11 Origin aspirateur sans fil",
+   "prix_affiche": 499.99
+  },
+  {
+   "asin": "B0GXWFVKT5",
+   "titre": "Bose QuietComfort casque sans fil",
+   "prix_affiche": 299.0
+  },
+  {
+   "asin": "B0D88SMLS2",
+   "titre": "Ninja SLUSHi machine à boissons glacées",
+   "prix_affiche": 279.99
+  },
+  {
+   "asin": "B0FB59FN5M",
+   "titre": "Shark PowerPro Reveal Plus",
+   "prix_affiche": 249.99
+  },
+  {
+   "asin": "B0BGM5XPQZ",
+   "titre": "Canon IVY 2 mini imprimante photo",
+   "prix_affiche": 99.99
+  },
+  {
+   "asin": "B0GHYJ7BS9",
+   "titre": "JBL Go 5 haut-parleur",
+   "prix_affiche": 49.98
+  },
+  {
+   "asin": "B0DX1PT8X6",
+   "titre": "roborock Q7 L5+ aspirateur robot",
+   "prix_affiche": 269.99
+  },
+  {
+   "asin": "B0F1DBMHNV",
+   "titre": "Samsung Galaxy Tab S10 FE 128 Go",
+   "prix_affiche": 499.98
+  },
+  {
+   "asin": "B0BS1T9J4Y",
+   "titre": "Garmin Forerunner 265 montre de course",
+   "prix_affiche": 419.98
+  },
+  {
+   "asin": "B0GT28CSYM",
+   "titre": "Dyson V8 Cyclone aspirateur sans fil",
+   "prix_affiche": 349.99
+  },
+  {
+   "asin": "B0CFPWLGF2",
+   "titre": "Kindle Paperwhite 16 Go",
+   "prix_affiche": 179.99
+  },
+  {
+   "asin": "B00HFQQ0VU",
+   "titre": "Waterpik Aquarius hydropulseur",
+   "prix_affiche": 79.99
+  },
+  {
+   "asin": "B099WTN2TR",
+   "titre": "Govee RGBIC lampadaire",
+   "prix_affiche": 69.99
+  },
+  {
+   "asin": "B0HFB8N519",
+   "titre": "Sony WH-1000XM4C casque antibruit",
+   "prix_affiche": 278.0
+  },
+  {
+   "asin": "B0DG2S6GC1",
+   "titre": "RingConn Gen 2 anneau intelligent",
+   "prix_affiche": 259.35
+  },
+  {
+   "asin": "B0GFWQ5FRM",
+   "titre": "ECOVACS DEEBOT T90 PRO OMNI",
+   "prix_affiche": 659.99
+  },
+  {
+   "asin": "B0DZ248TDD",
+   "titre": "HP Chromebook 14 po 64 Go",
+   "prix_affiche": 229.0
+  },
+  {
+   "asin": "B0FLQLG4TM",
+   "titre": "Ninja Foodi DualZone XL 10 qt",
+   "prix_affiche": 179.99
+  },
+  {
+   "asin": "B0DF81PBXK",
+   "titre": "LEGO Fortnite Battle Bus 77073",
+   "prix_affiche": 88.98
+  },
+  {
+   "asin": "B0DPPLWYGX",
+   "titre": "Tineco Floor One S7 Stretch Ultra",
+   "prix_affiche": 379.0
+  },
+  {
+   "asin": "B088NHSVJN",
+   "titre": "Frameo cadre photo numérique 10,1 po",
+   "prix_affiche": 75.98
+  },
+  {
+   "asin": "B0GSBY5TCV",
+   "titre": "Samsung téléviseur The Frame 55\"",
+   "prix_affiche": 978.0
+  },
+  {
+   "asin": "B0GTC14BFW",
+   "titre": "Dyson V15 Detect Origin",
+   "prix_affiche": 699.99
+  },
+  {
+   "asin": "B0CFPN47NY",
+   "titre": "Kindle Paperwhite Signature 32 Go",
+   "prix_affiche": 229.99
+  },
+  {
+   "asin": "B0CTP56C5R",
+   "titre": "JBL Clip 5 enceinte Bluetooth",
+   "prix_affiche": 69.98
+  },
+  {
+   "asin": "B0HC3668Y1",
+   "titre": "Google Pixel 11 Pro XL 256 Go",
+   "prix_affiche": 1299.0
+  },
+  {
+   "asin": "B0DN2ZCZX6",
+   "titre": "JBL Charge 6 haut-parleur Bluetooth",
+   "prix_affiche": 179.98
+  },
+  {
+   "asin": "B085DTZQNZ",
+   "titre": "Owala FreeSip bouteille isotherme",
+   "prix_affiche": 30.39
+  },
+  {
+   "asin": "B0FDSXWFRT",
+   "titre": "JBL PartyBox Encore 2",
+   "prix_affiche": 371.24
+  },
+  {
+   "asin": "B0HDVVDGZW",
+   "titre": "Dyson Airwrap i.d. multi-styler",
+   "prix_affiche": 599.99
+  },
+  {
+   "asin": "B0GRJZZ885",
+   "titre": "Oura Ring 5 bague intelligente",
+   "prix_affiche": 399.0
+  },
+  {
+   "asin": "B0F38FCHD2",
+   "titre": "Garmin vívoactive 6",
+   "prix_affiche": 329.98
+  },
+  {
+   "asin": "B0GGBCY5PF",
+   "titre": "SHOKZ OpenRun Pro 2 Mini",
+   "prix_affiche": 149.95
+  },
+  {
+   "asin": "B0DFK4GS4D",
+   "titre": "Sonos Arc Ultra barre de son Dolby Atmos",
+   "prix_affiche": 1119.0
+  },
+  {
+   "asin": "B0FVCSD838",
+   "titre": "Samsung Galaxy Tab A11+ 128 Go",
+   "prix_affiche": 269.98
+  },
+  {
+   "asin": "B0BDT66J9Y",
+   "titre": "Shark FlexStyle sèche-cheveux",
+   "prix_affiche": 229.99
+  },
+  {
+   "asin": "B0FC33ZF1B",
+   "titre": "Samsung Galaxy Watch8 40 mm",
+   "prix_affiche": 349.97
+  },
+  {
+   "asin": "B0DSC8JF59",
+   "titre": "Garmin Instinct 3",
+   "prix_affiche": 349.98
+  },
+  {
+   "asin": "B0H1F8FJ7K",
+   "titre": "Garmin Forerunner 70",
+   "prix_affiche": 279.99
+  },
+  {
+   "asin": "B0FHXLXDWX",
+   "titre": "Hatch Restore 3 réveil lumière",
+   "prix_affiche": 183.99
+  },
+  {
+   "asin": "B01N7ENHO6",
+   "titre": "Skylight cadre photo numérique 10 po",
+   "prix_affiche": 159.0
+  },
+  {
+   "asin": "B0FRGDGRXY",
+   "titre": "Garmin Venu 4 montre intelligente",
+   "prix_affiche": 629.56
+  },
+  {
+   "asin": "B0FQG8RW95",
+   "titre": "Apple AirPods Pro 3",
+   "prix_affiche": 228.99
+  },
+  {
+   "asin": "B0GH1BQ9NB",
+   "titre": "Samsung Galaxy S26 Ultra 5G 256 Go",
+   "prix_affiche": 1699.99
+  },
+  {
+   "asin": "B0H7WN9N17",
+   "titre": "Google Pixel Watch 5 45 mm",
+   "prix_affiche": 489.98
+  },
+  {
+   "asin": "B0FLYC222N",
+   "titre": "Ray-Ban Meta Gen 2 Wayfarer",
+   "prix_affiche": 449.99
+  },
+  {
+   "asin": "B0DPZLWX8J",
+   "titre": "TYMO Curlpro Plus fer à friser",
+   "prix_affiche": 107.99
+  },
+  {
+   "asin": "B0CG19FGQ5",
+   "titre": "DJI Osmo Pocket 3 Creator Combo",
+   "prix_affiche": 545.98
+  },
+  {
+   "asin": "B091KJV1Q7",
+   "titre": "Lifeprint imprimante photo Zink",
+   "prix_affiche": 55.44
+  },
+  {
+   "asin": "B0G44MXVCV",
+   "titre": "Barbie Signature Totally Hair",
+   "prix_affiche": 35.07
+  },
+  {
+   "asin": "B0CSSWKR2Y",
+   "titre": "Barbie Coffee Shop poupée et ensemble",
+   "prix_affiche": 24.97
+  },
+  {
+   "asin": "B0BSRFKQQZ",
+   "titre": "LEGO Friends Botanical Garden",
+   "prix_affiche": 99.99
+  },
+  {
+   "asin": "B09V9P5Q6W",
+   "titre": "JBL Live Pro TWS 2 écouteurs sans fil antibruit",
+   "prix_affiche": 89.97
+  },
+  {
+   "asin": "B0BS1QB15L",
+   "titre": "Sony WH-CH520 casque sans fil Bluetooth",
+   "prix_affiche": 48.0
+  },
+  {
+   "asin": "B0DR3Y13QT",
+   "titre": "Fisher-Price centre d'activités 4-en-1",
+   "prix_affiche": 39.97
+  },
+  {
+   "asin": "B0B6D749QQ",
+   "titre": "Ravensburger Wizard of Oz casse-tête",
+   "prix_affiche": 24.0
+  },
+  {
+   "asin": "B0G7LFBQDY",
+   "titre": "PLAYMOBIL x Barbie Waterpark",
+   "prix_affiche": 69.64
+  },
+  {
+   "asin": "B01AYSNHVQ",
+   "titre": "AKG K72 casque d'écoute fermé",
+   "prix_affiche": 54.99
+  },
+  {
+   "asin": "B0BQPNMXQV",
+   "titre": "JBL Vibe Beam écouteurs sans fil",
+   "prix_affiche": 44.98
+  },
+  {
+   "asin": "B0040QMB9I",
+   "titre": "Logitech MK320 clavier et souris sans fil",
+   "prix_affiche": 29.99
+  },
+  {
+   "asin": "B01M0P7IJR",
+   "titre": "Les Aventuriers du Rail jeu de société",
+   "prix_affiche": 59.13
+  },
+  {
+   "asin": "B0CPSPN896",
+   "titre": "Logitech Signature M550 souris sans fil",
+   "prix_affiche": 24.99
+  },
+  {
+   "asin": "B0864T7YQT",
+   "titre": "Nespresso Vertuo Next machine à café",
+   "prix_affiche": 114.0
+  },
+  {
+   "asin": "B0G7L5HWW9",
+   "titre": "PLAYMOBIL x Barbie Beach Café",
+   "prix_affiche": 47.23
+  },
+  {
+   "asin": "B0D4Y1NW1Z",
+   "titre": "Hell's Kitchen marmite inox 7",
+   "prix_affiche": 108.86
+  },
   {
    "asin": "B0HMCN3FCH",
    "titre": "Ecoeve Lumières extérieures permanentes pour maison",
@@ -20,11 +525,6 @@
    "asin": "B0GGDMFQMR",
    "titre": "Blink XR+ caméras Extérieur 4 sans fil",
    "prix_affiche": 97.99
-  },
-  {
-   "asin": "B0DHLV4PG6",
-   "titre": "Blink Outdoor 4 Pack de 3 caméras HD sans fil",
-   "prix_affiche": 90.99
   },
   {
    "asin": "B0F94SCZF7",
@@ -72,11 +572,6 @@
    "prix_affiche": 489.99
   },
   {
-   "asin": "B0HL35QGZ9",
-   "titre": "ASUS Vivobook Go 15 ordinateur portable",
-   "prix_affiche": 259.0
-  },
-  {
    "asin": "B0FJCKFVBF",
    "titre": "Shark PowerDetect AV2810ZEWH NeverTouch Pro Robot aspirateur",
    "prix_affiche": 799.99
@@ -85,11 +580,6 @@
    "asin": "B0G4VC3NC5",
    "titre": "Lefant Robot aspirateur et balai M5",
    "prix_affiche": 449.99
-  },
-  {
-   "asin": "B0BFC7WQ6R",
-   "titre": "Amazon Echo Spot",
-   "prix_affiche": 69.99
   },
   {
    "asin": "B0G62C4S5S",
@@ -115,11 +605,6 @@
    "asin": "B0CQ1CVW3Z",
    "titre": "JBL Live 670NC écouteurs sans fil sur-auriculaires ANC",
    "prix_affiche": 79.98
-  },
-  {
-   "asin": "B082Y114TB",
-   "titre": "Pistolet de massage musculaire à percussion",
-   "prix_affiche": 66.49
   },
   {
    "asin": "B0GFC7RN96",
@@ -162,11 +647,6 @@
    "prix_affiche": 149.98
   },
   {
-   "asin": "B0B5VQHL6N",
-   "titre": "Philips Sonicare DiamondClean 9000 Brosse à dents électrique",
-   "prix_affiche": 124.95
-  },
-  {
    "asin": "B0C3P361SQ",
    "titre": "Nespresso Vertuo Pop+ Cafetière à dosettes",
    "prix_affiche": 119.49
@@ -192,11 +672,6 @@
    "prix_affiche": 84.99
   },
   {
-   "asin": "B0FHJ8XWWL",
-   "titre": "Sonnette à batterie Ring 2K",
-   "prix_affiche": 69.99
-  },
-  {
    "asin": "B0GMS6T8VJ",
    "titre": "HP OmniBook 3 14 Ordinateur portable 2K",
    "prix_affiche": 509.0
@@ -217,11 +692,6 @@
    "prix_affiche": 139.98
   },
   {
-   "asin": "B0BLJTJ38M",
-   "titre": "Barbie Dreamhouse Maison de poupée",
-   "prix_affiche": 129.99
-  },
-  {
    "asin": "B08FP95RQD",
    "titre": "Aspirateur sans fil Shark filtre HEPA",
    "prix_affiche": 249.99
@@ -232,11 +702,6 @@
    "prix_affiche": 136.77
   },
   {
-   "asin": "B0H2WPRPT1",
-   "titre": "Ninja Mixeur professionnel 2.0 1400W",
-   "prix_affiche": 79.99
-  },
-  {
    "asin": "B0GSBXP3XB",
    "titre": "Sony BRAVIA Theatre Trio Système audio home cinéma 3 unités",
    "prix_affiche": 1498.0
@@ -245,16 +710,6 @@
    "asin": "B08BF3GB5Q",
    "titre": "FoodSaver PowerVac Machine d'emballage sous vide",
    "prix_affiche": 69.99
-  },
-  {
-   "asin": "B0H37CJ4N3",
-   "titre": "Lenovo IdeaPad Slim 3i Ordinateur portable 15,3\"",
-   "prix_affiche": 1199.0
-  },
-  {
-   "asin": "B0C7XDKZPD",
-   "titre": "Echo Show 15 d'Amazon",
-   "prix_affiche": 274.99
   },
   {
    "asin": "B0DCCJZC9F",
@@ -292,11 +747,6 @@
    "prix_affiche": 268.98
   },
   {
-   "asin": "B0H7CSMXT9",
-   "titre": "Ninja DualZone DZ950C Friteuse à air 9,5 l",
-   "prix_affiche": 179.99
-  },
-  {
    "asin": "B09BZVX3J7",
    "titre": "Amazon Fire TV Cube",
    "prix_affiche": 139.99
@@ -317,11 +767,6 @@
    "prix_affiche": 679.0
   },
   {
-   "asin": "B0C8PR4W22",
-   "titre": "Beats Studio Pro Casque Bluetooth antibruit",
-   "prix_affiche": 229.95
-  },
-  {
    "asin": "B08TT4YHG1",
    "titre": "Shark ZU503AMZ Aspirateur autonettoyant HEPA",
    "prix_affiche": 199.99
@@ -340,11 +785,6 @@
    "asin": "B0GJ6R749L",
    "titre": "Ninja UltraCrush Mixeur professionnel BP201C 1000 W",
    "prix_affiche": 79.99
-  },
-  {
-   "asin": "B0DXRKTZKF",
-   "titre": "Samsung Barre de son HW-B750F 5.1 canaux",
-   "prix_affiche": 348.0
   },
   {
    "asin": "B00486GE48",
@@ -372,11 +812,6 @@
    "prix_affiche": 399.99
   },
   {
-   "asin": "B07649SXQ8",
-   "titre": "Cuisinart Robot de cuisine professionnel 14 tasses",
-   "prix_affiche": 199.99
-  },
-  {
    "asin": "B0CZ7DY692",
    "titre": "Anker Soundcore Boom 2 Plus Haut-parleur portable",
    "prix_affiche": 199.99
@@ -390,11 +825,6 @@
    "asin": "B08QW6RBBX",
    "titre": "Shark HV343AMZ Rocket Aspirateur-balai filaire",
    "prix_affiche": 149.99
-  },
-  {
-   "asin": "B0B38KRTV6",
-   "titre": "De'Longhi Magnifica Evo Machine à expresso automatique",
-   "prix_affiche": 599.98
   },
   {
    "asin": "B0CDC6Y617",
@@ -422,26 +852,6 @@
    "prix_affiche": 259.35
   },
   {
-   "asin": "B0DC96PPZK",
-   "titre": "Amazon Echo Show 11 écran HD intégrale",
-   "prix_affiche": 214.99
-  },
-  {
-   "asin": "B0CX8MQF7R",
-   "titre": "Liseuse Kindle Colorsoft 16 Go",
-   "prix_affiche": 209.99
-  },
-  {
-   "asin": "B0FL9LS1QL",
-   "titre": "Tablette Amazon Kids 8 pour les 3 à 5 ans",
-   "prix_affiche": 179.99
-  },
-  {
-   "asin": "B0FL9TBVT3",
-   "titre": "Tablette Amazon Kids 8 pour les 6 à 12 ans",
-   "prix_affiche": 179.99
-  },
-  {
    "asin": "B09HSWBTN4",
    "titre": "Cuisinart Four grille-pain 8 en 1 friteuse à air",
    "prix_affiche": 178.0
@@ -450,11 +860,6 @@
    "asin": "B0GGDQ2ZF8",
    "titre": "Ninja PC201C HyperHeat Autocuiseur 9 en 1",
    "prix_affiche": 149.98
-  },
-  {
-   "asin": "B0CD7NT4Y9",
-   "titre": "Sonnette vidéo eufy Security E340 à piles",
-   "prix_affiche": 137.99
   },
   {
    "asin": "B0H8C288MN",
@@ -467,24 +872,9 @@
    "prix_affiche": 799.99
   },
   {
-   "asin": "B00FZPRUTY",
-   "titre": "Dyson V11 Origin Aspirateur sans fil",
-   "prix_affiche": 499.99
-  },
-  {
-   "asin": "B0D88SMLS2",
-   "titre": "Ninja SLUSHi Machine à boissons glacées",
-   "prix_affiche": 279.99
-  },
-  {
    "asin": "B0CZY1XGSQ",
    "titre": "Purificateur d'air Shark HEPA NeverChange",
    "prix_affiche": 279.99
-  },
-  {
-   "asin": "B0FB59FN5M",
-   "titre": "Shark PowerPro Reveal Plus Aspirateur sans fil",
-   "prix_affiche": 249.99
   },
   {
    "asin": "B0D14WP9TB",
@@ -495,11 +885,6 @@
    "asin": "B0BN2LZ9JH",
    "titre": "Purificateurs d'air BLUEAIR 311i Max",
    "prix_affiche": 197.98
-  },
-  {
-   "asin": "B0BGM5XPQZ",
-   "titre": "Canon IVY 2 Mini imprimante photo",
-   "prix_affiche": 99.99
   },
   {
    "asin": "B0FFBP3V87",
@@ -515,11 +900,6 @@
    "asin": "B0F1GZ68PH",
    "titre": "JBL Boombox 4 Haut-parleur portable étanche",
    "prix_affiche": 399.98
-  },
-  {
-   "asin": "B0DX1PT8X6",
-   "titre": "roborock Robot aspirateur et balai Q7 L5+",
-   "prix_affiche": 269.99
   },
   {
    "asin": "B0F4DYKJ3T",
@@ -542,19 +922,9 @@
    "prix_affiche": 419.98
   },
   {
-   "asin": "B0GT28CSYM",
-   "titre": "Dyson V8 Cyclone Aspirateur sans fil",
-   "prix_affiche": 349.99
-  },
-  {
    "asin": "B0FLF6FGYM",
    "titre": "Shark Glam Hot Tool système de séchage et coiffage",
    "prix_affiche": 349.99
-  },
-  {
-   "asin": "B0CFPWLGF2",
-   "titre": "Kindle Paperwhite 16 Go 2024",
-   "prix_affiche": 179.99
   },
   {
    "asin": "B0DY7G7C8P",
@@ -567,19 +937,9 @@
    "prix_affiche": 549.98
   },
   {
-   "asin": "B0HFB8N519",
-   "titre": "Sony WH-1000XM4C Casque antibruit sans fil",
-   "prix_affiche": 278.0
-  },
-  {
    "asin": "B0G3Q82PQF",
    "titre": "Mattel Brick Shop Hot Wheels Lamborghini kit de construction",
    "prix_affiche": 129.97
-  },
-  {
-   "asin": "B0GFWQ5FRM",
-   "titre": "ECOVACS DEEBOT T90 PRO OMNI Robot aspirateur",
-   "prix_affiche": 659.99
   },
   {
    "asin": "B0D87KVL2C",
@@ -637,29 +997,14 @@
    "prix_affiche": 269.99
   },
   {
-   "asin": "B0DZ248TDD",
-   "titre": "HP Chromebook 14 po Celeron 64 Go",
-   "prix_affiche": 229.0
-  },
-  {
    "asin": "B0FNRZXG5V",
    "titre": "Ninja Foodi EG201C Barbecue d'intérieur 6 en 1",
    "prix_affiche": 199.99
   },
   {
-   "asin": "B0FLQLG4TM",
-   "titre": "Ninja Foodi 10 qt DualZone XL Friteuse à air",
-   "prix_affiche": 179.99
-  },
-  {
    "asin": "B0FN7TPNSG",
    "titre": "XGIMI Horizon 20 Pro Projecteur domestique triple laser",
    "prix_affiche": 2799.99
-  },
-  {
-   "asin": "B0GTC14BFW",
-   "titre": "Dyson V15 Detect Origin Aspirateur sans fil",
-   "prix_affiche": 699.99
   },
   {
    "asin": "B0CT97D9R2",
@@ -702,11 +1047,6 @@
    "prix_affiche": 229.98
   },
   {
-   "asin": "B0CFPN47NY",
-   "titre": "Kindle Paperwhite Signature 32 Go",
-   "prix_affiche": 229.99
-  },
-  {
    "asin": "B0CM44GT41",
    "titre": "Philips Sonicare DiamondClean 9500 Brosse à dents électrique",
    "prix_affiche": 229.95
@@ -732,16 +1072,6 @@
    "prix_affiche": 249.98
   },
   {
-   "asin": "B0HC3668Y1",
-   "titre": "Google Pixel 11 Pro XL 256 Go",
-   "prix_affiche": 1299.0
-  },
-  {
-   "asin": "B0DN2ZCZX6",
-   "titre": "JBL Charge 6 Haut-parleur Bluetooth portable étanche",
-   "prix_affiche": 179.98
-  },
-  {
    "asin": "B0CTY6VT8Y",
    "titre": "Anker eufy S1 Pro Robot aspirateur et serpillère",
    "prix_affiche": 799.99
@@ -757,19 +1087,9 @@
    "prix_affiche": 349.99
   },
   {
-   "asin": "B0FDSXWFRT",
-   "titre": "JBL PartyBox Encore 2 avec 2 micros",
-   "prix_affiche": 371.24
-  },
-  {
    "asin": "B0DD5PTPT8",
    "titre": "Garmin fēnix AMOLED Montre intelligente GPS multisports",
    "prix_affiche": 1049.97
-  },
-  {
-   "asin": "B0HDVVDGZW",
-   "titre": "Dyson Airwrap i.d. multi-styler édition limitée",
-   "prix_affiche": 599.99
   },
   {
    "asin": "B0FVFL86M9",
@@ -790,61 +1110,6 @@
    "asin": "B0GRJVBPH3",
    "titre": "Oura Ring 5 Bague intelligente",
    "prix_affiche": 399.0
-  },
-  {
-   "asin": "B0F38FCHD2",
-   "titre": "Garmin vívoactive 6 Montre GPS intelligente",
-   "prix_affiche": 329.98
-  },
-  {
-   "asin": "B091KJV1Q7",
-   "titre": "Lifeprint imprimante photo Zink",
-   "prix_affiche": 55.44
-  },
-  {
-   "asin": "B0G44MXVCV",
-   "titre": "Barbie Signature Totally Hair",
-   "prix_affiche": 35.07
-  },
-  {
-   "asin": "B0BSRFKQQZ",
-   "titre": "LEGO Friends Botanical Garden",
-   "prix_affiche": 99.99
-  },
-  {
-   "asin": "B09V9P5Q6W",
-   "titre": "JBL Live Pro TWS 2 écouteurs sans fil antibruit",
-   "prix_affiche": 89.97
-  },
-  {
-   "asin": "B0BS1QB15L",
-   "titre": "Sony WH-CH520 casque sans fil Bluetooth",
-   "prix_affiche": 48.0
-  },
-  {
-   "asin": "B0G7LFBQDY",
-   "titre": "PLAYMOBIL x Barbie Waterpark",
-   "prix_affiche": 69.64
-  },
-  {
-   "asin": "B01AYSNHVQ",
-   "titre": "AKG K72 casque d'écoute fermé",
-   "prix_affiche": 54.99
-  },
-  {
-   "asin": "B01M0P7IJR",
-   "titre": "Les Aventuriers du Rail jeu de société",
-   "prix_affiche": 59.13
-  },
-  {
-   "asin": "B0864T7YQT",
-   "titre": "Nespresso Vertuo Next machine à café",
-   "prix_affiche": 114.0
-  },
-  {
-   "asin": "B0D4Y1NW1Z",
-   "titre": "Hell's Kitchen marmite inox 7",
-   "prix_affiche": 108.86
   },
   {
    "asin": "B0CDQXRNXD",
@@ -887,11 +1152,6 @@
    "prix_affiche": 171.29
   },
   {
-   "asin": "B0F7K67DY2",
-   "titre": "Amazon Fire TV Stick HD (nouveau modèle), télévision gratuite et en direct",
-   "prix_affiche": 22.99
-  },
-  {
    "asin": "B007F4X8BW",
    "titre": "Sabre Protector Spray pour chien et coyote avec porte-clés 22 g",
    "prix_affiche": 12.46
@@ -910,11 +1170,6 @@
    "asin": "B0FD46BDLN",
    "titre": "Amazon Echo Dot pour enfants (5e génération), conçu pour les enfants",
    "prix_affiche": 44.99
-  },
-  {
-   "asin": "B0GSHCSJ4R",
-   "titre": "Amazon Fire TV Stick 4K (dernier modèle), diffusion 4K simple",
-   "prix_affiche": 29.99
   },
   {
    "asin": "B0BLT992T8",
@@ -942,11 +1197,6 @@
    "prix_affiche": 22.41
   },
   {
-   "asin": "B0F7Z43QKK",
-   "titre": "Appareil de diffusion Amazon Fire TV Stick 4K Plus, prend en charge le Wi-Fi 6",
-   "prix_affiche": 39.99
-  },
-  {
    "asin": "B0CH1Y98CG",
    "titre": "Chaussures de marche pour bébé Filles Garçons Chaussures antidérapantes pour la",
    "prix_affiche": 12.31
@@ -955,11 +1205,6 @@
    "asin": "B0764BZBQW",
    "titre": "Magic Bullet – Mixeur, mélangeur et mini-robot de cuisine en un (ensemble de 17 pièces)",
    "prix_affiche": 24.99
-  },
-  {
-   "asin": "B09B8V1LZ3",
-   "titre": "Amazon Echo Dot (3e génération), haut-parleur Alexa au son puissant",
-   "prix_affiche": 44.99
   },
   {
    "asin": "B09B94RL1R",
@@ -975,11 +1220,6 @@
    "asin": "B0HF7TQ7RV",
    "titre": "Jackery Explorer 2000 v2 LFP Station d'alimentation avec câble AC, 2042 Wh",
    "prix_affiche": 1099.0
-  },
-  {
-   "asin": "B0BQPNMXQV",
-   "titre": "JBL Vibe Beam - Véritables écouteurs sans fil - Noir",
-   "prix_affiche": 44.98
   },
   {
    "asin": "B0BFCBKXWL",
@@ -1047,11 +1287,6 @@
    "prix_affiche": 22.48
   },
   {
-   "asin": "B0DLLGG2Z8",
-   "titre": "Oral-B Brosse à dents électrique iO2, pour un passage facile aux brosses à dents",
-   "prix_affiche": 59.99
-  },
-  {
    "asin": "B01FEMAIBE",
    "titre": "The Body Shop Nourishing Coconut Oil Body Butter for Dry Skin – Ultra-Rich Body",
    "prix_affiche": 13.0
@@ -1070,11 +1305,6 @@
    "asin": "B0D2J78YWW",
    "titre": "adidas",
    "prix_affiche": 35.0
-  },
-  {
-   "asin": "B0DN45YMP6",
-   "titre": "JBL Vibe Beam 2 - Écouteurs sans fil avec suppression de bruit - Noir",
-   "prix_affiche": 49.98
   },
   {
    "asin": "B0H7X5LYY7",
@@ -1297,11 +1527,6 @@
    "prix_affiche": 13.48
   },
   {
-   "asin": "B07F82X5HH",
-   "titre": "Cuisinart CBK-110NASC Machine à pain programmable automatique compacte 2 lb",
-   "prix_affiche": 99.99
-  },
-  {
    "asin": "B0DHLGFRV3",
    "titre": "LEGO Speed Champions McLaren F1 Team MCL38 Jouet de voiture de course – Ensemble de",
    "prix_affiche": 19.86
@@ -1375,11 +1600,6 @@
    "asin": "B09YR5SWNY",
    "titre": "Homebuds Pèse-personne haute précision 0,05 kg 182 kg (400lbs)",
    "prix_affiche": 18.99
-  },
-  {
-   "asin": "B0FQQTN6L7",
-   "titre": "Keurig K-Mini Go Single Serve K-Cup Pod Coffee Maker, 1.24 L removable reservoir, Gray",
-   "prix_affiche": 69.99
   },
   {
    "asin": "B0BXGFFSL1",
@@ -1532,11 +1752,6 @@
    "prix_affiche": 15.3
   },
   {
-   "asin": "B0FL84HYWM",
-   "titre": "BISSELL PowerClean 4173B Aspirateur sans fil autonome 200 W",
-   "prix_affiche": 149.99
-  },
-  {
    "asin": "B077YR9FFG",
    "titre": "Chefman Panini Press Grill et machine à sandwich gourmet",
    "prix_affiche": 41.99
@@ -1570,11 +1785,6 @@
    "asin": "B0FWTNJFJF",
    "titre": "adidas",
    "prix_affiche": 42.0
-  },
-  {
-   "asin": "B0C3HCD34R",
-   "titre": "Anker soundcore Q20i Hybrid ANC Headphones, 40H Playtime, Bluetooth 5.0",
-   "prix_affiche": 41.98
   },
   {
    "asin": "B099284SRR",
@@ -1647,11 +1857,6 @@
    "prix_affiche": 16.66
   },
   {
-   "asin": "B0DCBB2YTR",
-   "titre": "Batterie externe pour ordinateur portable Anker 25 000 mAh 3 ports Sortie",
-   "prix_affiche": 109.99
-  },
-  {
    "asin": "B07S5PH3H9",
    "titre": "MIKASA V200W, Ballon de volleyball officiel, Bleu/Jaune",
    "prix_affiche": 77.99
@@ -1690,11 +1895,6 @@
    "asin": "B079JLY5M5",
    "titre": "Logitech MK270 Ensemble clavier et souris sans fil Noir",
    "prix_affiche": 24.99
-  },
-  {
-   "asin": "B0GHYJ7BS9",
-   "titre": "JBL Go 5 – Haut-parleur ultra-portable, étanche et résistant aux chutes",
-   "prix_affiche": 49.98
   },
   {
    "asin": "B0GHYKY79N",
@@ -1787,11 +1987,6 @@
    "prix_affiche": 15.99
   },
   {
-   "asin": "B0BS1T9J4Y",
-   "titre": "Garmin Forerunner 265 Montre intelligente de course à pied, affichage",
-   "prix_affiche": 419.98
-  },
-  {
    "asin": "B0BWFPTQQS",
    "titre": "Barnett Lance-pierre King Rat, chasseur de ravages",
    "prix_affiche": 31.99
@@ -1807,19 +2002,9 @@
    "prix_affiche": 43.69
   },
   {
-   "asin": "B00HFQQ0VU",
-   "titre": "Waterpik Aquarius Hydropulseur dentaire pour comptoir 10 réglages Blanc",
-   "prix_affiche": 79.99
-  },
-  {
    "asin": "B0DXCFMXL8",
    "titre": "The Tallow Truth Suif de bœuf pour la peau Miel et encens 56,7 g",
    "prix_affiche": 31.3
-  },
-  {
-   "asin": "B099WTN2TR",
-   "titre": "Govee RGBIC Lampadaire Basic, 1000lm LED Angle Lampadaire, Noir",
-   "prix_affiche": 69.99
   },
   {
    "asin": "B0B4NRZCFM",
@@ -2362,11 +2547,6 @@
    "prix_affiche": 55.58
   },
   {
-   "asin": "B088NHSVJN",
-   "titre": "Frameo Cadre photo numérique WiFi 10,1\" 1280 x 800 HD IPS Écran tactile",
-   "prix_affiche": 75.98
-  },
-  {
    "asin": "B004PBN8RC",
    "titre": "Melissa & Doug Créé par Me ! Kit de bijoux de luxe Bead Bouquet",
    "prix_affiche": 18.89
@@ -2765,11 +2945,6 @@
    "asin": "B0HF5ZB3D1",
    "titre": "Acer Aspire Lite 15 - Intel Celeron N4500 et IPS Full HD 15,6\"",
    "prix_affiche": 279.0
-  },
-  {
-   "asin": "B0CTP56C5R",
-   "titre": "JBL Clip 5 - Enceinte Bluetooth ultra-portable, étanche et résistante à la poussière",
-   "prix_affiche": 69.98
   },
   {
    "asin": "B0GZZF2TB8",
@@ -4892,11 +5067,6 @@
    "prix_affiche": 32.28
   },
   {
-   "asin": "B0040QMB9I",
-   "titre": "Logitech MK320 Full Size Wir…",
-   "prix_affiche": 29.99
-  },
-  {
    "asin": "B08C67524M",
    "titre": "DII Christmas Thanksgiving H…",
    "prix_affiche": 29.51
@@ -5647,19 +5817,9 @@
    "prix_affiche": 1099.99
   },
   {
-   "asin": "B0DPPLWYGX",
-   "titre": "Tineco Floor One S7 Stretch Ultra Aspirateur sans fil sec et humide",
-   "prix_affiche": 379.0
-  },
-  {
    "asin": "B01JO75X6K",
    "titre": "Timex Montre Expedition Scout 40 mm pour homme",
    "prix_affiche": 46.92
-  },
-  {
-   "asin": "B0GSBY5TCV",
-   "titre": "Samsung Téléviseur The Frame 55\", LS03HE, mode artistique, sans reflet",
-   "prix_affiche": 978.0
   },
   {
    "asin": "B0HN4F3ZKD",
@@ -5875,11 +6035,6 @@
    "asin": "B0CWCPZNKQ",
    "titre": "Kitsch Taie d'oreiller en satin avec fermeture éclair, taille standard 48,3",
    "prix_affiche": 19.75
-  },
-  {
-   "asin": "B0BDT66J9Y",
-   "titre": "Shark® FlexStyle HD430C Sèche-cheveux et coiffeur, pierre",
-   "prix_affiche": 229.99
   },
   {
    "asin": "B0GSC2C231",
@@ -6207,11 +6362,6 @@
    "prix_affiche": 99.99
   },
   {
-   "asin": "B0DPZLWX8J",
-   "titre": "TYMO Curlpro Plus Fer à friser rotatif automatique 2,5 cm",
-   "prix_affiche": 107.99
-  },
-  {
    "asin": "B075CLRRF6",
    "titre": "Starbucks Holiday Blend, Lot de 10 dosettes K-Cup certifiées Keurig à usage unique pour",
    "prix_affiche": 10.96
@@ -6270,11 +6420,6 @@
    "asin": "B09TV5RKDF",
    "titre": "BioSteel Mélange d'hydratation électrolyte, Rainbow Twist, 100 portions",
    "prix_affiche": 53.52
-  },
-  {
-   "asin": "B0DBN87GQJ",
-   "titre": "Ninja Friteuse à air Pro, 4,7 l, 4 en 1, gris, AF141C",
-   "prix_affiche": 99.99
   },
   {
    "asin": "B0H1M9P9TF",
@@ -6592,11 +6737,6 @@
    "prix_affiche": 429.99
   },
   {
-   "asin": "B0FC33ZF1B",
-   "titre": "Samsung Galaxy Watch8 Smartwatch, 40 mm, Graphite Bluetooth (version CAD)",
-   "prix_affiche": 349.98
-  },
-  {
    "asin": "B0DQYMK71L",
    "titre": "Philips OneBlade 360 visage et corps, humide et sec, taillez, stylisez et rasez",
    "prix_affiche": 54.95
@@ -6652,11 +6792,6 @@
    "prix_affiche": 335.99
   },
   {
-   "asin": "B0H1F8FJ7K",
-   "titre": "Garmin Forerunner® 70 Montre intelligente GPS de course à pied",
-   "prix_affiche": 279.99
-  },
-  {
    "asin": "B0FNX8DXKK",
    "titre": "Ninja OF101C Fireside360 Chauffage sans fumée pour foyer et terrasse Noir",
    "prix_affiche": 399.99
@@ -6665,11 +6800,6 @@
    "asin": "B0G2T2L38F",
    "titre": "LEGO Ideas Peanuts: Snoopy's Doghouse 21368",
    "prix_affiche": 103.99
-  },
-  {
-   "asin": "B01N7ENHO6",
-   "titre": "Skylight Cadre : cadre photo numérique WiFi de 10 pouces",
-   "prix_affiche": 159.0
   },
   {
    "asin": "B07WHHQBQX",
@@ -6790,11 +6920,6 @@
    "asin": "B08XQ7R3GC",
    "titre": "Lexar Carte mémoire micro SD 128 Go, microSDXC UHS-I",
    "prix_affiche": 41.79
-  },
-  {
-   "asin": "B0CG19FGQ5",
-   "titre": "DJI Osmo Pocket 3 Creator Combo, caméras de vlogging avec CMOS de 1''",
-   "prix_affiche": 545.98
   },
   {
    "asin": "B08CB4JTVG",
@@ -8220,11 +8345,6 @@
    "asin": "B08ZBJQZ65",
    "titre": "Pink Planet",
    "prix_affiche": 12.76
-  },
-  {
-   "asin": "B0DR3Y13QT",
-   "titre": "Fisher-Price 4-in-1 Activity Table & Easel, Multilanguage Version | English",
-   "prix_affiche": 39.97
   },
   {
    "asin": "B0CPTWQRJ3",
@@ -11155,11 +11275,6 @@
    "asin": "B000AYYIYU",
    "titre": "Timex Easy Reader 35mm Leather Strap Watch",
    "prix_affiche": 44.97
-  },
-  {
-   "asin": "B0CTBCDD6D",
-   "titre": "JBL Tune 720BT - Wireless Over-Ear Headphones with JBL Pure Bass Sound",
-   "prix_affiche": 59.98
   },
   {
    "asin": "B08P3RC7NT",
