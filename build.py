@@ -224,6 +224,32 @@ GUIDES = [
    ("📷","Cadre photo numérique","Les photos de la famille","cadre photo numérique",None)],
   lambda d: d["cat"] in ("homme","maison","tech","plein-air") and d.get("badge") == "gift",
   ["Dyson","Ninja","Bose","Sony","Samsonite"]),
+ ("de-50-a-150", "Cadeaux de 50 à 150 $ en rabais : idées Noël 2026 | Rabais Flash QC",
+  "Cadeaux de 50 à 150 $",
+  "Le vrai beau cadeau, celui qui fait dire wow sous le sapin, sans vider le compte. Friteuses à air, casques antibruit, brosses à dents électriques, coffrets de luxe : des grandes marques en vrai rabais.",
+  [("🍟","Friteuse à air","Ninja, Philips, Instant","friteuse à air Ninja",150),
+   ("🎧","Casque antibruit","JBL, Sony, Soundcore","casque antibruit sans fil",150),
+   ("🪥","Brosse à dents électrique","Oral-B iO, Philips Sonicare","brosse à dents électrique Oral-B iO",150),
+   ("🔊","Haut-parleur Bluetooth","Pour le party et le chalet","haut-parleur Bluetooth JBL",150),
+   ("💄","Coffret de luxe","Lancôme, Clarins, Kiehl's","coffret beauté luxe",150),
+   ("🥤","Mixeur haute puissance","Ninja, smoothies et soupes","mixeur Ninja",150),
+   ("🔐","Serrure ou caméra intelligente","eufy, Ring","serrure intelligente eufy",150),
+   ("⌚","Montre intelligente","Sport et santé","montre intelligente",150)],
+  lambda d: d.get("price") and 50 < d["price"] <= 150,
+  ["Ninja","JBL","Oral-B","Philips","Shark","eufy","Anker","Lancôme"]),
+ ("gros-cadeaux", "Gros cadeaux de Noël 2026 en rabais : 150 $ et plus | Rabais Flash QC",
+  "Gros cadeaux de 150 $ et plus",
+  "Le cadeau de l'année, celui que toute la famille va utiliser. Aspirateurs robots, machines à espresso, gros électros : c'est là que le rabais fait la plus grosse différence en dollars.",
+  [("🤖","Aspirateur robot","Shark, eufy, il fait le ménage tout seul","aspirateur robot Shark",None),
+   ("☕","Machine à espresso","Philips, De'Longhi, Nespresso","machine à espresso automatique",None),
+   ("🧹","Aspirateur sans fil","Shark, Dyson","aspirateur sans fil Shark",None),
+   ("🔋","Station d'alimentation","Anker SOLIX, pour les pannes et le camping","station d'alimentation portable Anker",None),
+   ("🍹","Machine à slush","Ninja SLUSHi","Ninja SLUSHi",None),
+   ("🎧","Casque haut de gamme","Sony, Bose, JBL","casque Sony WH-1000XM",None),
+   ("🍳","Multicuiseur","Ninja Foodi, Instant Pot","Ninja Foodi",None),
+   ("📺","Écran ou projecteur","Pour les soirées cinéma","projecteur maison",None)],
+  lambda d: d.get("price") and 150 < d["price"] <= 800,
+  ["Shark","eufy","Ninja","Philips","Dyson","Sony","Bose","Anker"]),
 ]
 
 MSKEY = {"beaute":("BEAUTÉ","beauté"),"mode":("MODE","mode"),"enfants":("ENFANTS","jouets et enfants"),"epicerie":("ÉPICERIE","épicerie"),
@@ -667,7 +693,7 @@ def vf_strip():
             'el.textContent=d>1?"🔥 VENDREDI FOU DANS "+d+" JOURS":"🔥 VENDREDI FOU : C\'EST DEMAIN!"})();</script>')
 
 def gift_chips():
-    lab = {"pour-elle": "👩 Elle", "pour-lui": "👨 Lui", "ado": "🎮 Ado", "enfants": "🧸 Enfants", "moins-de-25": "💵 Moins de 25 $", "moins-de-50": "💰 Moins de 50 $"}
+    lab = {"pour-elle": "👩 Elle", "pour-lui": "👨 Lui", "ado": "🎮 Ado", "enfants": "🧸 Enfants", "moins-de-25": "💵 Moins de 25 $", "moins-de-50": "💰 Moins de 50 $", "de-50-a-150": "🎁 50 à 150 $", "gros-cadeaux": "⭐ 150 $ et plus"}
     return '<p class="chiph">🎁 Je cherche un cadeau pour…</p><p class="more">' + "".join(f'<a href="/idees-cadeaux/{k}/">{v}</a>' for k, v in lab.items()) + '</p>'
 
 # Barème officiel des Associés Amazon.ca (page « Calendrier des commissions standard », vérifié le 2026-10-12) :
@@ -1201,6 +1227,19 @@ def rfd_block(cats=None):
             '<p class="topsub">Les aubaines Amazon qui ont passé notre tri aujourd\'hui, avec notre verdict sur chaque carte. Elles partent vite!</p>'
             f'<ul class="deals">{li}</ul>{more}</section>')
 
+GUIDE_PRIX = {"moins-de-25": (8, 25), "moins-de-50": (25, 50), "de-50-a-150": (50, 150), "gros-cadeaux": (150, 800)}
+def rfd_prix_block(lo, hi, n=60):
+    """Guides par budget : les deals du scan dans la fourchette, les plus payants et récents d'abord (28 nov. : plan 500 $/mois, valeur par clic)."""
+    now = datetime.datetime.now(datetime.timezone.utc)
+    hors = HORS_SAISON(now)
+    L = [x for x in load_scan() if x.get("price") and lo < x["price"] <= hi and rfd_ok(x, now, hors) and not hors.search(x["title"])]
+    if not L: return ""
+    L = sorted(L, key=lambda x: -(_score(x, now) * (1 + _comm(x))))
+    L = _varier(L)[:n]
+    return ('<section class="topbox" aria-label="Deals du moment"><h2>⚡ Les rabais du moment dans ce budget</h2>'
+            '<p class="topsub">Les aubaines qui ont passé notre tri, dans ta fourchette de prix. Elles partent vite!</p>'
+            f'<ul class="deals">{"".join(rfd_card(x) for x in L)}</ul></section>')
+
 def tri_block():
     """Accueil (16 nov. 2026) : pourquoi passer par ici avant d'acheter. Court, après les premiers deals."""
     return ('<section class="tri" aria-label="Comment on trie"><h2>Pas besoin de fouiller Amazon pendant des heures.</h2>'
@@ -1492,6 +1531,7 @@ def main():
                  + '</div><p class="small">Tous les liens ouvrent Amazon.ca. Prix vus sur Amazon.ca, ils peuvent changer.</p>'
                  + '<h2>Les autres guides</h2><p class="more">' + "".join(f'<a href="/idees-cadeaux/{x[0]}/">{e(x[2])}</a>' for x in GUIDES if x[0] != g) + '</p><h2>Les rabais du moment pour ce guide</h2>')
         items = order([d for d in DEALS if f(d)])
+        if g in GUIDE_PRIX: extra = rfd_prix_block(*GUIDE_PRIX[g]) + extra
         write(slug, page(slug, title, h1, intro, items, extra, "", brands)); urls.append(slug)
     write("offres-du-jour", offres_du_jour_page()); urls.append("offres-du-jour")
     n_rq = index_recherche()
