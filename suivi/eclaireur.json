@@ -1,16 +1,16 @@
 {
- "date": "2026-11-29T17:58-04:00",
+ "date": "2026-11-29T18:42-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-11-22T22:04:19+00:00",
-    "2026-11-23T02:48:17+00:00"
+    "2026-11-23T02:48:17+00:00",
+    "2026-11-23T02:50:25+00:00"
    ],
    [
-    "2026-11-29T16:04:26+00:00",
-    "2026-11-29T20:55:13+00:00"
+    "2026-11-28T16:54:34+00:00",
+    "2026-11-29T16:04:26+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
@@ -27,86 +27,68 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   16,
+   17,
    [
-    "2026-11-27T12:18:44+00:00",
-    "2026-11-27T12:38:15+00:00"
+    "2026-11-27T12:16:51+00:00",
+    "2026-11-27T12:18:44+00:00"
    ],
    [
-    "2026-11-29T20:45:08+00:00",
-    "2026-11-29T20:55:13+00:00"
+    "2026-11-29T19:35:48+00:00",
+    "2026-11-29T20:45:08+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   20,
+   17,
    [
-    "2026-11-26T02:12:12+00:00",
-    "2026-11-26T03:34:06+00:00"
+    "2026-11-26T01:57:11+00:00",
+    "2026-11-26T02:12:12+00:00"
    ],
    [
-    "2026-11-27T09:20:46+00:00",
-    "2026-11-27T12:16:51+00:00"
+    "2026-11-27T08:56:56+00:00",
+    "2026-11-27T09:20:46+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    16,
    [
-    "2026-11-23T19:26:56+00:00",
-    "2026-11-23T19:47:21+00:00"
+    "2026-11-23T17:08:33+00:00",
+    "2026-11-23T19:26:56+00:00"
    ],
    [
-    "2026-11-26T01:54:07+00:00",
-    "2026-11-26T01:57:11+00:00"
+    "2026-11-25T22:03:49+00:00",
+    "2026-11-26T01:54:07+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
-   36,
+   38,
    [
-    "2026-11-21T14:44:36+00:00",
-    "2026-11-21T14:49:52+00:00"
+    "2026-11-21T13:38:17+00:00",
+    "2026-11-21T14:44:36+00:00"
    ],
    [
-    "2026-11-23T16:38:42+00:00",
-    "2026-11-23T17:08:33+00:00"
+    "2026-11-23T16:29:00+00:00",
+    "2026-11-23T16:38:42+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-20T03:11:14+00:00",
-    "2026-11-20T03:14:39+00:00"
+    "2026-11-20T02:03:14+00:00",
+    "2026-11-20T03:11:14+00:00"
    ],
    [
-    "2026-11-21T13:22:35+00:00",
-    "2026-11-21T13:38:17+00:00"
+    "2026-11-21T13:14:12+00:00",
+    "2026-11-21T13:22:35+00:00"
    ]
   ],
-  "avant_filtre_date": 145,
-  "apres_filtre_date": 94
+  "avant_filtre_date": 144,
+  "apres_filtre_date": 92
  },
  "items": [
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-zojirushi-16oz-stainless-steel-travel-mug-34-53-2833415/",
-   "title": "Zojirushi 16oz Stainless Steel Travel Mug - $34.53",
-   "price": 34.53,
-   "was": 65.82,
-   "votes": 94,
-   "posts": 64,
-   "time": "2026-11-22T22:04:19+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-zojirushi-16oz-stainless-steel-travel-mug-34-53-2833415/",
-   "asin": "B00CHOUI86",
-   "pct": 48,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B00CHOUI86?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B00CHOUI86.jpg"
-  },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-amazon-100-apple-gift-card-w-15-amazon-promo-credit-w-code-applebfca-2834526/",
    "title": "[Amazon] $100 Apple Gift Card w/ $15 Amazon Promo Credit w/ code APPLEBFCA",
@@ -167,7 +149,7 @@
    "price": 1592.0,
    "was": 1900.0,
    "votes": 27,
-   "posts": 42,
+   "posts": 43,
    "time": "2026-11-28T06:52:16+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-asus-expertbook-p5-g2-laptop-amd-ryzen-ai-7-16-inch-oled-display-32-gb-ddr5-1-tb-ssd-1592-2834536/",
    "asin": "B0HBYBF7TX",
@@ -310,7 +292,7 @@
    "title": "Gaviscon 600ml fruit regular strength - others on sale",
    "price": 11.77,
    "was": 19.5,
-   "votes": 14,
+   "votes": 15,
    "posts": 3,
    "time": "2026-11-29T16:04:26+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-gaviscon-600ml-fruit-regular-strength-others-sale-2834685/",
@@ -378,24 +360,6 @@
    "img": "/img/p/B0CH1XTC52.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-head-shoulders-2-1-shampoo-5-30-after-49-coupon-amazon-ca-2834723/",
-   "title": "Head and Shoulders 2 in 1 shampoo, $5.30 after 49% coupon, Amazon.ca",
-   "price": 5.3,
-   "was": 10.47,
-   "votes": 12,
-   "posts": 4,
-   "time": "2026-11-29T20:55:13+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-head-shoulders-2-1-shampoo-5-30-after-49-coupon-amazon-ca-2834723/",
-   "asin": "B0FCMWJGW2",
-   "pct": 49,
-   "cat": "beaute",
-   "link": "https://www.amazon.ca/dp/B0FCMWJGW2?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FCMWJGW2.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-asus-ats-radeon-rx-9070-gre-12gb-gddr6-oc-779-99-2833606/",
    "title": "ASUS ATS Radeon RX 9070 GRE 12GB GDDR6 OC $779.99",
    "price": 779.99,
@@ -437,7 +401,7 @@
    "price": 150.0,
    "was": null,
    "votes": 11,
-   "posts": 8,
+   "posts": 9,
    "time": "2026-11-27T03:51:58+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-edifier-m60-multimedia-speakers-150-whole-edifier-lineup-sale-2834240/",
    "asin": "B0DJVRZYTP",
@@ -1618,6 +1582,42 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0DRHTS71Y.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-edifier-r2000db-active-bluetooth-bookshelf-speakers-2-0-wireless-near-field-studio-monitor-120-w-rms-259-327-2834044/",
+   "title": "Edifier R2000DB Active Bluetooth Bookshelf Speakers 2.0 Wireless Near-Field Studio Monitor - 120 W RMS $259 (was $327)",
+   "price": 259.0,
+   "was": 327.0,
+   "votes": 0,
+   "posts": 1,
+   "time": "2026-11-26T03:59:45+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-edifier-r2000db-active-bluetooth-bookshelf-speakers-2-0-wireless-near-field-studio-monitor-120-w-rms-259-327-2834044/",
+   "asin": "B01CDU3IAI",
+   "pct": 21,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B01CDU3IAI?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B01CDU3IAI.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-renology-3000-watt-pure-sine-wave-inverter-12v-110v-389-99-2834142/",
+   "title": "Renology 3000 Watt Pure Sine Wave Inverter 12V to 110V - $389.99",
+   "price": 389.99,
+   "was": 461.99,
+   "votes": 0,
+   "posts": 2,
+   "time": "2026-11-26T18:36:17+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-renology-3000-watt-pure-sine-wave-inverter-12v-110v-389-99-2834142/",
+   "asin": "B09XTX9Q22",
+   "pct": 16,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B09XTX9Q22?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B09XTX9Q22.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-ice-maker-88-82-2834454/",
