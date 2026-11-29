@@ -935,7 +935,7 @@ def page(slug, title, h1, intro, items, extra="", after="", brands=()):
 <link rel="canonical" href="{url}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(intro[:155])}">
 <meta property="og:url" content="{url}"><meta property="og:type" content="website"><meta property="og:locale" content="fr_CA">
-<meta property="og:image" content="{DOMAIN}/couverture.jpg"><meta property="og:image:width" content="1640"><meta property="og:image:height" content="924"><meta property="og:site_name" content="Rabais Flash QC"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#C1121F">
+<meta property="og:image" content="{DOMAIN}/partage-noel.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Rabais Flash QC"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#C1121F">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 160'%3E%3Cpath d='M62 0 L8 92 L44 92 L28 160 L94 58 L58 58 L78 0 Z' fill='%23C1121F'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Semi+Condensed:wght@500;700&display=swap">
@@ -1416,7 +1416,7 @@ document.querySelectorAll("section").forEach(function(sec){var n=0;sec.querySele
 var a=location.hash.slice(1);if(/^[A-Z0-9]{10}$/.test(a)){var d=document.querySelector('[data-asin="'+a+'"]');if(d){d.classList.add("hi");setTimeout(function(){d.scrollIntoView({block:"center"})},200)}}})();"""
     return (f'<!doctype html><html lang="fr-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)}</title>'
             f'<meta name="description" content="{e(desc)}"><link rel="canonical" href="{DOMAIN}/offres-du-jour/"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">'
-            f'<meta property="og:image" content="{DOMAIN}/couverture.jpg"><meta name="theme-color" content="#a50d1c"><style>{css}</style></head><body>'
+            f'<meta property="og:image" content="{DOMAIN}/partage-noel.jpg"><meta name="theme-color" content="#a50d1c"><style>{css}</style></head><body>'
             f'<header class="hero"><a class="logo" href="/">⚡ RABAIS <b>FLASH</b> QC</a><h1>Les offres du jour<span>jusqu\'à -{mx}&nbsp;%</span></h1>'
             f'<p><b>Les rabais qui valent vraiment le clic.</b> {n} deals vérifiés aujourd\'hui, triés pour les familles du Québec, avec notre verdict sur chaque carte.</p><div class="cd" id="cd" aria-live="off"></div></header>'
             f'<nav class="bar" aria-label="Thèmes">{"".join(chips)}</nav><main><div class="w">'
