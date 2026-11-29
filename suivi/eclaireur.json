@@ -1,12 +1,12 @@
 {
- "date": "2026-11-29T14:55-04:00",
+ "date": "2026-11-29T15:37-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-11-22T19:21:42+00:00",
-    "2026-11-22T22:04:19+00:00"
+    "2026-11-22T22:04:19+00:00",
+    "2026-11-23T02:48:17+00:00"
    ],
    [
     "2026-11-28T16:54:34+00:00",
@@ -17,8 +17,8 @@
    44,
    44,
    [
-    "2026-11-22T18:58:34+00:00",
-    "2026-11-23T12:27:50+00:00"
+    "2026-11-23T12:27:50+00:00",
+    "2026-11-23T14:24:27+00:00"
    ],
    [
     "2026-11-28T03:51:54+00:00",
@@ -39,7 +39,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   20,
+   18,
    [
     "2026-11-26T01:54:07+00:00",
     "2026-11-26T01:57:11+00:00"
@@ -63,7 +63,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
-   36,
+   38,
    [
     "2026-11-21T13:22:35+00:00",
     "2026-11-21T13:38:17+00:00"
@@ -86,7 +86,7 @@
    ]
   ],
   "avant_filtre_date": 143,
-  "apres_filtre_date": 94
+  "apres_filtre_date": 92
  },
  "items": [
   {
@@ -342,24 +342,6 @@
    "img": "/img/p/B07S5PH3H9.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-anker-soundcore-p31i-wireless-anc-earbuds-c-37-99-c-atl-2833406/",
-   "title": "Anker soundcore P31i Wireless ANC Earbuds • $37.99 • ATL",
-   "price": 37.99,
-   "was": 49.99,
-   "votes": 12,
-   "posts": 11,
-   "time": "2026-11-22T19:21:42+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-anker-soundcore-p31i-wireless-anc-earbuds-c-37-99-c-atl-2833406/",
-   "asin": "B0FNWCYLZN",
-   "pct": 24,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0FNWCYLZN?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FNWCYLZN.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-19-96-ps5-final-fantasy-vii-remake-integrade-2833678/",
    "title": "$19.96 PS5 Final Fantasy VII Remake Integrade",
    "price": 19.99,
@@ -448,6 +430,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0HPPQYDYQ.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-gaviscon-600ml-fruit-regular-strength-others-sale-2834685/",
+   "title": "Gaviscon 600ml fruit regular strength - others on sale",
+   "price": 11.77,
+   "was": 19.5,
+   "votes": 11,
+   "posts": 1,
+   "time": "2026-11-29T16:04:26+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-gaviscon-600ml-fruit-regular-strength-others-sale-2834685/",
+   "asin": "B00HHXU904",
+   "pct": 40,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B00HHXU904?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B00HHXU904.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-body-shop-up-50-off-sitewide-amazon-60-coconut-oil-body-butter-dry-skin-eye-cream-2833713/",
@@ -664,24 +664,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07GBZ4Q68.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-gaviscon-600ml-fruit-regular-strength-others-sale-2834685/",
-   "title": "Gaviscon 600ml fruit regular strength - others on sale",
-   "price": 11.77,
-   "was": 19.5,
-   "votes": 8,
-   "posts": 1,
-   "time": "2026-11-29T16:04:26+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-gaviscon-600ml-fruit-regular-strength-others-sale-2834685/",
-   "asin": "B00HHXU904",
-   "pct": 40,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B00HHXU904?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B00HHXU904.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-switch-2-donkey-kong-bananza-74-95-tax-84-69-2834077/",
@@ -959,7 +941,7 @@
    "price": 23.87,
    "was": 34.99,
    "votes": 6,
-   "posts": 3,
+   "posts": 4,
    "time": "2026-11-29T17:24:40+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-lego-back-future-delorean-marty-doc-brown-2834699/",
    "asin": "B0FMS84RFJ",
@@ -1222,24 +1204,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0FQG8JM6M.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-open-back-wired-audiophile-headphones-sennheiser-hd505-149-2833404/",
-   "title": "Open back wired audiophile headphones Sennheiser HD505 $149",
-   "price": 149.0,
-   "was": 229.0,
-   "votes": 3,
-   "posts": 3,
-   "time": "2026-11-22T18:58:34+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-open-back-wired-audiophile-headphones-sennheiser-hd505-149-2833404/",
-   "asin": "B0DSK2MB15",
-   "pct": 35,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0DSK2MB15?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": null
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-apple-2026-macbook-air-13-inch-laptop-m5-chip-sale-1-589-99-1-789-99-2833698/",
@@ -1618,6 +1582,42 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0DRHTS71Y.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-edifier-r2000db-active-bluetooth-bookshelf-speakers-2-0-wireless-near-field-studio-monitor-120-w-rms-259-327-2834044/",
+   "title": "Edifier R2000DB Active Bluetooth Bookshelf Speakers 2.0 Wireless Near-Field Studio Monitor - 120 W RMS $259 (was $327)",
+   "price": 259.0,
+   "was": 327.0,
+   "votes": 0,
+   "posts": 1,
+   "time": "2026-11-26T03:59:45+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-edifier-r2000db-active-bluetooth-bookshelf-speakers-2-0-wireless-near-field-studio-monitor-120-w-rms-259-327-2834044/",
+   "asin": "B01CDU3IAI",
+   "pct": 21,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B01CDU3IAI?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B01CDU3IAI.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-renology-3000-watt-pure-sine-wave-inverter-12v-110v-389-99-2834142/",
+   "title": "Renology 3000 Watt Pure Sine Wave Inverter 12V to 110V - $389.99",
+   "price": 389.99,
+   "was": 461.99,
+   "votes": 0,
+   "posts": 2,
+   "time": "2026-11-26T18:36:17+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-renology-3000-watt-pure-sine-wave-inverter-12v-110v-389-99-2834142/",
+   "asin": "B09XTX9Q22",
+   "pct": 16,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B09XTX9Q22?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B09XTX9Q22.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-ice-maker-88-82-2834454/",
