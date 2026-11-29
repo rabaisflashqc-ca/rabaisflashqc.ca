@@ -729,14 +729,14 @@ def _bought(x): return _num(r"[Pp]lus de ([\d\s ]+?)\s*achet", x.get("why"))
 def _reviews(x): return _num(r"\(([\d\s ]+) avis\)", x.get("why"))
 
 def top5():
-    fp = fresh_strip(16)
+    fp = fresh_strip(24)
     if fp:
         TOP_ASINS.clear(); TOP_ASINS.update(x["asin"] for x in fp)
         n = len(fp)
-        cards = "".join(rfd_card(x, "🔥 Gros rabais") for x in fp)
+        cards = "".join(rfd_card(x, "🔥 Petit prix" if x["price"] <= 30 else "⭐ Grande marque") for x in fp)
         dup = cards.replace('<li class="deal', '<li aria-hidden="true" class="deal').replace('<a ', '<a tabindex="-1" ')
         return [], (f'<section class="topbox" id="top5" aria-label="Les gros rabais du moment"><h2>🔥 Les gros rabais du moment</h2>'
-                    f'<p class="topsub">{n} offres vérifiées aujourd\'hui, des plus gros rabais aux meilleurs coups. Ça défile tout seul, touche une carte pour l\'arrêter. Ça change souvent!</p>'
+                    f'<p class="topsub">{n} offres vérifiées aujourd\'hui, petits prix et grandes marques à plus de 150 $. Ça défile tout seul, touche une carte pour l\'arrêter. Ça change souvent!</p>'
                     f'<div class="stripw"><ol class="top5 strip" id="strip" aria-label="Offres du moment">{cards}{dup}</ol></div>'
                     '<div class="share">📣 Partage les rabais : '
                     '<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Frabaisflashqc.ca%2F" target="_blank" rel="noopener">Facebook</a>'
@@ -1132,28 +1132,35 @@ def _marque_top(x):
     b = m.group(1).lower()
     return "amazon" if b in ("echo", "kindle", "fire tv", "blink") else b.replace("sonicare", "philips")
 
-def fresh_strip(n=12):
-    """Bande défilante de l'accueil : mélange 50/50 de GROS RABAIS (% le plus élevé) et de deals qui paient bien
-    (commission estimée prix x taux la plus haute), toujours des deals vérifiés frais. Une marque et au plus 2 par catégorie."""
+_GRANDES = re.compile(_TOP_MARQUES.pattern[:-3] + r"|roborock|eufy|anker|soundcore|lg|tcl|hisense|kitchenaid|cuisinart|keurig|instant pot|fitbit|google|ring|arlo|bosch|dewalt|milwaukee|makita|weber|traeger|yeti|coleman|columbia|michael kors|lenovo|hp|asus|acer|canon|nikon|gopro|dji|insta360|bissell|hoover|irobot|roomba|ecovacs|narwal|braun|panasonic|logitech|sonos|marshall|beats|skullcandy|oneplus|motorola|xiaomi|ugreen|baseus|tefal|zwilling|le creuset|lodge|vitamix|blendtec|oster|hamilton beach|black\\+decker|ryobi|craftsman|stanley black|fender|yamaha|casio|seiko|fossil|timex|citizen|ray-?ban|oakley|new balance|asics|puma|reebok|skechers|ugg|the north face|patagonia|arc'teryx|osprey|samsonite|tumi|delsey)\b", re.I)
+
+_JUNK = re.compile(r"oil filter|filtre|wall panel|socket|wrench|impact|spark|brake|gasket|bolt|hose|fitting|valve|bearing|piston|lug nut|replacement|compatible", re.I)
+
+def fresh_strip(n=24):
+    """Bande défilante de l'accueil (demande d'Alex du 29 nov.) : moitié PETITS PRIX (30 $ et moins, gros %) et moitié
+    GRANDES MARQUES à plus de 150 $, en alternance, avec photo, deals frais. Une marque et au plus 3 par catégorie."""
     L = load_scan()
     now = datetime.datetime.now(datetime.timezone.utc)
     hors = HORS_SAISON(now)
     pool = [x for x in L if rfd_ok(x, now, hors) and (x.get("pct") or 0) >= 20 and (x.get("votes") is None or x["votes"] >= 5)
             and (x.get("price") or 0) > 0 and (x.get("img_url") or x.get("img") or x.get("asin") in PHOTOS_OK)]
-    if len(pool) < 6: return []
-    big = sorted(pool, key=lambda x: (-x["pct"], -gain(x)))
-    pay = sorted([x for x in pool if rate(x) > 0], key=lambda x: (-gain(x), -x["pct"]))
+    small = sorted([x for x in pool if x["price"] <= 30 and x["pct"] >= 30 and not _JUNK.search(x.get("title") or "")
+                    and (x.get("source") == "amazon" or _GRANDES.search(x.get("title") or ""))], key=lambda x: (-x["pct"], -gain(x)))
+    big = sorted([x for x in pool if x["price"] > 150 and _GRANDES.search(x.get("title") or "")], key=lambda x: (-gain(x), -x["pct"]))
+    if len(small) + len(big) < 6: return []
     picks, brands, cats = [], set(), {}
-    def add(x):
+    def add(x, ccap):
         b, c = _marque_top(x), x["cat"]
-        if x in picks or b in brands or cats.get(c, 0) >= 2: return False
+        if x in picks or b in brands or cats.get(c, 0) >= ccap: return False
         picks.append(x); brands.add(b); cats[c] = cats.get(c, 0) + 1; return True
-    bi, pi = iter(big), iter(pay)
+    si, bi = iter(small), iter(big); half = n // 2
+    cnt = {"s": 0, "b": 0}
     while len(picks) < n:
         got = False
-        for it in (pi, bi):  # alterne : un qui paie bien, un gros rabais
+        for key, it in (("b", bi), ("s", si)):  # alterne : une grande marque, un petit prix
+            if cnt[key] >= half: continue
             for x in it:
-                if add(x): got = True; break
+                if add(x, 4 if key == "s" else 3): cnt[key] += 1; got = True; break
         if not got: break
     return picks
 
