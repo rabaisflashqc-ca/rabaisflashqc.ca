@@ -41,7 +41,7 @@ def img_url(src):
 EXCL = re.compile(r"brake|rotor|caliper|oil filter|spark plug|wiper|motor oil|windshield|tire |tires|lug nut|battery tender|car seat cover|"
                   r"plaquette|filtre à huile|essuie-glace|pneu|bougie d'allumage|"
                   r"toner|ink cartridge|cartouche d'encre|"
-                  r"\(xsx\)|\(ps[45]\)|nintendo switch|xbox|playstation|gaming|gamer|gpu|graphics card|ssd|nvme|motherboard|server|raspberry|"
+                  r"gpu|graphics card|ssd|nvme|motherboard|server|raspberry|"
                   r"condom|lubricant|vibrator|sex|adult toy|lingerie sexy|"
                   r"cbd|vape|e-cig|cigarette|"
                   r"gun|firearm|ammo|airsoft|taser|pepper spray|switchblade|"
@@ -49,9 +49,18 @@ EXCL = re.compile(r"brake|rotor|caliper|oil filter|spark plug|wiper|motor oil|wi
                   r"pool |piscine|paddle ?board|weed ?burner|snow ?blower|"
                   r"coffee beans|grains de café|protein powder|poudre de protéine|snack|chocolate|candy|vitamin|vitamine|supplement|supplément", re.I)
 
+# gaming : consoles, manettes et accessoires seulement (les jeux paient 1 %, on n'en veut pas)
+GAME_HW = re.compile(r"dualsense|dualshock|joy-?con|steam deck|rog ally|legion go|meta quest|oculus|gamepad|manette|capture card|carte de capture|"
+                     r"(console|controller|headset|casque|wheel|volant|charging (dock|station)|station de recharge|thumb ?grips?|chair|chaise|clavier|keyboard|souris|mouse)\W.{0,60}(gaming|gamer|xbox|ps[45]|playstation|nintendo|switch|jeu|video game)|"
+                     r"(gaming|gamer|xbox|ps[45]|playstation|nintendo|switch|jeu|video game)\W.{0,60}(console|controller|headset|casque|wheel|volant|charging (dock|station)|station de recharge|thumb ?grips?|chair|chaise|clavier|keyboard|souris|mouse)", re.I)
+GAME_PLAT = re.compile(r"\b(ps[45]|xbox|playstation|nintendo|switch|steam|pc game|jeu vid)", re.I)
+def is_gaming(t): return bool(GAME_HW.search(t))
+def is_game_soft(t): return bool(GAME_PLAT.search(t)) and not GAME_HW.search(t) and not re.search(r"gaming|gamer", t, re.I)
+
 APP = re.compile(r"\b(jeans?|bras?|leggings?|dress(es)?|shirts?|t-shirts?|tees?|pants?|jackets?|coats?|boots?|booties|shoes?|sneakers?|sandals?|loafers?|mary jane|cardigan|underwire|sweaters?|hoodies?|socks?|slippers?|joggers?|shorts|boxers?|briefs|vests?|parkas?|gloves?|mittens?|beanies?|hats?|scarf|scarves|skirts?|blouses?|pajamas?|slip-?ons?|clogs?|flats?|heels?|pumps?|wedges?|bikini|tank|polo|pullover|sweatshirts?|trunks|chaussures?|bottes?|espadrilles?|pantoufles?|manteau|veste|chandail|pantalon|robe|jupe|sandales?)\b", re.I)
 def cat_de(t, pill=""):
     s = t.lower()
+    if is_gaming(t): return "gaming"
     app = bool(APP.search(s))
     if not app and re.search(r"\b(dog|dogs|puppy|cat|cats|kitten|pet|pets|aquarium|litter|leash|chien|chat|chiots?|laisse|litière|animaux)\b", s): return "animaux"
     if pill in ("Beauté", "Santé"): return "beaute"
@@ -77,6 +86,7 @@ def cat_de(t, pill=""):
 
 def comm_de(t, cat):
     s = t.lower()
+    if cat == "gaming": return 1 if re.search(r"console|steam deck|rog ally|legion go|meta quest|oculus", s) else 3
     if re.search(r"luggage|suitcase|valise|bagage|carry-?on", s): return 7
     if re.search(r"jewel|bijou|necklace|bracelet|earring|collier|boucles d'oreilles|\bring\b.*(gold|silver|diamond)", s): return 7
     if re.search(r"air fryer|friteuse|coffee maker|cafetière|blender|mélangeur|toaster|grille-pain|vacuum|aspirateur|instant pot|slow cooker|mijoteuse|espresso|kettle|bouilloire|microwave|micro-ondes|dishwasher|refrigerator|dryer|washer", s): return 5
@@ -140,9 +150,9 @@ for x in aj.get("grid", []) + aj.get("shelves", []):
     pct = round((1 - price / old) * 100)
     if pct < 16 or pct > 70 or price < 8: continue
     rate = num((x.get("rate") or "").split("sur")[0]) if x.get("rate") else 0
-    if x.get("rate") and rate and rate < 4.0: continue
+    if x.get("rate") and rate and rate < 4.0 and not is_gaming(x.get("t") or ""): continue
     img = img_url(x.get("img")); title_raw = x.get("t") or ""
-    if not img or not title_raw or EXCL.search(title_raw): continue
+    if not img or not title_raw or EXCL.search(title_raw) or is_game_soft(title_raw): continue
     vus.add(asin)
     kind = (x.get("old") or x.get("kind") or "")
     PILL = {"jouets": "Jeux et jouets", "plein-air": "Sport et plein air", "beaute": "Beauté", "maison": "Maison et cuisine"}
@@ -177,7 +187,7 @@ for x in kj["items"]:
     if pct < 16 or pct > 70 or not (10 <= n <= 600): continue
     if not re.search(r"minute|heure|1 jour|2 jours", x.get("f", "")): continue
     t_raw = html.unescape(x["t"])
-    if EXCL.search(t_raw): continue
+    if EXCL.search(t_raw) or is_game_soft(t_raw): continue
     k = keywords_key(t_raw)
     if k in seen_t: continue
     seen_t.add(k)
@@ -193,6 +203,7 @@ kp.sort(key=lambda e: -e["pct"])
 # viser ~40 % mode (homme/femme/enfants), 15 % beauté, le reste maison/tech/jouets/plein-air/animaux (règle d'Alex)
 mode = [e for e in kp if e["cat"] in ("homme", "femme", "enfants")]; autres = [e for e in kp if e["cat"] not in ("homme", "femme", "enfants")]
 kp_pick = sorted(mode[:int(args.max_keepa * 0.4)] + autres[:args.max_keepa - min(len(mode), int(args.max_keepa * 0.4))], key=lambda e: -e["pct"])[:args.max_keepa]
+kp_pick += [e for e in kp if e["cat"] == "gaming" and e not in kp_pick]
 
 # ---------- fusion avec l'existant (les nouveaux écrasent, les anciens non expirés restent) ----------
 path = ROOT / "suivi" / "deals_chrome.json"

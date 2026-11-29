@@ -287,7 +287,7 @@ def link(d):
 
 def search(q): return f"https://www.amazon.ca/s?k={urllib.parse.quote_plus(q)}&tag={TAG}"
 
-ICON = {"tech":"🎧","maison":"🏠","beaute":"💄","femme":"👗","homme":"👔","enfants":"🧸","jouets":"🧱","animaux":"🐾","plein-air":"🏕️","halloween":"🎃","epicerie":"🛒"}
+ICON = {"gaming":"🎮","tech":"🎧","maison":"🏠","beaute":"💄","femme":"👗","homme":"👔","enfants":"🧸","jouets":"🧱","animaux":"🐾","plein-air":"🏕️","halloween":"🎃","epicerie":"🛒"}
 
 PAGES = [
   # slug, titre <title>, H1, intro, filtre, recherches de secours
@@ -331,6 +331,10 @@ PAGES = [
    "Rabais tech et audio",
    "Casques, écouteurs, haut-parleurs, accessoires : les meilleurs rabais tech d'Amazon.ca, de marques connues comme Sony, JBL, Bose et Logitech.",
    lambda d: d["cat"] == "tech", [("Meilleures ventes électronique","électronique")]),
+  ("gaming", "Rabais gaming : consoles, manettes et accessoires sur Amazon.ca | Rabais Flash QC",
+   "Rabais gaming : consoles, manettes et accessoires",
+   "Consoles, manettes, casques et accessoires pour joueurs : les rabais gaming d'Amazon.ca, avec le prix vérifié sur chaque carte.",
+   lambda d: d["cat"] == "gaming", [("Consoles","console de jeu"),("Manettes","manette de jeu"),("Casques gaming","casque gaming")]),
   ("animaux", "Rabais animaux : chiens et chats sur Amazon.ca | Rabais Flash QC",
    "Rabais pour chiens et chats",
    "Jouets, griffoirs, litière, gâteries : les essentiels pour tes animaux, en rabais sur Amazon.ca.",
@@ -340,7 +344,7 @@ PAGES = [
    "Tout pour être prêt le 31 octobre : costumes pour enfants et adultes, décorations, maquillage et bonbons en vrac, livrés vite avec Prime. Commande tôt, les tailles populaires partent vite!",
    lambda d: d["cat"] == "halloween" or d.get("hw"), [("Déguisements","halloween déguisement"),("Déco d'Halloween","halloween decor"),("Bonbons d'Halloween","halloween bonbons"),("Maquillage d'Halloween","halloween maquillage")]),
 ]
-NAV = [("", "Accueil"), ("recherche","🔎 Chercher"), ("vendredi-fou","Vendredi fou"), ("idees-cadeaux","Cadeaux"), ("beaute","Beauté"), ("mode","Mode"), ("enfants","Enfants"), ("epicerie","Épicerie"), ("maison","Maison"), ("plein-air","Plein air"), ("tech","Tech"), ("animaux","Animaux")]
+NAV = [("", "Accueil"), ("recherche","🔎 Chercher"), ("vendredi-fou","Vendredi fou"), ("idees-cadeaux","Cadeaux"), ("beaute","Beauté"), ("mode","Mode"), ("enfants","Enfants"), ("epicerie","Épicerie"), ("maison","Maison"), ("plein-air","Plein air"), ("tech","Tech"), ("gaming","Gaming"), ("animaux","Animaux")]
 
 CSS = """
 :root{--red:#C1121F;--deep:#8E0B16;--yel:#FFC72C;--ink:#1A1A1A;--muted:#5C5C5C;--line:#ECD7D9;--paper:#fff}
@@ -532,7 +536,7 @@ RECHERCHE = """<section class="rq" id="recherche" aria-label="Chercher un deal">
 
 FOUILLE = """<p class="fx">Tous les rabais vérifiés du site sont ici : <b><span id="ftot">…</span> produits</b>. Tape un mot (« Dyson », « pantoufles », « LEGO sous 30 »), choisis un rayon ou un prix, et trie comme tu veux. Ça va vite, promis.</p>
 <form id="ff" role="search" autocomplete="off"><input id="fq" type="search" placeholder="Ex. : casque, Barbie, cadeau pour elle sous 50" aria-label="Chercher un rabais" enterkeyhint="search"><select id="ft" aria-label="Trier"><option value="best">Meilleurs deals d'abord</option><option value="pct">Plus gros %</option><option value="eco">Plus grosse économie $</option><option value="bas">Prix : du plus bas</option><option value="haut">Prix : du plus haut</option></select></form>
-<div class="fch" id="fc"><button type="button" class="on" data-v="">Tout</button><button type="button" data-v="beaute">💄 Beauté</button><button type="button" data-v="maison">🏠 Maison</button><button type="button" data-v="tech">🎧 Tech</button><button type="button" data-v="enfants">🧸 Enfants et jouets</button><button type="button" data-v="femme">👩 Femme</button><button type="button" data-v="homme">👨 Homme</button><button type="button" data-v="animaux">🐶 Animaux</button><button type="button" data-v="plein-air">🏕️ Plein air</button></div>
+<div class="fch" id="fc"><button type="button" class="on" data-v="">Tout</button><button type="button" data-v="beaute">💄 Beauté</button><button type="button" data-v="maison">🏠 Maison</button><button type="button" data-v="tech">🎧 Tech</button><button type="button" data-v="gaming">🎮 Gaming</button><button type="button" data-v="enfants">🧸 Enfants et jouets</button><button type="button" data-v="femme">👩 Femme</button><button type="button" data-v="homme">👨 Homme</button><button type="button" data-v="animaux">🐶 Animaux</button><button type="button" data-v="plein-air">🏕️ Plein air</button></div>
 <div class="fch" id="fm"><button type="button" class="on" data-v="0">Tous les prix</button><button type="button" data-v="25">Sous 25 $</button><button type="button" data-v="50">Sous 50 $</button><button type="button" data-v="100">Sous 100 $</button><button type="button" data-v="200">Sous 200 $</button><label class="fhh"><input type="checkbox" id="fh"> 🔥 Ça vaut le clic seulement</label></div>
 <p id="fn" class="fn" aria-live="polite">Chargement des rabais…</p><ul id="fl" class="fl"></ul><button type="button" id="fp" class="fpb" hidden></button>
 <p class="fx">Les prix viennent d'Amazon et peuvent changer à tout moment. Chaque carte dit quand le prix a été observé.</p>
@@ -701,7 +705,7 @@ def gift_chips():
 # électroménagers / bébé / bureau 5 %, cuisine et articles ménagers / électronique / montres 4 %,
 # jeux et jouets / santé et soins personnels 3 %, ordinateurs et consoles 1 %, autres 2 %.
 RATES = {"animaux": 0.09, "beaute": 0.06, "femme": 0.06, "homme": 0.06, "maison": 0.05, "tech": 0.04,
-         "jouets": 0.03, "enfants": 0.04, "plein-air": 0.06, "halloween": 0.04}
+         "jouets": 0.03, "gaming": 0.02, "enfants": 0.04, "plein-air": 0.06, "halloween": 0.04}
 
 def rate(d):
     """Taux de commission Amazon.ca estimé selon la catégorie du site (maison = moyenne accueil 6 % et cuisine 4 %)."""
@@ -1026,6 +1030,7 @@ _DF = "rh=p_n_deal_type%3A23565508011"
 DEALCATS = [
  ("💄","Beauté","beaute","https://www.amazon.ca/-/fr/s?i=beauty&"+_DF+_T),
  ("🏠","Maison et cuisine","maison","https://www.amazon.ca/-/fr/s?i=kitchen&"+_DF+_T),
+ ("🎮","Gaming : consoles et manettes","gaming","https://www.amazon.ca/-/fr/s?i=videogames&"+_DF+_T),
  ("🎧","Tech et audio","tech","https://www.amazon.ca/-/fr/s?i=electronics&"+_DF+_T),
  ("👗","Mode","mode","https://www.amazon.ca/-/fr/s?i=fashion&"+_DF+_T),
  ("🧸","Jouets","enfants","https://www.amazon.ca/-/fr/s?i=toys&"+_DF+_T),
@@ -1097,7 +1102,7 @@ def rfd_card(x, stats='🔥 Deal du moment'):
             f'<h3>{e(x["title"])}</h3>{px}'
             f'<a class="go" href="https://www.amazon.ca/dp/{e(x["asin"])}?tag={TAG}" target="_blank" rel="sponsored nofollow noopener">Voir le deal 👉</a></div></li>')
 
-HORS_AUDIENCE = re.compile(r"gaming|gamer|gpu|graphics card|ssd|nvme|motherboard|mouse pad|dry erase|server|nas\b|raspberry|soldering|oscilloscope", re.I)
+HORS_AUDIENCE = re.compile(r"gpu|graphics card|ssd|nvme|motherboard|mouse pad|dry erase|server|nas\b|raspberry|soldering|oscilloscope", re.I)
 
 def rfd_ok(x, now, hors):
     """Deal repéré affichable : repéré il y a 7 jours max (les fils morts sont écartés), scanné il y a 72 h max, prix connu, rabais réaliste (85 % max),
@@ -1119,7 +1124,7 @@ def _score(x, now):
     return (x.get("pct") or 0) + min(x.get("votes") or 0, 10) - h + 1.5 * _comm(x) + (x.get("aud") or 0) + (10 if x.get("record") else 0)  # record : plus bas prix jamais vu (+10). aud : affinité avec l'audience (mamans du Québec, cadeaux des Fêtes)
 
 # Taux de commission Amazon.ca Associés (tableau officiel, vérifié le 6 nov. 2026) : un deal à forte commission monte un peu.
-COMM_CAT = {"animaux": 9, "beaute": 6, "femme": 6, "homme": 6, "maison": 6, "plein-air": 6, "enfants": 5, "tech": 4, "jouets": 3}
+COMM_CAT = {"animaux": 9, "beaute": 6, "femme": 6, "homme": 6, "maison": 6, "plein-air": 6, "enfants": 5, "tech": 4, "jouets": 3, "gaming": 2}
 def _comm(x):
     try: return float(x["comm"]) if x.get("comm") is not None else COMM_CAT.get(x.get("cat"), 2)
     except Exception: return 2
@@ -1296,7 +1301,7 @@ def prevf_list():
     return [{**x, "verifie": x["seen"]} for x in _varier_par_jour(L)]
 
 _MARQUES = re.compile(r"\b(Blink|Ring|eufy|Tapo|Arlo|Google|JBL|Bose|Sony|Anker|Soundcore|Samsung|Fujifilm|Canon|Nothing|Oral-B|Philips|Sonicare|Crest|Aquasonic|AquaSonic|BaBylissPRO|Conair|InfinitiPRO|Remington|grace & stella|NIVEA|NEOSTRATA|ATTITUDE|Hempz|Ninja|Shark|BISSELL|Hoover|Cuisinart|Nespresso|De'Longhi|Braun|Cosori|Chefman|FoodSaver|HexClad|HENCKELS|Lagostina|Rubbermaid|Thermos|Stanley|Levi|Signature by Levi|Carhartt|SAXX|Nautica|Amazon Essentials|Amazon Basics|Shapermint|Karl Lagerfeld|DKNY|Dockers|Aeropostale|PUMA|LEGO|Magna-Tiles|Melissa & Doug|Our Generation|B\\. toys|Crayola|Hot Wheels|National Geographic|Laura Ashley|Eddie Bauer|The North Face|Under Armour|Hanes|Crocs|DEWALT|SINGER|Roborock|Yankee Candle|Litter Genie)\b", re.I)
-_ORDRE_CATS = ["beaute", "femme", "jouets", "maison", "homme", "enfants", "animaux", "tech", "plein-air"]
+_ORDRE_CATS = ["beaute", "femme", "jouets", "maison", "homme", "enfants", "animaux", "tech", "gaming", "plein-air"]
 
 def _marque(t):
     m = _MARQUES.search(t or "")
@@ -1503,7 +1508,7 @@ def main():
             extra = '<h2>Les boutiques de tes marques préférées</h2><p class="more">' + "".join(f'<a href="{e(STORES[b])}" target="_blank" rel="sponsored nofollow noopener">{e(b)}</a>' for b in brands) + "</p><h2>Les deals du moment</h2>"
         if slug in ("beaute", "maison", "mode"):
             extra = brand_block({slug}, "💖 Les rabais de tes marques préférées") + extra
-        _rc = {"enfants": {"enfants", "jouets"}, "plein-air": {"plein-air"}, "tech": {"tech"}, "animaux": {"animaux"}, "epicerie": {"epicerie"},
+        _rc = {"enfants": {"enfants", "jouets"}, "plein-air": {"plein-air"}, "tech": {"tech"}, "gaming": {"gaming"}, "animaux": {"animaux"}, "epicerie": {"epicerie"},
                "beaute": {"beaute"}, "maison": {"maison"}, "mode": {"mode", "homme", "femme"}}.get(slug)
         if _rc: extra = rfd_block(_rc) + "<!--NL-->" + dealcat_block(_rc) + extra
         if slug == "vendredi-fou": extra = vf_block() + extra
