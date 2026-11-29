@@ -1,16 +1,16 @@
 {
- "date": "2026-11-29T14:00-04:00",
+ "date": "2026-11-29T14:55-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-11-22T18:16:55+00:00",
-    "2026-11-22T18:44:38+00:00"
+    "2026-11-22T19:21:42+00:00",
+    "2026-11-22T22:04:19+00:00"
    ],
    [
-    "2026-11-28T16:46:31+00:00",
-    "2026-11-28T16:54:34+00:00"
+    "2026-11-28T16:54:34+00:00",
+    "2026-11-29T16:04:26+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
@@ -21,7 +21,7 @@
     "2026-11-23T12:27:50+00:00"
    ],
    [
-    "2026-11-29T16:04:26+00:00",
+    "2026-11-28T03:51:54+00:00",
     "2026-11-29T17:24:40+00:00"
    ]
   ],
@@ -51,7 +51,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
-   16,
+   15,
    [
     "2026-11-23T16:38:42+00:00",
     "2026-11-23T17:08:33+00:00"
@@ -63,7 +63,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
-   35,
+   36,
    [
     "2026-11-21T13:22:35+00:00",
     "2026-11-21T13:38:17+00:00"
@@ -86,7 +86,7 @@
    ]
   ],
   "avant_filtre_date": 143,
-  "apres_filtre_date": 96
+  "apres_filtre_date": 94
  },
  "items": [
   {
@@ -167,7 +167,7 @@
    "price": 1592.0,
    "was": 1900.0,
    "votes": 26,
-   "posts": 40,
+   "posts": 41,
    "time": "2026-11-28T06:52:16+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-asus-expertbook-p5-g2-laptop-amd-ryzen-ai-7-16-inch-oled-display-32-gb-ddr5-1-tb-ssd-1592-2834536/",
    "asin": "B0HBYBF7TX",
@@ -378,24 +378,6 @@
    "img": "/img/p/B0CH1XTC52.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-shark-navigator-swivel-pro-complete-upright-vacuum-red-nv150c-2833403/",
-   "title": "Shark Navigator Swivel Pro Complete Upright Vacuum, Red, NV150C",
-   "price": 99.98,
-   "was": 199.98,
-   "votes": 11,
-   "posts": 24,
-   "time": "2026-11-22T18:44:38+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-shark-navigator-swivel-pro-complete-upright-vacuum-red-nv150c-2833403/",
-   "asin": "B08DJ8Z3WH",
-   "pct": 50,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B08DJ8Z3WH?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B08DJ8Z3WH.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-asus-ats-radeon-rx-9070-gre-12gb-gddr6-oc-779-99-2833606/",
    "title": "ASUS ATS Radeon RX 9070 GRE 12GB GDDR6 OC $779.99",
    "price": 779.99,
@@ -520,24 +502,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0GGBQPG9C.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-brooks-b17-special-brown-bike-saddle-copper-rivets-191-59-2833402/",
-   "title": "Brooks B17 special Brown Bike Saddle with copper rivets $191.59",
-   "price": 191.59,
-   "was": 240.0,
-   "votes": 9,
-   "posts": 9,
-   "time": "2026-11-22T18:16:55+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-brooks-b17-special-brown-bike-saddle-copper-rivets-191-59-2833402/",
-   "asin": "B004GIXRMK",
-   "pct": 20,
-   "cat": "plein-air",
-   "link": "https://www.amazon.ca/dp/B004GIXRMK?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B004GIXRMK.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-invicta-pro-diver-automatic-watches-2834026/",
@@ -700,6 +664,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07GBZ4Q68.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-gaviscon-600ml-fruit-regular-strength-others-sale-2834685/",
+   "title": "Gaviscon 600ml fruit regular strength - others on sale",
+   "price": 11.77,
+   "was": 19.5,
+   "votes": 8,
+   "posts": 1,
+   "time": "2026-11-29T16:04:26+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-gaviscon-600ml-fruit-regular-strength-others-sale-2834685/",
+   "asin": "B00HHXU904",
+   "pct": 40,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B00HHXU904?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B00HHXU904.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-switch-2-donkey-kong-bananza-74-95-tax-84-69-2834077/",
@@ -972,6 +954,24 @@
    "img": "/img/p/B0G4XFZ8TF.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-lego-back-future-delorean-marty-doc-brown-2834699/",
+   "title": "Lego - Back to the Future DeLorean, Marty and Doc Brown",
+   "price": 23.87,
+   "was": 34.99,
+   "votes": 6,
+   "posts": 3,
+   "time": "2026-11-29T17:24:40+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-lego-back-future-delorean-marty-doc-brown-2834699/",
+   "asin": "B0FMS84RFJ",
+   "pct": 32,
+   "cat": "enfants",
+   "link": "https://www.amazon.ca/dp/B0FMS84RFJ?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FMS84RFJ.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-reeses-lovers-gift-box-8-bars-variety-pack-535-g-sale-13-64-18-19-2833635/",
    "title": "REESE'S Lovers Gift Box, 8 Bars Variety Pack, 535 g on sale $13.64($18.19)",
    "price": 13.64,
@@ -1078,42 +1078,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0HNSTD1XW.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-gaviscon-600ml-fruit-regular-strength-others-sale-2834685/",
-   "title": "Gaviscon 600ml fruit regular strength - others on sale",
-   "price": 11.77,
-   "was": 19.5,
-   "votes": 5,
-   "posts": 1,
-   "time": "2026-11-29T16:04:26+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-gaviscon-600ml-fruit-regular-strength-others-sale-2834685/",
-   "asin": "B00HHXU904",
-   "pct": 40,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B00HHXU904?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B00HHXU904.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-lego-back-future-delorean-marty-doc-brown-2834699/",
-   "title": "Lego - Back to the Future DeLorean, Marty and Doc Brown",
-   "price": 23.87,
-   "was": 34.99,
-   "votes": 5,
-   "posts": 3,
-   "time": "2026-11-29T17:24:40+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-lego-back-future-delorean-marty-doc-brown-2834699/",
-   "asin": "B0FMS84RFJ",
-   "pct": 32,
-   "cat": "enfants",
-   "link": "https://www.amazon.ca/dp/B0FMS84RFJ?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FMS84RFJ.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-mova-e40-ultra-robot-349-99-2833581/",
@@ -1618,6 +1582,42 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07MYW4Q8S.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-bowflex-840-selecttech-kettlebell-24-151-98-list-price-199-99-2833508/",
+   "title": "Bowflex 840 SelectTech Kettlebell -24% $151.98 List Price: $199.99",
+   "price": 151.98,
+   "was": 199.99,
+   "votes": 0,
+   "posts": 7,
+   "time": "2026-11-23T14:24:27+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-bowflex-840-selecttech-kettlebell-24-151-98-list-price-199-99-2833508/",
+   "asin": "B07X64MXBS",
+   "pct": 24,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B07X64MXBS?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B07X64MXBS.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-upholstered-queen-bed-frame-adjustable-headboard-166-99-2833542/",
+   "title": "Upholstered Queen Bed Frame with Adjustable Headboard - $166.99",
+   "price": 166.99,
+   "was": 189.99,
+   "votes": 0,
+   "posts": 2,
+   "time": "2026-11-23T16:38:42+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-upholstered-queen-bed-frame-adjustable-headboard-166-99-2833542/",
+   "asin": "B0DRHTS71Y",
+   "pct": 12,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0DRHTS71Y?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0DRHTS71Y.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-ice-maker-88-82-2834454/",
