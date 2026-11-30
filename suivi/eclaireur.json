@@ -1,5 +1,5 @@
 {
- "date": "2026-11-29T18:42-04:00",
+ "date": "2026-11-29T21:40-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -29,64 +29,64 @@
    44,
    17,
    [
-    "2026-11-27T12:16:51+00:00",
-    "2026-11-27T12:18:44+00:00"
+    "2026-11-27T12:38:15+00:00",
+    "2026-11-27T12:42:49+00:00"
    ],
    [
-    "2026-11-29T19:35:48+00:00",
-    "2026-11-29T20:45:08+00:00"
+    "2026-11-30T00:57:18+00:00",
+    "2026-11-30T01:22:42+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   17,
+   20,
    [
-    "2026-11-26T01:57:11+00:00",
-    "2026-11-26T02:12:12+00:00"
+    "2026-11-26T03:34:06+00:00",
+    "2026-11-26T03:59:45+00:00"
    ],
    [
-    "2026-11-27T08:56:56+00:00",
-    "2026-11-27T09:20:46+00:00"
+    "2026-11-27T12:16:51+00:00",
+    "2026-11-27T12:18:44+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
-   16,
+   14,
    [
-    "2026-11-23T17:08:33+00:00",
-    "2026-11-23T19:26:56+00:00"
+    "2026-11-23T19:47:21+00:00",
+    "2026-11-23T20:30:50+00:00"
    ],
    [
-    "2026-11-25T22:03:49+00:00",
-    "2026-11-26T01:54:07+00:00"
+    "2026-11-26T01:57:11+00:00",
+    "2026-11-26T02:12:12+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
-   38,
+   37,
    [
-    "2026-11-21T13:38:17+00:00",
-    "2026-11-21T14:44:36+00:00"
+    "2026-11-21T14:49:52+00:00",
+    "2026-11-21T14:51:42+00:00"
    ],
    [
-    "2026-11-23T16:29:00+00:00",
-    "2026-11-23T16:38:42+00:00"
+    "2026-11-23T17:08:33+00:00",
+    "2026-11-23T19:26:56+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-20T02:03:14+00:00",
-    "2026-11-20T03:11:14+00:00"
+    "2026-11-20T03:14:39+00:00",
+    "2026-11-20T03:57:22+00:00"
    ],
    [
-    "2026-11-21T13:14:12+00:00",
-    "2026-11-21T13:22:35+00:00"
+    "2026-11-21T13:38:17+00:00",
+    "2026-11-21T14:44:36+00:00"
    ]
   ],
-  "avant_filtre_date": 144,
-  "apres_filtre_date": 92
+  "avant_filtre_date": 146,
+  "apres_filtre_date": 95
  },
  "items": [
   {
@@ -900,6 +900,24 @@
    "img": "/img/p/B0G4XFZ8TF.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-lego-back-future-delorean-marty-doc-brown-2834699/",
+   "title": "Lego - Back to the Future DeLorean, Marty and Doc Brown",
+   "price": 23.87,
+   "was": 34.99,
+   "votes": 6,
+   "posts": 8,
+   "time": "2026-11-29T17:24:40+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-lego-back-future-delorean-marty-doc-brown-2834699/",
+   "asin": "B0FMS84RFJ",
+   "pct": 32,
+   "cat": "enfants",
+   "link": "https://www.amazon.ca/dp/B0FMS84RFJ?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 1,
+   "doute": true,
+   "img": "/img/p/B0FMS84RFJ.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-reeses-lovers-gift-box-8-bars-variety-pack-535-g-sale-13-64-18-19-2833635/",
    "title": "REESE'S Lovers Gift Box, 8 Bars Variety Pack, 535 g on sale $13.64($18.19)",
    "price": 13.64,
@@ -1008,22 +1026,22 @@
    "img": "/img/p/B0HNSTD1XW.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-lego-back-future-delorean-marty-doc-brown-2834699/",
-   "title": "Lego - Back to the Future DeLorean, Marty and Doc Brown",
-   "price": 23.87,
-   "was": 34.99,
+   "url": "https://forums.redflagdeals.com/amazon-ca-friskies-lil-lickables-cat-treats-variety-pack-14-g-tubes-54-tubes-2834707/",
+   "title": "Friskies Lil' Lickables Cat Treats, Variety Pack - 14 g Tubes (54 Tubes)",
+   "price": 15.19,
+   "was": 29.99,
    "votes": 5,
-   "posts": 8,
-   "time": "2026-11-29T17:24:40+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-lego-back-future-delorean-marty-doc-brown-2834699/",
-   "asin": "B0FMS84RFJ",
-   "pct": 32,
-   "cat": "enfants",
-   "link": "https://www.amazon.ca/dp/B0FMS84RFJ?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 1,
-   "doute": true,
-   "img": "/img/p/B0FMS84RFJ.jpg"
+   "posts": 2,
+   "time": "2026-11-29T19:35:48+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-friskies-lil-lickables-cat-treats-variety-pack-14-g-tubes-54-tubes-2834707/",
+   "asin": "B0H75LMXR8",
+   "pct": 49,
+   "cat": "animaux",
+   "link": "https://www.amazon.ca/dp/B0H75LMXR8?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0H75LMXR8.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-mova-e40-ultra-robot-349-99-2833581/",
@@ -1168,6 +1186,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0FQG8JM6M.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-amazon-ca-xtool-d7s-bi-directional-obd2-scanner-w-ecu-coding-lifetime-free-updates-549-00-reg-649-00-2834720/",
+   "title": "[Amazon.ca] XTOOL D7S Bi-Directional OBD2 Scanner w/ ECU Coding & LIFETIME Free Updates - $549.00 (Reg. $649.00)",
+   "price": 549.0,
+   "was": 649.0,
+   "votes": 4,
+   "posts": 6,
+   "time": "2026-11-29T20:45:08+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-ca-xtool-d7s-bi-directional-obd2-scanner-w-ecu-coding-lifetime-free-updates-549-00-reg-649-00-2834720/",
+   "asin": "B0DFMG7QK2",
+   "pct": 15,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0DFMG7QK2?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": null
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-apple-2026-macbook-air-13-inch-laptop-m5-chip-sale-1-589-99-1-789-99-2833698/",
@@ -1440,24 +1476,6 @@
    "img": "/img/p/B0HL8D6FMT.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-amazon-ca-xtool-d7s-bi-directional-obd2-scanner-w-ecu-coding-lifetime-free-updates-549-00-reg-649-00-2834720/",
-   "title": "[Amazon.ca] XTOOL D7S Bi-Directional OBD2 Scanner w/ ECU Coding & LIFETIME Free Updates - $549.00 (Reg. $649.00)",
-   "price": 549.0,
-   "was": 649.0,
-   "votes": 2,
-   "posts": 6,
-   "time": "2026-11-29T20:45:08+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-ca-xtool-d7s-bi-directional-obd2-scanner-w-ecu-coding-lifetime-free-updates-549-00-reg-649-00-2834720/",
-   "asin": "B0DFMG7QK2",
-   "pct": 15,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0DFMG7QK2?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": null
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-hoto-pixeldrive-electric-screwdriver-set-ci-66-48-reg-99-99-2833483/",
    "title": "HOTO PixelDrive Electric Screwdriver Set – $66.48 (Reg. $99.99)",
    "price": 66.48,
@@ -1530,24 +1548,6 @@
    "img": "/img/p/B07MYW4Q8S.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-friskies-lil-lickables-cat-treats-variety-pack-14-g-tubes-54-tubes-2834707/",
-   "title": "Friskies Lil' Lickables Cat Treats, Variety Pack - 14 g Tubes (54 Tubes)",
-   "price": 15.19,
-   "was": 29.99,
-   "votes": 1,
-   "posts": 0,
-   "time": "2026-11-29T19:35:48+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-friskies-lil-lickables-cat-treats-variety-pack-14-g-tubes-54-tubes-2834707/",
-   "asin": "B0H75LMXR8",
-   "pct": 49,
-   "cat": "animaux",
-   "link": "https://www.amazon.ca/dp/B0H75LMXR8?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0H75LMXR8.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-bowflex-840-selecttech-kettlebell-24-151-98-list-price-199-99-2833508/",
    "title": "Bowflex 840 SelectTech Kettlebell -24% $151.98 List Price: $199.99",
    "price": 151.98,
@@ -1584,6 +1584,24 @@
    "img": "/img/p/B0DRHTS71Y.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-timothys-rainforest-espresso-k-cup-coffee-pods-48-count-keurig-coffee-makers-sale-23-95-37-49-2833705/",
+   "title": "Timothy's Rainforest Espresso K-Cup Coffee Pods, 48 Count For Keurig Coffee Makers on sale $23.95($37.49)",
+   "price": 23.95,
+   "was": 37.49,
+   "votes": 0,
+   "posts": 7,
+   "time": "2026-11-24T12:56:03+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-timothys-rainforest-espresso-k-cup-coffee-pods-48-count-keurig-coffee-makers-sale-23-95-37-49-2833705/",
+   "asin": "B089RDMTXQ",
+   "pct": 36,
+   "cat": "epicerie",
+   "link": "https://www.amazon.ca/dp/B089RDMTXQ?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B089RDMTXQ.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-edifier-r2000db-active-bluetooth-bookshelf-speakers-2-0-wireless-near-field-studio-monitor-120-w-rms-259-327-2834044/",
    "title": "Edifier R2000DB Active Bluetooth Bookshelf Speakers 2.0 Wireless Near-Field Studio Monitor - 120 W RMS $259 (was $327)",
    "price": 259.0,
@@ -1602,58 +1620,40 @@
    "img": "/img/p/B01CDU3IAI.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-renology-3000-watt-pure-sine-wave-inverter-12v-110v-389-99-2834142/",
-   "title": "Renology 3000 Watt Pure Sine Wave Inverter 12V to 110V - $389.99",
-   "price": 389.99,
-   "was": 461.99,
+   "url": "https://forums.redflagdeals.com/amazon-ca-inaba-churu-bites-chicken-cheese-possible-atl-cheaper-s-s-2834742/",
+   "title": "INABA Churu Bites- chicken and cheese-possible ATL, cheaper with s&s",
+   "price": 14.05,
+   "was": 18.11,
    "votes": 0,
-   "posts": 2,
-   "time": "2026-11-26T18:36:17+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-renology-3000-watt-pure-sine-wave-inverter-12v-110v-389-99-2834142/",
-   "asin": "B09XTX9Q22",
-   "pct": 16,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B09XTX9Q22?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B09XTX9Q22.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-ice-maker-88-82-2834454/",
-   "title": "Ice Maker - $88.82",
-   "price": 88.82,
-   "was": 109.99,
-   "votes": 0,
-   "posts": 4,
-   "time": "2026-11-27T20:22:55+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-ice-maker-88-82-2834454/",
-   "asin": "B0BWHZJHPL",
-   "pct": 19,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0BWHZJHPL?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0BWHZJHPL.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-winnovo-15-6-c-digital-family-calendar-239-99-2834323/",
-   "title": "Winnovo 15.6” Digital Family Calendar - $239.99",
-   "price": 239.99,
-   "was": 309.0,
-   "votes": 0,
-   "posts": 1,
-   "time": "2026-11-27T14:16:36+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-winnovo-15-6-c-digital-family-calendar-239-99-2834323/",
-   "asin": "B0GT9WRKPZ",
+   "posts": 0,
+   "time": "2026-11-30T01:22:42+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-inaba-churu-bites-chicken-cheese-possible-atl-cheaper-s-s-2834742/",
+   "asin": "B0CCBZPS82",
    "pct": 22,
    "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0GT9WRKPZ?tag=coupdecoeurqc-20",
+   "link": "https://www.amazon.ca/dp/B0CCBZPS82?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B0GT9WRKPZ.jpg"
+   "img": "/img/p/B0CCBZPS82.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-rotozip-ss355-10-5-5-amp-high-performance-spiral-saw-tool-kit-60-2834740/",
+   "title": "Rotozip SS355-10 5.5 Amp High Performance Spiral Saw Tool Kit $60",
+   "price": 60.0,
+   "was": 105.0,
+   "votes": 0,
+   "posts": 0,
+   "time": "2026-11-30T00:57:18+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-rotozip-ss355-10-5-5-amp-high-performance-spiral-saw-tool-kit-60-2834740/",
+   "asin": "B00169VA9O",
+   "pct": 43,
+   "cat": "plein-air",
+   "link": "https://www.amazon.ca/dp/B00169VA9O?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B00169VA9O.jpg"
   }
  ]
 }
