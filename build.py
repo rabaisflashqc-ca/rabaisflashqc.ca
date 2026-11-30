@@ -1149,6 +1149,8 @@ def fresh_strip(n=24):
     hors = HORS_SAISON(now)
     pool = [x for x in L if rfd_ok(x, now, hors) and (x.get("pct") or 0) >= 20 and (x.get("votes") is None or x["votes"] >= 5)
             and (x.get("price") or 0) > 0 and (x.get("img_url") or x.get("img") or x.get("asin") in PHOTOS_OK)]
+    _recent = [x for x in pool if (now - datetime.datetime.fromisoformat(x["seen"]).astimezone(datetime.timezone.utc)).total_seconds() < 30 * 3600]
+    if len(_recent) >= 40: pool = _recent  # bannière : prix lus dans les dernières 30 h seulement
     propre = lambda x: "…" not in (x.get("title") or "") and not _JUNK.search(x.get("title") or "") and len(x.get("title") or "") >= 18
     # fort potentiel de vente : grande marque reconnue, bon rabais, bonne commission, titre complet
     small = sorted([x for x in pool if 10 <= x["price"] <= 30 and 30 <= x["pct"] <= 65 and propre(x) and _GRANDES.search(x.get("title") or "")],
