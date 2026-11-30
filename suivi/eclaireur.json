@@ -1,5 +1,5 @@
 {
- "date": "2026-11-29T23:24-04:00",
+ "date": "2026-11-30T00:09-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -39,10 +39,10 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   18,
+   17,
    [
-    "2026-11-26T03:34:06+00:00",
-    "2026-11-26T03:59:45+00:00"
+    "2026-11-26T02:12:12+00:00",
+    "2026-11-26T03:34:06+00:00"
    ],
    [
     "2026-11-27T12:16:51+00:00",
@@ -51,41 +51,41 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
-   14,
+   15,
    [
-    "2026-11-23T19:47:21+00:00",
-    "2026-11-23T20:30:50+00:00"
+    "2026-11-23T19:26:56+00:00",
+    "2026-11-23T19:47:21+00:00"
    ],
    [
-    "2026-11-26T01:57:11+00:00",
-    "2026-11-26T02:12:12+00:00"
+    "2026-11-26T01:54:07+00:00",
+    "2026-11-26T01:57:11+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    39,
    [
-    "2026-11-21T14:49:52+00:00",
-    "2026-11-21T14:51:42+00:00"
+    "2026-11-21T14:44:36+00:00",
+    "2026-11-21T14:49:52+00:00"
    ],
    [
-    "2026-11-23T17:08:33+00:00",
-    "2026-11-23T19:26:56+00:00"
+    "2026-11-23T16:38:42+00:00",
+    "2026-11-23T17:08:33+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-20T03:14:39+00:00",
-    "2026-11-20T03:57:22+00:00"
+    "2026-11-20T03:11:14+00:00",
+    "2026-11-20T03:14:39+00:00"
    ],
    [
-    "2026-11-21T13:38:17+00:00",
-    "2026-11-21T14:44:36+00:00"
+    "2026-11-21T13:22:35+00:00",
+    "2026-11-21T13:38:17+00:00"
    ]
   ],
-  "avant_filtre_date": 144,
+  "avant_filtre_date": 145,
   "apres_filtre_date": 91
  },
  "items": [
@@ -275,7 +275,7 @@
    "price": 11.77,
    "was": 19.5,
    "votes": 17,
-   "posts": 4,
+   "posts": 5,
    "time": "2026-11-29T16:04:26+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-gaviscon-600ml-fruit-regular-strength-others-sale-2834685/",
    "asin": "B00HHXU904",
@@ -900,6 +900,24 @@
    "img": "/img/p/B0FMS84RFJ.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-amazon-ca-xtool-d7s-bi-directional-obd2-scanner-w-ecu-coding-lifetime-free-updates-549-00-reg-649-00-2834720/",
+   "title": "[Amazon.ca] XTOOL D7S Bi-Directional OBD2 Scanner w/ ECU Coding & LIFETIME Free Updates - $549.00 (Reg. $649.00)",
+   "price": 549.0,
+   "was": 649.0,
+   "votes": 6,
+   "posts": 7,
+   "time": "2026-11-29T20:45:08+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-ca-xtool-d7s-bi-directional-obd2-scanner-w-ecu-coding-lifetime-free-updates-549-00-reg-649-00-2834720/",
+   "asin": "B0DFMG7QK2",
+   "pct": 15,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0DFMG7QK2?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": null
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-reeses-lovers-gift-box-8-bars-variety-pack-535-g-sale-13-64-18-19-2833635/",
    "title": "REESE'S Lovers Gift Box, 8 Bars Variety Pack, 535 g on sale $13.64($18.19)",
    "price": 13.64,
@@ -1152,24 +1170,6 @@
    "img": "/img/p/B0FQG8JM6M.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-amazon-ca-xtool-d7s-bi-directional-obd2-scanner-w-ecu-coding-lifetime-free-updates-549-00-reg-649-00-2834720/",
-   "title": "[Amazon.ca] XTOOL D7S Bi-Directional OBD2 Scanner w/ ECU Coding & LIFETIME Free Updates - $549.00 (Reg. $649.00)",
-   "price": 549.0,
-   "was": 649.0,
-   "votes": 4,
-   "posts": 6,
-   "time": "2026-11-29T20:45:08+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-ca-xtool-d7s-bi-directional-obd2-scanner-w-ecu-coding-lifetime-free-updates-549-00-reg-649-00-2834720/",
-   "asin": "B0DFMG7QK2",
-   "pct": 15,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0DFMG7QK2?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": null
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-apple-2026-macbook-air-13-inch-laptop-m5-chip-sale-1-589-99-1-789-99-2833698/",
    "title": "Apple 2026 MacBook Air 13-inch Laptop with M5 chip on sale $1,589.99($1,789.99)",
    "price": 1589.9,
@@ -1386,24 +1386,6 @@
    "img": "/img/p/B0DFW43B44.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-pure-protein-bars-pack-6-10-89-2834315/",
-   "title": "Pure Protein Bars (Pack of 6) - $10.89",
-   "price": 10.89,
-   "was": 21.79,
-   "votes": 2,
-   "posts": 9,
-   "time": "2026-11-27T13:28:55+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-pure-protein-bars-pack-6-10-89-2834315/",
-   "asin": "B0DS9572HL",
-   "pct": 50,
-   "cat": "beaute",
-   "link": "https://www.amazon.ca/dp/B0DS9572HL?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0DS9572HL.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-amd-ryzen-7-7800x3d-8-core-16-thread-desktop-processor-319-99-2834378/",
    "title": "AMD Ryzen 7 7800X3D 8-Core, 16-Thread Desktop Processor - 319.99$",
    "price": 319.99,
@@ -1474,6 +1456,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0CHBLPBTX.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-pure-protein-bars-pack-6-10-89-2834315/",
+   "title": "Pure Protein Bars (Pack of 6) - $10.89",
+   "price": 10.89,
+   "was": 21.79,
+   "votes": 1,
+   "posts": 9,
+   "time": "2026-11-27T13:28:55+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-pure-protein-bars-pack-6-10-89-2834315/",
+   "asin": "B0DS9572HL",
+   "pct": 50,
+   "cat": "beaute",
+   "link": "https://www.amazon.ca/dp/B0DS9572HL?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0DS9572HL.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-rapoo-vt7-vt3-vt2-wireless-gaming-mouse-53g-lightweight-paw3398-sensor-35-99-cad-59-99-cad-2834385/",
