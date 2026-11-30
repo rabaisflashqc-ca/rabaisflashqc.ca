@@ -1,16 +1,16 @@
 {
- "date": "2026-11-29T21:40-04:00",
+ "date": "2026-11-29T23:24-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-11-23T02:48:17+00:00",
-    "2026-11-23T02:50:25+00:00"
+    "2026-11-23T13:06:51+00:00",
+    "2026-11-23T17:08:33+00:00"
    ],
    [
-    "2026-11-28T16:54:34+00:00",
-    "2026-11-29T16:04:26+00:00"
+    "2026-11-29T16:04:26+00:00",
+    "2026-11-29T19:35:48+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
@@ -21,7 +21,7 @@
     "2026-11-23T14:24:27+00:00"
    ],
    [
-    "2026-11-29T19:35:48+00:00",
+    "2026-11-29T17:24:40+00:00",
     "2026-11-29T20:45:08+00:00"
    ]
   ],
@@ -39,7 +39,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   20,
+   18,
    [
     "2026-11-26T03:34:06+00:00",
     "2026-11-26T03:59:45+00:00"
@@ -63,7 +63,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
-   37,
+   39,
    [
     "2026-11-21T14:49:52+00:00",
     "2026-11-21T14:51:42+00:00"
@@ -85,8 +85,8 @@
     "2026-11-21T14:44:36+00:00"
    ]
   ],
-  "avant_filtre_date": 146,
-  "apres_filtre_date": 95
+  "avant_filtre_date": 144,
+  "apres_filtre_date": 91
  },
  "items": [
   {
@@ -198,6 +198,24 @@
    "img": "/img/p/B0F9LM94XL.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-casio-ae-1500whx-watch-33-45-2834591/",
+   "title": "Casio AE-1500WHX watch - $33.45",
+   "price": 33.45,
+   "was": 43.44,
+   "votes": 19,
+   "posts": 9,
+   "time": "2026-11-28T16:54:34+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-casio-ae-1500whx-watch-33-45-2834591/",
+   "asin": "B0053HDR78",
+   "pct": 23,
+   "cat": "mode",
+   "link": "https://www.amazon.ca/dp/B0053HDR78?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0053HDR78.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-dickies-mens-dri-tech-original-moisture-control-crew-socks-13-88-2834226/",
    "title": "Dickies Men's Dri-Tech Original Moisture Control Crew Socks $13.88",
    "price": 13.88,
@@ -216,22 +234,22 @@
    "img": "/img/p/B004QF0TFQ.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-casio-ae-1500whx-watch-33-45-2834591/",
-   "title": "Casio AE-1500WHX watch - $33.45",
-   "price": 33.45,
-   "was": 43.44,
+   "url": "https://forums.redflagdeals.com/amazon-ca-asus-qg-u1080-8-port-2-5g-2-port-10g-sfp-unmanaged-switch-69-99-2834379/",
+   "title": "ASUS QG-U1080 8 Port 2.5G and 2-Port 10G SFP+ Unmanaged Switch - $69.99",
+   "price": 69.99,
+   "was": null,
    "votes": 18,
-   "posts": 9,
-   "time": "2026-11-28T16:54:34+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-casio-ae-1500whx-watch-33-45-2834591/",
-   "asin": "B0053HDR78",
-   "pct": 23,
-   "cat": "mode",
-   "link": "https://www.amazon.ca/dp/B0053HDR78?tag=coupdecoeurqc-20",
+   "posts": 8,
+   "time": "2026-11-27T16:29:18+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-asus-qg-u1080-8-port-2-5g-2-port-10g-sfp-unmanaged-switch-69-99-2834379/",
+   "asin": "B0FL7QYH1B",
+   "pct": null,
+   "cat": "enfants",
+   "link": "https://www.amazon.ca/dp/B0FL7QYH1B?tag=coupdecoeurqc-20",
    "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0053HDR78.jpg"
+   "morts": 1,
+   "doute": true,
+   "img": "/img/p/B0FL7QYH1B.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-45w-universal-travel-adapter-w-6-ports-27-99-2834237/",
@@ -252,22 +270,22 @@
    "img": "/img/p/B0FYFDD1WW.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-asus-qg-u1080-8-port-2-5g-2-port-10g-sfp-unmanaged-switch-69-99-2834379/",
-   "title": "ASUS QG-U1080 8 Port 2.5G and 2-Port 10G SFP+ Unmanaged Switch - $69.99",
-   "price": 69.99,
-   "was": null,
+   "url": "https://forums.redflagdeals.com/amazon-ca-gaviscon-600ml-fruit-regular-strength-others-sale-2834685/",
+   "title": "Gaviscon 600ml fruit regular strength - others on sale",
+   "price": 11.77,
+   "was": 19.5,
    "votes": 17,
-   "posts": 8,
-   "time": "2026-11-27T16:29:18+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-asus-qg-u1080-8-port-2-5g-2-port-10g-sfp-unmanaged-switch-69-99-2834379/",
-   "asin": "B0FL7QYH1B",
-   "pct": null,
-   "cat": "enfants",
-   "link": "https://www.amazon.ca/dp/B0FL7QYH1B?tag=coupdecoeurqc-20",
+   "posts": 4,
+   "time": "2026-11-29T16:04:26+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-gaviscon-600ml-fruit-regular-strength-others-sale-2834685/",
+   "asin": "B00HHXU904",
+   "pct": 40,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B00HHXU904?tag=coupdecoeurqc-20",
    "deja": false,
-   "morts": 1,
-   "doute": true,
-   "img": "/img/p/B0FL7QYH1B.jpg"
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B00HHXU904.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-cellucor-c4-pre-workout-powder-60-servings-fruit-punch-23-99-47-99-reg-2833919/",
@@ -286,42 +304,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07D3NGT97.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-gaviscon-600ml-fruit-regular-strength-others-sale-2834685/",
-   "title": "Gaviscon 600ml fruit regular strength - others on sale",
-   "price": 11.77,
-   "was": 19.5,
-   "votes": 15,
-   "posts": 3,
-   "time": "2026-11-29T16:04:26+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-gaviscon-600ml-fruit-regular-strength-others-sale-2834685/",
-   "asin": "B00HHXU904",
-   "pct": 40,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B00HHXU904?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B00HHXU904.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-lucky-mobile-4g-lte-prepaid-40-sim-card-starter-kit-unlimited-talk-canada-30-gb-4g-network-14-2833433/",
-   "title": "Lucky Mobile 4G LTE Prepaid 40$ SIM Card Starter Kit - Unlimited Talk Canada + 30 GB (4G Network) - $14",
-   "price": 14.0,
-   "was": 40.0,
-   "votes": 13,
-   "posts": 4,
-   "time": "2026-11-23T02:48:17+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-lucky-mobile-4g-lte-prepaid-40-sim-card-starter-kit-unlimited-talk-canada-30-gb-4g-network-14-2833433/",
-   "asin": "B0F569LHK7",
-   "pct": 65,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0F569LHK7?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0F569LHK7.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-mikasa-v200w-volleyball-official-blue-yellow-77-99-2833723/",
@@ -358,6 +340,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0CH1XTC52.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-shokz-openrun-pro-2-rose-gold-149-95-early-cyber-monday-deal-2834589/",
+   "title": "Shokz OpenRun Pro 2 (Rose Gold) - $149.95 (Early Cyber Monday Deal)",
+   "price": 149.95,
+   "was": 199.95,
+   "votes": 12,
+   "posts": 7,
+   "time": "2026-11-28T16:46:31+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-shokz-openrun-pro-2-rose-gold-149-95-early-cyber-monday-deal-2834589/",
+   "asin": "B0GGBQPG9C",
+   "pct": 25,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0GGBQPG9C?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0GGBQPG9C.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-asus-ats-radeon-rx-9070-gre-12gb-gddr6-oc-779-99-2833606/",
@@ -401,7 +401,7 @@
    "price": 150.0,
    "was": null,
    "votes": 11,
-   "posts": 9,
+   "posts": 10,
    "time": "2026-11-27T03:51:58+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-edifier-m60-multimedia-speakers-150-whole-edifier-lineup-sale-2834240/",
    "asin": "B0DJVRZYTP",
@@ -414,22 +414,22 @@
    "img": "/img/p/B0DJVRZYTP.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-shokz-openrun-pro-2-rose-gold-149-95-early-cyber-monday-deal-2834589/",
-   "title": "Shokz OpenRun Pro 2 (Rose Gold) - $149.95 (Early Cyber Monday Deal)",
-   "price": 149.95,
-   "was": 199.95,
+   "url": "https://forums.redflagdeals.com/amazon-ca-pc-cases-corsair-frame-4000x-rs-atx-114-88-asus-ap201-mesh-matx-69-99-2834586/",
+   "title": "PC Cases: Corsair Frame 4000X RS ATX - $114.88 | Asus AP201 Mesh mATX - $69.99",
+   "price": 114.88,
+   "was": 194.99,
    "votes": 11,
-   "posts": 7,
-   "time": "2026-11-28T16:46:31+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-shokz-openrun-pro-2-rose-gold-149-95-early-cyber-monday-deal-2834589/",
-   "asin": "B0GGBQPG9C",
-   "pct": 25,
+   "posts": 9,
+   "time": "2026-11-28T16:16:32+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-pc-cases-corsair-frame-4000x-rs-atx-114-88-asus-ap201-mesh-matx-69-99-2834586/",
+   "asin": "B0GF9K188H",
+   "pct": 41,
    "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0GGBQPG9C?tag=coupdecoeurqc-20",
+   "link": "https://www.amazon.ca/dp/B0GF9K188H?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B0GGBQPG9C.jpg"
+   "img": "/img/p/B0GF9K188H.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-body-shop-up-50-off-sitewide-amazon-60-coconut-oil-body-butter-dry-skin-eye-cream-2833713/",
@@ -576,40 +576,22 @@
    "img": "/img/p/B0DHYNHYJD.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-pc-cases-corsair-frame-4000x-rs-atx-114-88-asus-ap201-mesh-matx-69-99-2834586/",
-   "title": "PC Cases: Corsair Frame 4000X RS ATX - $114.88 | Asus AP201 Mesh mATX - $69.99",
-   "price": 114.88,
-   "was": 194.99,
+   "url": "https://forums.redflagdeals.com/amazon-ca-friskies-lil-lickables-cat-treats-variety-pack-14-g-tubes-54-tubes-2834707/",
+   "title": "Friskies Lil' Lickables Cat Treats, Variety Pack - 14 g Tubes (54 Tubes)",
+   "price": 15.19,
+   "was": 29.99,
    "votes": 9,
-   "posts": 9,
-   "time": "2026-11-28T16:16:32+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-pc-cases-corsair-frame-4000x-rs-atx-114-88-asus-ap201-mesh-matx-69-99-2834586/",
-   "asin": "B0GF9K188H",
-   "pct": 41,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0GF9K188H?tag=coupdecoeurqc-20",
+   "posts": 4,
+   "time": "2026-11-29T19:35:48+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-friskies-lil-lickables-cat-treats-variety-pack-14-g-tubes-54-tubes-2834707/",
+   "asin": "B0H75LMXR8",
+   "pct": 49,
+   "cat": "animaux",
+   "link": "https://www.amazon.ca/dp/B0H75LMXR8?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B0GF9K188H.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-anker-soundcore-v20i-open-ear-earbuds-36h-playtime-bluetooth-5-4-2833434/",
-   "title": "Anker soundcore V20i Open-Ear Earbuds, 36H Playtime, Bluetooth 5.4",
-   "price": 29.99,
-   "was": 59.99,
-   "votes": 8,
-   "posts": 5,
-   "time": "2026-11-23T02:50:25+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-anker-soundcore-v20i-open-ear-earbuds-36h-playtime-bluetooth-5-4-2833434/",
-   "asin": "B0D2XRXNGY",
-   "pct": 50,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0D2XRXNGY?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0D2XRXNGY.jpg"
+   "img": "/img/p/B0H75LMXR8.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-quiet-pure-power-13-m-1200w-power-supply-175-atl-2833550/",
@@ -1026,24 +1008,6 @@
    "img": "/img/p/B0HNSTD1XW.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-friskies-lil-lickables-cat-treats-variety-pack-14-g-tubes-54-tubes-2834707/",
-   "title": "Friskies Lil' Lickables Cat Treats, Variety Pack - 14 g Tubes (54 Tubes)",
-   "price": 15.19,
-   "was": 29.99,
-   "votes": 5,
-   "posts": 2,
-   "time": "2026-11-29T19:35:48+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-friskies-lil-lickables-cat-treats-variety-pack-14-g-tubes-54-tubes-2834707/",
-   "asin": "B0H75LMXR8",
-   "pct": 49,
-   "cat": "animaux",
-   "link": "https://www.amazon.ca/dp/B0H75LMXR8?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0H75LMXR8.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-mova-e40-ultra-robot-349-99-2833581/",
    "title": "MOVA E40 Ultra Robot $349.99",
    "price": 349.99,
@@ -1211,7 +1175,7 @@
    "price": 1589.9,
    "was": 1789.9,
    "votes": 3,
-   "posts": 23,
+   "posts": 24,
    "time": "2026-11-24T12:19:43+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-apple-2026-macbook-air-13-inch-laptop-m5-chip-sale-1-589-99-1-789-99-2833698/",
    "asin": "B0GR1493ZV",
@@ -1620,40 +1584,76 @@
    "img": "/img/p/B01CDU3IAI.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-inaba-churu-bites-chicken-cheese-possible-atl-cheaper-s-s-2834742/",
-   "title": "INABA Churu Bites- chicken and cheese-possible ATL, cheaper with s&s",
-   "price": 14.05,
-   "was": 18.11,
+   "url": "https://forums.redflagdeals.com/amazon-ca-renology-3000-watt-pure-sine-wave-inverter-12v-110v-389-99-2834142/",
+   "title": "Renology 3000 Watt Pure Sine Wave Inverter 12V to 110V - $389.99",
+   "price": 389.99,
+   "was": 461.99,
    "votes": 0,
-   "posts": 0,
-   "time": "2026-11-30T01:22:42+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-inaba-churu-bites-chicken-cheese-possible-atl-cheaper-s-s-2834742/",
-   "asin": "B0CCBZPS82",
-   "pct": 22,
+   "posts": 2,
+   "time": "2026-11-26T18:36:17+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-renology-3000-watt-pure-sine-wave-inverter-12v-110v-389-99-2834142/",
+   "asin": "B09XTX9Q22",
+   "pct": 16,
    "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0CCBZPS82?tag=coupdecoeurqc-20",
+   "link": "https://www.amazon.ca/dp/B09XTX9Q22?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B0CCBZPS82.jpg"
+   "img": "/img/p/B09XTX9Q22.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-rotozip-ss355-10-5-5-amp-high-performance-spiral-saw-tool-kit-60-2834740/",
-   "title": "Rotozip SS355-10 5.5 Amp High Performance Spiral Saw Tool Kit $60",
-   "price": 60.0,
-   "was": 105.0,
+   "url": "https://forums.redflagdeals.com/amazon-ca-orico-7-port-5gbps-usb-hub-3-0-3-28ft-extension-cable-2834286/",
+   "title": "ORICO 7-Port 5Gbps USB Hub 3.0 with 3.28ft Extension Cable",
+   "price": 12.46,
+   "was": 22.99,
    "votes": 0,
-   "posts": 0,
-   "time": "2026-11-30T00:57:18+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-rotozip-ss355-10-5-5-amp-high-performance-spiral-saw-tool-kit-60-2834740/",
-   "asin": "B00169VA9O",
-   "pct": 43,
-   "cat": "plein-air",
-   "link": "https://www.amazon.ca/dp/B00169VA9O?tag=coupdecoeurqc-20",
+   "posts": 6,
+   "time": "2026-11-27T08:56:56+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-orico-7-port-5gbps-usb-hub-3-0-3-28ft-extension-cable-2834286/",
+   "asin": "B0CQNBY9R8",
+   "pct": 46,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0CQNBY9R8?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B00169VA9O.jpg"
+   "img": "/img/p/B0CQNBY9R8.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-ice-maker-88-82-2834454/",
+   "title": "Ice Maker - $88.82",
+   "price": 88.82,
+   "was": 109.99,
+   "votes": 0,
+   "posts": 4,
+   "time": "2026-11-27T20:22:55+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-ice-maker-88-82-2834454/",
+   "asin": "B0BWHZJHPL",
+   "pct": 19,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0BWHZJHPL?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0BWHZJHPL.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-winnovo-15-6-c-digital-family-calendar-239-99-2834323/",
+   "title": "Winnovo 15.6” Digital Family Calendar - $239.99",
+   "price": 239.99,
+   "was": 309.0,
+   "votes": 0,
+   "posts": 1,
+   "time": "2026-11-27T14:16:36+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-winnovo-15-6-c-digital-family-calendar-239-99-2834323/",
+   "asin": "B0GT9WRKPZ",
+   "pct": 22,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0GT9WRKPZ?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0GT9WRKPZ.jpg"
   }
  ]
 }
