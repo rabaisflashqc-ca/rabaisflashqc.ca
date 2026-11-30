@@ -1139,7 +1139,7 @@ def _marque_top(x):
 
 _GRANDES = re.compile(_TOP_MARQUES.pattern[:-3] + r"|roborock|eufy|anker|soundcore|lg|tcl|hisense|kitchenaid|cuisinart|keurig|instant pot|fitbit|google|ring|arlo|bosch|dewalt|milwaukee|makita|weber|traeger|yeti|coleman|columbia|michael kors|lenovo|hp|asus|acer|canon|nikon|gopro|dji|insta360|bissell|hoover|irobot|roomba|ecovacs|narwal|braun|panasonic|logitech|sonos|marshall|beats|skullcandy|oneplus|motorola|xiaomi|ugreen|baseus|tefal|zwilling|le creuset|lodge|vitamix|blendtec|oster|hamilton beach|black\\+decker|ryobi|craftsman|stanley black|fender|yamaha|casio|seiko|fossil|timex|citizen|ray-?ban|oakley|new balance|asics|puma|reebok|skechers|ugg|the north face|patagonia|arc'teryx|osprey|samsonite|tumi|delsey)\b", re.I)
 
-_JUNK = re.compile(r"oil filter|filtre|wall panel|socket|wrench|impact|spark|brake|gasket|bolt|hose|fitting|valve|bearing|piston|lug nut|replacement|compatible", re.I)
+_JUNK = re.compile(r"skin|sticker|decal|vinyl|étui|etui|\bcase\b|coque|protector|screen guard|cover for|housse pour|câble|cable|adapter|adaptateur|dock for|mount|support pour|oil filter|filtre|wall panel|socket|wrench|impact|spark|brake|gasket|bolt|hose|fitting|valve|bearing|piston|lug nut|replacement|compatible", re.I)
 
 def fresh_strip(n=24):
     """Bande défilante de l'accueil (demande d'Alex du 29 nov.) : moitié PETITS PRIX (30 $ et moins, gros %) et moitié
@@ -1149,9 +1149,11 @@ def fresh_strip(n=24):
     hors = HORS_SAISON(now)
     pool = [x for x in L if rfd_ok(x, now, hors) and (x.get("pct") or 0) >= 20 and (x.get("votes") is None or x["votes"] >= 5)
             and (x.get("price") or 0) > 0 and (x.get("img_url") or x.get("img") or x.get("asin") in PHOTOS_OK)]
-    small = sorted([x for x in pool if x["price"] <= 30 and x["pct"] >= 30 and not _JUNK.search(x.get("title") or "")
-                    and (x.get("source") == "amazon" or _GRANDES.search(x.get("title") or ""))], key=lambda x: (-x["pct"], -gain(x)))
-    big = sorted([x for x in pool if x["price"] > 150 and _GRANDES.search(x.get("title") or "")], key=lambda x: (-gain(x), -x["pct"]))
+    propre = lambda x: "…" not in (x.get("title") or "") and not _JUNK.search(x.get("title") or "") and len(x.get("title") or "") >= 18
+    # fort potentiel de vente : grande marque reconnue, bon rabais, bonne commission, titre complet
+    small = sorted([x for x in pool if 10 <= x["price"] <= 30 and 30 <= x["pct"] <= 65 and propre(x) and _GRANDES.search(x.get("title") or "")],
+                   key=lambda x: -(x["pct"] + 3 * _comm(x)))
+    big = sorted([x for x in pool if x["price"] > 150 and 25 <= x["pct"] <= 60 and propre(x) and _GRANDES.search(x.get("title") or "")], key=lambda x: (-gain(x), -x["pct"]))
     if len(small) + len(big) < 6: return []
     picks, brands, cats = [], set(), {}
     def add(x, ccap):
