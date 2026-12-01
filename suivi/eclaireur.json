@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01T05:07-04:00",
+ "date": "2026-12-01T06:49-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -21,8 +21,8 @@
     "2026-11-24T12:45:26+00:00"
    ],
    [
-    "2026-11-30T14:42:03+00:00",
-    "2026-12-01T02:30:54+00:00"
+    "2026-11-30T01:22:42+00:00",
+    "2026-11-30T14:42:03+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
@@ -293,7 +293,7 @@
    "price": 13.99,
    "was": 30.0,
    "votes": 16,
-   "posts": 8,
+   "posts": 9,
    "time": "2026-12-01T01:30:24+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-13-99-elite-gourmet-egc007chw-easy-electric-7-egg-cooker-bpa-free-classic-white-2834922/",
    "asin": "B00F0RDRFS",
@@ -301,8 +301,8 @@
    "cat": "maison",
    "link": "https://www.amazon.ca/dp/B00F0RDRFS?tag=coupdecoeurqc-20",
    "deja": false,
-   "morts": 1,
-   "doute": true,
+   "morts": 0,
+   "doute": false,
    "img": "/img/p/B00F0RDRFS.jpg"
   },
   {
