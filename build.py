@@ -344,7 +344,7 @@ PAGES = [
    "Tout pour être prêt le 31 octobre : costumes pour enfants et adultes, décorations, maquillage et bonbons en vrac, livrés vite avec Prime. Commande tôt, les tailles populaires partent vite!",
    lambda d: d["cat"] == "halloween" or d.get("hw"), [("Déguisements","halloween déguisement"),("Déco d'Halloween","halloween decor"),("Bonbons d'Halloween","halloween bonbons"),("Maquillage d'Halloween","halloween maquillage")]),
 ]
-NAV = [("", "Accueil"), ("recherche","🔎 Chercher"), ("vendredi-fou","Vendredi fou"), ("idees-cadeaux","Cadeaux"), ("beaute","Beauté"), ("mode","Mode"), ("enfants","Enfants"), ("epicerie","Épicerie"), ("maison","Maison"), ("plein-air","Plein air"), ("tech","Tech"), ("gaming","Gaming"), ("animaux","Animaux")]
+NAV = [("", "Accueil"), ("recherche","🔎 Chercher"), ("idees-cadeaux","Cadeaux"), ("beaute","Beauté"), ("mode","Mode"), ("enfants","Enfants"), ("epicerie","Épicerie"), ("maison","Maison"), ("plein-air","Plein air"), ("tech","Tech"), ("gaming","Gaming"), ("animaux","Animaux")]
 
 CSS = """
 :root{--red:#C1121F;--deep:#8E0B16;--yel:#FFC72C;--ink:#1A1A1A;--muted:#5C5C5C;--line:#ECD7D9;--paper:#fff}
@@ -656,11 +656,7 @@ def clubbar():
 
 def season_banner(t=None):
     t = t or datetime.date.today(); m, d = t.month, t.day
-    if (m == 11 and d >= 20) or (m == 12 and d <= 2):
-        a = ("/vendredi-fou/", "C'EST LE VENDREDI FOU", "Les meilleurs deals du moment, au même endroit", "🔥")
-    elif m == 11 and prevf_list():
-        a = ("/vendredi-fou/", "LES OFFRES PRÉ-VENDREDI FOU SONT LÀ", "Les premiers rabais d'Amazon, triés pour toi", "🔥")
-    elif m in (10, 11):
+    if m in (10, 11):
         a = ("/idees-cadeaux/", "NOËL APPROCHE", "Nos guides cadeaux par personne et par budget", "🎁")
     elif m == 12 and d <= 23:
         a = ("/idees-cadeaux/", "CADEAUX DE DERNIÈRE MINUTE", "Des idées livrées vite avec Prime", "🎁")
@@ -1239,7 +1235,7 @@ def rfd_block(cats=None):
     if not L: return ""
     card = rfd_card
     li = "".join(card(x) for x in (L[:80] if cats else L[:96]))  # accueil : 96 cartes (24 rangées), le reste est sur /recherche/ et /vendredi-fou/ (page d'accueil de 41 000 px le 22 nov. = trop longue)
-    more = "" if cats else (f'<p class="more"><a href="/recherche/">🔎 Fouiller les {len(index_recherche_n())} rabais (filtres et tri) →</a> <a href="/vendredi-fou/">🔥 Tous les prix de Vendredi fou →</a></p>')
+    more = "" if cats else (f'<p class="more"><a href="/recherche/">🔎 Fouiller les {len(index_recherche_n())} rabais (filtres et tri) →</a></p>')
     return ('<section class="topbox" aria-label="Deals du moment"><h2>⚡ Les deals à saisir maintenant</h2>'
             '<p class="topsub">Les aubaines Amazon qui ont passé notre tri aujourd\'hui, avec notre verdict sur chaque carte. Elles partent vite!</p>'
             f'<ul class="deals">{li}</ul>{more}</section>')
@@ -1346,12 +1342,12 @@ def prevf_block(n=None):
     L = prevf_list()
     if n: L = [x for x in L if x["asin"] not in TOP_ASINS]
     if not L: return ""
-    more = f'<p class="more"><a href="/vendredi-fou/">Voir les {len(L)} deals à prix de Vendredi fou →</a></p>' if n and len(L) > n else ""
-    return ('<section class="topbox" id="pre-vendredi-fou" aria-label="Offres pré-Vendredi fou"><h2>🔥 Prix de Vendredi fou, déjà là</h2>'
-            '<p class="topsub">Pas besoin d\'attendre le 27 novembre : ces rabais de 30 % et plus sur des marques connues sont en vigueur maintenant. Prix vérifiés, datés sur chaque carte.</p>'
-            f'<ul class="deals">{"".join(rfd_card(x, "🔥 Prix Vendredi fou") for x in (L[:n] if n else L))}</ul>{more}</section>')
+    more = f'<p class="more"><a href="/recherche/">Voir les {len(L)} plus gros rabais →</a></p>' if n and len(L) > n else ""
+    return ('<section class="topbox" id="pre-vendredi-fou" aria-label="Offres pré-Vendredi fou"><h2>🔥 Les plus gros rabais du moment</h2>'
+            '<p class="topsub">Des rabais de 30 % et plus sur des marques connues, en vigueur maintenant. Prix vérifiés, datés sur chaque carte.</p>'
+            f'<ul class="deals">{"".join(rfd_card(x, "🔥 Gros rabais") for x in (L[:n] if n else L))}</ul>{more}</section>')
 
-OJ_THEMES = [("pre-vendredi-fou", "🔥 Prix de Vendredi fou, déjà là", lambda x: x.get("vf") and "Noël" not in x["title"]),
+OJ_THEMES = [("pre-vendredi-fou", "🔥 Les plus gros rabais du moment", lambda x: x.get("vf") and "Noël" not in x["title"]),
              ("tech", "🎧 Tech et son", lambda x: x["cat"] == "tech"),
              ("maison", "🏠 Maison et cuisine", lambda x: x["cat"] == "maison" and "Noël" not in x["title"]),
              ("noel", "🎄 Sapins et décos de Noël", lambda x: "Noël" in x["title"]),
@@ -1499,6 +1495,10 @@ def main():
     a_verifier()
     urls = []
     for slug, title, h1, intro, f, more in PAGES:
+        if slug == "vendredi-fou":
+            (OUT / slug).mkdir(exist_ok=True)
+            (OUT / slug / "index.html").write_text('<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Rabais Flash QC</title><meta name="robots" content="noindex"><link rel="canonical" href="' + DOMAIN + '/"><meta http-equiv="refresh" content="0;url=/"></head><body><a href="/">Rabais Flash QC</a></body></html>')
+            continue
         items = order([d for d in DEALS if f(d)])
         extra = after = ""
         topblock = ""
