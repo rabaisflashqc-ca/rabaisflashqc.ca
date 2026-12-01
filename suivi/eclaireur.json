@@ -1,5 +1,5 @@
 {
- "date": "2026-11-30T19:45-04:00",
+ "date": "2026-11-30T20:27-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -9,8 +9,8 @@
     "2026-11-24T07:33:09+00:00"
    ],
    [
-    "2026-11-29T19:35:48+00:00",
-    "2026-11-29T20:45:08+00:00"
+    "2026-11-29T20:45:08+00:00",
+    "2026-11-30T23:12:30+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
@@ -22,71 +22,71 @@
    ],
    [
     "2026-11-30T14:42:03+00:00",
-    "2026-11-30T23:12:30+00:00"
+    "2026-11-30T23:51:16+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
    15,
    [
-    "2026-11-27T13:28:55+00:00",
-    "2026-11-27T14:16:36+00:00"
+    "2026-11-27T14:16:36+00:00",
+    "2026-11-27T14:26:13+00:00"
    ],
    [
-    "2026-11-30T22:05:09+00:00",
-    "2026-11-30T23:12:30+00:00"
+    "2026-11-30T23:12:30+00:00",
+    "2026-11-30T23:51:16+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   16,
+   15,
    [
-    "2026-11-26T03:34:06+00:00",
-    "2026-11-26T03:59:45+00:00"
+    "2026-11-26T03:59:45+00:00",
+    "2026-11-26T12:05:09+00:00"
    ],
    [
-    "2026-11-27T12:48:19+00:00",
-    "2026-11-27T13:03:54+00:00"
+    "2026-11-27T13:03:54+00:00",
+    "2026-11-27T13:28:55+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    16,
    [
-    "2026-11-23T19:47:21+00:00",
-    "2026-11-23T20:30:50+00:00"
+    "2026-11-23T20:30:50+00:00",
+    "2026-11-23T22:50:36+00:00"
    ],
    [
-    "2026-11-26T01:57:11+00:00",
-    "2026-11-26T02:12:12+00:00"
+    "2026-11-26T02:12:12+00:00",
+    "2026-11-26T03:34:06+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-21T14:49:52+00:00",
-    "2026-11-21T14:51:42+00:00"
+    "2026-11-21T14:51:42+00:00",
+    "2026-11-21T15:14:14+00:00"
    ],
    [
-    "2026-11-23T17:08:33+00:00",
-    "2026-11-23T19:26:56+00:00"
+    "2026-11-23T19:26:56+00:00",
+    "2026-11-23T19:47:21+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-20T03:14:39+00:00",
-    "2026-11-20T03:57:22+00:00"
+    "2026-11-20T03:57:22+00:00",
+    "2026-11-20T04:00:24+00:00"
    ],
    [
-    "2026-11-21T13:38:17+00:00",
-    "2026-11-21T14:44:36+00:00"
+    "2026-11-21T14:44:36+00:00",
+    "2026-11-21T14:49:52+00:00"
    ]
   ],
-  "avant_filtre_date": 145,
-  "apres_filtre_date": 85
+  "avant_filtre_date": 146,
+  "apres_filtre_date": 86
  },
  "items": [
   {
@@ -466,6 +466,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0DK7X77NK.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-oxo-salad-spinner-25-79-lowest-10-years-2834903/",
+   "title": "OXO Salad Spinner $25.79 (Lowest in 10 years)",
+   "price": 25.79,
+   "was": 39.0,
+   "votes": 10,
+   "posts": 3,
+   "time": "2026-11-30T23:12:30+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-oxo-salad-spinner-25-79-lowest-10-years-2834903/",
+   "asin": "B00004OCKR",
+   "pct": 34,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B00004OCKR?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B00004OCKR.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-invicta-pro-diver-automatic-watches-2834026/",
@@ -954,24 +972,6 @@
    "img": "/img/p/B0HNSTD1XW.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-oxo-salad-spinner-25-79-lowest-10-years-2834903/",
-   "title": "OXO Salad Spinner $25.79 (Lowest in 10 years)",
-   "price": 25.79,
-   "was": 39.0,
-   "votes": 5,
-   "posts": 0,
-   "time": "2026-11-30T23:12:30+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-oxo-salad-spinner-25-79-lowest-10-years-2834903/",
-   "asin": "B00004OCKR",
-   "pct": 34,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B00004OCKR?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B00004OCKR.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-apple-2026-macbook-air-13-inch-laptop-m5-chip-sale-1-589-99-1-789-99-2833698/",
    "title": "Apple 2026 MacBook Air 13-inch Laptop with M5 chip on sale $1,589.99($1,789.99)",
    "price": 1589.9,
@@ -1420,6 +1420,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07MYW4Q8S.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-tenda-wifi-7-router-be12-pro-110-cad-openwrt-2834910/",
+   "title": "Tenda Wifi 7 Router (BE12 Pro) $110 CAD OpenWrt!",
+   "price": 109.89,
+   "was": 144.5,
+   "votes": 1,
+   "posts": 1,
+   "time": "2026-11-30T23:51:16+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-tenda-wifi-7-router-be12-pro-110-cad-openwrt-2834910/",
+   "asin": "B0GL28YMNT",
+   "pct": 24,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0GL28YMNT?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0GL28YMNT.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-timothys-rainforest-espresso-k-cup-coffee-pods-48-count-keurig-coffee-makers-sale-23-95-37-49-2833705/",
