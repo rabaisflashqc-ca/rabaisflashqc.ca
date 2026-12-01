@@ -1,12 +1,12 @@
 {
- "date": "2026-12-01T02:49-04:00",
+ "date": "2026-12-01T05:07-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-11-24T07:33:09+00:00",
-    "2026-11-24T12:19:43+00:00"
+    "2026-11-24T12:19:43+00:00",
+    "2026-11-24T12:33:42+00:00"
    ],
    [
     "2026-11-30T23:12:30+00:00",
@@ -51,7 +51,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
-   26,
+   27,
    [
     "2026-11-23T03:53:10+00:00",
     "2026-11-23T12:57:40+00:00"
@@ -86,7 +86,7 @@
    ]
   ],
   "avant_filtre_date": 145,
-  "apres_filtre_date": 75
+  "apres_filtre_date": 74
  },
  "items": [
   {
@@ -162,6 +162,24 @@
    "img": "/img/p/B0123NDHKQ.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-oxo-salad-spinner-25-79-lowest-10-years-2834903/",
+   "title": "OXO Salad Spinner $25.79 (Lowest in 10 years)",
+   "price": 25.79,
+   "was": 39.0,
+   "votes": 28,
+   "posts": 9,
+   "time": "2026-11-30T23:12:30+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-oxo-salad-spinner-25-79-lowest-10-years-2834903/",
+   "asin": "B00004OCKR",
+   "pct": 34,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B00004OCKR?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B00004OCKR.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-casio-ae-1500whx-watch-33-45-2834591/",
    "title": "Casio AE-1500WHX watch - $33.45",
    "price": 33.45,
@@ -178,24 +196,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0053HDR78.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-oxo-salad-spinner-25-79-lowest-10-years-2834903/",
-   "title": "OXO Salad Spinner $25.79 (Lowest in 10 years)",
-   "price": 25.79,
-   "was": 39.0,
-   "votes": 26,
-   "posts": 8,
-   "time": "2026-11-30T23:12:30+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-oxo-salad-spinner-25-79-lowest-10-years-2834903/",
-   "asin": "B00004OCKR",
-   "pct": 34,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B00004OCKR?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B00004OCKR.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-red-line-60103-complete-si-1-fuel-system-cleaner-15-ounce-2833837/",
@@ -292,7 +292,7 @@
    "title": "13.99 Elite Gourmet EGC007CHW Easy Electric 7-Egg Cooker, BPA-Free, Classic White",
    "price": 13.99,
    "was": 30.0,
-   "votes": 15,
+   "votes": 16,
    "posts": 8,
    "time": "2026-12-01T01:30:24+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-13-99-elite-gourmet-egc007chw-easy-electric-7-egg-cooker-bpa-free-classic-white-2834922/",
@@ -340,24 +340,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0GGBQPG9C.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-19-96-ps5-final-fantasy-vii-remake-integrade-2833678/",
-   "title": "$19.96 PS5 Final Fantasy VII Remake Integrade",
-   "price": 19.99,
-   "was": 24.99,
-   "votes": 12,
-   "posts": 10,
-   "time": "2026-11-24T07:33:09+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-19-96-ps5-final-fantasy-vii-remake-integrade-2833678/",
-   "asin": "B0CH1XTC52",
-   "pct": 20,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0CH1XTC52?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0CH1XTC52.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-herschel-unisex-classic-backpack-mod-xl-25l-35-02-2833724/",
