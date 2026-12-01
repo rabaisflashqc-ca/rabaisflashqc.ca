@@ -272,7 +272,7 @@ def club():
         form = f'<p><a class="nlb" href="{FORM}" target="_blank" rel="noopener">📬 Reçois les deals par courriel, c\'est gratuit 👉</a></p>'
     return ('<section class="club" aria-label="Rejoins la gang"><h2>🔔 Ne paie plus jamais le gros prix</h2>'
             '<p>Rejoins la gang et reçois <b>gratuitement</b> les meilleures aubaines avant tout le monde :</p>'
-            '<ul><li>🔥 Les deals du <b>Vendredi fou</b> en primeur</li><li>🎁 Le <b>Guide cadeaux</b> de Noël par budget</li><li>⚡ Les offres éclair avant qu\'elles disparaissent</li></ul>'
+            '<ul><li>🎄 Les <b>rabais de Noël</b> en primeur</li><li>🎁 Le <b>Guide cadeaux</b> de Noël par budget</li><li>⚡ Les offres éclair avant qu\'elles disparaissent</li></ul>'
             + form + SPAM_NOTE +
             f'<div class="social"><a href="{FB}" target="_blank" rel="noopener"><b>👍</b>Aime la page</a>'
             f'<a href="{FB}" target="_blank" rel="noopener"><b>🔔</b>Active les notifs</a>'
@@ -291,9 +291,9 @@ ICON = {"gaming":"🎮","tech":"🎧","maison":"🏠","beaute":"💄","femme":"�
 
 PAGES = [
   # slug, titre <title>, H1, intro, filtre, recherches de secours
-  ("", "Rabais Flash QC · Le site de référence québécois des aubaines · Vendredi fou et Cyber lundi",
+  ("", "Rabais Flash QC · Le site de référence québécois des aubaines · Rabais de Noël",
    "On a déjà fait le tri. Toi, tu choisis.",
-   "Le site de référence québécois qui repère, vérifie et trie les aubaines des grandes marques. Vendredi fou et Cyber lundi : les rabais qui valent le clic, pendant qu'ils sont encore là.",
+   "Le site de référence québécois qui repère, vérifie et trie les aubaines des grandes marques. Les rabais de Noël qui valent le clic, pendant qu'ils sont encore là. Une entreprise du Québec.",
    lambda d: True, []),
   ("vendredi-fou", "Vendredi fou 2026 sur Amazon.ca · Les meilleurs deals triés | Rabais Flash QC",
    "Vendredi fou 2026 : les meilleurs deals d'Amazon.ca",
@@ -470,7 +470,7 @@ header.home{background:#3D0A10!important;padding:0 0 18px!important}header.home 
 header.home .logo{display:block;margin-top:12px}header.home .hk{background:#C1121F;color:#fff;font-size:13px;letter-spacing:.04em;margin:10px 0 0}
 header.home h1{color:#FFC21A!important;max-width:16ch;margin:10px auto 6px!important}header.home .sig{margin:0 auto;color:#F6D9DC;font-size:clamp(15px,3.8vw,18px)}header.home .sig b{color:#fff}
 header.home .cdg,header.home .hb{justify-content:center}header.home .rq{max-width:640px;margin:14px auto 4px;border:2px solid #FFC21A;text-align:left}
-.mq{background:#FFC21A;color:#3D0A10;font-weight:700;font-size:13.5px;overflow:hidden;white-space:nowrap;padding:7px 0}.mqt{display:inline-block;animation:mqa 38s linear infinite}.mqt span{margin:0 26px}@keyframes mqa{to{transform:translateX(-50%)}}
+.mq{background:linear-gradient(90deg,#8f0f1c,#C1121F,#8f0f1c);color:#FFE27A;border-top:2px solid #FFC300;border-bottom:2px solid #FFC300;font-weight:700;font-size:13.5px;overflow:hidden;white-space:nowrap;padding:7px 0}.mqt{display:inline-block;animation:mqa 38s linear infinite}.mqt span{margin:0 26px}@keyframes mqa{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.mqt{animation:none}}
 .hst{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:640px;margin:14px auto 0;background:#FFF7E8;border-radius:12px;overflow:hidden}.hst div{padding:10px 4px;border-right:1px solid #E8D9BE}.hst div:last-child{border:0}
 .hst b{display:block;font-size:clamp(17px,4.6vw,22px);color:#C1121F}.hst b.g{color:#0F7A3D}.hst span{font-size:12px;color:#444}
@@ -641,7 +641,7 @@ def inscr():
     return ('<section class="nl" aria-label="Reçois les deals par courriel"><p class="nlk">📬 GRATUIT · 1 à 2 courriels par jour</p>'
             '<p class="nlh">Les rabais qui valent le clic,<br>direct dans ta boîte courriel</p>'
             '<p class="nls">On fouille des milliers de rabais chaque jour. Toi, tu reçois juste ceux qui passent notre tri : <b>vrais prix, gros %, marques connues.</b></p>'
-            '<ul><li>⚡ Les offres éclair <b>avant qu\'elles disparaissent</b></li><li>🔥 Le <b>Vendredi fou</b> (27 nov.) en primeur</li><li>🎁 Des idées cadeaux pour toute la famille</li></ul>'
+            '<ul><li>⚡ Les offres éclair <b>avant qu\'elles disparaissent</b></li><li>🎄 Les <b>rabais de Noël</b> en primeur</li><li>🎁 Des idées cadeaux pour toute la famille</li></ul>'
             f'<a class="nlb" href="{FORM}" target="_blank" rel="noopener">Je m\'inscris gratuitement 👉</a>' + SPAM_NOTE +
             '<p class="nlp">Ton courriel sert seulement à t\'envoyer nos aubaines. Zéro pourriel. Tu peux te désabonner en tout temps.</p></section>')
 
@@ -880,9 +880,10 @@ def hero_accueil():
     L = [x for x in load_scan() if rfd_ok(x, now, hors)]
     hot = [x for x in L if verdict(x)[1] == "v hot"]
     n = len(L)
-    kick = '<p class="hk">4 JOURS · LES MEILLEURS PRIX DE L\'ANNÉE</p>'
-    strip = ('<div class="mq" aria-label="Vendredi fou ➔ Cyber lundi, 27 au 30 novembre"><div class="mqt">'
-             + "".join('<span>🔥 Vendredi fou ➔ Cyber lundi · 27 au 30 novembre</span><span>🛡️ Rabais triés pour toi</span>' for _ in range(4)) + '</div></div>')
+    kick = '<p class="hk">🎄 TEMPS DES FÊTES · RABAIS TRIÉS POUR TOI</p>'
+    _m = ["🎄 Joyeux temps des Fêtes", "🎁 Sauve gros sur tes cadeaux de Noël", "🛡️ Rabais triés pour toi", "⚜️ Entreprise du Québec"]
+    strip = ('<div class="mq" aria-label="Joyeux temps des Fêtes. Sauve gros sur tes cadeaux de Noël. Entreprise du Québec"><div class="mqt">'
+             + "".join("".join(f"<span>{m}</span>" for m in _m) for _ in range(4)) + '</div></div>')
     cd = ('<div class="cdw" id="cdw" hidden><p class="cdl" id="cdl"></p><div class="cdg" id="cdg" aria-live="off">'
           '<div><b id="cd-d">0</b><span>jours</span></div><div><b id="cd-h">0</b><span>heures</span></div>'
           '<div><b id="cd-m">0</b><span>minutes</span></div><div><b id="cd-s">0</b><span>secondes</span></div></div>'
@@ -896,7 +897,7 @@ def hero_accueil():
     bas = ('<p class="sig">Le site de référence québécois qui <b>repère, vérifie et trie</b> les aubaines des grandes marques. Tu tapes ce que tu veux, on te montre les rabais qui valent le clic.</p>'
            + cd + RECHERCHE.replace("RQV", NOW.strftime("%Y%m%d%H%M")).replace('<span id="rq-mk"></span>', '<span id="rq-mk"><button type="button" data-q="Apple">Apple</button><button type="button" data-q="Samsung">Samsung</button><button type="button" data-q="LEGO">LEGO</button><button type="button" data-q="Dyson">Dyson</button><button type="button" data-q="Ninja">Ninja</button><button type="button" data-q="Shark">Shark</button><button type="button" data-q="Adidas">Adidas</button><button type="button" data-q="Levi\'s">Levi\'s</button><button type="button" data-q="Columbia">Columbia</button><button type="button" data-q="Garmin">Garmin</button><button type="button" data-q="Keurig">Keurig</button><button type="button" data-q="Philips">Philips</button></span>') +
            '<p class="hu2">🛒 Un deal te plaît? <b>Ajoute-le à ton panier pour ne rien rater.</b> Tu paieras quand tu seras prêt.</p>'
-           f'<div class="hst"><div><b>{format(n,",").replace(",","&nbsp;")}</b><span>deals vérifiés</span></div><div><b class="g">30 % et +</b><span>prix de Vendredi fou</span></div><div><b>{NOW.day} {MOIS[NOW.month-1]}</b><span>dernière mise à jour</span></div></div>'
+           f'<div class="hst"><div><b>{format(n,",").replace(",","&nbsp;")}</b><span>deals vérifiés</span></div><div><b class="g">30 % et +</b><span>de rabais vérifié</span></div><div><b>{NOW.day} {MOIS[NOW.month-1]}</b><span>dernière mise à jour</span></div></div>'
            '<p class="hok">✅ On repère, on vérifie le prix, tu économises. Aucun compte à créer.</p>'
            '<a class="hcta2" href="#top5">🔥 On va droit au Top 5 →</a>'
            f'<a class="hcta2" href="/recherche/">🔎 Fouiller les {n} rabais (filtres et tri) →</a>'
@@ -925,7 +926,7 @@ def page(slug, title, h1, intro, items, extra="", after="", brands=()):
     nlbox = inscr() + clubbar()
     banner = (xmas_strip() or vf_strip()) if slug not in ("vendredi-fou", "halloween", "courriel") else ""
     if "<!--NL-->" in extra: extra, nlbox = extra.replace("<!--NL-->", nlbox, 1), ""
-    tabbar = ('<div class="tabbar" role="navigation" aria-label="Raccourcis"><a class="vf" href="/vendredi-fou/"><b>🔥</b>Vendredi fou</a><a href="/#top5"><b>⭐</b>Top 5</a><a href="/recherche/"><b>🔎</b>Chercher</a>'
+    tabbar = ('<div class="tabbar" role="navigation" aria-label="Raccourcis"><a class="vf" href="/idees-cadeaux/"><b>🎁</b>Cadeaux</a><a href="/#top5"><b>⭐</b>Top 5</a><a href="/recherche/"><b>🔎</b>Chercher</a>'
               '<a href="/idees-cadeaux/"><b>🎁</b>Cadeaux</a><a href="/courriel/"><b>📬</b>Alertes</a></div>')
     ld = {"@context":"https://schema.org","@type":"WebPage","name":title,"url":url,"inLanguage":"fr-CA",
           "isPartOf":{"@type":"WebSite","name":"Rabais Flash QC","url":DOMAIN+"/"},
