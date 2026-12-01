@@ -1,6 +1,3506 @@
 {
- "genere": "2026-12-01T23:04+00:00",
+ "genere": "2026-12-01T23:38+00:00",
  "produits": [
+  {
+   "asin": "B09JGW11FP",
+   "titre": "AncestryDNA + Kit de test génétique des traits : traits génétiques personnalisés",
+   "prix_affiche": 59.0
+  },
+  {
+   "asin": "B00ED7A0P6",
+   "titre": "National Tree Company Sapin de Noël artificiel non éclairé Dunhill Fir 2 144 pointes",
+   "prix_affiche": 164.99
+  },
+  {
+   "asin": "B0H7CSMXT9",
+   "titre": "Ninja DualZone DZ950C Friteuse à air, 9,5 l (9,5 L) Smart, 6 en 1, Grise",
+   "prix_affiche": 179.99
+  },
+  {
+   "asin": "B00JM5EVHC",
+   "titre": "Bébé Liss Pro 3,8 cm à lisser Flat Iron Nano Titanium EN CÉRAMIQUE Ultra léger et fin",
+   "prix_affiche": 89.06
+  },
+  {
+   "asin": "B0GQ574FMD",
+   "titre": "Keurig K-Mini Go Cafetière à dosettes K-Cup à portion unique, Warmstone",
+   "prix_affiche": 69.99
+  },
+  {
+   "asin": "B0CSFPL6JN",
+   "titre": "HEX Bots Wall Crawler Gecko avec technologie officielle de grimpeur mural",
+   "prix_affiche": 19.97
+  },
+  {
+   "asin": "B08DBM534X",
+   "titre": "Bissell - Nettoyant portable pour tapis – SpotClean ProHeat – Pour tapis et revêtement",
+   "prix_affiche": 89.99
+  },
+  {
+   "asin": "B0G64MM1HM",
+   "titre": "roborock Nouveaux aspirateurs robots et vadrouille Saros 20 2026",
+   "prix_affiche": 1499.99
+  },
+  {
+   "asin": "B0HF9V25FZ",
+   "titre": "Sony WH-1000XM4C (M4 2{^>e<^} génération) Casque antibruit sans fil, argent 1000X",
+   "prix_affiche": 278.0
+  },
+  {
+   "asin": "B0CSJY6TT3",
+   "titre": "Bitzee Magicals Jouet interactif et animal de compagnie numérique à partir de 5 ans",
+   "prix_affiche": 24.54
+  },
+  {
+   "asin": "B0H42Y33L1",
+   "titre": "LG 77 pouces W6 OLED evo AI Wallpaper 4K Smart TV (2026)",
+   "prix_affiche": 3997.99
+  },
+  {
+   "asin": "B0H1WCKGPX",
+   "titre": "roborock Nouveaux aspirateurs et balai robots Qrevo Edge 3 Pro 2026",
+   "prix_affiche": 1399.99
+  },
+  {
+   "asin": "B095L32HHF",
+   "titre": "Ninja Robot culinaire Professional Plus de 850 W avec Auto-iQ, programmes prédéfinis",
+   "prix_affiche": 99.98
+  },
+  {
+   "asin": "B0HCVGGHXH",
+   "titre": "ECOVACS DEEBOT T90S PRO Omni Robot aspirateur et serpillère, aspiration 40",
+   "prix_affiche": 799.99
+  },
+  {
+   "asin": "B0GTC14BFW",
+   "titre": "Dyson V15 Detect™ Origin Aspirateur sans fil",
+   "prix_affiche": 699.99
+  },
+  {
+   "asin": "B0CT97D9R2",
+   "titre": "Dyson V15 Detect Plus Aspirateur sans fil",
+   "prix_affiche": 699.99
+  },
+  {
+   "asin": "B09XS7JWHH",
+   "titre": "Sony WH-1000XM5 Écouteurs sans fil antibruit de qualité supérieure Noir",
+   "prix_affiche": 348.0
+  },
+  {
+   "asin": "B0FNQ4B2Z2",
+   "titre": "LG UltraGear Écran de jeu OLED 27\" 27GX704A-B WQHD 240 Hz NVIDIA G-Sync",
+   "prix_affiche": 448.99
+  },
+  {
+   "asin": "B0GSSJNVVN",
+   "titre": "Epson EcoTank ET-2903 Imprimante couleur tout-en-un sans fil",
+   "prix_affiche": 229.99
+  },
+  {
+   "asin": "B07M6RT5PB",
+   "titre": "Under Armour T-shirt à manches courtes Tech 2.0 pour homme",
+   "prix_affiche": 15.75
+  },
+  {
+   "asin": "B0DMV3BMGP",
+   "titre": "JBL Flip 7 - Haut-parleur Portable, Étanche et Résistant aux Chutes - Noir",
+   "prix_affiche": 138.98
+  },
+  {
+   "asin": "B0H9XNCWKF",
+   "titre": "ECOVACS DEEBOT T30e Omni Robot Vacuum and Mop, 25000Pa, 2026 New",
+   "prix_affiche": 399.99
+  },
+  {
+   "asin": "B0FY66Q9MP",
+   "titre": "PlayStation 5 - DualSense Wireless Controller – Chroma Indigo - For PlayStation 5, Pc",
+   "prix_affiche": 74.96
+  },
+  {
+   "asin": "B08GL1XSH8",
+   "titre": "NinjaFoodi 6-en-1 8-Qt.",
+   "prix_affiche": 149.98
+  },
+  {
+   "asin": "B07H8WTFHW",
+   "titre": "MEATER Plus",
+   "prix_affiche": 89.99
+  },
+  {
+   "asin": "B0DSTQT25T",
+   "titre": "LG Moniteur 24U631A-B 61 cm QHD IPS 100 Hz USB-C (PD 15 W)",
+   "prix_affiche": 169.99
+  },
+  {
+   "asin": "B0HFVG9RJZ",
+   "titre": "Music Boxing Machine for Adults & Kids",
+   "prix_affiche": 75.99
+  },
+  {
+   "asin": "B0B7SN7GSF",
+   "titre": "Lindt – Calendrier de l'Avent TEDDY avec chocolat au lait assorti, 128 grammes",
+   "prix_affiche": 11.39
+  },
+  {
+   "asin": "B0FVCDHR7B",
+   "titre": "Samsung Galaxy Tab A11+ (Version canadienne et garantie) - Gris 128 Go",
+   "prix_affiche": 269.0
+  },
+  {
+   "asin": "B0BDT66J9Y",
+   "titre": "Shark® FlexStyle HD430C Sèche-cheveux et coiffeur, pierre",
+   "prix_affiche": 229.99
+  },
+  {
+   "asin": "B09NR6NSX7",
+   "titre": "TOSHIBA ML-EM25P(SS)/CA Four à micro-ondes",
+   "prix_affiche": 115.99
+  },
+  {
+   "asin": "B0C68R6KWN",
+   "titre": "VOLTASK 48V",
+   "prix_affiche": 249.99
+  },
+  {
+   "asin": "B0F674Y3FZ",
+   "titre": "Garmin Instinct® 3 Tactical Edition Montre intelligente 50 mm",
+   "prix_affiche": 489.99
+  },
+  {
+   "asin": "B0D9K5QKMM",
+   "titre": "VOLTASK 48V Souffleur à neige sans fil, 48 volts",
+   "prix_affiche": 289.99
+  },
+  {
+   "asin": "B00NHQFA1I",
+   "titre": "Boîte moyenne de briques créatives LEGO Classique - 10696",
+   "prix_affiche": 30.38
+  },
+  {
+   "asin": "B08TLT65WM",
+   "titre": "TP-Link Prolongateur WiFi AC1900 (RE550), couvre jusqu'à 2 800 pi² et 35 appareils",
+   "prix_affiche": 54.97
+  },
+  {
+   "asin": "B0GZ1KNN21",
+   "titre": "Philips Téléviseur Roku 40PQF7676/F6 série 7600 FHD QLED 40\" Full HD QLED",
+   "prix_affiche": 198.0
+  },
+  {
+   "asin": "B0H91T3XDD",
+   "titre": "HydroJug Traveler Gobelet isotherme avec poignée et paille, 1134 g, rose",
+   "prix_affiche": 50.39
+  },
+  {
+   "asin": "B0F3PQHWTZ",
+   "titre": "Sony WH-1000XM6 Casque sans fil antibruit Noir",
+   "prix_affiche": 478.0
+  },
+  {
+   "asin": "B0BV54D9JH",
+   "titre": "Pampers Lot de 1008 lingettes pour bébé sans parfum",
+   "prix_affiche": 23.97
+  },
+  {
+   "asin": "B0D8285WC4",
+   "titre": "Fujifilm Instax Mini Link 3 Imprimante pour smartphone - Vert sauge",
+   "prix_affiche": 129.99
+  },
+  {
+   "asin": "B01J1M61M8",
+   "titre": "De'Longhi Radia S TRRS0715ECA - appareil de chauffage électrique 1500 W",
+   "prix_affiche": 119.99
+  },
+  {
+   "asin": "B00009LHZH",
+   "titre": "CLOROX SALES CO BRITA DIV 18-Cup Dispenser",
+   "prix_affiche": 36.52
+  },
+  {
+   "asin": "B00Z0UWWYC",
+   "titre": "Logitech G 29 Pédales de roue et plancher Driving Force Racing pour PC/Mac",
+   "prix_affiche": 269.99
+  },
+  {
+   "asin": "B0GFC5BXR1",
+   "titre": "Tapo C545D Caméra de sécurité Wi-Fi extérieure à double objectif",
+   "prix_affiche": 99.99
+  },
+  {
+   "asin": "B0B1TXSFMK",
+   "titre": "VOLTASK Pelle à neige sans fil, 24 V, 33 cm, souffleuse à neige sans fil 4 Ah",
+   "prix_affiche": 148.99
+  },
+  {
+   "asin": "B0GFPYDP85",
+   "titre": "Canon Ivy 2 Mini imprimante photo (mini bleue)",
+   "prix_affiche": 99.99
+  },
+  {
+   "asin": "B0H7WN9N17",
+   "titre": "Google Pixel Watch 5 (45 mm) - Boîtier noir mat - Bracelet obsidienne",
+   "prix_affiche": 489.98
+  },
+  {
+   "asin": "B0DXR6QDC2",
+   "titre": "Samsung Barre de son HW-B650F/ZC, 3.1 canaux, caisson de basses, 370 W, son surround",
+   "prix_affiche": 248.0
+  },
+  {
+   "asin": "B0GVD8GQ2D",
+   "titre": "SHareconn Sapin de Noël artificiel classique pré-éclairé de 2,1 m",
+   "prix_affiche": 159.99
+  },
+  {
+   "asin": "B00XQE5QL0",
+   "titre": "Caroline's Treasures CJ2012-…",
+   "prix_affiche": 60.99
+  },
+  {
+   "asin": "B09YXQXM22",
+   "titre": "Giro Men Chrono Sport Jersey…",
+   "prix_affiche": 45.22
+  },
+  {
+   "asin": "B014X731EC",
+   "titre": "ACDelco 23258450 GM Original…",
+   "prix_affiche": 20.35
+  },
+  {
+   "asin": "B0D7KB243M",
+   "titre": "Geo Gold/Silver Hot-Stamped …",
+   "prix_affiche": 19.95
+  },
+  {
+   "asin": "B08HZB5LPP",
+   "titre": "NutriChef 13-Piece Kitchen K…",
+   "prix_affiche": 31.92
+  },
+  {
+   "asin": "B06XV6X7W1",
+   "titre": "Wrangler Retro Mae M… pour femme",
+   "prix_affiche": 48.97
+  },
+  {
+   "asin": "B0DJHHKQJZ",
+   "titre": "Forever 21 Ruched Po… pour femme",
+   "prix_affiche": 12.74
+  },
+  {
+   "asin": "B07NSQGP3R",
+   "titre": "Tommy Hilfiger Chino Pants C…",
+   "prix_affiche": 33.9
+  },
+  {
+   "asin": "B01L2BZWSA",
+   "titre": "Vanity Fair Sport Fu… pour femme",
+   "prix_affiche": 19.54
+  },
+  {
+   "asin": "B002BN9GRC",
+   "titre": "Fantasie Smoothing M… pour femme",
+   "prix_affiche": 47.75
+  },
+  {
+   "asin": "B0G5YP3J63",
+   "titre": "Hurley Gradient 2-Piece Rash…",
+   "prix_affiche": 12.61
+  },
+  {
+   "asin": "B00CBXDRZY",
+   "titre": "Weaver Leather 100% Mohair 2…",
+   "prix_affiche": 44.92
+  },
+  {
+   "asin": "B0DH8LGT6L",
+   "titre": "Under Armour Motion … pour femme",
+   "prix_affiche": 26.0
+  },
+  {
+   "asin": "B0784B7K4L",
+   "titre": "Dockers Straight Fit J… pour homme",
+   "prix_affiche": 22.6
+  },
+  {
+   "asin": "B00004Z5KH",
+   "titre": "Belkin R6G089-S F/F RJ45 Inl…",
+   "prix_affiche": 12.21
+  },
+  {
+   "asin": "B08R1H7XQZ",
+   "titre": "Curvy Couture Sheer … pour femme",
+   "prix_affiche": 24.71
+  },
+  {
+   "asin": "B092YQPSFM",
+   "titre": "Reebok Classic Leath… pour femme",
+   "prix_affiche": 43.68
+  },
+  {
+   "asin": "B071WKP4B9",
+   "titre": "Sloggers Sloggers, Leat… pour homme",
+   "prix_affiche": 32.34
+  },
+  {
+   "asin": "B01IRQANNW",
+   "titre": "Levi's 559 Relaxed Str… pour homme",
+   "prix_affiche": 37.83
+  },
+  {
+   "asin": "B0FMHJ4XPV",
+   "titre": "Hudson Blair High Ri… pour femme",
+   "prix_affiche": 117.49
+  },
+  {
+   "asin": "B0FC6RDFQT",
+   "titre": "Bali Nightgown, Breat… pour femme",
+   "prix_affiche": 32.22
+  },
+  {
+   "asin": "B09MDKPNFK",
+   "titre": "Puma Evercat Transform… pour enfants",
+   "prix_affiche": 13.99
+  },
+  {
+   "asin": "B003JET8XO",
+   "titre": "3FT CAT6 Non-snagless RJ45 P…",
+   "prix_affiche": 20.12
+  },
+  {
+   "asin": "B00JN39LPA",
+   "titre": "Nautica Solid Pocket T… pour homme",
+   "prix_affiche": 18.57
+  },
+  {
+   "asin": "B01LXDRUXD",
+   "titre": "NBA Utah Jazz Fleece H… pour homme",
+   "prix_affiche": 26.23
+  },
+  {
+   "asin": "B076V5ZL7Z",
+   "titre": "Trademark Fine Art A Country…",
+   "prix_affiche": 220.92
+  },
+  {
+   "asin": "B078PMKT43",
+   "titre": "Amerock 5-1/16\" Mulholland B…",
+   "prix_affiche": 12.99
+  },
+  {
+   "asin": "B0H3VZ83WQ",
+   "titre": "Michael Michael Kors Jenning…",
+   "prix_affiche": 127.59
+  },
+  {
+   "asin": "B07J1H8CZH",
+   "titre": "DII Cotton Table Runner for …",
+   "prix_affiche": 19.1
+  },
+  {
+   "asin": "B07C2HDGG2",
+   "titre": "Wrangler 20x Slim Fit … pour homme",
+   "prix_affiche": 68.31
+  },
+  {
+   "asin": "B084N91FMZ",
+   "titre": "Kurt S. Adler 3.5-Inch Resin…",
+   "prix_affiche": 41.92
+  },
+  {
+   "asin": "B0009SQGWO",
+   "titre": "Covalence Plastics 4ML CLR 1…",
+   "prix_affiche": 68.67
+  },
+  {
+   "asin": "B016Y8206S",
+   "titre": "Lee Performance Series… pour homme",
+   "prix_affiche": 17.48
+  },
+  {
+   "asin": "B0DNNQNTVB",
+   "titre": "Kohler 13-Gallon Stainless S…",
+   "prix_affiche": 155.18
+  },
+  {
+   "asin": "B08P1HD68Z",
+   "titre": "Americanflat 9x12 Picture Fr…",
+   "prix_affiche": 16.94
+  },
+  {
+   "asin": "B00CBYEIUG",
+   "titre": "Plasticplace Clear 55 Gallon…",
+   "prix_affiche": 69.99
+  },
+  {
+   "asin": "B0FQB6F4JK",
+   "titre": "Aerosoles Pressly, Fa… pour femme",
+   "prix_affiche": 76.27
+  },
+  {
+   "asin": "B0FMJ964ZZ",
+   "titre": "Hudson Rosie High-Ri… pour femme",
+   "prix_affiche": 97.64
+  },
+  {
+   "asin": "B08C9JQ1MZ",
+   "titre": "Keds Jump Kick Duo L… pour femme",
+   "prix_affiche": 40.25
+  },
+  {
+   "asin": "B000QYCNJG",
+   "titre": "Slipstick CB605 Furniture Wh…",
+   "prix_affiche": 14.98
+  },
+  {
+   "asin": "B0CSFNYC8M",
+   "titre": "Monster Jam, Marvel Iron Man…",
+   "prix_affiche": 12.84
+  },
+  {
+   "asin": "B0CLMJ6F1C",
+   "titre": "Speedo Adult Print Bond… pour homme",
+   "prix_affiche": 19.0
+  },
+  {
+   "asin": "B07BN53KZ6",
+   "titre": "Nautica Short Sleeve S… pour homme",
+   "prix_affiche": 12.33
+  },
+  {
+   "asin": "B0019FAL2M",
+   "titre": "Delta 75800140 Seven Setting…",
+   "prix_affiche": 72.03
+  },
+  {
+   "asin": "B076B84VD4",
+   "titre": "Giro Havoc Short - B… pour femme",
+   "prix_affiche": 95.97
+  },
+  {
+   "asin": "B0CN7GDD52",
+   "titre": "Naturalizer Women Neila Casu…",
+   "prix_affiche": 51.99
+  },
+  {
+   "asin": "B0GMTN86H6",
+   "titre": "Vanity Fair Everyday … pour femme",
+   "prix_affiche": 28.99
+  },
+  {
+   "asin": "B0CKWKH2P7",
+   "titre": "New Balance DynaSoft … pour femme",
+   "prix_affiche": 35.66
+  },
+  {
+   "asin": "B0H4RW6XZ7",
+   "titre": "Eddie Bauer Regular Fi… pour homme",
+   "prix_affiche": 42.99
+  },
+  {
+   "asin": "B07MV35SNM",
+   "titre": "C2G 50181 Premium 4K High Sp…",
+   "prix_affiche": 25.39
+  },
+  {
+   "asin": "B076JJ6LN4",
+   "titre": "DII Rustic Farmhouse Cotton …",
+   "prix_affiche": 27.43
+  },
+  {
+   "asin": "B009XD3LKG",
+   "titre": "LASCO 03-1652 Smitty Plate T…",
+   "prix_affiche": 31.12
+  },
+  {
+   "asin": "B00FJYXYNW",
+   "titre": "Silikomart-Wonder Cakes 100-…",
+   "prix_affiche": 14.18
+  },
+  {
+   "asin": "B079Y5ZS3C",
+   "titre": "Drymate Under Sink Mat, Wate…",
+   "prix_affiche": 18.65
+  },
+  {
+   "asin": "B073XQ3R1Z",
+   "titre": "Caroline's Treasures BB7981P…",
+   "prix_affiche": 60.85
+  },
+  {
+   "asin": "B000JWT88E",
+   "titre": "Link Depot 4-Pin PC Power Y-…",
+   "prix_affiche": 12.56
+  },
+  {
+   "asin": "B01MXSROAW",
+   "titre": "MightySkins Skin Compatible …",
+   "prix_affiche": 36.25
+  },
+  {
+   "asin": "B086LVTWMJ",
+   "titre": "Siskiyou Sports NFL Jacksonv…",
+   "prix_affiche": 10.71
+  },
+  {
+   "asin": "B0DNKXB29W",
+   "titre": "Bandolino Andora Hee… pour femme",
+   "prix_affiche": 37.46
+  },
+  {
+   "asin": "B0GS3LNNW7",
+   "titre": "Vince Oasis Runner S… pour femme",
+   "prix_affiche": 165.64
+  },
+  {
+   "asin": "B0DDR5RV2L",
+   "titre": "PGA TOUR 9\" Men’s Golf Short…",
+   "prix_affiche": 39.06
+  },
+  {
+   "asin": "B0GXH149RP",
+   "titre": "Carhartt Montana Bozem… pour homme",
+   "prix_affiche": 68.12
+  },
+  {
+   "asin": "B0F6M8VGN1",
+   "titre": "Quiksilver Swimwear Re… pour homme",
+   "prix_affiche": 18.08
+  },
+  {
+   "asin": "B00M0CPNC6",
+   "titre": "Callaway Short Sleev… pour femme",
+   "prix_affiche": 25.7
+  },
+  {
+   "asin": "B098L7G48H",
+   "titre": "Cole Haan Grandpro Top… pour homme",
+   "prix_affiche": 92.29
+  },
+  {
+   "asin": "B005W0LTSK",
+   "titre": "Bali Comfort Revolut… pour femme",
+   "prix_affiche": 32.34
+  },
+  {
+   "asin": "B01BKTYH94",
+   "titre": "STAUB La Cocotte 725ml Ename…",
+   "prix_affiche": 83.99
+  },
+  {
+   "asin": "B000YLDEGM",
+   "titre": "Dr. Bronner's Travel Size Li…",
+   "prix_affiche": 11.71
+  },
+  {
+   "asin": "B0CPHVQ7WZ",
+   "titre": "HUK - Pursuit Mossy Oak Crew…",
+   "prix_affiche": 34.74
+  },
+  {
+   "asin": "B07KXRG1WX",
+   "titre": "Yummiland Callie Birthday Ca…",
+   "prix_affiche": 30.78
+  },
+  {
+   "asin": "B08LXHXW82",
+   "titre": "Oskar 19194 Oskar 16 inch - …",
+   "prix_affiche": 24.97
+  },
+  {
+   "asin": "B0GY546ZR2",
+   "titre": "Arena Performance Sp… pour femme",
+   "prix_affiche": 45.0
+  },
+  {
+   "asin": "B0FHBTJX3N",
+   "titre": "Reebok Vintage Varsity… pour homme",
+   "prix_affiche": 31.57
+  },
+  {
+   "asin": "B0BS422NJB",
+   "titre": "Cherokee Mid Rise Ta… pour femme",
+   "prix_affiche": 12.56
+  },
+  {
+   "asin": "B0DPGJY2GB",
+   "titre": "Maidenform Seamless S… pour femme",
+   "prix_affiche": 27.45
+  },
+  {
+   "asin": "B0BQ4RBXXK",
+   "titre": "PAIGE Anessa Jeans, … pour femme",
+   "prix_affiche": 141.72
+  },
+  {
+   "asin": "B0GJTT8MXT",
+   "titre": "Nine West Props3 San… pour femme",
+   "prix_affiche": 55.03
+  },
+  {
+   "asin": "B0CGY36PRV",
+   "titre": "Speedo 87720132608M Male Tea…",
+   "prix_affiche": 74.43
+  },
+  {
+   "asin": "B0D2HY3JN8",
+   "titre": "PureDrop PDR-100WSP Spin Dow…",
+   "prix_affiche": 71.85
+  },
+  {
+   "asin": "B0H3WVXVZ7",
+   "titre": "Maidenform Shapewear… pour femme",
+   "prix_affiche": 35.99
+  },
+  {
+   "asin": "B0FYDNBFC9",
+   "titre": "Columbia Hart Mountain … pour homme",
+   "prix_affiche": 50.91
+  },
+  {
+   "asin": "B07WTLH4KK",
+   "titre": "Reef Cushion Vista H… pour femme",
+   "prix_affiche": 40.27
+  },
+  {
+   "asin": "B0HQZQRMF6",
+   "titre": "Real Relax 69x39CM Pet Heati…",
+   "prix_affiche": 42.99
+  },
+  {
+   "asin": "B08JZDS953",
+   "titre": "Bostitch Office Konnect Powe…",
+   "prix_affiche": 11.25
+  },
+  {
+   "asin": "B004SQJIBE",
+   "titre": "Ansell Sol-Vex 37-185 Nitril…",
+   "prix_affiche": 55.02
+  },
+  {
+   "asin": "B00K87QRMU",
+   "titre": "Rico Industries NCAA Appalac…",
+   "prix_affiche": 16.0
+  },
+  {
+   "asin": "B004UHWDPO",
+   "titre": "Chef Buddy 6-Piece Kitchen U…",
+   "prix_affiche": 23.18
+  },
+  {
+   "asin": "B0HBRGJ9V5",
+   "titre": "Karl Lagerfeld Front… pour femme",
+   "prix_affiche": 109.42
+  },
+  {
+   "asin": "B0008EOUMW",
+   "titre": "Lee Loose-Fit Straight… pour homme",
+   "prix_affiche": 43.81
+  },
+  {
+   "asin": "B077ZCQYQL",
+   "titre": "Dockers Relaxed Fit Si… pour homme",
+   "prix_affiche": 34.45
+  },
+  {
+   "asin": "B08PQ2227Y",
+   "titre": "Tommy Hilfiger 6 Pocke… pour homme",
+   "prix_affiche": 48.08
+  },
+  {
+   "asin": "B0FHBKQR6Q",
+   "titre": "Reebok Rush Running Pa… pour homme",
+   "prix_affiche": 39.82
+  },
+  {
+   "asin": "B07DGY4M7J",
+   "titre": "Glamorise Magiclift S… pour femme",
+   "prix_affiche": 36.8
+  },
+  {
+   "asin": "B07RKXGJFC",
+   "titre": "Tommy Hilfiger Relaxed… pour homme",
+   "prix_affiche": 57.05
+  },
+  {
+   "asin": "B08Y73H7RV",
+   "titre": "Blue 84 Penn State Nit… pour homme",
+   "prix_affiche": 19.77
+  },
+  {
+   "asin": "B07W5JNJV4",
+   "titre": "Dearfoams Keaton Memor… pour homme",
+   "prix_affiche": 21.67
+  },
+  {
+   "asin": "B0DQ2HVJJK",
+   "titre": "Lacoste Chaymon Sneake… pour homme",
+   "prix_affiche": 107.72
+  },
+  {
+   "asin": "B0H6N8N9WC",
+   "titre": "Calvin Klein Dress Shi… pour homme",
+   "prix_affiche": 92.99
+  },
+  {
+   "asin": "B0CCQF3LHG",
+   "titre": "Dr. Scholl's Shoes M… pour femme",
+   "prix_affiche": 51.99
+  },
+  {
+   "asin": "B07FVZRDLX",
+   "titre": "Trademark Fine Art Kitchen W…",
+   "prix_affiche": 62.15
+  },
+  {
+   "asin": "B0777QWTLR",
+   "titre": "Exclusive Home Catarina Laye…",
+   "prix_affiche": 28.88
+  },
+  {
+   "asin": "B00BD5QD02",
+   "titre": "Drill America DWTSMT15X1.75 …",
+   "prix_affiche": 31.54
+  },
+  {
+   "asin": "B00KFRMMMC",
+   "titre": "Hem Stitch Embroidered Vinta…",
+   "prix_affiche": 78.65
+  },
+  {
+   "asin": "B01MQXZTR7",
+   "titre": "Bosch NS2000 Carbide Tipped …",
+   "prix_affiche": 15.0
+  },
+  {
+   "asin": "B005BTM0BW",
+   "titre": "Rockwell RW9231 3-3/8-Inch V…",
+   "prix_affiche": 15.0
+  },
+  {
+   "asin": "B0G4XLHN3W",
+   "titre": "Incipio - Hardshell Case for…",
+   "prix_affiche": 19.99
+  },
+  {
+   "asin": "B009GUPGFE",
+   "titre": "Monoprice 104722 RCA to S-Vi…",
+   "prix_affiche": 26.77
+  },
+  {
+   "asin": "B0DFRX41W6",
+   "titre": "Speedo Solid Seaside Vo… pour homme",
+   "prix_affiche": 14.41
+  },
+  {
+   "asin": "B0FCYNSJJR",
+   "titre": "Merrell Terran 4 Pos… pour femme",
+   "prix_affiche": 48.17
+  },
+  {
+   "asin": "B0FC59B8V1",
+   "titre": "Fabletics Principal … pour femme",
+   "prix_affiche": 34.47
+  },
+  {
+   "asin": "B0DJV5T67D",
+   "titre": "LifeStride Kissed Mu… pour femme",
+   "prix_affiche": 52.54
+  },
+  {
+   "asin": "B09NF2L53N",
+   "titre": "Freya Fatale Underwi… pour femme",
+   "prix_affiche": 32.87
+  },
+  {
+   "asin": "B07XB2YJNL",
+   "titre": "Glamorise Plus Size … pour femme",
+   "prix_affiche": 34.57
+  },
+  {
+   "asin": "B07N9K847R",
+   "titre": "Pioneer Easy Boot Access UL …",
+   "prix_affiche": 135.0
+  },
+  {
+   "asin": "B078MP1Y56",
+   "titre": "Tommy Hilfiger Essenti… pour homme",
+   "prix_affiche": 21.76
+  },
+  {
+   "asin": "B08H6CQ5D3",
+   "titre": "True & Co True Body … pour femme",
+   "prix_affiche": 37.57
+  },
+  {
+   "asin": "B093MHBRXP",
+   "titre": "Under Armour Drive 5 P… pour homme",
+   "prix_affiche": 50.0
+  },
+  {
+   "asin": "B0F9LPXS5Q",
+   "titre": "Columbia Crestwood M… pour femme",
+   "prix_affiche": 65.17
+  },
+  {
+   "asin": "B07NFRH991",
+   "titre": "Tommy Hilfiger Short S… pour homme",
+   "prix_affiche": 49.35
+  },
+  {
+   "asin": "B08F6D82SL",
+   "titre": "Freya Idol Underwire… pour femme",
+   "prix_affiche": 42.84
+  },
+  {
+   "asin": "B00N1QQ8QK",
+   "titre": "Stealth Hi-Vis Yellow 0.014i…",
+   "prix_affiche": 15.15
+  },
+  {
+   "asin": "B016EWVX62",
+   "titre": "12\"W x 36\"H Lifetime Vinyl, …",
+   "prix_affiche": 55.49
+  },
+  {
+   "asin": "B0035PS57W",
+   "titre": "StarTech.com 3 ft. (0.9 m) D…",
+   "prix_affiche": 13.71
+  },
+  {
+   "asin": "B079Z1JTDZ",
+   "titre": "Flow Max 719325 Square Goose…",
+   "prix_affiche": 79.32
+  },
+  {
+   "asin": "B0FX3GBRPG",
+   "titre": "Puleo International 6' Pre-L…",
+   "prix_affiche": 245.8
+  },
+  {
+   "asin": "B007QV6MDA",
+   "titre": "GEARWRENCH 82287 3/8\" x 8\" S…",
+   "prix_affiche": 13.41
+  },
+  {
+   "asin": "B0002DOTM0",
+   "titre": "Klein Tools 68222 Ratcheting…",
+   "prix_affiche": 125.46
+  },
+  {
+   "asin": "B00R86CV7E",
+   "titre": "Joseph Joseph 7010124AS Nest…",
+   "prix_affiche": 35.96
+  },
+  {
+   "asin": "B000BV5R0G",
+   "titre": "Kuchenprofi: Nutmeg Grater i…",
+   "prix_affiche": 18.88
+  },
+  {
+   "asin": "B0CXKS9D9V",
+   "titre": "Chezmoi Collection Adelle 7-…",
+   "prix_affiche": 115.29
+  },
+  {
+   "asin": "B0FF1LCMN9",
+   "titre": "Aerosoles Cornelia, N… pour femme",
+   "prix_affiche": 79.19
+  },
+  {
+   "asin": "B07PP7NQ8W",
+   "titre": "Aerosoles Cinnamon M… pour femme",
+   "prix_affiche": 74.62
+  },
+  {
+   "asin": "B0F9H793RJ",
+   "titre": "Nunn Bush Kore Ez Hero… pour homme",
+   "prix_affiche": 64.65
+  },
+  {
+   "asin": "B0D8GDT1MK",
+   "titre": "Karen Neuburger Two-… pour femme",
+   "prix_affiche": 45.39
+  },
+  {
+   "asin": "B0GWFSZNGD",
+   "titre": "Speedo Adult Swimsuit … pour homme",
+   "prix_affiche": 20.28
+  },
+  {
+   "asin": "B0BHBY4XCY",
+   "titre": "Speedo Standard Tech T… pour homme",
+   "prix_affiche": 36.79
+  },
+  {
+   "asin": "B0DJVD5Y18",
+   "titre": "Levi's 501 Mid Thigh… pour femme",
+   "prix_affiche": 25.03
+  },
+  {
+   "asin": "B0F2B661BB",
+   "titre": "Vince Camuto Kirpa A… pour femme",
+   "prix_affiche": 83.32
+  },
+  {
+   "asin": "B084M38XRQ",
+   "titre": "Ariat Rebar M4 Relaxed… pour homme",
+   "prix_affiche": 53.52
+  },
+  {
+   "asin": "B00PDCVXK6",
+   "titre": "Kanu Surf UPF 50+ Long… pour homme",
+   "prix_affiche": 25.33
+  },
+  {
+   "asin": "B00AHCHMRU",
+   "titre": "Haggar Big-Tall Work t… pour homme",
+   "prix_affiche": 43.3
+  },
+  {
+   "asin": "B0D12D5WFG",
+   "titre": "Swiss Madison Well Made Fore…",
+   "prix_affiche": 281.04
+  },
+  {
+   "asin": "B00AZA5IE8",
+   "titre": "Ingersoll Rand 325B Air Nibb…",
+   "prix_affiche": 186.35
+  },
+  {
+   "asin": "B0918TF9P7",
+   "titre": "Amerock | Cabinet Pull | Bru…",
+   "prix_affiche": 15.49
+  },
+  {
+   "asin": "B0BN2M2RY7",
+   "titre": "Tovolo Faceted Heart Ice Cub…",
+   "prix_affiche": 26.17
+  },
+  {
+   "asin": "B0DPJFC1D1",
+   "titre": "Reebok Press Basketbal… pour enfants",
+   "prix_affiche": 25.08
+  },
+  {
+   "asin": "B07M91RXG4",
+   "titre": "Elegant Comfort Luxury Premi…",
+   "prix_affiche": 21.5
+  },
+  {
+   "asin": "B0CKRZFQH3",
+   "titre": "SOAR NCAA Wireless Charging …",
+   "prix_affiche": 38.69
+  },
+  {
+   "asin": "B07KNRWTHD",
+   "titre": "Keds Kids Courtney HI … pour fille",
+   "prix_affiche": 27.55
+  },
+  {
+   "asin": "B07WL5Q88K",
+   "titre": "FOCO Color Dive Swim B… pour homme",
+   "prix_affiche": 65.66
+  },
+  {
+   "asin": "B0GPBJTVK6",
+   "titre": "Michael Kors Christi… pour femme",
+   "prix_affiche": 252.09
+  },
+  {
+   "asin": "B07MWSX8Z7",
+   "titre": "Wrangler Retro Slim Fi… pour homme",
+   "prix_affiche": 75.25
+  },
+  {
+   "asin": "B0FHLVKCC7",
+   "titre": "Levi's 2-Chest Pocket … pour homme",
+   "prix_affiche": 83.14
+  },
+  {
+   "asin": "B0D98V8WJH",
+   "titre": "Aerosoles Francis An… pour femme",
+   "prix_affiche": 73.94
+  },
+  {
+   "asin": "B0GL3YP7YB",
+   "titre": "Izod Big & Tall Swingf… pour homme",
+   "prix_affiche": 40.29
+  },
+  {
+   "asin": "B07JHVW6G2",
+   "titre": "Calvin Klein Constan… pour femme",
+   "prix_affiche": 28.24
+  },
+  {
+   "asin": "B08WJLY5CG",
+   "titre": "Speedo Swimsuit One … pour femme",
+   "prix_affiche": 43.64
+  },
+  {
+   "asin": "B07PB1FF48",
+   "titre": "Glamorise Full Figur… pour femme",
+   "prix_affiche": 34.42
+  },
+  {
+   "asin": "B0FBSBW3GR",
+   "titre": "Legendary Whitetails N… pour homme",
+   "prix_affiche": 32.12
+  },
+  {
+   "asin": "B07K2V8256",
+   "titre": "Columbia Women’s Fire Side I…",
+   "prix_affiche": 56.16
+  },
+  {
+   "asin": "B0CT97SNSN",
+   "titre": "Skechers Cozy Campfi… pour femme",
+   "prix_affiche": 35.8
+  },
+  {
+   "asin": "B0DPGJP5T5",
+   "titre": "Maidenform M Balcone… pour femme",
+   "prix_affiche": 23.05
+  },
+  {
+   "asin": "B0B94KH7R9",
+   "titre": "FOCO Denver Broncos NFL … pour homme",
+   "prix_affiche": 73.92
+  },
+  {
+   "asin": "B0FYDY2HD4",
+   "titre": "Columbia Calico Basi… pour femme",
+   "prix_affiche": 48.53
+  },
+  {
+   "asin": "B0BX7R7SR5",
+   "titre": "JBU Fawn Mary Jane F… pour femme",
+   "prix_affiche": 60.69
+  },
+  {
+   "asin": "B08XJ2BHWH",
+   "titre": "Amazon Essentials Stra… pour homme",
+   "prix_affiche": 19.04
+  },
+  {
+   "asin": "B002N5PQ68",
+   "titre": "AP Products 013-139 1\" Almon…",
+   "prix_affiche": 13.04
+  },
+  {
+   "asin": "B09R9LXQRC",
+   "titre": "Amazon Essentials Disney Sta…",
+   "prix_affiche": 18.24
+  },
+  {
+   "asin": "B0F54MMXQZ",
+   "titre": "Plumps XLarge - Snugs Axolot…",
+   "prix_affiche": 18.0
+  },
+  {
+   "asin": "B08X98BWRG",
+   "titre": "SARO LIFESTYLE Collection Ca…",
+   "prix_affiche": 52.27
+  },
+  {
+   "asin": "B0BMW5FK2B",
+   "titre": "RoomMates RMK5279SCS: Wakand…",
+   "prix_affiche": 13.09
+  },
+  {
+   "asin": "B08VHT7WWL",
+   "titre": "KEEN Little Ridge Flex… pour enfants",
+   "prix_affiche": 53.2
+  },
+  {
+   "asin": "B003X27B4A",
+   "titre": "Brady 108' Length, 3\" Width, …",
+   "prix_affiche": 26.69
+  },
+  {
+   "asin": "B0B4S3XPV1",
+   "titre": "Ryka Echo Knit Sneak… pour femme",
+   "prix_affiche": 69.18
+  },
+  {
+   "asin": "B0BJ4FLC1F",
+   "titre": "Louisville Slugger Meta® (-1…",
+   "prix_affiche": 172.45
+  },
+  {
+   "asin": "B07FK62L59",
+   "titre": "Furinno Turn-N-Tube 3-Tier C…",
+   "prix_affiche": 32.99
+  },
+  {
+   "asin": "B0C6WFMG13",
+   "titre": "HUK - Pursuit Solid MAROLINA…",
+   "prix_affiche": 27.04
+  },
+  {
+   "asin": "B0BVGX64QW",
+   "titre": "Charles River Apparel Crossw…",
+   "prix_affiche": 29.07
+  },
+  {
+   "asin": "B0FKJWWZTW",
+   "titre": "Cubavera Guayabera for Men E…",
+   "prix_affiche": 31.42
+  },
+  {
+   "asin": "B017H6A450",
+   "titre": "Bali All Around Smoo… pour femme",
+   "prix_affiche": 37.67
+  },
+  {
+   "asin": "B08Q8P2WJD",
+   "titre": "Buffalo David Bitton S… pour homme",
+   "prix_affiche": 72.12
+  },
+  {
+   "asin": "B0GXGTN15P",
+   "titre": "Carhartt Hamilton Re… pour femme",
+   "prix_affiche": 62.21
+  },
+  {
+   "asin": "B0DT19Z7H1",
+   "titre": "Merrell Nova 4 Travell… pour homme",
+   "prix_affiche": 79.99
+  },
+  {
+   "asin": "B002KH08WQ",
+   "titre": "Everlane The Oversiz… pour femme",
+   "prix_affiche": 111.97
+  },
+  {
+   "asin": "B0CLYXWVWQ",
+   "titre": "Earth Footwear Samsi… pour femme",
+   "prix_affiche": 48.61
+  },
+  {
+   "asin": "B0DV9W8DXF",
+   "titre": "Hanes Sports Bra, Racerback …",
+   "prix_affiche": 14.62
+  },
+  {
+   "asin": "B07Y485LYD",
+   "titre": "Cubavera 100% Linen Fo… pour homme",
+   "prix_affiche": 85.13
+  },
+  {
+   "asin": "B015MXSQKA",
+   "titre": "Lee Dungarees New Belt… pour homme",
+   "prix_affiche": 26.22
+  },
+  {
+   "asin": "B07G5VFGJ5",
+   "titre": "Haggar Cool 18 Pro Str… pour homme",
+   "prix_affiche": 26.73
+  },
+  {
+   "asin": "B0F6BGYR3Z",
+   "titre": "Izod Big and Tall Perf… pour homme",
+   "prix_affiche": 27.06
+  },
+  {
+   "asin": "B0718TJB6G",
+   "titre": "Perry Ellis Portfolio … pour homme",
+   "prix_affiche": 38.78
+  },
+  {
+   "asin": "B09WCXGCQR",
+   "titre": "Under Armour Play Up… pour femme",
+   "prix_affiche": 21.3
+  },
+  {
+   "asin": "B07JY85BDL",
+   "titre": "Dockers Modern Straigh… pour homme",
+   "prix_affiche": 35.49
+  },
+  {
+   "asin": "B0F79CK2NQ",
+   "titre": "Bali Breathe Underwir… pour femme",
+   "prix_affiche": 37.94
+  },
+  {
+   "asin": "B0BGV9JHY3",
+   "titre": "Under Armour Defender … pour homme",
+   "prix_affiche": 40.37
+  },
+  {
+   "asin": "B0CCK8MT2S",
+   "titre": "La Blanca Multi Stra… pour femme",
+   "prix_affiche": 103.94
+  },
+  {
+   "asin": "B0BTSC9ZHW",
+   "titre": "Gloria Vanderbilt Am… pour femme",
+   "prix_affiche": 25.36
+  },
+  {
+   "asin": "B0GYB6ZG7D",
+   "titre": "Tommy Hilfiger Dress Sh… pour homme",
+   "prix_affiche": 91.99
+  },
+  {
+   "asin": "B0FTMRTX1V",
+   "titre": "Hanes Leggings, 3-Pac… pour femme",
+   "prix_affiche": 69.99
+  },
+  {
+   "asin": "B0B5P29VDD",
+   "titre": "ARIAT Rebar M5 Durastr… pour homme",
+   "prix_affiche": 75.57
+  },
+  {
+   "asin": "B09N412TZW",
+   "titre": "Buffalo David Bitton … pour femme",
+   "prix_affiche": 85.22
+  },
+  {
+   "asin": "B074KS4KPK",
+   "titre": "Design House 182121 Pocket D…",
+   "prix_affiche": 19.62
+  },
+  {
+   "asin": "B014A78IUC",
+   "titre": "Modway Haste Stool",
+   "prix_affiche": 59.25
+  },
+  {
+   "asin": "B0DMTSNRC2",
+   "titre": "Junk Food Standard NASCAR-Dr…",
+   "prix_affiche": 31.63
+  },
+  {
+   "asin": "B002ACO714",
+   "titre": "Gatco 4292 Latitude II Towel…",
+   "prix_affiche": 25.57
+  },
+  {
+   "asin": "B0FSBHL6N8",
+   "titre": "Northland Fishing Tackle - E…",
+   "prix_affiche": 34.72
+  },
+  {
+   "asin": "B0171WU4XW",
+   "titre": "SARO LIFESTYLE White Hemstit…",
+   "prix_affiche": 40.9
+  },
+  {
+   "asin": "B07HRGXRLQ",
+   "titre": "Moen Belfield Brushed Nickel…",
+   "prix_affiche": 256.14
+  },
+  {
+   "asin": "B00R7366YM",
+   "titre": "Sunex SX0918T Heavy Duty Riv…",
+   "prix_affiche": 215.45
+  },
+  {
+   "asin": "B0D69RK31B",
+   "titre": "ZHATS NBA Officially License…",
+   "prix_affiche": 23.26
+  },
+  {
+   "asin": "B09GSZTJZ7",
+   "titre": "Hathaway Arcade Air Hockey 3…",
+   "prix_affiche": 17.84
+  },
+  {
+   "asin": "B07SQGHPCD",
+   "titre": "SAFAVIEH Adirondack Collecti…",
+   "prix_affiche": 51.98
+  },
+  {
+   "asin": "B081SLQVTW",
+   "titre": "Icon Sports Official Pro Lea…",
+   "prix_affiche": 34.19
+  },
+  {
+   "asin": "B0H3X63CVW",
+   "titre": "Elegant Comfort All Season Q…",
+   "prix_affiche": 60.75
+  },
+  {
+   "asin": "B0040G285U",
+   "titre": "Spenco Rx Orthotic Arch Supp…",
+   "prix_affiche": 17.15
+  },
+  {
+   "asin": "B0BPZ6GKTB",
+   "titre": "HUDSON Beth Mid Rise… pour femme",
+   "prix_affiche": 114.06
+  },
+  {
+   "asin": "B07NSR4G7M",
+   "titre": "Tommy Hilfiger Casual … pour homme",
+   "prix_affiche": 47.71
+  },
+  {
+   "asin": "B0FBH2DGLV",
+   "titre": "Naturalizer Maddox P… pour femme",
+   "prix_affiche": 165.0
+  },
+  {
+   "asin": "B0015ZTLYA",
+   "titre": "Touch Ups Melanie An… pour femme",
+   "prix_affiche": 34.44
+  },
+  {
+   "asin": "B0DPRCR4V3",
+   "titre": "Lucky Brand Placehol… pour femme",
+   "prix_affiche": 55.37
+  },
+  {
+   "asin": "B0F8FH21ST",
+   "titre": "Earth Netta Sneaker, … pour femme",
+   "prix_affiche": 47.79
+  },
+  {
+   "asin": "B0H1GBVP3G",
+   "titre": "Cole Haan Corduroy Col… pour homme",
+   "prix_affiche": 196.81
+  },
+  {
+   "asin": "B0F37SS9ZP",
+   "titre": "adidas Soft Lux Losse … pour homme",
+   "prix_affiche": 28.0
+  },
+  {
+   "asin": "B0979VPLDJ",
+   "titre": "Tommy Hilfiger Hooded P… pour homme",
+   "prix_affiche": 71.02
+  },
+  {
+   "asin": "B0BN7CKLBY",
+   "titre": "Levi's 550 Relaxed Fit… pour homme",
+   "prix_affiche": 44.93
+  },
+  {
+   "asin": "B09RPKMNCG",
+   "titre": "Trotters Dixie Balle… pour femme",
+   "prix_affiche": 51.24
+  },
+  {
+   "asin": "B004Z5CJAA",
+   "titre": "Columbia Plus Tamiami … pour homme",
+   "prix_affiche": 43.73
+  },
+  {
+   "asin": "B073QWHQM3",
+   "titre": "Ariat M4 Low Rise Boot… pour homme",
+   "prix_affiche": 86.37
+  },
+  {
+   "asin": "B07SK2XP38",
+   "titre": "Lee Sculpting Slim F… pour femme",
+   "prix_affiche": 57.8
+  },
+  {
+   "asin": "B00BWUXTCS",
+   "titre": "Chantelle Basic Invi… pour femme",
+   "prix_affiche": 49.99
+  },
+  {
+   "asin": "B09W8LZTLL",
+   "titre": "GAP Straight Fit Jeans… pour homme",
+   "prix_affiche": 35.88
+  },
+  {
+   "asin": "B07B8R25HC",
+   "titre": "Kenneth Cole Reaction … pour homme",
+   "prix_affiche": 38.56
+  },
+  {
+   "asin": "B0C5P22KGP",
+   "titre": "TYR Durafast Elite M… pour femme",
+   "prix_affiche": 66.2
+  },
+  {
+   "asin": "B01N0SK9Z7",
+   "titre": "Modway MOD-5475-BRN Elsie Ki…",
+   "prix_affiche": 168.48
+  },
+  {
+   "asin": "B0BW2KZYWX",
+   "titre": "Jewel Badgley Mischka Vida R…",
+   "prix_affiche": 90.25
+  },
+  {
+   "asin": "B0F3CXV25Z",
+   "titre": "2025 New Edition, Fei & Eve …",
+   "prix_affiche": 74.88
+  },
+  {
+   "asin": "B007J6HCNQ",
+   "titre": "Axiom Memory Solutionlc Axio…",
+   "prix_affiche": 22.23
+  },
+  {
+   "asin": "B0FKJQ412F",
+   "titre": "Cubavera Embroidered Chambra…",
+   "prix_affiche": 52.5
+  },
+  {
+   "asin": "B0753534P3",
+   "titre": "Amscan 436902.54 Classic Cho…",
+   "prix_affiche": 12.22
+  },
+  {
+   "asin": "B0B25W41ST",
+   "titre": "PopSockets PopPuck Magnetic …",
+   "prix_affiche": 11.25
+  },
+  {
+   "asin": "B001AHVOMA",
+   "titre": "Delta Faucet H54 Innovations…",
+   "prix_affiche": 39.99
+  },
+  {
+   "asin": "B01MRI2U3Y",
+   "titre": "Elrene Home Fashions Blackou…",
+   "prix_affiche": 38.16
+  },
+  {
+   "asin": "B0F958K2CQ",
+   "titre": "Dickies Flex Skinny Fit Doub…",
+   "prix_affiche": 49.99
+  },
+  {
+   "asin": "B000GBLPO8",
+   "titre": "Outset Rosewood Seafood Gril…",
+   "prix_affiche": 23.52
+  },
+  {
+   "asin": "B0006IX896",
+   "titre": "Camco 9883 Element Wrench",
+   "prix_affiche": 12.59
+  },
+  {
+   "asin": "B07HHFPK6M",
+   "titre": "Tingley 45850.MD Workbrutes …",
+   "prix_affiche": 29.2
+  },
+  {
+   "asin": "B0BG7DP7N8",
+   "titre": "Amazon Essentials Ac… pour femme",
+   "prix_affiche": 15.12
+  },
+  {
+   "asin": "B0BB2TSHYF",
+   "titre": "JOE'S JEANS The Fran… pour femme",
+   "prix_affiche": 107.42
+  },
+  {
+   "asin": "B09RSNMVKL",
+   "titre": "FOCO Clemson Tigers NCAA Men…",
+   "prix_affiche": 65.76
+  },
+  {
+   "asin": "B009BGWKX4",
+   "titre": "Ringside Diablo Boxing Shoes…",
+   "prix_affiche": 43.33
+  },
+  {
+   "asin": "B0CLQPSDMT",
+   "titre": "Columbia Bahama II Sho… pour homme",
+   "prix_affiche": 29.66
+  },
+  {
+   "asin": "B0H77GQ4PR",
+   "titre": "Lacoste Oversized Co… pour femme",
+   "prix_affiche": 120.65
+  },
+  {
+   "asin": "B0G15X222H",
+   "titre": "Haggar J.M.H. Premium … pour homme",
+   "prix_affiche": 33.61
+  },
+  {
+   "asin": "B08BJ1WBN1",
+   "titre": "Levi's Classic Strai… pour femme",
+   "prix_affiche": 45.27
+  },
+  {
+   "asin": "B0FGQY7GGH",
+   "titre": "Maaji Underwire Red pour femme",
+   "prix_affiche": 56.52
+  },
+  {
+   "asin": "B0B3MLWWM2",
+   "titre": "London Times Short S… pour femme",
+   "prix_affiche": 40.89
+  },
+  {
+   "asin": "B0FX63C9WV",
+   "titre": "Reebok Zip-Up Honeyco… pour femme",
+   "prix_affiche": 69.88
+  },
+  {
+   "asin": "B0GJ7GFDMB",
+   "titre": "Izod Liberty Flex 5 Po… pour homme",
+   "prix_affiche": 55.99
+  },
+  {
+   "asin": "B0FYDRPBBP",
+   "titre": "Columbia Klamath Range™… pour homme",
+   "prix_affiche": 59.61
+  },
+  {
+   "asin": "B0FG49QZ1H",
+   "titre": "True Religion Ricky Su… pour homme",
+   "prix_affiche": 139.16
+  },
+  {
+   "asin": "B00E9R0MDK",
+   "titre": "Playtex 18 Hour Orig… pour femme",
+   "prix_affiche": 24.43
+  },
+  {
+   "asin": "B0CRPQBYK3",
+   "titre": "Haggar Smart Wash Clas… pour homme",
+   "prix_affiche": 34.46
+  },
+  {
+   "asin": "B0DJFZXSD1",
+   "titre": "Calvin Klein Long Sl… pour femme",
+   "prix_affiche": 43.74
+  },
+  {
+   "asin": "B0GZ8YL48J",
+   "titre": "Izod Luxury Classics R… pour homme",
+   "prix_affiche": 35.57
+  },
+  {
+   "asin": "B077J7W5JK",
+   "titre": "Silver Jeans Co. Boy… pour femme",
+   "prix_affiche": 45.9
+  },
+  {
+   "asin": "B07KQW1L9D",
+   "titre": "Gildan Woven Boxer Und… pour homme",
+   "prix_affiche": 30.11
+  },
+  {
+   "asin": "B0C1HSYZ44",
+   "titre": "Calvin Klein Skinny Hi… pour homme",
+   "prix_affiche": 52.72
+  },
+  {
+   "asin": "B0F9ZYRYD3",
+   "titre": "Levi's 501 Curve Jea… pour femme",
+   "prix_affiche": 41.7
+  },
+  {
+   "asin": "B0CCRX7316",
+   "titre": "Tennis Dress with Sep… pour femme",
+   "prix_affiche": 32.44
+  },
+  {
+   "asin": "B082YP4DQF",
+   "titre": "Arctix Essential Ins… pour femme",
+   "prix_affiche": 51.61
+  },
+  {
+   "asin": "B0DWB3Q7WD",
+   "titre": "Bella Vita Carmen He… pour femme",
+   "prix_affiche": 87.77
+  },
+  {
+   "asin": "B01MT57PJR",
+   "titre": "Helly Hansen Crew Co… pour femme",
+   "prix_affiche": 38.05
+  },
+  {
+   "asin": "B003VN297A",
+   "titre": "Wrangler Premium Perfo… pour homme",
+   "prix_affiche": 61.18
+  },
+  {
+   "asin": "B0FX5TFZ6B",
+   "titre": "Dr.Scholl's Shoes Off… pour femme",
+   "prix_affiche": 70.66
+  },
+  {
+   "asin": "B0H3W4HJ5L",
+   "titre": "Michael Kors Jenning… pour femme",
+   "prix_affiche": 165.35
+  },
+  {
+   "asin": "B0D5VZJ6F2",
+   "titre": "Columbia Silver Ridg… pour femme",
+   "prix_affiche": 61.11
+  },
+  {
+   "asin": "B0828NB3PL",
+   "titre": "Gildan Heavy Cotton T-… pour homme",
+   "prix_affiche": 31.46
+  },
+  {
+   "asin": "B0DQVNS7NJ",
+   "titre": "Brooks Brothers SPT Ls… pour homme",
+   "prix_affiche": 115.72
+  },
+  {
+   "asin": "B0DZTXDQKT",
+   "titre": "Franco Collectibles Sanrio C…",
+   "prix_affiche": 18.21
+  },
+  {
+   "asin": "B0FS95H21T",
+   "titre": "Einhell 4460732 Cordless 1/4…",
+   "prix_affiche": 38.46
+  },
+  {
+   "asin": "B004FPKL96",
+   "titre": "Keyboard Acer Nt0t_a10b Nt0t…",
+   "prix_affiche": 23.09
+  },
+  {
+   "asin": "B093TJZL7F",
+   "titre": "Stupell Industries Phone Cro…",
+   "prix_affiche": 49.28
+  },
+  {
+   "asin": "B00GKL4A6S",
+   "titre": "NCAA North Dakota State Biso…",
+   "prix_affiche": 38.85
+  },
+  {
+   "asin": "B09JBD32GZ",
+   "titre": "Philadelphia Phillies Indivi…",
+   "prix_affiche": 61.41
+  },
+  {
+   "asin": "B01DGL81PU",
+   "titre": "French Toast Long Sle… pour fille",
+   "prix_affiche": 14.58
+  },
+  {
+   "asin": "B0CPHX86HW",
+   "titre": "AVerMedia HDMI Capture Card …",
+   "prix_affiche": 151.99
+  },
+  {
+   "asin": "B07VJJVC9N",
+   "titre": "Abbott Collection Mouse with…",
+   "prix_affiche": 18.17
+  },
+  {
+   "asin": "B01H2NWDXY",
+   "titre": "IRIS USA 6 Quart Clear Plast…",
+   "prix_affiche": 57.59
+  },
+  {
+   "asin": "B0H351S1W4",
+   "titre": "GUESS Sleeveless Emo… pour femme",
+   "prix_affiche": 167.82
+  },
+  {
+   "asin": "B0DCH7ZDY5",
+   "titre": "HUK Standard Hawser He… pour homme",
+   "prix_affiche": 121.6
+  },
+  {
+   "asin": "B0DJV99YQY",
+   "titre": "Levi's 501 Original S… pour femme",
+   "prix_affiche": 20.57
+  },
+  {
+   "asin": "B0FKKB2ZBV",
+   "titre": "Cubavera Solid Ottoman… pour homme",
+   "prix_affiche": 35.88
+  },
+  {
+   "asin": "B0DQXV899G",
+   "titre": "Clarks CloudSteppers … pour femme",
+   "prix_affiche": 41.68
+  },
+  {
+   "asin": "B0F4LSZJZ3",
+   "titre": "Giro Arc Short Mid - H… pour homme",
+   "prix_affiche": 90.62
+  },
+  {
+   "asin": "B09HV7CCWJ",
+   "titre": "MUCK Boot Outscape L… pour femme",
+   "prix_affiche": 93.32
+  },
+  {
+   "asin": "B0FTWWJRB1",
+   "titre": "Aerosoles Centola Kn… pour femme",
+   "prix_affiche": 105.3
+  },
+  {
+   "asin": "B00CX2NX20",
+   "titre": "Wrangler 20X 01 Compet… pour homme",
+   "prix_affiche": 73.92
+  },
+  {
+   "asin": "B0D4ZHT38C",
+   "titre": "Angels Forever Young … pour femme",
+   "prix_affiche": 34.32
+  },
+  {
+   "asin": "B0DJWPG8HM",
+   "titre": "Naturalizer Goodtime… pour femme",
+   "prix_affiche": 59.39
+  },
+  {
+   "asin": "B09BW3RJCN",
+   "titre": "FOCO NFL Logo Team Wor… pour homme",
+   "prix_affiche": 57.99
+  },
+  {
+   "asin": "B09BW75XYD",
+   "titre": "FOCO NFL Team Logo Sho… pour homme",
+   "prix_affiche": 57.99
+  },
+  {
+   "asin": "B08D1ZQ9XY",
+   "titre": "NYDJ Marilyn Straigh… pour femme",
+   "prix_affiche": 64.51
+  },
+  {
+   "asin": "B084KM58C7",
+   "titre": "Tommy Hilfiger Long Sle… pour homme",
+   "prix_affiche": 51.46
+  },
+  {
+   "asin": "B07NX8ZF87",
+   "titre": "Haggar Iron Free Premi… pour homme",
+   "prix_affiche": 43.09
+  },
+  {
+   "asin": "B08B94B2Y4",
+   "titre": "Carhartt Casual Rugged… pour homme",
+   "prix_affiche": 45.23
+  },
+  {
+   "asin": "B0GVTRMVWM",
+   "titre": "Gap Heritage Logo Pullo… pour homme",
+   "prix_affiche": 71.39
+  },
+  {
+   "asin": "B0FMB8K7QY",
+   "titre": "Gap Logo Short, Moon… pour femme",
+   "prix_affiche": 46.67
+  },
+  {
+   "asin": "B006G9MNV8",
+   "titre": "Vanity Fair Illumina… pour femme",
+   "prix_affiche": 30.99
+  },
+  {
+   "asin": "B0GYJ182Q1",
+   "titre": "Skechers 10-pack Half … pour homme",
+   "prix_affiche": 19.33
+  },
+  {
+   "asin": "B0CMRTHQZH",
+   "titre": "MARMOT Precip Eco Ligh… pour homme",
+   "prix_affiche": 87.2
+  },
+  {
+   "asin": "B0GVGK6G51",
+   "titre": "Nautica Solid Sherpa… pour femme",
+   "prix_affiche": 64.51
+  },
+  {
+   "asin": "B0DKH6FDBG",
+   "titre": "Joe's Clarkson Linen P… pour homme",
+   "prix_affiche": 160.66
+  },
+  {
+   "asin": "B0DCLWPN89",
+   "titre": "DKNY Laurence Lace U… pour femme",
+   "prix_affiche": 111.55
+  },
+  {
+   "asin": "B0DDTNL2SB",
+   "titre": "Restaurantware-Terra Tek 2.7…",
+   "prix_affiche": 13.53
+  },
+  {
+   "asin": "B0F5Q7QPLM",
+   "titre": "Amerock 6-5/16\" Collet Oil-R…",
+   "prix_affiche": 14.96
+  },
+  {
+   "asin": "B09G8PX3BX",
+   "titre": "Sea Gull Lighting 984024S-12…",
+   "prix_affiche": 29.27
+  },
+  {
+   "asin": "B0D2RRTWSH",
+   "titre": "Beistle 16 Piece 9\" Poker Ch…",
+   "prix_affiche": 15.25
+  },
+  {
+   "asin": "B0C24TNM8L",
+   "titre": "Dice: 36x D6: 12 mm: Galaxy …",
+   "prix_affiche": 11.25
+  },
+  {
+   "asin": "B0037B4J5G",
+   "titre": "SAFAVIEH Chelsea Collection …",
+   "prix_affiche": 46.96
+  },
+  {
+   "asin": "B016F1L3VW",
+   "titre": "Everflow BMLR0012 1/2\" Black…",
+   "prix_affiche": 18.83
+  },
+  {
+   "asin": "B0719WTNQQ",
+   "titre": "Littlearth NCAA Florida Stat…",
+   "prix_affiche": 30.11
+  },
+  {
+   "asin": "B0DWG29TJX",
+   "titre": "Logo Brands Penn State Socce…",
+   "prix_affiche": 57.99
+  },
+  {
+   "asin": "B08MMVFQRR",
+   "titre": "Nuvo Lighting 62/1106 4.75 I…",
+   "prix_affiche": 93.23
+  },
+  {
+   "asin": "B089MG14CN",
+   "titre": "SAFAVIEH Cyrus Shag Collecti…",
+   "prix_affiche": 192.99
+  },
+  {
+   "asin": "B075ZYNTDX",
+   "titre": "Speedo Marina Ii Volley 20\" …",
+   "prix_affiche": 32.54
+  },
+  {
+   "asin": "B01008WYWI",
+   "titre": "JOOLA Outdoor Table Tennis B…",
+   "prix_affiche": 21.42
+  },
+  {
+   "asin": "B0H8BJQBPR",
+   "titre": "Calvin Klein Renni, Light Na…",
+   "prix_affiche": 102.31
+  },
+  {
+   "asin": "B001BKXW7Q",
+   "titre": "Mirka 9A-232-600RP 10 Pieces…",
+   "prix_affiche": 20.9
+  },
+  {
+   "asin": "B0G83WB4FK",
+   "titre": "Unicorn Academy Gemstone Mag…",
+   "prix_affiche": 41.07
+  },
+  {
+   "asin": "B0FH7MGY6W",
+   "titre": "OtterBox Symmetry Series Cle…",
+   "prix_affiche": 41.99
+  },
+  {
+   "asin": "B0855DNHNK",
+   "titre": "Weiser Belmont Matte Black D…",
+   "prix_affiche": 13.0
+  },
+  {
+   "asin": "B0C86FTWP2",
+   "titre": "Disguise Penelope Deluxe Cos…",
+   "prix_affiche": 57.31
+  },
+  {
+   "asin": "B000EMBJW2",
+   "titre": "Chi Infra Treatment 355 ml",
+   "prix_affiche": 32.51
+  },
+  {
+   "asin": "B000LE7030",
+   "titre": "Milwaukee Electric - Flat Bo…",
+   "prix_affiche": 17.01
+  },
+  {
+   "asin": "B0F57KLSM2",
+   "titre": "Giro Roust Jersey - He… pour homme",
+   "prix_affiche": 54.53
+  },
+  {
+   "asin": "B0GTN5JZ7C",
+   "titre": "Easy Spirit Riona2 S… pour femme",
+   "prix_affiche": 74.0
+  },
+  {
+   "asin": "B0FF59YQY9",
+   "titre": "Vantage Apparel Colleg… pour homme",
+   "prix_affiche": 105.06
+  },
+  {
+   "asin": "B0F1B8L82R",
+   "titre": "Cubavera Linen Blend 8… pour homme",
+   "prix_affiche": 51.6
+  },
+  {
+   "asin": "B00WW76TVI",
+   "titre": "Haggar Premium No Iron… pour homme",
+   "prix_affiche": 34.39
+  },
+  {
+   "asin": "B09VGY5SYS",
+   "titre": "ECCO Cozmo Two Band … pour femme",
+   "prix_affiche": 66.88
+  },
+  {
+   "asin": "B0B92QLHYK",
+   "titre": "True Religion Denim Tr… pour homme",
+   "prix_affiche": 112.02
+  },
+  {
+   "asin": "B0GL37N848",
+   "titre": "KARL LAGERFELD Drop S… pour femme",
+   "prix_affiche": 169.46
+  },
+  {
+   "asin": "B07MWSLLSR",
+   "titre": "Wrangler Western Flat … pour homme",
+   "prix_affiche": 36.91
+  },
+  {
+   "asin": "B09MBTXGLZ",
+   "titre": "Propét Visper Hiking… pour femme",
+   "prix_affiche": 83.07
+  },
+  {
+   "asin": "B0GXGXC5W7",
+   "titre": "Carhartt Glenwood Rela… pour homme",
+   "prix_affiche": 84.92
+  },
+  {
+   "asin": "B0HBRMXQ7V",
+   "titre": "Karl Lagerfeld Crew … pour femme",
+   "prix_affiche": 125.81
+  },
+  {
+   "asin": "B0CCBR4696",
+   "titre": "Venum G-fit Air Fights… pour homme",
+   "prix_affiche": 61.67
+  },
+  {
+   "asin": "B08YN7C9WJ",
+   "titre": "Chicka-D Standard Sh… pour femme",
+   "prix_affiche": 50.08
+  },
+  {
+   "asin": "B0F9PRL742",
+   "titre": "Natori Bliss Perfect… pour femme",
+   "prix_affiche": 69.62
+  },
+  {
+   "asin": "B0B5GQPVDP",
+   "titre": "Badgley Mischka Remi, … pour femme",
+   "prix_affiche": 202.97
+  },
+  {
+   "asin": "B0DWG1K48Z",
+   "titre": "Kanu Surf Adventure Sw… pour homme",
+   "prix_affiche": 23.36
+  },
+  {
+   "asin": "B07RVDKLMP",
+   "titre": "Lucky Brand 181 Relaxe… pour homme",
+   "prix_affiche": 75.5
+  },
+  {
+   "asin": "B07JNFNCYD",
+   "titre": "Easy Spirit Romy Sne… pour femme",
+   "prix_affiche": 48.27
+  },
+  {
+   "asin": "B06XSHQV8H",
+   "titre": "Tommy Hilfiger Stretch… pour homme",
+   "prix_affiche": 56.48
+  },
+  {
+   "asin": "B083TBYNPZ",
+   "titre": "Freya Offbeat Underw… pour femme",
+   "prix_affiche": 41.82
+  },
+  {
+   "asin": "B015QHZE2K",
+   "titre": "Cuba Vera Easy Care Li… pour homme",
+   "prix_affiche": 61.61
+  },
+  {
+   "asin": "B0DG7S4BQQ",
+   "titre": "Lugz Clipper Classic S… pour homme",
+   "prix_affiche": 50.53
+  },
+  {
+   "asin": "B01KGJZ58G",
+   "titre": "Savane Ultimate Perfor… pour homme",
+   "prix_affiche": 27.61
+  },
+  {
+   "asin": "B0FJGC5PN4",
+   "titre": "PJ Salvage Cotton Fl… pour femme",
+   "prix_affiche": 31.92
+  },
+  {
+   "asin": "B0DJ1PDK34",
+   "titre": "Karl Lagerfeld Above… pour femme",
+   "prix_affiche": 91.22
+  },
+  {
+   "asin": "B086L77BVV",
+   "titre": "Hanes Underwear Boxer … pour homme",
+   "prix_affiche": 19.81
+  },
+  {
+   "asin": "B0GWJVKF56",
+   "titre": "Chantelle C Jolie Me… pour femme",
+   "prix_affiche": 67.11
+  },
+  {
+   "asin": "B0H77KYLR2",
+   "titre": "Lacoste Petit Piqué Sl… pour homme",
+   "prix_affiche": 90.76
+  },
+  {
+   "asin": "B0C92DLV8R",
+   "titre": "Earth Ezra2 Clog, Bl… pour femme",
+   "prix_affiche": 77.57
+  },
+  {
+   "asin": "B085X54J4D",
+   "titre": "C2G 6in USB-C Female to USB-…",
+   "prix_affiche": 15.24
+  },
+  {
+   "asin": "B0BFRG7ZT9",
+   "titre": "16\" x 25\" Golf Sports Towel …",
+   "prix_affiche": 24.52
+  },
+  {
+   "asin": "B000YKZAOW",
+   "titre": "Plumb Pak PP480-1 PlumPak Pp…",
+   "prix_affiche": 25.44
+  },
+  {
+   "asin": "B0D6J798S8",
+   "titre": "Herschel Little America Back…",
+   "prix_affiche": 59.99
+  },
+  {
+   "asin": "B0BGRH74G1",
+   "titre": "SAFAVIEH Veranda Collection …",
+   "prix_affiche": 48.83
+  },
+  {
+   "asin": "B000BO00M8",
+   "titre": "KINGSTON BRASS BA8218SN Conc…",
+   "prix_affiche": 62.9
+  },
+  {
+   "asin": "B0B1VW4YQF",
+   "titre": "Little Earth 520172-BLUE-XL:…",
+   "prix_affiche": 21.41
+  },
+  {
+   "asin": "B005I5AZCK",
+   "titre": "Rod Desyne 1933-15 Curtain P…",
+   "prix_affiche": 20.4
+  },
+  {
+   "asin": "B00YGJ8HYW",
+   "titre": "California King Sheet Sets -…",
+   "prix_affiche": 34.59
+  },
+  {
+   "asin": "B0DP3N4KYB",
+   "titre": "NutriChef Bamboo Stackable W…",
+   "prix_affiche": 100.99
+  },
+  {
+   "asin": "B0CB6B2JWG",
+   "titre": "LEVOIT Cordless Vacuum Clean…",
+   "prix_affiche": 267.55
+  },
+  {
+   "asin": "B081JBMYZL",
+   "titre": "Walker's Game Ear RAZOR DIGI…",
+   "prix_affiche": 65.64
+  },
+  {
+   "asin": "B01LYRC3AR",
+   "titre": "Brio Universal Manual Drinki…",
+   "prix_affiche": 34.39
+  },
+  {
+   "asin": "B000P4O7MS",
+   "titre": "Bosch T318B100 5-1/4\", 14TPI…",
+   "prix_affiche": 138.14
+  },
+  {
+   "asin": "B00F93F7BU",
+   "titre": "LA Linen 100% Polyester Cone…",
+   "prix_affiche": 18.53
+  },
+  {
+   "asin": "B09WFY9R6D",
+   "titre": "Propper CRITICALRESPONSE® Wo…",
+   "prix_affiche": 46.96
+  },
+  {
+   "asin": "B07QJ2MS6J",
+   "titre": "Silver Buffalo Disney Winnie…",
+   "prix_affiche": 36.99
+  },
+  {
+   "asin": "B01D5TNKFY",
+   "titre": "Sunday Afternoons Tessa Hat, …",
+   "prix_affiche": 34.0
+  },
+  {
+   "asin": "B08FP2RCLT",
+   "titre": "Endura SingleTrack Tro… pour homme",
+   "prix_affiche": 99.7
+  },
+  {
+   "asin": "B01N952STB",
+   "titre": "Cutter & Buck Big & Ta… pour homme",
+   "prix_affiche": 43.54
+  },
+  {
+   "asin": "B0H6CKD1YD",
+   "titre": "Tommy Hilfiger Short… pour femme",
+   "prix_affiche": 28.51
+  },
+  {
+   "asin": "B0817WB1JB",
+   "titre": "Speedo Swim Trunk Knee… pour homme",
+   "prix_affiche": 20.52
+  },
+  {
+   "asin": "B0F4T1N49G",
+   "titre": "adidas Terrex Multi … pour femme",
+   "prix_affiche": 70.0
+  },
+  {
+   "asin": "B0006MZHYG",
+   "titre": "Levi's Big & Tall 505® … pour homme",
+   "prix_affiche": 44.97
+  },
+  {
+   "asin": "B0CF5VM755",
+   "titre": "Dress the Population … pour femme",
+   "prix_affiche": 248.42
+  },
+  {
+   "asin": "B0CVF7HGCH",
+   "titre": "Perry Ellis Portfolio … pour homme",
+   "prix_affiche": 57.19
+  },
+  {
+   "asin": "B0CLBTLDS8",
+   "titre": "Mountain Hardwear St… pour femme",
+   "prix_affiche": 86.2
+  },
+  {
+   "asin": "B005AYA178",
+   "titre": "DKNY Beverley Everyda… pour femme",
+   "prix_affiche": 97.81
+  },
+  {
+   "asin": "B0GNYVGVDC",
+   "titre": "Aerosoles ALANISETTE… pour femme",
+   "prix_affiche": 73.0
+  },
+  {
+   "asin": "B0DG462X8P",
+   "titre": "GUESS Long Sleeve Sh… pour femme",
+   "prix_affiche": 99.24
+  },
+  {
+   "asin": "B0GGDYZYHQ",
+   "titre": "Easy Spirit RYLA, Bro… pour femme",
+   "prix_affiche": 77.79
+  },
+  {
+   "asin": "B01M1RJTDE",
+   "titre": "Maidenform Love The … pour femme",
+   "prix_affiche": 31.45
+  },
+  {
+   "asin": "B07VSPK42Y",
+   "titre": "VASAGLE Solid Wood Coat Rack…",
+   "prix_affiche": 39.99
+  },
+  {
+   "asin": "B0H3W73VMT",
+   "titre": "Michael Kors Alster T… pour femme",
+   "prix_affiche": 154.02
+  },
+  {
+   "asin": "B0G26RQSWW",
+   "titre": "Levi's 10-Pack Microfib… pour homme",
+   "prix_affiche": 60.07
+  },
+  {
+   "asin": "B0BBY5WQ68",
+   "titre": "Anne Klein Malibu Ca… pour femme",
+   "prix_affiche": 56.96
+  },
+  {
+   "asin": "B0FFB36MFZ",
+   "titre": "DKNY Zaine Lace Up S… pour femme",
+   "prix_affiche": 117.52
+  },
+  {
+   "asin": "B01M8I593H",
+   "titre": "Norma Kamali Marissa… pour femme",
+   "prix_affiche": 193.5
+  },
+  {
+   "asin": "B0CQD55JJK",
+   "titre": "JAG Ruby Mid Rise St… pour femme",
+   "prix_affiche": 52.82
+  },
+  {
+   "asin": "B0B9CKG7TM",
+   "titre": "Dockers Softshell Sher… pour homme",
+   "prix_affiche": 65.08
+  },
+  {
+   "asin": "B0F7HV6ZJK",
+   "titre": "adidas Adi365 Iconic//… pour homme",
+   "prix_affiche": 22.0
+  },
+  {
+   "asin": "B078WKBBDF",
+   "titre": "Chef Works Bowden Chef… pour homme",
+   "prix_affiche": 32.82
+  },
+  {
+   "asin": "B0DS2L7LP5",
+   "titre": "WallFlower Tomboy Jo… pour femme",
+   "prix_affiche": 34.67
+  },
+  {
+   "asin": "B0BSWRY44W",
+   "titre": "DKNY Casual Pockets … pour femme",
+   "prix_affiche": 68.99
+  },
+  {
+   "asin": "B0D42CRXR1",
+   "titre": "Allen Edmonds Randolph… pour homme",
+   "prix_affiche": 365.81
+  },
+  {
+   "asin": "B0DGXVFG2B",
+   "titre": "BOSS Techno Twill Chino… pour homme",
+   "prix_affiche": 113.24
+  },
+  {
+   "asin": "B06X3S67MG",
+   "titre": "Cubavera Big Short Sle… pour homme",
+   "prix_affiche": 60.92
+  },
+  {
+   "asin": "B08TT6GCK8",
+   "titre": "WallFlower High-Wais… pour femme",
+   "prix_affiche": 43.12
+  },
+  {
+   "asin": "B08JZFBYMY",
+   "titre": "PGA Tour Pique Short S… pour homme",
+   "prix_affiche": 31.7
+  },
+  {
+   "asin": "B002LIIIF8",
+   "titre": "Glamorise Plus pour femme",
+   "prix_affiche": 31.94
+  },
+  {
+   "asin": "B0CX6CGWSR",
+   "titre": "Muck Big Kid's Muckste… pour enfants",
+   "prix_affiche": 30.1
+  },
+  {
+   "asin": "B01N30VBV9",
+   "titre": "Rockwell RW8972 Extended Lif…",
+   "prix_affiche": 12.09
+  },
+  {
+   "asin": "B0F4G4Z6T1",
+   "titre": "Abbott Collection Flying Loo…",
+   "prix_affiche": 10.0
+  },
+  {
+   "asin": "B00J6AFLXQ",
+   "titre": "ArtBin Large Bobbin Box- Cle…",
+   "prix_affiche": 10.05
+  },
+  {
+   "asin": "B073HM2B35",
+   "titre": "SAFAVIEH Crystal Collection …",
+   "prix_affiche": 340.19
+  },
+  {
+   "asin": "B07B7PLQR8",
+   "titre": "8740 B HF Hex-Plus SW 8 0x38…",
+   "prix_affiche": 12.99
+  },
+  {
+   "asin": "B00QTG4KWI",
+   "titre": "Extech MO290-P Moisture Pin …",
+   "prix_affiche": 56.67
+  },
+  {
+   "asin": "B0HC71SQ76",
+   "titre": "Madison Park 100% Egyptian C…",
+   "prix_affiche": 103.17
+  },
+  {
+   "asin": "B0DGF5KGF2",
+   "titre": "Anna Bright Scorpeus 3S 14mm…",
+   "prix_affiche": 161.97
+  },
+  {
+   "asin": "B08WMLK6GL",
+   "titre": "Amazon Brand - Spotted Zebra…",
+   "prix_affiche": 44.63
+  },
+  {
+   "asin": "B0H2K28672",
+   "titre": "Sharpie Creative Markers, Me…",
+   "prix_affiche": 16.06
+  },
+  {
+   "asin": "B0H37SVNRD",
+   "titre": "Dorman 820-555 Driver Side H…",
+   "prix_affiche": 71.48
+  },
+  {
+   "asin": "B084KYMPJG",
+   "titre": "Tommy Hilfiger Flag Stripe T…",
+   "prix_affiche": 29.56
+  },
+  {
+   "asin": "B0CVDNF39N",
+   "titre": "NECA Collectible Wednesday S…",
+   "prix_affiche": 25.1
+  },
+  {
+   "asin": "B00FXIA91O",
+   "titre": "Drill America DWDRSD Series …",
+   "prix_affiche": 44.55
+  },
+  {
+   "asin": "B078JJ3L8K",
+   "titre": "Hygloss Specialty Embossed M…",
+   "prix_affiche": 15.89
+  },
+  {
+   "asin": "B07JZXPYVM",
+   "titre": "Maidenform Comfort Devotion …",
+   "prix_affiche": 27.93
+  },
+  {
+   "asin": "B0G4961KST",
+   "titre": "FDW Dog Crate 18-Inch Dog Ca…",
+   "prix_affiche": 51.99
+  },
+  {
+   "asin": "B0CFL7LS43",
+   "titre": "SKIN1004 Madagascar Centella…",
+   "prix_affiche": 21.49
+  },
+  {
+   "asin": "B002IX8392",
+   "titre": "TYR Adult Alliance T-Splice …",
+   "prix_affiche": 54.02
+  },
+  {
+   "asin": "B0769ZG9KG",
+   "titre": "Rico MSS100201 NCAA Florida …",
+   "prix_affiche": 12.96
+  },
+  {
+   "asin": "B07GBLK7SN",
+   "titre": "Bali Double Support Wireless…",
+   "prix_affiche": 30.64
+  },
+  {
+   "asin": "B0053HP9SS",
+   "titre": "Attwood 951606ULP7 Universal…",
+   "prix_affiche": 43.93
+  },
+  {
+   "asin": "B0GJZYKD5N",
+   "titre": "Commercial Deep Fryer with B…",
+   "prix_affiche": 137.18
+  },
+  {
+   "asin": "B01N0HC0N3",
+   "titre": "Superior Paisley Jacquard Ma…",
+   "prix_affiche": 91.0
+  },
+  {
+   "asin": "B0G5B74HBX",
+   "titre": "GAME 7 x NBA Officially Lice…",
+   "prix_affiche": 15.76
+  },
+  {
+   "asin": "B075SNT47Z",
+   "titre": "Trademark Fine Art Wood Duck…",
+   "prix_affiche": 148.97
+  },
+  {
+   "asin": "B07GBJYXG3",
+   "titre": "Dacor 496584-4 5mm High Top …",
+   "prix_affiche": 29.03
+  },
+  {
+   "asin": "B012Y5S5B4",
+   "titre": "Lead Me Stainless Steel Cock…",
+   "prix_affiche": 24.27
+  },
+  {
+   "asin": "B09FY9H37W",
+   "titre": "SAFAVIEH Tucson Collection A…",
+   "prix_affiche": 57.27
+  },
+  {
+   "asin": "B0971F7KVX",
+   "titre": "Oakley FOA40274102E34 Chino …",
+   "prix_affiche": 76.3
+  },
+  {
+   "asin": "B07ZZQHR9S",
+   "titre": "Travelon",
+   "prix_affiche": 59.98
+  },
+  {
+   "asin": "B0D1WWX77L",
+   "titre": "Blue 84 Standard NBA Officia…",
+   "prix_affiche": 60.91
+  },
+  {
+   "asin": "B07Z32SNQL",
+   "titre": "Giro Chrono Expert Rain Jack…",
+   "prix_affiche": 113.06
+  },
+  {
+   "asin": "B0002IBQQM",
+   "titre": "Norpro 842 Stainless Steel V…",
+   "prix_affiche": 42.15
+  },
+  {
+   "asin": "B00078AMIK",
+   "titre": "KINGSTON BRASS BA1757C Herit…",
+   "prix_affiche": 52.62
+  },
+  {
+   "asin": "B0FQYGLHWS",
+   "titre": "Brown Paper Rolls 36\" x 1200…",
+   "prix_affiche": 80.37
+  },
+  {
+   "asin": "B0GF9TZBH4",
+   "titre": "BOSCH L-BOXX Contractor 476 …",
+   "prix_affiche": 129.0
+  },
+  {
+   "asin": "B005804QJS",
+   "titre": "Greenlee HB.8112 W Style Die…",
+   "prix_affiche": 24.25
+  },
+  {
+   "asin": "B079K4ZH2G",
+   "titre": "NFL New Orleans Saints Embro…",
+   "prix_affiche": 22.89
+  },
+  {
+   "asin": "B07KQ3W53D",
+   "titre": "NCAA Illinois Illini Color E…",
+   "prix_affiche": 26.98
+  },
+  {
+   "asin": "B00OP67A58",
+   "titre": "Hard-to-Find Fastener 014973…",
+   "prix_affiche": 12.57
+  },
+  {
+   "asin": "B01AY74CWA",
+   "titre": "Buyers Products 8891800 Ambe…",
+   "prix_affiche": 52.36
+  },
+  {
+   "asin": "B000BC2I48",
+   "titre": "Kwikset 695 Tylo Entry Knob …",
+   "prix_affiche": 31.19
+  },
+  {
+   "asin": "B0DBWTJRXF",
+   "titre": "IZOD - Round Tablecloth, Dec…",
+   "prix_affiche": 56.56
+  },
+  {
+   "asin": "B07C2TPHXV",
+   "titre": "Amscan 241730 Patriotic, Wel…",
+   "prix_affiche": 10.23
+  },
+  {
+   "asin": "B07W7FR5DK",
+   "titre": "Lush Decor Ombre Stripe Yarn…",
+   "prix_affiche": 41.57
+  },
+  {
+   "asin": "B073V9FKXJ",
+   "titre": "Amscan 490141 Top Secret Lar…",
+   "prix_affiche": 10.68
+  },
+  {
+   "asin": "B000V9MQB6",
+   "titre": "Fresh Care Flushable Cleansi…",
+   "prix_affiche": 11.56
+  },
+  {
+   "asin": "B0F1WZW4BC",
+   "titre": "Original 877 Loose Fit Work …",
+   "prix_affiche": 52.5
+  },
+  {
+   "asin": "B0CFWG57ZL",
+   "titre": "Pat Mcgrath Labs IntensifEYE…",
+   "prix_affiche": 21.26
+  },
+  {
+   "asin": "B01ITB1PZK",
+   "titre": "HPD Half Price Drapes Velvet…",
+   "prix_affiche": 62.29
+  },
+  {
+   "asin": "B07PKRQJH3",
+   "titre": "Franklin Brass Mirrored (10-…",
+   "prix_affiche": 27.97
+  },
+  {
+   "asin": "B08GW857FX",
+   "titre": "Island Goddess Rouched Body …",
+   "prix_affiche": 64.59
+  },
+  {
+   "asin": "B003AU9RZG",
+   "titre": "Leviton 41295-HDW 1 Unit Hig…",
+   "prix_affiche": 35.57
+  },
+  {
+   "asin": "B0DPH166L9",
+   "titre": "TAMASHII NATIONS - Mobile Su…",
+   "prix_affiche": 133.15
+  },
+  {
+   "asin": "B08XZT496P",
+   "titre": "Glad Square Disposable Paper…",
+   "prix_affiche": 26.87
+  },
+  {
+   "asin": "B018GZAHFS",
+   "titre": "Monoprice Select Series USB-…",
+   "prix_affiche": 21.34
+  },
+  {
+   "asin": "B079GVV7RV",
+   "titre": "Badger Sports 615PSW - Speed…",
+   "prix_affiche": 14.89
+  },
+  {
+   "asin": "B005EXO0CC",
+   "titre": "Knipex 36 22 125 Electronics…",
+   "prix_affiche": 65.45
+  },
+  {
+   "asin": "B00JMGEGD0",
+   "titre": "NCAA Clemson Tigers Collegia…",
+   "prix_affiche": 84.24
+  },
+  {
+   "asin": "B0CVKCD2WR",
+   "titre": "Amerock 6-5/16\" Destine Gold…",
+   "prix_affiche": 16.99
+  },
+  {
+   "asin": "B0CM4T1Z74",
+   "titre": "Mirka GalaxySandpaper 5 inch…",
+   "prix_affiche": 56.51
+  },
+  {
+   "asin": "B0000AQJAN",
+   "titre": "Tiffen 43ND6 43mm Neutral De…",
+   "prix_affiche": 22.21
+  },
+  {
+   "asin": "B0GXWJYL44",
+   "titre": "Dakine 365 21L Everyday Back…",
+   "prix_affiche": 43.5
+  },
+  {
+   "asin": "B085CSDZ4Z",
+   "titre": "467 TX HF 8x100 mm T-Handle …",
+   "prix_affiche": 11.99
+  },
+  {
+   "asin": "B0FJMSMMLS",
+   "titre": "NAADAM, Lightweight Cashmere…",
+   "prix_affiche": 161.18
+  },
+  {
+   "asin": "B074H4R2T6",
+   "titre": "DEWALT DCE15124 750MCM THHN …",
+   "prix_affiche": 15.3
+  },
+  {
+   "asin": "B00880YBHW",
+   "titre": "Westbrass 2\" Kitchen Sink Ho…",
+   "prix_affiche": 20.58
+  },
+  {
+   "asin": "B000NSIM86",
+   "titre": "Vans VN000EYEBLK105000M Clas…",
+   "prix_affiche": 68.3
+  },
+  {
+   "asin": "B0CRF2X9X5",
+   "titre": "Guess Reputation GW0710G3 St…",
+   "prix_affiche": 80.96
+  },
+  {
+   "asin": "B0836279WK",
+   "titre": "JACK & JONES JJERUSH BOMBER …",
+   "prix_affiche": 32.0
+  },
+  {
+   "asin": "B0C7JTP428",
+   "titre": "Design House 559344 Graz Toi…",
+   "prix_affiche": 37.55
+  },
+  {
+   "asin": "B00WXMV890",
+   "titre": "Sunex 57PPK3 3-Piece, Press …",
+   "prix_affiche": 53.06
+  },
+  {
+   "asin": "B0FQFJG8GK",
+   "titre": "Cutter & Buck Adapt Knit Rec…",
+   "prix_affiche": 47.0
+  },
+  {
+   "asin": "B0HF1MK1FR",
+   "titre": "Aerosoles Chata, Black Distr…",
+   "prix_affiche": 107.61
+  },
+  {
+   "asin": "B09T6WFQ27",
+   "titre": "WallFlower Luscious Curvy Bo…",
+   "prix_affiche": 45.09
+  },
+  {
+   "asin": "B0F74S1Z8D",
+   "titre": "Dickies Utility Painter's Sh…",
+   "prix_affiche": 39.99
+  },
+  {
+   "asin": "B07B5P6QRF",
+   "titre": "18mm White/Black - BARTON El…",
+   "prix_affiche": 29.72
+  },
+  {
+   "asin": "B00J602DZA",
+   "titre": "Full Sheets Set",
+   "prix_affiche": 27.32
+  },
+  {
+   "asin": "B0CZYM6KYS",
+   "titre": "Fit & Fresh Cool Coolers 2 P…",
+   "prix_affiche": 16.44
+  },
+  {
+   "asin": "B07WMZ3K78",
+   "titre": "WEN DB292G 29Piece Fully Gro…",
+   "prix_affiche": 35.53
+  },
+  {
+   "asin": "B0B94FQYTQ",
+   "titre": "FOCO Las Vegas Raiders NFL M…",
+   "prix_affiche": 75.72
+  },
+  {
+   "asin": "B0B2V1G879",
+   "titre": "YouTheFan NCAA Nebraska Corn…",
+   "prix_affiche": 28.24
+  },
+  {
+   "asin": "B0DMWFKYQ4",
+   "titre": "Restaurantware Paper Baking …",
+   "prix_affiche": 57.5
+  },
+  {
+   "asin": "B0HPH2QQ3M",
+   "titre": "Buffalo Games - Crescent Moo…",
+   "prix_affiche": 21.08
+  },
+  {
+   "asin": "B0C4M691XW",
+   "titre": "California Costumes, Disco S…",
+   "prix_affiche": 26.24
+  },
+  {
+   "asin": "B0GC17JPCK",
+   "titre": "Badgley Mischka Chelsea… pour enfants",
+   "prix_affiche": 31.3
+  },
+  {
+   "asin": "B000FDR7R6",
+   "titre": "C-Line Cubicle Keepers Polyp…",
+   "prix_affiche": 49.57
+  },
+  {
+   "asin": "B0HFTN62CH",
+   "titre": "Addo Play - Mega Food Dough …",
+   "prix_affiche": 19.99
+  },
+  {
+   "asin": "B0D8MH9MW9",
+   "titre": "ZAGG Milan Snap Case for iPh…",
+   "prix_affiche": 25.29
+  },
+  {
+   "asin": "B085CSPLP3",
+   "titre": "454 Hex-Plus HF 5x150 mm T-H…",
+   "prix_affiche": 11.99
+  },
+  {
+   "asin": "B09GD245DS",
+   "titre": "RoomMates Disney Cruella Gla…",
+   "prix_affiche": 48.23
+  },
+  {
+   "asin": "B01MRI2VM8",
+   "titre": "Elrene Home Fashions Rod Poc…",
+   "prix_affiche": 36.97
+  },
+  {
+   "asin": "B0FKCXB1QH",
+   "titre": "Creative Co-Op Handmade Marb…",
+   "prix_affiche": 67.47
+  },
+  {
+   "asin": "B007YRA49Y",
+   "titre": "Williams EB-1T 1/4-Inch Plai…",
+   "prix_affiche": 12.21
+  },
+  {
+   "asin": "B09HN91MZT",
+   "titre": "DII Woven Basic Tabletop Col…",
+   "prix_affiche": 19.64
+  },
+  {
+   "asin": "B07WZQ73FJ",
+   "titre": "Nautica - Twin Comforter Set…",
+   "prix_affiche": 73.99
+  },
+  {
+   "asin": "B0019KBTYG",
+   "titre": "Clover Tapestry Needle Set C…",
+   "prix_affiche": 14.24
+  },
+  {
+   "asin": "B0G4X53BV4",
+   "titre": "Reebok Energen Run 4 Running…",
+   "prix_affiche": 49.98
+  },
+  {
+   "asin": "B088KPX5F5",
+   "titre": "Leviton LB245-T 45A 2-Pole P…",
+   "prix_affiche": 19.63
+  },
+  {
+   "asin": "B0CLMC9PMC",
+   "titre": "Amerock 8-13/16\" Bar Pulls B…",
+   "prix_affiche": 10.57
+  },
+  {
+   "asin": "B08WRD87MF",
+   "titre": "MasterPieces 550 Piece Jigsa…",
+   "prix_affiche": 16.77
+  },
+  {
+   "asin": "B09XFGLJS2",
+   "titre": "The Place Baby Ch… pour enfants",
+   "prix_affiche": 50.42
+  },
+  {
+   "asin": "B000NI1GUC",
+   "titre": "Ancor 220202 Marine Grade El…",
+   "prix_affiche": 35.09
+  },
+  {
+   "asin": "B01MPX19ZB",
+   "titre": "Lacoste Long Sleeve Jersey P…",
+   "prix_affiche": 46.26
+  },
+  {
+   "asin": "B0CK2PX3KD",
+   "titre": "TEKTON 10-Tool Hex T-Handle …",
+   "prix_affiche": 16.02
+  },
+  {
+   "asin": "B07XRDT13Y",
+   "titre": "Franklin Sports PVF Real Pro…",
+   "prix_affiche": 47.81
+  },
+  {
+   "asin": "B00858DN1W",
+   "titre": "Walthers Trainline Log Dump …",
+   "prix_affiche": 26.56
+  },
+  {
+   "asin": "B001U88ADU",
+   "titre": "Tiffen W82DDFX2 82mm Digital…",
+   "prix_affiche": 137.51
+  },
+  {
+   "asin": "B0DMX8DCJD",
+   "titre": "Rico Industries NFL Football…",
+   "prix_affiche": 22.33
+  },
+  {
+   "asin": "B0GGLLWC32",
+   "titre": "Banpresto - Sanrio - Cinnamo…",
+   "prix_affiche": 44.44
+  },
+  {
+   "asin": "B07JKF3VG7",
+   "titre": "VERO MODA Eva Mid Rise Pull …",
+   "prix_affiche": 28.49
+  },
+  {
+   "asin": "B0DZZV2M2F",
+   "titre": "Country Kitchen Nonstick Sta…",
+   "prix_affiche": 63.3
+  },
+  {
+   "asin": "B07JBBDRWY",
+   "titre": "Beistle Molded Plastic Music…",
+   "prix_affiche": 15.84
+  },
+  {
+   "asin": "B001U886V6",
+   "titre": "Tiffen 43F3 43mm Fog 3 Filte…",
+   "prix_affiche": 66.42
+  },
+  {
+   "asin": "B0FK6V3PLV",
+   "titre": "Reebok Club C Revenge … pour enfants",
+   "prix_affiche": 20.66
+  },
+  {
+   "asin": "B0GS6B657T",
+   "titre": "Sam Edelman Charli",
+   "prix_affiche": 109.75
+  },
+  {
+   "asin": "B00VDXFQRA",
+   "titre": "Morex Ribbon Striped Polyest…",
+   "prix_affiche": 17.99
+  },
+  {
+   "asin": "B00G6IHCME",
+   "titre": "Trademark Fine Art Weimarane…",
+   "prix_affiche": 127.95
+  },
+  {
+   "asin": "B09K36RCTN",
+   "titre": "Circus NY by Sam Edelman Wom…",
+   "prix_affiche": 42.17
+  },
+  {
+   "asin": "B00T7U7UZ2",
+   "titre": "Jerzees NuBlend® Hooded Swea…",
+   "prix_affiche": 13.51
+  },
+  {
+   "asin": "B0HM71XRR2",
+   "titre": "WildVenture Whimsical Christ…",
+   "prix_affiche": 69.99
+  },
+  {
+   "asin": "B0CVF6CMV3",
+   "titre": "Caroline's Treasures DAC6259…",
+   "prix_affiche": 24.51
+  },
+  {
+   "asin": "B01BECSRS4",
+   "titre": "Bedford Home Rio 8-Piece Egy…",
+   "prix_affiche": 49.6
+  },
+  {
+   "asin": "B0FJV3TXY1",
+   "titre": "Izod - Tablecloth, Reusable …",
+   "prix_affiche": 89.22
+  },
+  {
+   "asin": "B0CNDH2HQF",
+   "titre": "Mud Pie Cheetah Print Towel;…",
+   "prix_affiche": 19.2
+  },
+  {
+   "asin": "B0C7MYQGV8",
+   "titre": "Oakley Man Grid Cargo Bib Sh…",
+   "prix_affiche": 123.92
+  },
+  {
+   "asin": "B0869CTF8V",
+   "titre": "Merrick Dog & Cat Food Toppe…",
+   "prix_affiche": 83.78
+  },
+  {
+   "asin": "B01N28B71I",
+   "titre": "UGG T Bailey Bow II Fa… pour fille",
+   "prix_affiche": 100.0
+  },
+  {
+   "asin": "B0B723FLXH",
+   "titre": "Primitives by Kathy Small Fl…",
+   "prix_affiche": 19.0
+  },
+  {
+   "asin": "B08D61W957",
+   "titre": "National Hardware N700-105 T…",
+   "prix_affiche": 24.59
+  },
+  {
+   "asin": "B0BFJQ4W61",
+   "titre": "Mighty Tuff Airtight Dog Foo…",
+   "prix_affiche": 74.58
+  },
+  {
+   "asin": "B0F2GBNJ3T",
+   "titre": "Champion Blitz Football (Jun…",
+   "prix_affiche": 16.25
+  },
+  {
+   "asin": "B0HBXJDLBW",
+   "titre": "CRAFTSMAN 1/2 in Drive MM De…",
+   "prix_affiche": 14.09
+  },
+  {
+   "asin": "B0GYG2365C",
+   "titre": "LifeStride Navine, French Pi…",
+   "prix_affiche": 68.18
+  },
+  {
+   "asin": "B07Z14GHX2",
+   "titre": "StarTech.com Cisco SFP-10G-B…",
+   "prix_affiche": 35.32
+  },
+  {
+   "asin": "B000OD2GU0",
+   "titre": "Mariposa Pearled 3-Tiered Cu…",
+   "prix_affiche": 128.46
+  },
+  {
+   "asin": "B0BXPZ5XYJ",
+   "titre": "Tilley Standard Ultralight S…",
+   "prix_affiche": 55.88
+  },
+  {
+   "asin": "B0H5N8J3YZ",
+   "titre": "Naturalizer Janet, Black Fau…",
+   "prix_affiche": 129.71
+  },
+  {
+   "asin": "B0BQT3HRHK",
+   "titre": "Fox Racing Absolute Flexfit …",
+   "prix_affiche": 39.18
+  },
+  {
+   "asin": "B0GVG2WPD3",
+   "titre": "Franco Sarto Maris, Brown Le…",
+   "prix_affiche": 102.99
+  },
+  {
+   "asin": "B0CB6JBJZX",
+   "titre": "Barbie Careers Gymnastics Do…",
+   "prix_affiche": 24.97
+  },
+  {
+   "asin": "B016APMHAY",
+   "titre": "12\"W x 35\"H Lifetime Vinyl, …",
+   "prix_affiche": 88.0
+  },
+  {
+   "asin": "B000R82NZ0",
+   "titre": "Cherne 270016, 1-1/4\"-1-1/2\"…",
+   "prix_affiche": 45.48
+  },
+  {
+   "asin": "B09RK3NX23",
+   "titre": "Pacifica Reusable Mask – Und…",
+   "prix_affiche": 17.96
+  },
+  {
+   "asin": "B0D3HKNR3X",
+   "titre": "SINGFORM 30 mil Thickness 5'…",
+   "prix_affiche": 77.13
+  },
+  {
+   "asin": "B07T8D7F9T",
+   "titre": "GEARWRENCH 3/8\" Drive Long L…",
+   "prix_affiche": 12.59
+  },
+  {
+   "asin": "B07TY7JTCG",
+   "titre": "Physicians Formula Rose All …",
+   "prix_affiche": 10.47
+  },
+  {
+   "asin": "B0H1DSV4NW",
+   "titre": "iFilters RP-CB456505 Fits Ro…",
+   "prix_affiche": 153.38
+  },
+  {
+   "asin": "B0H3W24LKG",
+   "titre": "Michael Michael Kors Nikko S…",
+   "prix_affiche": 153.5
+  },
+  {
+   "asin": "B071Z4SKGT",
+   "titre": "Trademark Fine Art ALI10524-…",
+   "prix_affiche": 62.26
+  },
+  {
+   "asin": "B0GXGMQBHS",
+   "titre": "Naturalizer Marigold, Dark C…",
+   "prix_affiche": 126.47
+  },
+  {
+   "asin": "B000UB62SS",
+   "titre": "Delta RP34358 Victorian Moni…",
+   "prix_affiche": 33.98
+  },
+  {
+   "asin": "B0B353WZJJ",
+   "titre": "Greenland Home Aurora Mid-Ce…",
+   "prix_affiche": 107.54
+  },
+  {
+   "asin": "B00FXCLCSY",
+   "titre": "Drill America DEWCBR Series …",
+   "prix_affiche": 15.58
+  },
+  {
+   "asin": "B08DM6JZYN",
+   "titre": "C2G USB-C 4-in-1 Compact Doc…",
+   "prix_affiche": 74.57
+  },
+  {
+   "asin": "B01HK3VL66",
+   "titre": "Tripp Lite USB 3.0 Keystone/…",
+   "prix_affiche": 16.73
+  },
+  {
+   "asin": "B09177QLFL",
+   "titre": "Milwaukee Leather MLM1563 Me…",
+   "prix_affiche": 215.15
+  },
+  {
+   "asin": "B0HBZF7KN8",
+   "titre": "Danica Studio Rose Briar Hip…",
+   "prix_affiche": 35.37
+  },
+  {
+   "asin": "B0DGMX8CT4",
+   "titre": "FUL Modelo 22.5 Inch Carry-O…",
+   "prix_affiche": 126.44
+  },
+  {
+   "asin": "B0BQ8YGC79",
+   "titre": "Anolon X - SearTech Nonstick…",
+   "prix_affiche": 75.57
+  },
+  {
+   "asin": "B0DLYS9ZP6",
+   "titre": "Calvin Klein Audrey Triple C…",
+   "prix_affiche": 131.63
+  },
+  {
+   "asin": "B004R1PLHA",
+   "titre": "Eaton Wiring PJS264W Decorat…",
+   "prix_affiche": 13.21
+  },
+  {
+   "asin": "B08XK3546F",
+   "titre": "T-H Marine BE-HA-54032-DP Za…",
+   "prix_affiche": 16.0
+  },
+  {
+   "asin": "B07NKST6PC",
+   "titre": "FOCO Mississippi State Bulld…",
+   "prix_affiche": 40.34
+  },
+  {
+   "asin": "B0DLQGB974",
+   "titre": "ICE ARMOR 4.25\" W Teal Drago…",
+   "prix_affiche": 48.32
+  },
+  {
+   "asin": "B07DHG53Z7",
+   "titre": "Kurt Adler Star Wars Princes…",
+   "prix_affiche": 28.29
+  },
+  {
+   "asin": "B000A4AWAE",
+   "titre": "Jetlan USB 2.0 Fast Ethernet…",
+   "prix_affiche": 27.57
+  },
+  {
+   "asin": "B0B4372WFD",
+   "titre": "Globe Electric 35851 Wi-Fi S…",
+   "prix_affiche": 40.79
+  },
+  {
+   "asin": "B0GMVHV47X",
+   "titre": "Wacoal High Bar Plunge Under…",
+   "prix_affiche": 55.7
+  },
+  {
+   "asin": "B0H12R686M",
+   "titre": "LifeStride Joliet Zip Tall B…",
+   "prix_affiche": 123.5
+  },
+  {
+   "asin": "B009XD3I6I",
+   "titre": "LASCO 0-2095 Price Pfister O…",
+   "prix_affiche": 51.31
+  },
+  {
+   "asin": "B083Z6N9SP",
+   "titre": "MightySkins Skin for Lifepro…",
+   "prix_affiche": 12.25
+  },
+  {
+   "asin": "B002J1U8TQ",
+   "titre": "Birchwood Casey Super Blue L…",
+   "prix_affiche": 54.6
+  },
+  {
+   "asin": "B0787NHF5F",
+   "titre": "Chalked Ultra Matte Paint in…",
+   "prix_affiche": 29.97
+  },
+  {
+   "asin": "B00EHN2E6Y",
+   "titre": "RSVP International Endurance…",
+   "prix_affiche": 43.85
+  },
+  {
+   "asin": "B00V6GPD72",
+   "titre": "Schlage F51A Acc 625 GRW Acc…",
+   "prix_affiche": 37.5
+  },
+  {
+   "asin": "B09SQDWJPZ",
+   "titre": "Camco Life is Better at The …",
+   "prix_affiche": 35.68
+  },
+  {
+   "asin": "B09V3GXRM5",
+   "titre": "DII PVC Tabletop Collection …",
+   "prix_affiche": 26.44
+  },
+  {
+   "asin": "B0CDQK4SP5",
+   "titre": "FOCO Atlanta Falcons Primary…",
+   "prix_affiche": 36.04
+  },
+  {
+   "asin": "B07792KT79",
+   "titre": "Smith & Wesson M&P Compact R…",
+   "prix_affiche": 38.25
+  },
+  {
+   "asin": "B07B924DJJ",
+   "titre": "Misty Dawn Loon by Ron Parke…",
+   "prix_affiche": 151.03
+  },
+  {
+   "asin": "B071DC4S4K",
+   "titre": "Trademark Fine Art Good to B…",
+   "prix_affiche": 52.49
+  },
+  {
+   "asin": "B000UERY78",
+   "titre": "Zurn G60504 Handle Option #4…",
+   "prix_affiche": 42.36
+  },
+  {
+   "asin": "B08YJ3J2D2",
+   "titre": "College Covers Everything Co…",
+   "prix_affiche": 45.58
+  },
+  {
+   "asin": "B0DSLSP1F8",
+   "titre": "Swarovski Idyllia open ring, …",
+   "prix_affiche": 119.0
+  },
+  {
+   "asin": "B000J3OK7C",
+   "titre": "Kanguru Solutions U2FCOMBOHU…",
+   "prix_affiche": 24.97
+  },
+  {
+   "asin": "B00DV118QK",
+   "titre": "Practice Jersey W/Skill - 3X…",
+   "prix_affiche": 21.42
+  },
+  {
+   "asin": "B003AU7FQO",
+   "titre": "Leviton Toggle Double Throw …",
+   "prix_affiche": 21.36
+  },
+  {
+   "asin": "B00002NATX",
+   "titre": "Leviton Flush Mounting Locki…",
+   "prix_affiche": 25.48
+  },
+  {
+   "asin": "B0BB88MV1H",
+   "titre": "Oakley FOA4019256AC28 Perf 5…",
+   "prix_affiche": 71.44
+  },
+  {
+   "asin": "B0H6NHVMD4",
+   "titre": "Blowfish Malibu Piers, Taupe…",
+   "prix_affiche": 57.42
+  },
+  {
+   "asin": "B0047DVJGU",
+   "titre": "Lawrence Frames Walnut and B…",
+   "prix_affiche": 32.34
+  },
+  {
+   "asin": "B07F7LB9H1",
+   "titre": "iTouchless 16 Gallon Kitchen…",
+   "prix_affiche": 230.58
+  },
+  {
+   "asin": "B0H5YMCHRF",
+   "titre": "Franco Sarto Odilia Mary Jan…",
+   "prix_affiche": 110.99
+  },
+  {
+   "asin": "B0CLF1TYJB",
+   "titre": "Caroline's Treasures DAC2650…",
+   "prix_affiche": 28.38
+  },
+  {
+   "asin": "B000NV2FVI",
+   "titre": "Ancor Marine Grade Primary W…",
+   "prix_affiche": 225.07
+  },
+  {
+   "asin": "B0FHXGTPLR",
+   "titre": "Marucci CATX RCKLESS Hybrid, …",
+   "prix_affiche": 347.54
+  },
+  {
+   "asin": "B0C4BFG8H9",
+   "titre": "Caroline's Treasures MLM1242…",
+   "prix_affiche": 84.59
+  },
+  {
+   "asin": "B0CJL4HTLB",
+   "titre": "Cool Coolers by Fit + Fresh, …",
+   "prix_affiche": 28.9
+  },
+  {
+   "asin": "B00HR15QQS",
+   "titre": "Speedo Swimsuit Jammer… pour garçon",
+   "prix_affiche": 24.44
+  },
+  {
+   "asin": "B0CCVX6FSD",
+   "titre": "DREO Smart Humidifiers for B…",
+   "prix_affiche": 62.99
+  },
+  {
+   "asin": "B0CP4BQSFY",
+   "titre": "Franco Reindeer in Here Holi…",
+   "prix_affiche": 34.86
+  },
+  {
+   "asin": "B0007ZODHY",
+   "titre": "Makita 751620-A Asphalt Cutt…",
+   "prix_affiche": 94.8
+  },
+  {
+   "asin": "B0H3WGC8BB",
+   "titre": "MICHAEL Michael Kors Kenzie …",
+   "prix_affiche": 105.35
+  },
+  {
+   "asin": "B079MSM283",
+   "titre": "Express Water Incorporated F…",
+   "prix_affiche": 61.73
+  },
+  {
+   "asin": "B0000BW4R6",
+   "titre": "Champion Sports Wood Practic…",
+   "prix_affiche": 56.8
+  },
+  {
+   "asin": "B0741W5R9X",
+   "titre": "Frost King ACBNT2 Tools Tubu…",
+   "prix_affiche": 60.47
+  },
+  {
+   "asin": "B08WJSY32D",
+   "titre": "JONATHAN Y Stripe Geometric …",
+   "prix_affiche": 64.67
+  },
+  {
+   "asin": "B0BGML4CWK",
+   "titre": "Cuisipro All Purpose Small E…",
+   "prix_affiche": 11.67
+  },
+  {
+   "asin": "B06ZZJX3SF",
+   "titre": "Trademark Fine Art ALI8906-C…",
+   "prix_affiche": 77.58
+  },
+  {
+   "asin": "B0D2NX35MY",
+   "titre": "Augusta Sportswear Swish Rev…",
+   "prix_affiche": 42.39
+  },
+  {
+   "asin": "B00084XUP0",
+   "titre": "KINGSTON BRASS GB1412CT Conc…",
+   "prix_affiche": 44.8
+  },
+  {
+   "asin": "B09TMNMYB2",
+   "titre": "Cutter & Buck Prospect Textu…",
+   "prix_affiche": 33.2
+  },
+  {
+   "asin": "B00YJKWJNS",
+   "titre": "NFL Football Field Dog Toy w…",
+   "prix_affiche": 20.34
+  },
+  {
+   "asin": "B003N8RHPM",
+   "titre": "Moen DN3686ORB Inspirations …",
+   "prix_affiche": 40.11
+  },
+  {
+   "asin": "B09MZ296NL",
+   "titre": "Abisko Trail Fleece W Patina…",
+   "prix_affiche": 201.31
+  },
+  {
+   "asin": "B0CGY52HD2",
+   "titre": "Caroline's Treasures Carnati…",
+   "prix_affiche": 25.33
+  },
+  {
+   "asin": "B01HQIVXZE",
+   "titre": "Champro Sports 12' Practice …",
+   "prix_affiche": 63.3
+  },
+  {
+   "asin": "B0CHXHQ2KQ",
+   "titre": "C&D Visionary Grateful Dead …",
+   "prix_affiche": 12.22
+  },
+  {
+   "asin": "B079QHQJQ5",
+   "titre": "SPRI Resistance Band Kit - R…",
+   "prix_affiche": 35.24
+  },
+  {
+   "asin": "B0F5Q5W6RB",
+   "titre": "Amerock 5-1/16\" Lintel Oil-R…",
+   "prix_affiche": 11.48
+  },
+  {
+   "asin": "B08B4B43F4",
+   "titre": "chicka-d NCAA LSU Tigers Wom…",
+   "prix_affiche": 80.55
+  },
+  {
+   "asin": "B07NDFMZ9J",
+   "titre": "Hallmark Keepsake Christmas …",
+   "prix_affiche": 25.41
+  },
+  {
+   "asin": "B0GF9JZZGL",
+   "titre": "BOSCH L-BOXX Contractor 170 …",
+   "prix_affiche": 69.0
+  },
+  {
+   "asin": "B0GF9QCYKF",
+   "titre": "Bosch L-BOXX Contractor 322 …",
+   "prix_affiche": 79.0
+  },
+  {
+   "asin": "B003AUBE5M",
+   "titre": "Leviton Dual Gang MOS Wallpl…",
+   "prix_affiche": 13.85
+  },
+  {
+   "asin": "B0D8WSH9GC",
+   "titre": "Oakley Backpacks Rover Conve…",
+   "prix_affiche": 123.79
+  },
+  {
+   "asin": "B002UC6T1A",
+   "titre": "JR Products 70205 Barrel Cat…",
+   "prix_affiche": 18.16
+  },
+  {
+   "asin": "B00172X09I",
+   "titre": "Gutermann Sew-All Thread 110…",
+   "prix_affiche": 10.7
+  },
+  {
+   "asin": "B07H454V9X",
+   "titre": "Full Figure Plus Size High I…",
+   "prix_affiche": 50.18
+  },
+  {
+   "asin": "B082YFZZGL",
+   "titre": "Sky Marks Lufthansa A380 1/2…",
+   "prix_affiche": 69.21
+  },
+  {
+   "asin": "B07W99G49K",
+   "titre": "SAFAVIEH Madison Collection …",
+   "prix_affiche": 154.26
+  },
+  {
+   "asin": "B003AUIF4U",
+   "titre": "Leviton 20 Amp, 120/277 Volt…",
+   "prix_affiche": 14.05
+  },
+  {
+   "asin": "B011ZG3JYQ",
+   "titre": "Rico NCAA Arkansas Razorback…",
+   "prix_affiche": 13.31
+  },
   {
    "asin": "B0HBCRZ65B",
    "titre": "Philips Sonicare 4900 Brosse à Dents Electrique Rechargeable, 1 Tête de",
@@ -25,16 +3525,6 @@
    "asin": "B086JQQHPK",
    "titre": "3Doodler Start+ Essentials (2022) Ensemble de stylos 3D pour enfants",
    "prix_affiche": 38.99
-  },
-  {
-   "asin": "B00JM5EVHC",
-   "titre": "Bébé Liss Pro 3,8 cm à lisser Flat Iron Nano Titanium EN CÉRAMIQUE Ultra léger et fin",
-   "prix_affiche": 89.06
-  },
-  {
-   "asin": "B0H7CSMXT9",
-   "titre": "Ninja DualZone DZ950C Friteuse à air, 9,5 l (9,5 L) Smart, 6 en 1, Grise",
-   "prix_affiche": 179.99
   },
   {
    "asin": "B08TT4YHG1",
@@ -72,11 +3562,6 @@
    "prix_affiche": 41.98
   },
   {
-   "asin": "B08DBM534X",
-   "titre": "Bissell - Nettoyant portable pour tapis – SpotClean ProHeat – Pour tapis et revêtement",
-   "prix_affiche": 89.99
-  },
-  {
    "asin": "B07VBPLPH5",
    "titre": "Philips 2200 Series Machine à expresso entièrement automatique",
    "prix_affiche": 330.49
@@ -107,11 +3592,6 @@
    "prix_affiche": 89.99
   },
   {
-   "asin": "B0G64MM1HM",
-   "titre": "roborock Nouveaux aspirateurs robots et vadrouille Saros 20 2026",
-   "prix_affiche": 1499.99
-  },
-  {
    "asin": "B0GFWQ5FRM",
    "titre": "ECOVACS DEEBOT T90 PRO OMNI Robot aspirateur et serpillère, aspiration 30",
    "prix_affiche": 659.99
@@ -125,11 +3605,6 @@
    "asin": "B099W63VYV",
    "titre": "Anker Batterie externe MagGo 621, chargeur portable magnétique 5 000 mAh",
    "prix_affiche": 29.99
-  },
-  {
-   "asin": "B095L32HHF",
-   "titre": "Ninja Robot culinaire Professional Plus de 850 W avec Auto-iQ, programmes prédéfinis",
-   "prix_affiche": 99.98
   },
   {
    "asin": "B0CPT8W3RV",
@@ -167,11 +3642,6 @@
    "prix_affiche": 89.95
   },
   {
-   "asin": "B0GTC14BFW",
-   "titre": "Dyson V15 Detect™ Origin Aspirateur sans fil",
-   "prix_affiche": 699.99
-  },
-  {
    "asin": "B014E2D6BY",
    "titre": "grace & stella Masque sous les yeux – Cadeaux d'anniversaire pour femme",
    "prix_affiche": 19.45
@@ -180,16 +3650,6 @@
    "asin": "B0GQJVBWMY",
    "titre": "SAXX Underwear Co. 3Six Five Lot de 3 boxers en coton pour homme",
    "prix_affiche": 34.97
-  },
-  {
-   "asin": "B0FNQ4B2Z2",
-   "titre": "LG Ultragear Moniteur de jeu OLED 27\" 27GX704A-B WQHD 240 Hz NVIDIA G-Sync",
-   "prix_affiche": 448.99
-  },
-  {
-   "asin": "B0GSSJNVVN",
-   "titre": "Epson EcoTank ET-2903 Imprimante couleur tout-en-un sans fil",
-   "prix_affiche": 229.99
   },
   {
    "asin": "B0CPFBBHP4",
@@ -230,11 +3690,6 @@
    "asin": "B0BZRBGMGK",
    "titre": "Bedsure Couverture électrique en flanelle douce pour lit simple - Chauffage",
    "prix_affiche": 54.14
-  },
-  {
-   "asin": "B0HFVG9RJZ",
-   "titre": "Music Boxing Machine for Adults & Kids",
-   "prix_affiche": 72.19
   },
   {
    "asin": "B0FY6VF3Q5",
@@ -297,11 +3752,6 @@
    "prix_affiche": 449.99
   },
   {
-   "asin": "B08GL1XSH8",
-   "titre": "NinjaFoodi 6-en-1 8-Qt.",
-   "prix_affiche": 149.98
-  },
-  {
    "asin": "B0GX2GQCDP",
    "titre": "Microsoft Ordinateur portable Surface (2026), ordinateur portable de 13,8 po",
    "prix_affiche": 2068.99
@@ -315,11 +3765,6 @@
    "asin": "B0CZPMT24Y",
    "titre": "JBL Cinema SB510 - Barre de son 3.1 canaux avec caisson de basses intégré",
    "prix_affiche": 173.73
-  },
-  {
-   "asin": "B0BDT66J9Y",
-   "titre": "Shark® FlexStyle HD430C Sèche-cheveux et coiffeur, pierre",
-   "prix_affiche": 229.99
   },
   {
    "asin": "B0GFPP5VDD",
@@ -362,11 +3807,6 @@
    "prix_affiche": 35.49
   },
   {
-   "asin": "B00NHQFA1I",
-   "titre": "Boîte moyenne de briques créatives LEGO Classique - 10696",
-   "prix_affiche": 30.38
-  },
-  {
    "asin": "B0F3GYMWG5",
    "titre": "Tineco Floor ONE i5 Aspirateur extensible humide et sec en une seule étape",
    "prix_affiche": 199.0
@@ -375,16 +3815,6 @@
    "asin": "B0GL9X4LFF",
    "titre": "TCL Téléviseur intelligent 55\" série F8D 4K QLED Dolby Vision HDR et Dolby Atmos",
    "prix_affiche": 479.99
-  },
-  {
-   "asin": "B0GZ1KNN21",
-   "titre": "Philips Téléviseur Roku 40PQF7676/F6 série 7600 FHD QLED 40\" Full HD QLED",
-   "prix_affiche": 198.0
-  },
-  {
-   "asin": "B0F3PQHWTZ",
-   "titre": "Sony WH-1000XM6 Casque sans fil antibruit Noir",
-   "prix_affiche": 478.0
   },
   {
    "asin": "B00UV3LGPY",
@@ -447,11 +3877,6 @@
    "prix_affiche": 799.0
   },
   {
-   "asin": "B0D8285WC4",
-   "titre": "Fujifilm Instax Mini Link 3 Imprimante pour smartphone - Vert sauge",
-   "prix_affiche": 129.99
-  },
-  {
    "asin": "B0G6L4D5F5",
    "titre": "Midea Déshumidificateur pour sous-sol, Energy Star, WiFi activé, 23,7 l DOE",
    "prix_affiche": 239.99
@@ -467,11 +3892,6 @@
    "prix_affiche": 849.0
   },
   {
-   "asin": "B01J1M61M8",
-   "titre": "De'Longhi Radia S TRRS0715ECA - appareil de chauffage électrique 1500 W",
-   "prix_affiche": 119.99
-  },
-  {
    "asin": "B0FQG8RW95",
    "titre": "Apple AirPods Pro 3 Écouteurs sans fil, Annulation active du bruit",
    "prix_affiche": 228.99
@@ -485,11 +3905,6 @@
    "asin": "B0GSCPQSJV",
    "titre": "Samsung Téléviseur The Frame 75\", LS03HE, mode artistique, sans reflet",
    "prix_affiche": 1798.0
-  },
-  {
-   "asin": "B00Z0UWWYC",
-   "titre": "Logitech G 29 Pédales de roue et plancher Driving Force Racing pour PC/Mac",
-   "prix_affiche": 269.99
   },
   {
    "asin": "B0F42JY551",
@@ -530,11 +3945,6 @@
    "asin": "B0H4LGJKF2",
    "titre": "Momcozy Wellness 1 tire-lait portable, pompe mains libres de massage chaud",
    "prix_affiche": 329.99
-  },
-  {
-   "asin": "B0B1TXSFMK",
-   "titre": "VOLTASK Pelle à neige sans fil, 24 V, 33 cm, souffleuse à neige sans fil 4 Ah",
-   "prix_affiche": 148.99
   },
   {
    "asin": "B0CMJBQFZ1",
@@ -587,11 +3997,6 @@
    "prix_affiche": 34.0
   },
   {
-   "asin": "B016F1L3VW",
-   "titre": "Everflow BMLR0012 1/2\" Black…",
-   "prix_affiche": 18.83
-  },
-  {
    "asin": "B07VQQ367N",
    "titre": "Elrene Home Fashions Navara …",
    "prix_affiche": 17.0
@@ -612,11 +4017,6 @@
    "prix_affiche": 18.0
   },
   {
-   "asin": "B000LE7030",
-   "titre": "Milwaukee Electric - Flat Bo…",
-   "prix_affiche": 17.01
-  },
-  {
    "asin": "B005QL93CO",
    "titre": "Blue Wave 2-ft x 2-ft Corner…",
    "prix_affiche": 10.02
@@ -635,11 +4035,6 @@
    "asin": "B0CXTR4H3K",
    "titre": "Kate and Laurel Sylvie Custo…",
    "prix_affiche": 51.11
-  },
-  {
-   "asin": "B074H4R2T6",
-   "titre": "DEWALT DCE15124 750MCM THHN …",
-   "prix_affiche": 15.3
   },
   {
    "asin": "B0CQ142MLT",
@@ -720,11 +4115,6 @@
    "asin": "B00J4UHVMW",
    "titre": "Caroline's Treasures BB1126-…",
    "prix_affiche": 63.27
-  },
-  {
-   "asin": "B00G6IHCME",
-   "titre": "Trademark Fine Art Weimarane…",
-   "prix_affiche": 127.95
   },
   {
    "asin": "B0064MDOXI",
@@ -857,11 +4247,6 @@
    "prix_affiche": 172.19
   },
   {
-   "asin": "B0D8MH9MW9",
-   "titre": "ZAGG Milan Snap Case for iPh…",
-   "prix_affiche": 25.29
-  },
-  {
    "asin": "B085M1GD1W",
    "titre": "Nicholson Crescent Nicholson…",
    "prix_affiche": 10.0
@@ -870,11 +4255,6 @@
    "asin": "B0DPJL22JG",
    "titre": "Amerock Maymont 12-5/8\" Poli…",
    "prix_affiche": 15.99
-  },
-  {
-   "asin": "B0CSFPL6JN",
-   "titre": "HEX Bots Wall Crawler Gecko …",
-   "prix_affiche": 19.97
   },
   {
    "asin": "B007UQM9IS",
@@ -1170,11 +4550,6 @@
    "asin": "B013OVCPEK",
    "titre": "Leviton 15 Amp 125 Volt Weat…",
    "prix_affiche": 28.93
-  },
-  {
-   "asin": "B00YJKWJNS",
-   "titre": "NFL Football Field Dog Toy w…",
-   "prix_affiche": 20.34
   },
   {
    "asin": "B0CNKVHSS9",
@@ -1525,11 +4900,6 @@
    "asin": "B0CND1X41K",
    "titre": "Funko POP! Marvel: Daredevil…",
    "prix_affiche": 20.52
-  },
-  {
-   "asin": "B00FXCLCSY",
-   "titre": "Drill America DEWCBR Series …",
-   "prix_affiche": 15.58
   },
   {
    "asin": "B00ZU1XNI0",
@@ -3837,11 +7207,6 @@
    "prix_affiche": 16.95
   },
   {
-   "asin": "B0H1WCKGPX",
-   "titre": "roborock Nouveaux aspirateurs et balai robots Qrevo Edge 3 Pro 2026",
-   "prix_affiche": 1399.99
-  },
-  {
    "asin": "B0DPJHN8WY",
    "titre": "UGG Pantoufles W Tasman II pour femme",
    "prix_affiche": 100.49
@@ -5335,11 +8700,6 @@
    "asin": "B0F1DP1GYG",
    "titre": "HEX Bots Gecko mural phosphorescent jouet télécommandé",
    "prix_affiche": 19.97
-  },
-  {
-   "asin": "B00ED7A0P6",
-   "titre": "National Tree Company 7 ft Unlit Dunhill Fir Full Artificial Christmas Tree",
-   "prix_affiche": 164.99
   },
   {
    "asin": "B0HFB6FS8K",
@@ -7907,11 +11267,6 @@
    "prix_affiche": 18.95
   },
   {
-   "asin": "B000QYCNJG",
-   "titre": "Slipstick CB605 Furniture Wh…",
-   "prix_affiche": 15.41
-  },
-  {
    "asin": "B0CNC617WX",
    "titre": "Oakley Jasmine Insula… pour femme",
    "prix_affiche": 58.76
@@ -9475,11 +12830,6 @@
    "asin": "B00RDNE1CA",
    "titre": "Laurey 59905 Steel Hollow Kn…",
    "prix_affiche": 32.56
-  },
-  {
-   "asin": "B07GBLK7SN",
-   "titre": "Bali Double Support Wireless…",
-   "prix_affiche": 30.64
   },
   {
    "asin": "B01J78NBP6",
@@ -11887,11 +15237,6 @@
    "prix_affiche": 138.98
   },
   {
-   "asin": "B0DMV3BMGP",
-   "titre": "JBL Flip 7 - Haut-parleur Portable, Étanche et Résistant aux Chutes - Sable",
-   "prix_affiche": 138.98
-  },
-  {
    "asin": "B0DW9C9KVD",
    "titre": "JBL Flip 7 - Haut-parleur Portable, Étanche et Résistant aux Chutes - Sable",
    "prix_affiche": 138.98
@@ -12217,11 +15562,6 @@
    "prix_affiche": 89.24
   },
   {
-   "asin": "B07H8WTFHW",
-   "titre": "MEATER Plus",
-   "prix_affiche": 89.99
-  },
-  {
    "asin": "B00DCMQ5N4",
    "titre": "Hill's Science Diet, Oral Care, Adult, Dry Cat Food, Chicken Recipe, 7.03kg",
    "prix_affiche": 89.24
@@ -12410,11 +15750,6 @@
    "asin": "B01N3ZBE2O",
    "titre": "Bébé Liss Pro Nano Titanium et à lisser en céramique 2,5 cm fer plat Ultra léger et fin",
    "prix_affiche": 99.99
-  },
-  {
-   "asin": "B0FVCDHR7B",
-   "titre": "Samsung Galaxy Tab A11+ (Version canadienne et garantie) - Gris 128 Go",
-   "prix_affiche": 269.0
   },
   {
    "asin": "B0F5SXRX9N",
@@ -12727,11 +16062,6 @@
    "prix_affiche": 279.95
   },
   {
-   "asin": "B0BV54D9JH",
-   "titre": "Pampers Baby Wipes Sensitive Perfume Free 12X Pop-Top Packs, 1 Pack (Count of 1008)",
-   "prix_affiche": 23.97
-  },
-  {
    "asin": "B0FZ8V1TM2",
    "titre": "CRZ YOGA Softretch Pantalon large 71,1 cm/76,2 cm/81,3 cm",
    "prix_affiche": 42.4
@@ -12898,11 +16228,6 @@
   },
   {
    "asin": "B0CRMSW943",
-   "titre": "HydroJug Traveler Gobelet isotherme avec poignée et paille, 946 ml, léopard marron",
-   "prix_affiche": 47.03
-  },
-  {
-   "asin": "B0H91T3XDD",
    "titre": "HydroJug Traveler Gobelet isotherme avec poignée et paille, 946 ml, léopard marron",
    "prix_affiche": 47.03
   },
@@ -13232,11 +16557,6 @@
    "prix_affiche": 66.49
   },
   {
-   "asin": "B0H7WN9N17",
-   "titre": "Google Pixel Watch 5 (45 mm) - Boîtier noir mat - Bracelet obsidienne",
-   "prix_affiche": 489.98
-  },
-  {
    "asin": "B07PFB72NL",
    "titre": "Logitech G Roue de course 923 et pédales pour PS5, PS4 et PC",
    "prix_affiche": 349.98
@@ -13432,59 +16752,9 @@
    "prix_affiche": 1839.99
   },
   {
-   "asin": "B0DJHHKQJZ",
-   "titre": "Forever 21 Women's Ruched Po…",
-   "prix_affiche": 12.74
-  },
-  {
-   "asin": "B0G5YP3J63",
-   "titre": "Hurley Gradient 2-Piece Rash…",
-   "prix_affiche": 12.61
-  },
-  {
-   "asin": "B002BN9GRC",
-   "titre": "Fantasie Women's Smoothing M…",
-   "prix_affiche": 47.75
-  },
-  {
    "asin": "B07YKLSMFM",
    "titre": "Bedsure Duvet Insert Queen C…",
    "prix_affiche": 53.14
-  },
-  {
-   "asin": "B0FMJ964ZZ",
-   "titre": "Hudson Women's Rosie High-Ri…",
-   "prix_affiche": 97.64
-  },
-  {
-   "asin": "B0CKWKH2P7",
-   "titre": "New Balance Womens DynaSoft …",
-   "prix_affiche": 35.66
-  },
-  {
-   "asin": "B0CN7GDD52",
-   "titre": "Naturalizer Women Neila Casu…",
-   "prix_affiche": 51.99
-  },
-  {
-   "asin": "B076B84VD4",
-   "titre": "Giro Havoc Short - Women's B…",
-   "prix_affiche": 95.97
-  },
-  {
-   "asin": "B0BS422NJB",
-   "titre": "Cherokee Women's Mid Rise Ta…",
-   "prix_affiche": 12.56
-  },
-  {
-   "asin": "B0GPBJTVK6",
-   "titre": "Michael Kors Women's Christi…",
-   "prix_affiche": 246.53
-  },
-  {
-   "asin": "B0DFRX41W6",
-   "titre": "Speedo Mens Solid Seaside Vo…",
-   "prix_affiche": 14.41
   },
   {
    "asin": "B0GL4X8J4W",
@@ -13497,49 +16767,9 @@
    "prix_affiche": 124.99
   },
   {
-   "asin": "B0GL3YP7YB",
-   "titre": "Izod Men's Big & Tall Swingf…",
-   "prix_affiche": 40.29
-  },
-  {
-   "asin": "B07JHVW6G2",
-   "titre": "Calvin Klein Women's Constan…",
-   "prix_affiche": 28.24
-  },
-  {
-   "asin": "B0H351S1W4",
-   "titre": "GUESS Women's Sleeveless Emo…",
-   "prix_affiche": 167.82
-  },
-  {
-   "asin": "B0GZ8YL48J",
-   "titre": "Izod Men's Luxury Classics R…",
-   "prix_affiche": 35.57
-  },
-  {
    "asin": "B0D775NCV3",
    "titre": "Reebok Unisex-Adult Club C G…",
    "prix_affiche": 39.24
-  },
-  {
-   "asin": "B0BPZ6GKTB",
-   "titre": "HUDSON Women's Beth Mid Rise…",
-   "prix_affiche": 114.06
-  },
-  {
-   "asin": "B0DJV99YQY",
-   "titre": "Levi's Womens 501 Original S…",
-   "prix_affiche": 20.57
-  },
-  {
-   "asin": "B07Z32SNQL",
-   "titre": "Giro Chrono Expert Rain Jack…",
-   "prix_affiche": 113.06
-  },
-  {
-   "asin": "B0DQXV899G",
-   "titre": "Clarks CloudSteppers Women's…",
-   "prix_affiche": 41.68
   },
   {
    "asin": "B01DLTNFBM",
@@ -13552,19 +16782,9 @@
    "prix_affiche": 54.99
   },
   {
-   "asin": "B0F57KLSM2",
-   "titre": "Giro Men's Roust Jersey - He…",
-   "prix_affiche": 54.53
-  },
-  {
    "asin": "B0FKD3M8XN",
    "titre": "Speedo Men's Swim Trunk Shor…",
    "prix_affiche": 23.57
-  },
-  {
-   "asin": "B0F4T1N49G",
-   "titre": "adidas Women's Terrex Multi …",
-   "prix_affiche": 70.0
   },
   {
    "asin": "B0FXMWT9DJ",
@@ -13575,31 +16795,6 @@
    "asin": "B0H3W2YTRG",
    "titre": "Michael Kors Women's Dottie …",
    "prix_affiche": 136.64
-  },
-  {
-   "asin": "B0H6CKD1YD",
-   "titre": "Tommy Hilfiger Women's Short…",
-   "prix_affiche": 28.51
-  },
-  {
-   "asin": "B0H3W73VMT",
-   "titre": "Michael Kors womens Alster T…",
-   "prix_affiche": 154.02
-  },
-  {
-   "asin": "B0971F7KVX",
-   "titre": "Oakley FOA40274102E34 Chino …",
-   "prix_affiche": 76.3
-  },
-  {
-   "asin": "B0817WB1JB",
-   "titre": "Speedo Men's Swim Trunk Knee…",
-   "prix_affiche": 20.52
-  },
-  {
-   "asin": "B0006MZHYG",
-   "titre": "Levi's Mens Big & Tall 505® …",
-   "prix_affiche": 44.97
   },
   {
    "asin": "B0FMHJG14R",
@@ -13647,16 +16842,6 @@
    "prix_affiche": 79.01
   },
   {
-   "asin": "B0FK6V3PLV",
-   "titre": "Reebok Kids' Club C Revenge …",
-   "prix_affiche": 20.66
-  },
-  {
-   "asin": "B000NSIM86",
-   "titre": "Vans VN000EYEBLK105000M Clas…",
-   "prix_affiche": 68.3
-  },
-  {
    "asin": "B0FYRMWPXQ",
    "titre": "Columbia Women's Kruser Ridg…",
    "prix_affiche": 104.99
@@ -13665,11 +16850,6 @@
    "asin": "B0F7HWJTS1",
    "titre": "adidas Women's All SZN Soft …",
    "prix_affiche": 26.0
-  },
-  {
-   "asin": "B0GS6B657T",
-   "titre": "Sam Edelman Charli, Black, 6…",
-   "prix_affiche": 109.75
   },
   {
    "asin": "B0FM664ZFL",
@@ -13702,16 +16882,6 @@
    "prix_affiche": 40.74
   },
   {
-   "asin": "B09177QLFL",
-   "titre": "Milwaukee Leather MLM1563 Me…",
-   "prix_affiche": 215.15
-  },
-  {
-   "asin": "B0H3W24LKG",
-   "titre": "Michael Michael Kors Nikko S…",
-   "prix_affiche": 153.5
-  },
-  {
    "asin": "B0FXNNL23G",
    "titre": "Under Armour Men's Rival Fle…",
    "prix_affiche": 39.94
@@ -13730,16 +16900,6 @@
    "asin": "B01BGSDAHY",
    "titre": "Cole Haan Men's Zerogrand Wi…",
    "prix_affiche": 147.66
-  },
-  {
-   "asin": "B07JZXPYVM",
-   "titre": "Maidenform Comfort Devotion …",
-   "prix_affiche": 29.62
-  },
-  {
-   "asin": "B0C7MYQGV8",
-   "titre": "Oakley Man Grid Cargo Bib Sh…",
-   "prix_affiche": 123.92
   },
   {
    "asin": "B0BVW6P4BS",
@@ -13777,11 +16937,6 @@
    "prix_affiche": 44.97
   },
   {
-   "asin": "B0GXGMQBHS",
-   "titre": "Naturalizer Marigold, Dark C…",
-   "prix_affiche": 126.47
-  },
-  {
    "asin": "B0HD9WXKS3",
    "titre": "Calvin Klein Men's Merino Wo…",
    "prix_affiche": 91.0
@@ -13800,11 +16955,6 @@
    "asin": "B0943F2F9W",
    "titre": "Under Armour Womens HeatGear…",
    "prix_affiche": 41.84
-  },
-  {
-   "asin": "B01N28B71I",
-   "titre": "UGG Girls T Bailey Bow II Fa…",
-   "prix_affiche": 100.0
   },
   {
    "asin": "B0FYHX4VT2",
@@ -13922,11 +17072,6 @@
    "prix_affiche": 35.36
   },
   {
-   "asin": "B0H3WGC8BB",
-   "titre": "MICHAEL Michael Kors Kenzie …",
-   "prix_affiche": 105.35
-  },
-  {
    "asin": "B0G8LZ8PHJ",
    "titre": "Cole Haan Men's Grandpro Ral…",
    "prix_affiche": 146.19
@@ -13947,11 +17092,6 @@
    "prix_affiche": 57.01
   },
   {
-   "asin": "B0BB88MV1H",
-   "titre": "Oakley FOA4019256AC28 Perf 5…",
-   "prix_affiche": 71.44
-  },
-  {
    "asin": "B0CKKK1RGV",
    "titre": "DEWALT 20V MAX Cordless 4 To…",
    "prix_affiche": 258.7
@@ -13970,11 +17110,6 @@
    "asin": "B08F2RS1WZ",
    "titre": "Play-Doh Peppa Pig Stylin Se…",
    "prix_affiche": 18.14
-  },
-  {
-   "asin": "B0CB6JBJZX",
-   "titre": "Barbie Careers Gymnastics Do…",
-   "prix_affiche": 24.97
   },
   {
    "asin": "B09NMQZR41",
