@@ -1,12 +1,12 @@
 {
- "date": "2026-12-02T04:18-04:00",
+ "date": "2026-12-02T05:33-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-11-25T09:17:22+00:00",
-    "2026-11-25T12:41:28+00:00"
+    "2026-11-25T12:41:28+00:00",
+    "2026-11-25T16:42:05+00:00"
    ],
    [
     "2026-12-01T17:39:58+00:00",
@@ -14,8 +14,8 @@
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   43,
-   43,
+   42,
+   42,
    [
     "2026-11-25T15:48:10+00:00",
     "2026-11-26T01:54:07+00:00"
@@ -39,7 +39,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   15,
+   16,
    [
     "2026-11-25T06:16:29+00:00",
     "2026-11-25T09:17:22+00:00"
@@ -86,7 +86,7 @@
    ]
   ],
   "avant_filtre_date": 150,
-  "apres_filtre_date": 58
+  "apres_filtre_date": 57
  },
  "items": [
   {
@@ -148,7 +148,7 @@
    "title": "13.99 Elite Gourmet EGC007CHW Easy Electric 7-Egg Cooker, BPA-Free, Classic White",
    "price": 13.99,
    "was": 30.0,
-   "votes": 20,
+   "votes": 21,
    "posts": 17,
    "time": "2026-12-01T01:30:24+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-13-99-elite-gourmet-egc007chw-easy-electric-7-egg-cooker-bpa-free-classic-white-2834922/",
@@ -756,30 +756,12 @@
    "img": "/img/p/B0DJ17HW5V.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-nutri-bullet-nb50100c-pro-1000-single-serve-blender-1000w-7-piece-set-sale-59-99-109-99-2833865/",
-   "title": "Nutri Bullet NB50100C Pro 1000 Single Serve Blender (1000W) 7-Piece Set on sale $59.99($109.99)",
-   "price": 59.99,
-   "was": 109.99,
-   "votes": 3,
-   "posts": 2,
-   "time": "2026-11-25T09:17:22+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-nutri-bullet-nb50100c-pro-1000-single-serve-blender-1000w-7-piece-set-sale-59-99-109-99-2833865/",
-   "asin": "B07YLV47RQ",
-   "pct": 45,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B07YLV47RQ?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B07YLV47RQ.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-ninja-slushi-professional-frozen-drink-maker-fs301c-black-88-oz-279-99-38-off-2835019/",
    "title": "Ninja SLUSHi Professional Frozen Drink Maker (FS301C, Black, 88 oz) - $279.99 (38% off)",
    "price": 279.99,
    "was": 449.99,
    "votes": 3,
-   "posts": 2,
+   "posts": 3,
    "time": "2026-12-01T17:39:58+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-ninja-slushi-professional-frozen-drink-maker-fs301c-black-88-oz-279-99-38-off-2835019/",
    "asin": "B0D88SMLS2",
