@@ -1,5 +1,5 @@
 {
- "date": "2026-12-02T09:52-04:00",
+ "date": "2026-12-02T11:47-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -9,84 +9,84 @@
     "2026-11-25T18:20:02+00:00"
    ],
    [
-    "2026-12-01T17:39:58+00:00",
-    "2026-12-01T19:13:33+00:00"
+    "2026-12-01T19:13:33+00:00",
+    "2026-12-02T12:18:23+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   43,
-   43,
+   44,
+   44,
    [
     "2026-11-25T15:48:10+00:00",
     "2026-11-26T01:54:07+00:00"
    ],
    [
-    "2026-12-02T12:10:23+00:00",
-    "2026-12-02T12:18:23+00:00"
+    "2026-12-02T15:18:13+00:00",
+    "2026-12-02T15:29:09+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   17,
+   16,
    [
-    "2026-11-27T13:28:55+00:00",
-    "2026-11-27T14:16:36+00:00"
+    "2026-11-27T14:28:32+00:00",
+    "2026-11-27T14:59:23+00:00"
    ],
    [
-    "2026-12-02T12:10:23+00:00",
-    "2026-12-02T12:18:23+00:00"
+    "2026-12-02T15:18:13+00:00",
+    "2026-12-02T15:29:09+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   15,
+   14,
    [
-    "2026-11-25T12:41:28+00:00",
-    "2026-11-25T15:48:10+00:00"
+    "2026-11-25T16:42:05+00:00",
+    "2026-11-25T18:20:02+00:00"
    ],
    [
-    "2026-11-27T12:48:19+00:00",
-    "2026-11-27T13:03:54+00:00"
+    "2026-11-27T14:16:36+00:00",
+    "2026-11-27T14:26:13+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-22T22:04:19+00:00",
-    "2026-11-23T02:25:38+00:00"
+    "2026-11-23T02:48:17+00:00",
+    "2026-11-23T02:50:25+00:00"
    ],
    [
-    "2026-11-25T06:16:29+00:00",
-    "2026-11-25T09:17:22+00:00"
+    "2026-11-25T12:41:28+00:00",
+    "2026-11-25T15:48:10+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-20T15:14:26+00:00",
-    "2026-11-20T16:07:21+00:00"
+    "2026-11-20T16:33:20+00:00",
+    "2026-11-20T17:08:40+00:00"
    ],
    [
-    "2026-11-22T18:58:34+00:00",
-    "2026-11-22T19:21:42+00:00"
+    "2026-11-22T22:04:19+00:00",
+    "2026-11-23T02:25:38+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-19T16:54:45+00:00",
-    "2026-11-19T16:56:39+00:00"
+    "2026-11-19T17:01:28+00:00",
+    "2026-11-19T17:37:30+00:00"
    ],
    [
-    "2026-11-20T15:03:51+00:00",
-    "2026-11-20T15:10:24+00:00"
+    "2026-11-20T15:14:26+00:00",
+    "2026-11-20T16:07:21+00:00"
    ]
   ],
-  "avant_filtre_date": 148,
-  "apres_filtre_date": 56
+  "avant_filtre_date": 150,
+  "apres_filtre_date": 58
  },
  "items": [
   {
@@ -112,7 +112,7 @@
    "title": "OXO Salad Spinner $25.79 (Lowest in 10 years)",
    "price": 25.79,
    "was": 39.0,
-   "votes": 38,
+   "votes": 39,
    "posts": 26,
    "time": "2026-11-30T23:12:30+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-oxo-salad-spinner-25-79-lowest-10-years-2834903/",
@@ -324,6 +324,24 @@
    "img": "/img/p/B0DK7X77NK.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-kids-lego-sets-20-25-off-under-10-2835128/",
+   "title": "Kid's Lego Sets (20-25% off) - Under $10",
+   "price": 9.94,
+   "was": 12.99,
+   "votes": 10,
+   "posts": 2,
+   "time": "2026-12-02T12:18:23+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-kids-lego-sets-20-25-off-under-10-2835128/",
+   "asin": "B0FMS891HB",
+   "pct": 23,
+   "cat": "enfants",
+   "link": "https://www.amazon.ca/dp/B0FMS891HB?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FMS891HB.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-invicta-pro-diver-automatic-watches-2834026/",
    "title": "Invicta Pro Diver Automatic Watches",
    "price": 87.0,
@@ -358,24 +376,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0DFFHQPSC.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-lego-speed-champions-mercedes-amg-f1-w15-19-86-2834104/",
-   "title": "LEGO Speed Champions Mercedes-AMG F1 W15 - 19.86$",
-   "price": 19.86,
-   "was": 34.99,
-   "votes": 9,
-   "posts": 2,
-   "time": "2026-11-26T16:08:34+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-lego-speed-champions-mercedes-amg-f1-w15-19-86-2834104/",
-   "asin": "B0DHLHMK9V",
-   "pct": 43,
-   "cat": "enfants",
-   "link": "https://www.amazon.ca/dp/B0DHLHMK9V?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0DHLHMK9V.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-cap-barbell-260lb-set-less-than-1-lb-247-99-economy-set-2834306/",
@@ -520,24 +520,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0DLQ7CG9N.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-hasbro-betrayal-house-hill-3rd-edition-47-24-pennywise-expansion-13-84-comic-hunters-11-38-2834376/",
-   "title": "Hasbro Betrayal at The House on The Hill 3rd Edition $47.24 | Pennywise Expansion $13.84 | Comic Hunters $11.38",
-   "price": 47.24,
-   "was": 74.95,
-   "votes": 7,
-   "posts": 5,
-   "time": "2026-11-27T16:21:18+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-hasbro-betrayal-house-hill-3rd-edition-47-24-pennywise-expansion-13-84-comic-hunters-11-38-2834376/",
-   "asin": "B0DN35QCY3",
-   "pct": 37,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0DN35QCY3?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0DN35QCY3.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-aerogarden-45w-led-grow-light-panel-grow-light-plants-includes-stand-hanging-kit-49-186-2833980/",
@@ -882,24 +864,6 @@
    "img": "/img/p/B0HL8D6FMT.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-kids-lego-sets-20-25-off-under-10-2835128/",
-   "title": "Kid's Lego Sets (20-25% off) - Under $10",
-   "price": 9.94,
-   "was": 12.99,
-   "votes": 2,
-   "posts": 0,
-   "time": "2026-12-02T12:18:23+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-kids-lego-sets-20-25-off-under-10-2835128/",
-   "asin": "B0FMS891HB",
-   "pct": 23,
-   "cat": "enfants",
-   "link": "https://www.amazon.ca/dp/B0FMS891HB?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FMS891HB.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-brita-elite-replacement-filter-lasts-6-months-4-count-2834211/",
    "title": "Brita Elite Replacement Filter (Lasts 6 Months, 4 Count)",
    "price": 67.99,
@@ -970,6 +934,60 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07MYW4Q8S.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-elegoo-rapid-petg-black-filament-4kg-ci-49-49-72-99-2835127/",
+   "title": "ELEGOO Rapid PETG Black Filament 4KG – $49.49 (was. $72.99)",
+   "price": 49.49,
+   "was": 72.99,
+   "votes": 1,
+   "posts": 1,
+   "time": "2026-12-02T12:10:23+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-elegoo-rapid-petg-black-filament-4kg-ci-49-49-72-99-2835127/",
+   "asin": "B0CMCFJ3Y8",
+   "pct": 32,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0CMCFJ3Y8?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0CMCFJ3Y8.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-pandemic-english-version-45-18-64-25-2835142/",
+   "title": "Pandemic (English Version) - $45.18 (was $64.25)",
+   "price": 45.18,
+   "was": 64.25,
+   "votes": 1,
+   "posts": 1,
+   "time": "2026-12-02T14:49:53+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-pandemic-english-version-45-18-64-25-2835142/",
+   "asin": "B00A2HD40E",
+   "pct": 30,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B00A2HD40E?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B00A2HD40E.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-msi-mag-321upd-e14-32in-4k-144-hz-ips-monitor-400-2835149/",
+   "title": "MSI MAG 321UPD E14 32in 4K 144 Hz IPS monitor - $400",
+   "price": 400.0,
+   "was": 549.0,
+   "votes": 1,
+   "posts": 0,
+   "time": "2026-12-02T15:11:27+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-msi-mag-321upd-e14-32in-4k-144-hz-ips-monitor-400-2835149/",
+   "asin": "B0H72M95QS",
+   "pct": 27,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0H72M95QS?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 3,
+   "doute": true,
+   "img": "/img/p/B0H72M95QS.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-edifier-r2000db-active-bluetooth-bookshelf-speakers-2-0-wireless-near-field-studio-monitor-120-w-rms-259-327-2834044/",
@@ -1096,6 +1114,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B00169VA9O.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-zilla-reptile-terrarium-heavy-duty-screen-clips-2-pk-3-09-83-2835151/",
+   "title": "Zilla Reptile Terrarium Heavy Duty Screen Clips 2-pk $3.09 (-83%)",
+   "price": 3.09,
+   "was": 18.24,
+   "votes": 0,
+   "posts": 0,
+   "time": "2026-12-02T15:29:09+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-zilla-reptile-terrarium-heavy-duty-screen-clips-2-pk-3-09-83-2835151/",
+   "asin": "B00HLBO4LC",
+   "pct": 83,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B00HLBO4LC?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B00HLBO4LC.jpg"
   }
  ]
 }
