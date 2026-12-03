@@ -1,21 +1,21 @@
 {
- "date": "2026-12-03T16:19-04:00",
+ "date": "2026-12-03T17:31-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-11-26T21:08:18+00:00",
-    "2026-11-26T21:14:13+00:00"
+    "2026-11-26T21:53:24+00:00",
+    "2026-11-26T23:28:52+00:00"
    ],
    [
-    "2026-12-03T16:34:37+00:00",
-    "2026-12-03T19:14:47+00:00"
+    "2026-12-03T15:53:36+00:00",
+    "2026-12-03T16:34:37+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   32,
-   32,
+   29,
+   29,
    [
     "2026-11-26T22:30:24+00:00",
     "2026-11-26T23:03:39+00:00"
@@ -29,64 +29,64 @@
    44,
    14,
    [
-    "2026-11-27T17:26:43+00:00",
-    "2026-11-27T17:30:12+00:00"
+    "2026-11-27T17:22:40+00:00",
+    "2026-11-27T17:26:43+00:00"
    ],
    [
-    "2026-12-03T19:14:47+00:00",
+    "2026-12-03T18:47:48+00:00",
     "2026-12-03T19:17:03+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   20,
+   23,
    [
-    "2026-11-26T13:25:50+00:00",
-    "2026-11-26T14:18:42+00:00"
+    "2026-11-26T13:08:20+00:00",
+    "2026-11-26T13:25:50+00:00"
    ],
    [
-    "2026-11-27T17:02:04+00:00",
-    "2026-11-27T17:22:40+00:00"
+    "2026-11-27T16:49:46+00:00",
+    "2026-11-27T17:02:04+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-23T17:08:33+00:00",
-    "2026-11-23T19:26:56+00:00"
+    "2026-11-23T16:38:42+00:00",
+    "2026-11-23T17:08:33+00:00"
    ],
    [
-    "2026-11-26T03:59:45+00:00",
-    "2026-11-26T13:08:20+00:00"
+    "2026-11-26T03:34:06+00:00",
+    "2026-11-26T03:59:45+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-21T05:28:17+00:00",
-    "2026-11-21T06:43:13+00:00"
+    "2026-11-21T03:14:53+00:00",
+    "2026-11-21T05:28:17+00:00"
    ],
    [
-    "2026-11-23T16:29:00+00:00",
-    "2026-11-23T16:38:42+00:00"
+    "2026-11-23T16:23:56+00:00",
+    "2026-11-23T16:29:00+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-19T20:22:17+00:00",
-    "2026-11-19T20:28:02+00:00"
+    "2026-11-19T20:04:05+00:00",
+    "2026-11-19T20:22:17+00:00"
    ],
    [
-    "2026-11-21T03:01:33+00:00",
-    "2026-11-21T03:14:53+00:00"
+    "2026-11-21T01:37:50+00:00",
+    "2026-11-21T03:01:33+00:00"
    ]
   ],
   "avant_filtre_date": 150,
-  "apres_filtre_date": 54
+  "apres_filtre_date": 51
  },
  "items": [
   {
@@ -216,6 +216,24 @@
    "img": "/img/p/B0FL7QYH1B.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-hex-bots-glow-dark-wall-crawler-gecko-remote-control-toy-2835164/",
+   "title": "HEX Bots Glow-in-the-Dark Wall Crawler Gecko Remote Control Toy",
+   "price": 19.97,
+   "was": 40.22,
+   "votes": 18,
+   "posts": 8,
+   "time": "2026-12-02T16:56:37+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-hex-bots-glow-dark-wall-crawler-gecko-remote-control-toy-2835164/",
+   "asin": "B0CSFPL6JN",
+   "pct": 50,
+   "cat": "enfants",
+   "link": "https://www.amazon.ca/dp/B0CSFPL6JN?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0CSFPL6JN.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-45w-universal-travel-adapter-w-6-ports-27-99-2834237/",
    "title": "45W Universal Travel Adapter w/ 6 Ports - $27.99",
    "price": 27.99,
@@ -232,24 +250,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0FYFDD1WW.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-hex-bots-glow-dark-wall-crawler-gecko-remote-control-toy-2835164/",
-   "title": "HEX Bots Glow-in-the-Dark Wall Crawler Gecko Remote Control Toy",
-   "price": 19.97,
-   "was": 40.22,
-   "votes": 17,
-   "posts": 7,
-   "time": "2026-12-02T16:56:37+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-hex-bots-glow-dark-wall-crawler-gecko-remote-control-toy-2835164/",
-   "asin": "B0CSFPL6JN",
-   "pct": 50,
-   "cat": "enfants",
-   "link": "https://www.amazon.ca/dp/B0CSFPL6JN?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0CSFPL6JN.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-usb-c-electric-lighters-2-pack-ci-9-99-35-off-2835188/",
@@ -450,42 +450,6 @@
    "img": "/img/p/B0FMS84RFJ.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-delonghi-magnifica-evo-automatic-espresso-machine-milk-frother-silver-599-999-2834175/",
-   "title": "De'Longhi Magnifica Evo Automatic Espresso Machine, Milk Frother, Silver $599 (was $999)",
-   "price": 599.0,
-   "was": 999.0,
-   "votes": 7,
-   "posts": 16,
-   "time": "2026-11-26T21:08:18+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-delonghi-magnifica-evo-automatic-espresso-machine-milk-frother-silver-599-999-2834175/",
-   "asin": "B0B38KRTV6",
-   "pct": 40,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0B38KRTV6?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0B38KRTV6.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-marvel-vs-capcom-fighting-collection-ps4-2834177/",
-   "title": "Marvel vs Capcom fighting collection PS4",
-   "price": 24.99,
-   "was": 38.5,
-   "votes": 7,
-   "posts": 3,
-   "time": "2026-11-26T21:14:13+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-marvel-vs-capcom-fighting-collection-ps4-2834177/",
-   "asin": "B0D7NSB8XV",
-   "pct": 35,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0D7NSB8XV?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0D7NSB8XV.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-12ct-kraft-dinner-protein-plus-original-cheddar-macaroni-cheese-21-90-2834217/",
    "title": "12ct. Kraft Dinner Protein Plus Original Cheddar Macaroni & Cheese $21.90",
    "price": 21.9,
@@ -594,6 +558,24 @@
    "img": "/img/p/B00A2HD40E.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-keurig-brewer-cleaner-includes-14-oz-descaling-solution-9-98-2835275/",
+   "title": "Keurig Brewer Cleaner Includes 14 oz. Descaling Solution - $9.98",
+   "price": 9.98,
+   "was": 15.98,
+   "votes": 6,
+   "posts": 9,
+   "time": "2026-12-03T13:39:30+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-keurig-brewer-cleaner-includes-14-oz-descaling-solution-9-98-2835275/",
+   "asin": "B079G5MR3L",
+   "pct": 38,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B079G5MR3L?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B079G5MR3L.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-xenoblade-chronicles-definitive-edition-ci-nintendo-switch-2-edition-digital-code-2834357/",
    "title": "Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition (Digital Code)",
    "price": 59.49,
@@ -628,24 +610,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0HNSTD1XW.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-keurig-brewer-cleaner-includes-14-oz-descaling-solution-9-98-2835275/",
-   "title": "Keurig Brewer Cleaner Includes 14 oz. Descaling Solution - $9.98",
-   "price": 9.98,
-   "was": 15.98,
-   "votes": 5,
-   "posts": 7,
-   "time": "2026-12-03T13:39:30+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-keurig-brewer-cleaner-includes-14-oz-descaling-solution-9-98-2835275/",
-   "asin": "B079G5MR3L",
-   "pct": 38,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B079G5MR3L?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B079G5MR3L.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-switchbot-smart-lock-ultra-keypad-touch-179-99-atl-2834185/",
