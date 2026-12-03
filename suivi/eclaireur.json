@@ -1,52 +1,52 @@
 {
- "date": "2026-12-03T09:56-04:00",
+ "date": "2026-12-03T14:08-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-11-26T14:18:42+00:00",
-    "2026-11-26T15:54:15+00:00"
+    "2026-11-26T18:11:58+00:00",
+    "2026-11-26T21:08:18+00:00"
    ],
    [
-    "2026-12-02T19:05:26+00:00",
-    "2026-12-02T19:33:30+00:00"
+    "2026-12-03T15:53:36+00:00",
+    "2026-12-03T16:34:37+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   40,
-   40,
+   35,
+   35,
    [
-    "2026-11-26T16:27:40+00:00",
-    "2026-11-26T17:15:20+00:00"
+    "2026-11-26T18:36:17+00:00",
+    "2026-11-26T18:50:43+00:00"
    ],
    [
-    "2026-12-03T12:40:22+00:00",
-    "2026-12-03T13:39:30+00:00"
+    "2026-12-03T12:15:41+00:00",
+    "2026-12-03T12:40:22+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   14,
+   13,
    [
-    "2026-11-27T16:41:47+00:00",
-    "2026-11-27T16:49:46+00:00"
+    "2026-11-27T16:49:46+00:00",
+    "2026-11-27T17:02:04+00:00"
    ],
    [
-    "2026-12-03T12:40:22+00:00",
-    "2026-12-03T13:39:30+00:00"
+    "2026-12-03T15:53:36+00:00",
+    "2026-12-03T16:34:37+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   18,
+   21,
    [
     "2026-11-26T03:34:06+00:00",
     "2026-11-26T03:59:45+00:00"
    ],
    [
-    "2026-11-27T16:27:51+00:00",
-    "2026-11-27T16:29:18+00:00"
+    "2026-11-27T16:29:18+00:00",
+    "2026-11-27T16:41:47+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
@@ -85,8 +85,8 @@
     "2026-11-21T01:08:36+00:00"
    ]
   ],
-  "avant_filtre_date": 149,
-  "apres_filtre_date": 56
+  "avant_filtre_date": 150,
+  "apres_filtre_date": 54
  },
  "items": [
   {
@@ -144,6 +144,24 @@
    "img": "/img/p/B0053HDR78.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-leatherman-charge-tti-129-69-2835160/",
+   "title": "Leatherman charge+ TTI - $129.69",
+   "price": 129.69,
+   "was": 270.0,
+   "votes": 24,
+   "posts": 18,
+   "time": "2026-12-02T16:29:02+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-leatherman-charge-tti-129-69-2835160/",
+   "asin": "B003E1QPZG",
+   "pct": 52,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B003E1QPZG?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B003E1QPZG.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-13-99-elite-gourmet-egc007chw-easy-electric-7-egg-cooker-bpa-free-classic-white-2834922/",
    "title": "13.99 Elite Gourmet EGC007CHW Easy Electric 7-Egg Cooker, BPA-Free, Classic White",
    "price": 13.99,
@@ -160,24 +178,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B00F0RDRFS.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-leatherman-charge-tti-129-69-2835160/",
-   "title": "Leatherman charge+ TTI - $129.69",
-   "price": 129.69,
-   "was": 270.0,
-   "votes": 21,
-   "posts": 17,
-   "time": "2026-12-02T16:29:02+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-leatherman-charge-tti-129-69-2835160/",
-   "asin": "B003E1QPZG",
-   "pct": 52,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B003E1QPZG?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B003E1QPZG.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-gaviscon-600ml-fruit-regular-strength-others-sale-2834685/",
@@ -239,7 +239,7 @@
    "price": 19.97,
    "was": 40.22,
    "votes": 16,
-   "posts": 6,
+   "posts": 7,
    "time": "2026-12-02T16:56:37+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-hex-bots-glow-dark-wall-crawler-gecko-remote-control-toy-2835164/",
    "asin": "B0CSFPL6JN",
@@ -247,8 +247,8 @@
    "cat": "enfants",
    "link": "https://www.amazon.ca/dp/B0CSFPL6JN?tag=coupdecoeurqc-20",
    "deja": false,
-   "morts": 1,
-   "doute": true,
+   "morts": 0,
+   "doute": false,
    "img": "/img/p/B0CSFPL6JN.jpg"
   },
   {
@@ -378,24 +378,6 @@
    "img": "/img/p/B0DK7X77NK.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-50-off-brother-pt-n25bt-label-maker-29-99-2834100/",
-   "title": "50% off - Brother PT-N25BT Label Maker $29.99",
-   "price": 29.99,
-   "was": 59.98,
-   "votes": 9,
-   "posts": 8,
-   "time": "2026-11-26T15:54:15+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-50-off-brother-pt-n25bt-label-maker-29-99-2834100/",
-   "asin": "B0DFFHQPSC",
-   "pct": 50,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0DFFHQPSC?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0DFFHQPSC.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-cap-barbell-260lb-set-less-than-1-lb-247-99-economy-set-2834306/",
    "title": "CAP barbell 260lb set at less than $1/lb - $247.99 for Economy set",
    "price": 247.99,
@@ -468,24 +450,6 @@
    "img": "/img/p/B00J9AANLS.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-cuisinart-professional-14-cup-stainless-steel-food-processor-199-99-339-99-2834112/",
-   "title": "Cuisinart Professional 14-Cup Stainless Steel Food Processor $199.99 (was $339.99)",
-   "price": 199.99,
-   "was": 339.99,
-   "votes": 7,
-   "posts": 2,
-   "time": "2026-11-26T16:34:34+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-cuisinart-professional-14-cup-stainless-steel-food-processor-199-99-339-99-2834112/",
-   "asin": "B07649SXQ8",
-   "pct": 41,
-   "cat": "epicerie",
-   "link": "https://www.amazon.ca/dp/B07649SXQ8?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B07649SXQ8.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-delonghi-magnifica-evo-automatic-espresso-machine-milk-frother-silver-599-999-2834175/",
    "title": "De'Longhi Magnifica Evo Automatic Espresso Machine, Milk Frother, Silver $599 (was $999)",
    "price": 599.0,
@@ -538,24 +502,6 @@
    "morts": 1,
    "doute": true,
    "img": "/img/p/B0H3977ZD5.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-metal-gear-solid-master-collection-vol-2-switch-2-ps5-xsx-switch-44-96-2834084/",
-   "title": "Metal Gear Solid: Master Collection: Vol. 2 (Switch 2/PS5/XSX/Switch) $44.96",
-   "price": 44.96,
-   "was": 69.99,
-   "votes": 6,
-   "posts": 5,
-   "time": "2026-11-26T14:18:42+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-metal-gear-solid-master-collection-vol-2-switch-2-ps5-xsx-switch-44-96-2834084/",
-   "asin": "B0GMLLHCQR",
-   "pct": 36,
-   "cat": "enfants",
-   "link": "https://www.amazon.ca/dp/B0GMLLHCQR?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0GMLLHCQR.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-ninja-sip-perfect-12oz-travel-mug-brings-hot-drinks-sippable-temperature-minutes-stainless-steel-leak-proof-2834367/",
@@ -702,6 +648,24 @@
    "img": "/img/p/B0HNSTD1XW.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-keurig-brewer-cleaner-includes-14-oz-descaling-solution-9-98-2835275/",
+   "title": "Keurig Brewer Cleaner Includes 14 oz. Descaling Solution - $9.98",
+   "price": 9.98,
+   "was": 15.98,
+   "votes": 5,
+   "posts": 7,
+   "time": "2026-12-03T13:39:30+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-keurig-brewer-cleaner-includes-14-oz-descaling-solution-9-98-2835275/",
+   "asin": "B079G5MR3L",
+   "pct": 38,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B079G5MR3L?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B079G5MR3L.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-switchbot-smart-lock-ultra-keypad-touch-179-99-atl-2834185/",
    "title": "SwitchBot Smart Lock Ultra with Keypad Touch - 179.99 ATL",
    "price": 179.99,
@@ -761,7 +725,7 @@
    "price": 279.99,
    "was": 449.99,
    "votes": 3,
-   "posts": 5,
+   "posts": 6,
    "time": "2026-12-01T17:39:58+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-ninja-slushi-professional-frozen-drink-maker-fs301c-black-88-oz-279-99-38-off-2835019/",
    "asin": "B0D88SMLS2",
@@ -772,6 +736,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0D88SMLS2.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-chefman-1-2l-electric-tea-kettle-14-65-off-2835309/",
+   "title": "Chefman 1.2L Electric Tea Kettle - $14 (65% off)",
+   "price": 14.0,
+   "was": 40.0,
+   "votes": 3,
+   "posts": 4,
+   "time": "2026-12-03T16:34:37+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-chefman-1-2l-electric-tea-kettle-14-65-off-2835309/",
+   "asin": "B0H5TMXMB7",
+   "pct": 65,
+   "cat": "epicerie",
+   "link": "https://www.amazon.ca/dp/B0H5TMXMB7?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 2,
+   "doute": true,
+   "img": "/img/p/B0H5TMXMB7.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-kasa-matter-smart-plug-kp125mp2-energy-monitoring-15a-2-pack-2834206/",
@@ -808,24 +790,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0DFW43B44.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-amd-ryzen-7-7800x3d-8-core-16-thread-desktop-processor-319-99-2834378/",
-   "title": "AMD Ryzen 7 7800X3D 8-Core, 16-Thread Desktop Processor - 319.99$",
-   "price": 319.99,
-   "was": 479.99,
-   "votes": 2,
-   "posts": 0,
-   "time": "2026-11-27T16:27:51+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-amd-ryzen-7-7800x3d-8-core-16-thread-desktop-processor-319-99-2834378/",
-   "asin": "B0BTZB7F88",
-   "pct": 33,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0BTZB7F88?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0BTZB7F88.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-renogy-core-mini-300ah-lifepo4-battery-749-99-2834388/",
@@ -954,22 +918,22 @@
    "img": "/img/p/B0F3X3ZZCR.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-keurig-brewer-cleaner-includes-14-oz-descaling-solution-9-98-2835275/",
-   "title": "Keurig Brewer Cleaner Includes 14 oz. Descaling Solution - $9.98",
-   "price": 9.98,
-   "was": 15.98,
+   "url": "https://forums.redflagdeals.com/amazon-ca-wasoto-heated-glove-liners-89-99-40-2835273/",
+   "title": "WASOTO Heated Glove Liners $89.99 (-40%)",
+   "price": 89.99,
+   "was": 149.99,
    "votes": 1,
-   "posts": 0,
-   "time": "2026-12-03T13:39:30+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-keurig-brewer-cleaner-includes-14-oz-descaling-solution-9-98-2835275/",
-   "asin": "B00FOT9W5Q",
-   "pct": 38,
+   "posts": 1,
+   "time": "2026-12-03T12:40:22+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-wasoto-heated-glove-liners-89-99-40-2835273/",
+   "asin": "B0HCHX948S",
+   "pct": 40,
    "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B00FOT9W5Q?tag=coupdecoeurqc-20",
+   "link": "https://www.amazon.ca/dp/B0HCHX948S?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B00FOT9W5Q.jpg"
+   "img": "/img/p/B0HCHX948S.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-renology-3000-watt-pure-sine-wave-inverter-12v-110v-389-99-2834142/",
@@ -1078,24 +1042,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B00169VA9O.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-wasoto-heated-glove-liners-89-99-40-2835273/",
-   "title": "WASOTO Heated Glove Liners $89.99 (-40%)",
-   "price": 89.99,
-   "was": 149.99,
-   "votes": 0,
-   "posts": 0,
-   "time": "2026-12-03T12:40:22+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-wasoto-heated-glove-liners-89-99-40-2835273/",
-   "asin": "B0HCHX948S",
-   "pct": 40,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0HCHX948S?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0HCHX948S.jpg"
   }
  ]
 }
