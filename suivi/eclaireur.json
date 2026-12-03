@@ -1,12 +1,12 @@
 {
- "date": "2026-12-03T17:31-04:00",
+ "date": "2026-12-03T18:05-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-11-26T21:53:24+00:00",
-    "2026-11-26T23:28:52+00:00"
+    "2026-11-26T23:28:52+00:00",
+    "2026-11-26T23:41:34+00:00"
    ],
    [
     "2026-12-03T15:53:36+00:00",
@@ -21,68 +21,68 @@
     "2026-11-26T23:03:39+00:00"
    ],
    [
-    "2026-12-03T18:47:48+00:00",
-    "2026-12-03T19:17:03+00:00"
+    "2026-12-03T19:17:03+00:00",
+    "2026-12-03T22:00:13+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
    14,
    [
-    "2026-11-27T17:22:40+00:00",
-    "2026-11-27T17:26:43+00:00"
+    "2026-11-27T17:26:43+00:00",
+    "2026-11-27T17:30:12+00:00"
    ],
    [
-    "2026-12-03T18:47:48+00:00",
-    "2026-12-03T19:17:03+00:00"
+    "2026-12-03T19:17:03+00:00",
+    "2026-12-03T22:00:13+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
    23,
    [
-    "2026-11-26T13:08:20+00:00",
-    "2026-11-26T13:25:50+00:00"
+    "2026-11-26T13:25:50+00:00",
+    "2026-11-26T14:18:42+00:00"
    ],
    [
-    "2026-11-27T16:49:46+00:00",
-    "2026-11-27T17:02:04+00:00"
+    "2026-11-27T17:02:04+00:00",
+    "2026-11-27T17:22:40+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-23T16:38:42+00:00",
-    "2026-11-23T17:08:33+00:00"
+    "2026-11-23T17:08:33+00:00",
+    "2026-11-23T19:26:56+00:00"
    ],
    [
-    "2026-11-26T03:34:06+00:00",
-    "2026-11-26T03:59:45+00:00"
+    "2026-11-26T03:59:45+00:00",
+    "2026-11-26T13:08:20+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-21T03:14:53+00:00",
-    "2026-11-21T05:28:17+00:00"
+    "2026-11-21T05:28:17+00:00",
+    "2026-11-21T06:43:13+00:00"
    ],
    [
-    "2026-11-23T16:23:56+00:00",
-    "2026-11-23T16:29:00+00:00"
+    "2026-11-23T16:29:00+00:00",
+    "2026-11-23T16:38:42+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-19T20:04:05+00:00",
-    "2026-11-19T20:22:17+00:00"
+    "2026-11-19T20:22:17+00:00",
+    "2026-11-19T20:28:02+00:00"
    ],
    [
-    "2026-11-21T01:37:50+00:00",
-    "2026-11-21T03:01:33+00:00"
+    "2026-11-21T03:01:33+00:00",
+    "2026-11-21T03:14:53+00:00"
    ]
   ],
   "avant_filtre_date": 150,
@@ -198,6 +198,24 @@
    "img": "/img/p/B00HHXU904.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-hex-bots-glow-dark-wall-crawler-gecko-remote-control-toy-2835164/",
+   "title": "HEX Bots Glow-in-the-Dark Wall Crawler Gecko Remote Control Toy",
+   "price": 19.97,
+   "was": 40.22,
+   "votes": 19,
+   "posts": 8,
+   "time": "2026-12-02T16:56:37+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-hex-bots-glow-dark-wall-crawler-gecko-remote-control-toy-2835164/",
+   "asin": "B0CSFPL6JN",
+   "pct": 50,
+   "cat": "enfants",
+   "link": "https://www.amazon.ca/dp/B0CSFPL6JN?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0CSFPL6JN.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-asus-qg-u1080-8-port-2-5g-2-port-10g-sfp-unmanaged-switch-69-99-2834379/",
    "title": "ASUS QG-U1080 8 Port 2.5G and 2-Port 10G SFP+ Unmanaged Switch - $69.99",
    "price": 69.99,
@@ -214,24 +232,6 @@
    "morts": 1,
    "doute": true,
    "img": "/img/p/B0FL7QYH1B.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-hex-bots-glow-dark-wall-crawler-gecko-remote-control-toy-2835164/",
-   "title": "HEX Bots Glow-in-the-Dark Wall Crawler Gecko Remote Control Toy",
-   "price": 19.97,
-   "was": 40.22,
-   "votes": 18,
-   "posts": 8,
-   "time": "2026-12-02T16:56:37+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-hex-bots-glow-dark-wall-crawler-gecko-remote-control-toy-2835164/",
-   "asin": "B0CSFPL6JN",
-   "pct": 50,
-   "cat": "enfants",
-   "link": "https://www.amazon.ca/dp/B0CSFPL6JN?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0CSFPL6JN.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-45w-universal-travel-adapter-w-6-ports-27-99-2834237/",
@@ -612,22 +612,40 @@
    "img": "/img/p/B0HNSTD1XW.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-switchbot-smart-lock-ultra-keypad-touch-179-99-atl-2834185/",
-   "title": "SwitchBot Smart Lock Ultra with Keypad Touch - 179.99 ATL",
-   "price": 179.99,
-   "was": 299.99,
-   "votes": 4,
-   "posts": 3,
-   "time": "2026-11-26T21:53:24+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-switchbot-smart-lock-ultra-keypad-touch-179-99-atl-2834185/",
-   "asin": "B0F841YB1P",
+   "url": "https://forums.redflagdeals.com/amazon-ca-wasoto-heated-glove-liners-89-99-40-2835273/",
+   "title": "WASOTO Heated Glove Liners $89.99 (-40%)",
+   "price": 89.99,
+   "was": 149.99,
+   "votes": 5,
+   "posts": 5,
+   "time": "2026-12-03T12:40:22+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-wasoto-heated-glove-liners-89-99-40-2835273/",
+   "asin": "B0HCHX948S",
    "pct": 40,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0F841YB1P?tag=coupdecoeurqc-20",
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0HCHX948S?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B0F841YB1P.jpg"
+   "img": "/img/p/B0HCHX948S.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-chefman-1-2l-electric-tea-kettle-14-65-off-2835309/",
+   "title": "Chefman 1.2L Electric Tea Kettle - $14 (65% off)",
+   "price": 14.0,
+   "was": 40.0,
+   "votes": 5,
+   "posts": 4,
+   "time": "2026-12-03T16:34:37+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-chefman-1-2l-electric-tea-kettle-14-65-off-2835309/",
+   "asin": "B0H5TMXMB7",
+   "pct": 65,
+   "cat": "epicerie",
+   "link": "https://www.amazon.ca/dp/B0H5TMXMB7?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 2,
+   "doute": true,
+   "img": "/img/p/B0H5TMXMB7.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-zojirushi-breadmaker-444-731-2834304/",
@@ -664,42 +682,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0DJ17HW5V.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-wasoto-heated-glove-liners-89-99-40-2835273/",
-   "title": "WASOTO Heated Glove Liners $89.99 (-40%)",
-   "price": 89.99,
-   "was": 149.99,
-   "votes": 4,
-   "posts": 5,
-   "time": "2026-12-03T12:40:22+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-wasoto-heated-glove-liners-89-99-40-2835273/",
-   "asin": "B0HCHX948S",
-   "pct": 40,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0HCHX948S?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0HCHX948S.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-chefman-1-2l-electric-tea-kettle-14-65-off-2835309/",
-   "title": "Chefman 1.2L Electric Tea Kettle - $14 (65% off)",
-   "price": 14.0,
-   "was": 40.0,
-   "votes": 4,
-   "posts": 4,
-   "time": "2026-12-03T16:34:37+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-chefman-1-2l-electric-tea-kettle-14-65-off-2835309/",
-   "asin": "B0H5TMXMB7",
-   "pct": 65,
-   "cat": "epicerie",
-   "link": "https://www.amazon.ca/dp/B0H5TMXMB7?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 2,
-   "doute": true,
-   "img": "/img/p/B0H5TMXMB7.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-ninja-slushi-professional-frozen-drink-maker-fs301c-black-88-oz-279-99-38-off-2835019/",
@@ -988,6 +970,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0FJXSS3KW.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-patio-umbrella-upf-50-tilting-canopy-52-99-2835362/",
+   "title": "Patio Umbrella (UPF 50+, Tilting Canopy) by $52.99",
+   "price": 52.99,
+   "was": 110.4,
+   "votes": 0,
+   "posts": 0,
+   "time": "2026-12-03T22:00:13+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-patio-umbrella-upf-50-tilting-canopy-52-99-2835362/",
+   "asin": "B0FPG2B3TV",
+   "pct": 52,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0FPG2B3TV?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FPG2B3TV.jpg"
   }
  ]
 }
