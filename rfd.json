@@ -13,15 +13,15 @@
   "was": 100.0,
   "pct": null,
   "posted": "2026-11-28T04:27:55+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
  },
  {
   "asin": "B00004OCKR",
   "title": "OXO Salad Spinner",
   "cat": "maison",
   "votes": 39,
-  "posts": 26,
+  "posts": 27,
   "rfd": "https://forums.redflagdeals.com/amazon-ca-oxo-salad-spinner-25-79-lowest-10-years-2834903/",
   "img": "/img/p/B00004OCKR.jpg",
   "doute": false,
@@ -30,8 +30,8 @@
   "was": 39.0,
   "pct": 34,
   "posted": "2026-11-30T23:12:30+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
  },
  {
   "asin": "B0053HDR78",
@@ -47,25 +47,42 @@
   "was": 43.44,
   "pct": 23,
   "posted": "2026-11-28T16:54:34+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
  },
  {
   "asin": "B00F0RDRFS",
   "title": "13.99 Elite Gourmet EGC007CHW Easy Electric 7-Egg Cooker, BPA-Free, Classic White",
   "cat": "maison",
-  "votes": 21,
-  "posts": 17,
+  "votes": 22,
+  "posts": 19,
   "rfd": "https://forums.redflagdeals.com/amazon-ca-13-99-elite-gourmet-egc007chw-easy-electric-7-egg-cooker-bpa-free-classic-white-2834922/",
   "img": "/img/p/B00F0RDRFS.jpg",
-  "doute": true,
-  "morts": 1,
+  "doute": false,
+  "morts": 0,
   "price": 13.99,
   "was": 30.0,
   "pct": 53,
   "posted": "2026-12-01T01:30:24+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
+ },
+ {
+  "asin": "B003E1QPZG",
+  "title": "Leatherman charge+ TTI",
+  "cat": "maison",
+  "votes": 21,
+  "posts": 17,
+  "rfd": "https://forums.redflagdeals.com/amazon-ca-leatherman-charge-tti-129-69-2835160/",
+  "img": "/img/p/B003E1QPZG.jpg",
+  "doute": false,
+  "morts": 0,
+  "price": 129.69,
+  "was": 270.0,
+  "pct": 52,
+  "posted": "2026-12-02T16:29:02+00:00",
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
  },
  {
   "asin": "B00HHXU904",
@@ -81,8 +98,8 @@
   "was": 19.5,
   "pct": 40,
   "posted": "2026-11-29T16:04:26+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
  },
  {
   "asin": "B0FL7QYH1B",
@@ -98,31 +115,48 @@
   "was": null,
   "pct": null,
   "posted": "2026-11-27T16:29:18+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
  },
  {
-  "asin": "B0FYFDD1WW",
-  "title": "45W Universal Travel Adapter w/ 6 Ports",
-  "cat": "maison",
-  "votes": 17,
-  "posts": 9,
-  "rfd": "https://forums.redflagdeals.com/amazon-ca-45w-universal-travel-adapter-w-6-ports-27-99-2834237/",
-  "img": "/img/p/B0FYFDD1WW.jpg",
+  "asin": "B0CSFPL6JN",
+  "title": "HEX Bots Glow-in-the-Dark Wall Crawler Gecko Remote Control Toy",
+  "cat": "enfants",
+  "votes": 16,
+  "posts": 6,
+  "rfd": "https://forums.redflagdeals.com/amazon-ca-hex-bots-glow-dark-wall-crawler-gecko-remote-control-toy-2835164/",
+  "img": "/img/p/B0CSFPL6JN.jpg",
+  "doute": true,
+  "morts": 1,
+  "price": 19.97,
+  "was": 40.22,
+  "pct": 50,
+  "posted": "2026-12-02T16:56:37+00:00",
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
+ },
+ {
+  "asin": "B0FK9GTQTG",
+  "title": "USB-C Electric Lighters 2-Pack",
+  "cat": "tech",
+  "votes": 15,
+  "posts": 5,
+  "rfd": "https://forums.redflagdeals.com/amazon-ca-usb-c-electric-lighters-2-pack-ci-9-99-35-off-2835188/",
+  "img": "/img/p/B0FK9GTQTG.jpg",
   "doute": false,
   "morts": 0,
-  "price": 27.99,
-  "was": 45.99,
-  "pct": 39,
-  "posted": "2026-11-27T03:23:14+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
+  "price": 9.99,
+  "was": 15.37,
+  "pct": 35,
+  "posted": "2026-12-02T19:05:26+00:00",
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
  },
  {
   "asin": "B0FMS891HB",
   "title": "Kid's Lego Sets - Under",
   "cat": "enfants",
-  "votes": 12,
+  "votes": 13,
   "posts": 2,
   "rfd": "https://forums.redflagdeals.com/amazon-ca-kids-lego-sets-20-25-off-under-10-2835128/",
   "img": "/img/p/B0FMS891HB.jpg",
@@ -132,8 +166,25 @@
   "was": 12.99,
   "pct": 23,
   "posted": "2026-12-02T12:18:23+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
+ },
+ {
+  "asin": "B0H72M95QS",
+  "title": "MSI MAG 321UPD E14 32in 4K 144 Hz IPS monitor",
+  "cat": "tech",
+  "votes": 9,
+  "posts": 6,
+  "rfd": "https://forums.redflagdeals.com/amazon-ca-msi-mag-321upd-e14-32in-4k-144-hz-ips-monitor-400-2835149/",
+  "img": "/img/p/B0H72M95QS.jpg",
+  "doute": true,
+  "morts": 5,
+  "price": 400.0,
+  "was": 549.0,
+  "pct": 27,
+  "posted": "2026-12-02T15:11:27+00:00",
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
  },
  {
   "asin": "B07649SXQ8",
@@ -149,8 +200,8 @@
   "was": 339.99,
   "pct": 41,
   "posted": "2026-11-26T16:34:34+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
  },
  {
   "asin": "B0F5HZDYT4",
@@ -166,8 +217,8 @@
   "was": 99.0,
   "pct": 24,
   "posted": "2026-11-26T13:08:20+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
  },
  {
   "asin": "B0H3977ZD5",
@@ -183,8 +234,8 @@
   "was": null,
   "pct": null,
   "posted": "2026-11-27T00:00:22+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
  },
  {
   "asin": "B0GMLLHCQR",
@@ -200,8 +251,25 @@
   "was": 69.99,
   "pct": 36,
   "posted": "2026-11-26T14:18:42+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
+ },
+ {
+  "asin": "B0GYZ8CRJH",
+  "title": "UGREEN MagFlow 25W Pocket-Sized 2-in-1 Foldable Charger",
+  "cat": "tech",
+  "votes": 6,
+  "posts": 1,
+  "rfd": "https://forums.redflagdeals.com/amazon-ca-ugreen-magflow-25w-pocket-sized-2-1-foldable-charger-41-99-2835029/",
+  "img": "/img/p/B0GYZ8CRJH.jpg",
+  "doute": false,
+  "morts": 0,
+  "price": 41.99,
+  "was": 59.99,
+  "pct": 30,
+  "posted": "2026-12-01T19:13:33+00:00",
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
  },
  {
   "asin": "B0G4XFZ8TF",
@@ -217,59 +285,8 @@
   "was": 799.99,
   "pct": 15,
   "posted": "2026-11-27T20:30:28+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
- },
- {
-  "asin": "B0F1DP1GYG",
-  "title": "HEX Bots Glow-in-the-Dark Wall Crawler Gecko Remote Control Toy",
-  "cat": "enfants",
-  "votes": 5,
-  "posts": 0,
-  "rfd": "https://forums.redflagdeals.com/amazon-ca-hex-bots-glow-dark-wall-crawler-gecko-remote-control-toy-2835164/",
-  "img": "/img/p/B0F1DP1GYG.jpg",
-  "doute": false,
-  "morts": 0,
-  "price": 19.97,
-  "was": 40.22,
-  "pct": 50,
-  "posted": "2026-12-02T16:56:37+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
- },
- {
-  "asin": "B0DK2H7G5G",
-  "title": "Klein Tools 32516HD KNECT 16-in-1 Impact-Rated Hybrid Screwdriver/Nut Driver Multitool",
-  "cat": "plein-air",
-  "votes": 5,
-  "posts": 2,
-  "rfd": "https://forums.redflagdeals.com/amazon-ca-klein-tools-32516hd-knect-16-1-impact-rated-hybrid-screwdriver-nut-driver-multitool-27-57-reg-39-76-2835163/",
-  "img": "/img/p/B0DK2H7G5G.jpg",
-  "doute": false,
-  "morts": 0,
-  "price": 27.57,
-  "was": 39.76,
-  "pct": 31,
-  "posted": "2026-12-02T16:54:18+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
- },
- {
-  "asin": "B0GYZ8CRJH",
-  "title": "UGREEN MagFlow 25W Pocket-Sized 2-in-1 Foldable Charger",
-  "cat": "tech",
-  "votes": 5,
-  "posts": 1,
-  "rfd": "https://forums.redflagdeals.com/amazon-ca-ugreen-magflow-25w-pocket-sized-2-1-foldable-charger-41-99-2835029/",
-  "img": "/img/p/B0GYZ8CRJH.jpg",
-  "doute": false,
-  "morts": 0,
-  "price": 41.99,
-  "was": 59.99,
-  "pct": 30,
-  "posted": "2026-12-01T19:13:33+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
  },
  {
   "asin": "B0DJ17HW5V",
@@ -285,25 +302,8 @@
   "was": 24.99,
   "pct": 42,
   "posted": "2026-11-28T00:01:29+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
- },
- {
-  "asin": "B0CSPMC93Y",
-  "title": "ChargePoint HomeFlex Level 2 EV Fast Charger, J1772, Smart, Hardwired",
-  "cat": "tech",
-  "votes": 4,
-  "posts": 19,
-  "rfd": "https://forums.redflagdeals.com/amazon-ca-chargepoint-homeflex-level-2-ev-fast-charger-j1772-smart-hardwired-299-amazon-2834021/",
-  "img": "/img/p/B0CSPMC93Y.jpg",
-  "doute": false,
-  "morts": 0,
-  "price": 299.0,
-  "was": 499.0,
-  "pct": 40,
-  "posted": "2026-11-26T01:57:11+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
  },
  {
   "asin": "B0F841YB1P",
@@ -319,8 +319,8 @@
   "was": 299.99,
   "pct": 40,
   "posted": "2026-11-26T21:53:24+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
  },
  {
   "asin": "B0D88SMLS2",
@@ -336,25 +336,8 @@
   "was": 449.99,
   "pct": 38,
   "posted": "2026-12-01T17:39:58+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
- },
- {
-  "asin": "B0H72M95QS",
-  "title": "MSI MAG 321UPD E14 32in 4K 144 Hz IPS monitor",
-  "cat": "tech",
-  "votes": 3,
-  "posts": 0,
-  "rfd": "https://forums.redflagdeals.com/amazon-ca-msi-mag-321upd-e14-32in-4k-144-hz-ips-monitor-400-2835149/",
-  "img": "/img/p/B0H72M95QS.jpg",
-  "doute": true,
-  "morts": 3,
-  "price": 400.0,
-  "was": 549.0,
-  "pct": 27,
-  "posted": "2026-12-02T15:11:27+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
  },
  {
   "asin": "B0DS9572HL",
@@ -370,8 +353,8 @@
   "was": 21.79,
   "pct": 50,
   "posted": "2026-11-27T13:28:55+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
  },
  {
   "asin": "B00169VA9O",
@@ -387,7 +370,7 @@
   "was": 105.0,
   "pct": 43,
   "posted": "2026-11-30T00:57:18+00:00",
-  "seen": "2026-12-02T14:09-04:00",
-  "until": "2026-12-05T14:09-04:00"
+  "seen": "2026-12-03T07:46-04:00",
+  "until": "2026-12-06T07:46-04:00"
  }
 ]
