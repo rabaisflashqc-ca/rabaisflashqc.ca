@@ -1,5 +1,5 @@
 {
- "date": "2026-12-04T18:10-04:00",
+ "date": "2026-12-04T19:14-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -14,7 +14,7 @@
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   43,
+   39,
    16,
    [
     "2026-11-28T00:01:29+00:00",
@@ -53,8 +53,8 @@
    44,
    44,
    [
-    "2026-11-24T12:19:43+00:00",
-    "2026-11-24T12:31:06+00:00"
+    "2026-11-24T07:59:42+00:00",
+    "2026-11-24T12:19:43+00:00"
    ],
    [
     "2026-11-26T21:08:18+00:00",
@@ -65,24 +65,24 @@
    44,
    44,
    [
-    "2026-11-21T16:47:06+00:00",
-    "2026-11-21T17:29:53+00:00"
+    "2026-11-21T16:22:25+00:00",
+    "2026-11-21T16:47:06+00:00"
    ],
    [
-    "2026-11-24T07:33:09+00:00",
-    "2026-11-24T07:59:42+00:00"
+    "2026-11-24T03:30:42+00:00",
+    "2026-11-24T07:33:09+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-20T02:03:14+00:00",
-    "2026-11-20T03:57:22+00:00"
+    "2026-11-20T01:27:26+00:00",
+    "2026-11-20T02:03:14+00:00"
    ],
    [
-    "2026-11-21T16:17:59+00:00",
-    "2026-11-21T16:22:25+00:00"
+    "2026-11-21T15:48:19+00:00",
+    "2026-11-21T16:17:59+00:00"
    ]
   ],
   "avant_filtre_date": 148,
@@ -149,7 +149,7 @@
    "price": 2500.0,
    "was": 3500.0,
    "votes": 30,
-   "posts": 24,
+   "posts": 25,
    "time": "2026-12-04T07:44:48+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-83-lg-b5-oled-2500-2835424/",
    "asin": "B0F8DR1KMY",
@@ -239,7 +239,7 @@
    "price": 8.51,
    "was": 12.12,
    "votes": 17,
-   "posts": 5,
+   "posts": 6,
    "time": "2026-12-04T15:09:21+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-gorilla-glue-original-118ml-4-oz-8-51-single-use-coupon-2835464/",
    "asin": "B07W8LJBWP",
@@ -247,7 +247,7 @@
    "cat": "maison",
    "link": "https://www.amazon.ca/dp/B07W8LJBWP?tag=coupdecoeurqc-20",
    "deja": false,
-   "morts": 3,
+   "morts": 4,
    "doute": true,
    "img": "/img/p/B07W8LJBWP.jpg"
   },
@@ -419,7 +419,7 @@
    "price": 119.99,
    "was": 249.99,
    "votes": 9,
-   "posts": 40,
+   "posts": 41,
    "time": "2026-12-04T13:39:13+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-fire-tv-cube-lowest-price-year-2835450/",
    "asin": "B09BZVX3J7",
@@ -509,7 +509,7 @@
    "price": 19.99,
    "was": 39.99,
    "votes": 5,
-   "posts": 5,
+   "posts": 6,
    "time": "2026-12-04T17:35:46+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-led-drawing-board-w-markers-19-99-2835484/",
    "asin": "B0FS1557RG",
