@@ -1,5 +1,5 @@
 {
- "date": "2026-12-04T14:09-04:00",
+ "date": "2026-12-04T15:29-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -9,16 +9,16 @@
     "2026-11-27T20:22:55+00:00"
    ],
    [
-    "2026-12-04T16:22:51+00:00",
-    "2026-12-04T17:35:46+00:00"
+    "2026-12-04T17:35:46+00:00",
+    "2026-12-04T19:11:34+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    12,
    12,
    [
-    "2026-11-27T18:30:09+00:00",
-    "2026-11-27T19:55:57+00:00"
+    "2026-11-27T19:55:57+00:00",
+    "2026-11-29T15:32:31+00:00"
    ],
    [
     "2026-12-04T15:37:33+00:00",
@@ -29,24 +29,24 @@
    44,
    14,
    [
-    "2026-11-29T16:04:26+00:00",
-    "2026-11-29T17:24:40+00:00"
+    "2026-11-29T17:24:40+00:00",
+    "2026-11-30T00:57:18+00:00"
    ],
    [
-    "2026-12-04T16:40:07+00:00",
-    "2026-12-04T17:35:46+00:00"
+    "2026-12-04T17:35:46+00:00",
+    "2026-12-04T19:11:34+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   36,
+   35,
    [
-    "2026-11-26T22:30:24+00:00",
-    "2026-11-26T23:03:39+00:00"
+    "2026-11-26T23:03:39+00:00",
+    "2026-11-26T23:28:52+00:00"
    ],
    [
-    "2026-11-29T01:10:57+00:00",
-    "2026-11-29T15:32:31+00:00"
+    "2026-11-29T15:32:31+00:00",
+    "2026-11-29T16:04:26+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
@@ -57,8 +57,8 @@
     "2026-11-24T12:45:26+00:00"
    ],
    [
-    "2026-11-26T21:14:13+00:00",
-    "2026-11-26T21:53:24+00:00"
+    "2026-11-26T21:53:24+00:00",
+    "2026-11-26T22:30:24+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
@@ -86,34 +86,16 @@
    ]
   ],
   "avant_filtre_date": 150,
-  "apres_filtre_date": 38
+  "apres_filtre_date": 39
  },
  "items": [
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-amazon-100-apple-gift-card-w-15-amazon-promo-credit-w-code-applebfca-2834526/",
-   "title": "[Amazon] $100 Apple Gift Card w/ $15 Amazon Promo Credit w/ code APPLEBFCA",
-   "price": 100.0,
-   "was": 100.0,
-   "votes": 58,
-   "posts": 27,
-   "time": "2026-11-28T04:27:55+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-100-apple-gift-card-w-15-amazon-promo-credit-w-code-applebfca-2834526/",
-   "asin": "B0FPWGF1P3",
-   "pct": null,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0FPWGF1P3?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FPWGF1P3.jpg"
-  },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-gorilla-glue-super-glue-gel-15g-5-25-atl-price-2835457/",
    "title": "Gorilla Glue Super Glue Gel 15g, $5.25 ATL price",
    "price": 5.25,
    "was": 9.91,
-   "votes": 57,
-   "posts": 11,
+   "votes": 72,
+   "posts": 14,
    "time": "2026-12-04T14:28:16+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-gorilla-glue-super-glue-gel-15g-5-25-atl-price-2835457/",
    "asin": "B07W6C9R4K",
@@ -124,6 +106,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07W6C9R4K.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-amazon-100-apple-gift-card-w-15-amazon-promo-credit-w-code-applebfca-2834526/",
+   "title": "[Amazon] $100 Apple Gift Card w/ $15 Amazon Promo Credit w/ code APPLEBFCA",
+   "price": 100.0,
+   "was": 100.0,
+   "votes": 58,
+   "posts": 28,
+   "time": "2026-11-28T04:27:55+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-100-apple-gift-card-w-15-amazon-promo-credit-w-code-applebfca-2834526/",
+   "asin": "B0FPWGF1P3",
+   "pct": null,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0FPWGF1P3?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FPWGF1P3.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-oxo-salad-spinner-25-79-lowest-10-years-2834903/",
@@ -148,7 +148,7 @@
    "title": "Leatherman charge+ TTI - $129.69",
    "price": 129.69,
    "was": 270.0,
-   "votes": 37,
+   "votes": 38,
    "posts": 23,
    "time": "2026-12-02T16:29:02+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-leatherman-charge-tti-129-69-2835160/",
@@ -180,6 +180,24 @@
    "img": "/img/p/B0053HDR78.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-83-lg-b5-oled-2500-2835424/",
+   "title": "83\" LG b5 OLED 2500$",
+   "price": 2500.0,
+   "was": 3500.0,
+   "votes": 24,
+   "posts": 22,
+   "time": "2026-12-04T07:44:48+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-83-lg-b5-oled-2500-2835424/",
+   "asin": "B0F8DR1KMY",
+   "pct": 29,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0F8DR1KMY?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0F8DR1KMY.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-13-99-elite-gourmet-egc007chw-easy-electric-7-egg-cooker-bpa-free-classic-white-2834922/",
    "title": "13.99 Elite Gourmet EGC007CHW Easy Electric 7-Egg Cooker, BPA-Free, Classic White",
    "price": 13.99,
@@ -196,24 +214,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B00F0RDRFS.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-83-lg-b5-oled-2500-2835424/",
-   "title": "83\" LG b5 OLED 2500$",
-   "price": 2500.0,
-   "was": 3500.0,
-   "votes": 22,
-   "posts": 20,
-   "time": "2026-12-04T07:44:48+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-83-lg-b5-oled-2500-2835424/",
-   "asin": "B0F8DR1KMY",
-   "pct": 29,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0F8DR1KMY?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0F8DR1KMY.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-gaviscon-600ml-fruit-regular-strength-others-sale-2834685/",
@@ -234,6 +234,24 @@
    "img": "/img/p/B00HHXU904.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-usb-c-electric-lighters-2-pack-ci-9-99-35-off-2835188/",
+   "title": "USB-C Electric Lighters 2-Pack – $9.99 (35% Off)",
+   "price": 9.99,
+   "was": 15.37,
+   "votes": 19,
+   "posts": 5,
+   "time": "2026-12-02T19:05:26+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-usb-c-electric-lighters-2-pack-ci-9-99-35-off-2835188/",
+   "asin": "B0FK9GTQTG",
+   "pct": 35,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0FK9GTQTG?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FK9GTQTG.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-hex-bots-glow-dark-wall-crawler-gecko-remote-control-toy-2835164/",
    "title": "HEX Bots Glow-in-the-Dark Wall Crawler Gecko Remote Control Toy",
    "price": 19.97,
@@ -252,22 +270,22 @@
    "img": "/img/p/B0CSFPL6JN.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-usb-c-electric-lighters-2-pack-ci-9-99-35-off-2835188/",
-   "title": "USB-C Electric Lighters 2-Pack – $9.99 (35% Off)",
-   "price": 9.99,
-   "was": 15.37,
-   "votes": 18,
-   "posts": 5,
-   "time": "2026-12-02T19:05:26+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-usb-c-electric-lighters-2-pack-ci-9-99-35-off-2835188/",
-   "asin": "B0FK9GTQTG",
-   "pct": 35,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0FK9GTQTG?tag=coupdecoeurqc-20",
+   "url": "https://forums.redflagdeals.com/amazon-ca-gorilla-glue-original-118ml-4-oz-8-51-single-use-coupon-2835464/",
+   "title": "Gorilla Glue Original 118ml/4 oz ($8.51 with single-use coupon)",
+   "price": 8.51,
+   "was": 12.12,
+   "votes": 15,
+   "posts": 4,
+   "time": "2026-12-04T15:09:21+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-gorilla-glue-original-118ml-4-oz-8-51-single-use-coupon-2835464/",
+   "asin": "B07W8LJBWP",
+   "pct": 30,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B07W8LJBWP?tag=coupdecoeurqc-20",
    "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FK9GTQTG.jpg"
+   "morts": 3,
+   "doute": true,
+   "img": "/img/p/B07W8LJBWP.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-shokz-openrun-pro-2-rose-gold-149-95-early-cyber-monday-deal-2834589/",
@@ -286,24 +304,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0GGBQPG9C.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-gorilla-glue-original-118ml-4-oz-8-51-single-use-coupon-2835464/",
-   "title": "Gorilla Glue Original 118ml/4 oz ($8.51 with single-use coupon)",
-   "price": 8.51,
-   "was": 12.12,
-   "votes": 13,
-   "posts": 4,
-   "time": "2026-12-04T15:09:21+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-gorilla-glue-original-118ml-4-oz-8-51-single-use-coupon-2835464/",
-   "asin": "B07W8LJBWP",
-   "pct": 30,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B07W8LJBWP?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 3,
-   "doute": true,
-   "img": "/img/p/B07W8LJBWP.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-kids-lego-sets-20-25-off-under-10-2835128/",
@@ -360,6 +360,24 @@
    "img": "/img/p/B079G5MR3L.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-columbia-mens-bugaboot-iii-sale-125-98-180-2835404/",
+   "title": "Columbia Men's Bugaboot III on sale $125.98($180)",
+   "price": 125.98,
+   "was": 180.0,
+   "votes": 11,
+   "posts": 2,
+   "time": "2026-12-04T05:22:49+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-columbia-mens-bugaboot-iii-sale-125-98-180-2835404/",
+   "asin": "B0CLWBDFM1",
+   "pct": 30,
+   "cat": "mode",
+   "link": "https://www.amazon.ca/dp/B0CLWBDFM1?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0CLWBDFM1.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-yes4all-balance-pad-l-black-16-63-47-2835193/",
    "title": "Yes4All Balance Pad L (Black) $16.63 (-47%)",
    "price": 16.63,
@@ -376,24 +394,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B00J9AANLS.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-columbia-mens-bugaboot-iii-sale-125-98-180-2835404/",
-   "title": "Columbia Men's Bugaboot III on sale $125.98($180)",
-   "price": 125.98,
-   "was": 180.0,
-   "votes": 10,
-   "posts": 2,
-   "time": "2026-12-04T05:22:49+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-columbia-mens-bugaboot-iii-sale-125-98-180-2835404/",
-   "asin": "B0CLWBDFM1",
-   "pct": 30,
-   "cat": "mode",
-   "link": "https://www.amazon.ca/dp/B0CLWBDFM1?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0CLWBDFM1.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-lego-back-future-delorean-marty-doc-brown-2834699/",
@@ -486,6 +486,42 @@
    "img": "/img/p/B0GYZ8CRJH.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-chefman-1-2l-electric-tea-kettle-14-65-off-2835309/",
+   "title": "Chefman 1.2L Electric Tea Kettle - $14 (65% off)",
+   "price": 14.0,
+   "was": 40.0,
+   "votes": 6,
+   "posts": 4,
+   "time": "2026-12-03T16:34:37+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-chefman-1-2l-electric-tea-kettle-14-65-off-2835309/",
+   "asin": "B0H5TMXMB7",
+   "pct": 65,
+   "cat": "epicerie",
+   "link": "https://www.amazon.ca/dp/B0H5TMXMB7?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 2,
+   "doute": true,
+   "img": "/img/p/B0H5TMXMB7.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-under-armour-mens-woven-vital-workout-pants-pant-sale-35-50-2835399/",
+   "title": "Under Armour Mens Woven Vital Workout Pants Pant on sale $35($50)",
+   "price": 35.0,
+   "was": 50.0,
+   "votes": 6,
+   "posts": 4,
+   "time": "2026-12-04T05:13:01+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-under-armour-mens-woven-vital-workout-pants-pant-sale-35-50-2835399/",
+   "asin": "B082BD6K4N",
+   "pct": 30,
+   "cat": "mode",
+   "link": "https://www.amazon.ca/dp/B082BD6K4N?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B082BD6K4N.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-hako-g2-japanese-joinery-bed-frame-queen-630-39-2834451/",
    "title": "Hako G2 Japanese Joinery Bed Frame (Queen) - $630.39",
    "price": 630.39,
@@ -504,40 +540,22 @@
    "img": "/img/p/B0HNSTD1XW.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-chefman-1-2l-electric-tea-kettle-14-65-off-2835309/",
-   "title": "Chefman 1.2L Electric Tea Kettle - $14 (65% off)",
-   "price": 14.0,
-   "was": 40.0,
+   "url": "https://forums.redflagdeals.com/amazon-ca-wasoto-heated-glove-liners-89-99-40-2835273/",
+   "title": "WASOTO Heated Glove Liners $89.99 (-40%)",
+   "price": 89.99,
+   "was": 149.99,
    "votes": 5,
-   "posts": 4,
-   "time": "2026-12-03T16:34:37+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-chefman-1-2l-electric-tea-kettle-14-65-off-2835309/",
-   "asin": "B0H5TMXMB7",
-   "pct": 65,
-   "cat": "epicerie",
-   "link": "https://www.amazon.ca/dp/B0H5TMXMB7?tag=coupdecoeurqc-20",
+   "posts": 8,
+   "time": "2026-12-03T12:40:22+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-wasoto-heated-glove-liners-89-99-40-2835273/",
+   "asin": "B0HCHX948S",
+   "pct": 40,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0HCHX948S?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 2,
    "doute": true,
-   "img": "/img/p/B0H5TMXMB7.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-under-armour-mens-woven-vital-workout-pants-pant-sale-35-50-2835399/",
-   "title": "Under Armour Mens Woven Vital Workout Pants Pant on sale $35($50)",
-   "price": 35.0,
-   "was": 50.0,
-   "votes": 5,
-   "posts": 1,
-   "time": "2026-12-04T05:13:01+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-under-armour-mens-woven-vital-workout-pants-pant-sale-35-50-2835399/",
-   "asin": "B082BD6K4N",
-   "pct": 30,
-   "cat": "mode",
-   "link": "https://www.amazon.ca/dp/B082BD6K4N?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B082BD6K4N.jpg"
+   "img": "/img/p/B0HCHX948S.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-lego-friends-heartlake-city-ice-cream-truck-toy-14-38-2834497/",
@@ -558,22 +576,22 @@
    "img": "/img/p/B0DJ17HW5V.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-wasoto-heated-glove-liners-89-99-40-2835273/",
-   "title": "WASOTO Heated Glove Liners $89.99 (-40%)",
-   "price": 89.99,
-   "was": 149.99,
+   "url": "https://forums.redflagdeals.com/amazon-ca-amazon-fire-tv-cube-lowest-price-year-2835450/",
+   "title": "Amazon Fire TV Cube - lowest price in a year",
+   "price": 119.99,
+   "was": 249.99,
    "votes": 4,
-   "posts": 6,
-   "time": "2026-12-03T12:40:22+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-wasoto-heated-glove-liners-89-99-40-2835273/",
-   "asin": "B0HCHX948S",
-   "pct": 40,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0HCHX948S?tag=coupdecoeurqc-20",
+   "posts": 37,
+   "time": "2026-12-04T13:39:13+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-fire-tv-cube-lowest-price-year-2835450/",
+   "asin": "B09BZVX3J7",
+   "pct": 52,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B09BZVX3J7?tag=coupdecoeurqc-20",
    "deja": false,
-   "morts": 1,
-   "doute": true,
-   "img": "/img/p/B0HCHX948S.jpg"
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B09BZVX3J7.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-ninja-slushi-professional-frozen-drink-maker-fs301c-black-88-oz-279-99-38-off-2835019/",
@@ -594,6 +612,24 @@
    "img": "/img/p/B0D88SMLS2.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-timothys-extra-dark-roast-k-cup-coffee-pods-48-count-23-95-0-50-per-cup-2835471/",
+   "title": "Timothy's Extra Dark Roast K-Cup Coffee Pods, 48 Count - $23.95 ($0.50 per cup)",
+   "price": 23.95,
+   "was": 37.49,
+   "votes": 3,
+   "posts": 1,
+   "time": "2026-12-04T16:07:30+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-timothys-extra-dark-roast-k-cup-coffee-pods-48-count-23-95-0-50-per-cup-2835471/",
+   "asin": "B0851FS48T",
+   "pct": 36,
+   "cat": "epicerie",
+   "link": "https://www.amazon.ca/dp/B0851FS48T?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0851FS48T.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-zilla-reptile-terrarium-heavy-duty-screen-clips-2-pk-3-09-83-2835151/",
    "title": "Zilla Reptile Terrarium Heavy Duty Screen Clips 2-pk $3.09 (-83%)",
    "price": 3.09,
@@ -612,22 +648,22 @@
    "img": "/img/p/B00HLBO4LC.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-amazon-fire-tv-cube-lowest-price-year-2835450/",
-   "title": "Amazon Fire TV Cube - lowest price in a year",
-   "price": 119.99,
-   "was": 249.99,
+   "url": "https://forums.redflagdeals.com/amazon-ca-led-drawing-board-w-markers-19-99-2835484/",
+   "title": "LED Drawing Board /w Markers - $19.99",
+   "price": 19.99,
+   "was": 39.99,
    "votes": 2,
-   "posts": 34,
-   "time": "2026-12-04T13:39:13+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-fire-tv-cube-lowest-price-year-2835450/",
-   "asin": "B09BZVX3J7",
-   "pct": 52,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B09BZVX3J7?tag=coupdecoeurqc-20",
+   "posts": 2,
+   "time": "2026-12-04T17:35:46+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-led-drawing-board-w-markers-19-99-2835484/",
+   "asin": "B0FS1557RG",
+   "pct": 50,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0FS1557RG?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B09BZVX3J7.jpg"
+   "img": "/img/p/B0FS1557RG.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-elegoo-rapid-petg-black-filament-4kg-ci-49-49-72-99-2835127/",
@@ -646,24 +682,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0F3X3ZZCR.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-timothys-extra-dark-roast-k-cup-coffee-pods-48-count-23-95-0-50-per-cup-2835471/",
-   "title": "Timothy's Extra Dark Roast K-Cup Coffee Pods, 48 Count - $23.95 ($0.50 per cup)",
-   "price": 23.95,
-   "was": 37.49,
-   "votes": 1,
-   "posts": 1,
-   "time": "2026-12-04T16:07:30+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-timothys-extra-dark-roast-k-cup-coffee-pods-48-count-23-95-0-50-per-cup-2835471/",
-   "asin": "B0851FS48T",
-   "pct": 36,
-   "cat": "epicerie",
-   "link": "https://www.amazon.ca/dp/B0851FS48T?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0851FS48T.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-ice-maker-88-82-2834454/",
@@ -720,40 +738,40 @@
    "img": "/img/p/B0FJXSS3KW.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-north-face-baby-boys-glacier-full-zip-jacket-30-2835474/",
-   "title": "The North Face Baby-Boys Glacier Full Zip Jacket - $30",
-   "price": 30.0,
-   "was": 60.0,
+   "url": "https://forums.redflagdeals.com/amazon-ca-asus-marshmallow-keyboard-39-99-2835473/",
+   "title": "ASUS Marshmallow Keyboard - $39.99",
+   "price": 39.99,
+   "was": 70.0,
    "votes": 0,
    "posts": 1,
-   "time": "2026-12-04T16:22:51+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-north-face-baby-boys-glacier-full-zip-jacket-30-2835474/",
-   "asin": "B0F97KWYS5",
-   "pct": 50,
-   "cat": "enfants",
-   "link": "https://www.amazon.ca/dp/B0F97KWYS5?tag=coupdecoeurqc-20",
+   "time": "2026-12-04T16:21:25+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-asus-marshmallow-keyboard-39-99-2835473/",
+   "asin": "B0HDBHJKKR",
+   "pct": 43,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0HDBHJKKR?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B0F97KWYS5.jpg"
+   "img": "/img/p/B0HDBHJKKR.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-led-drawing-board-w-markers-19-99-2835484/",
-   "title": "LED Drawing Board /w Markers - $19.99",
-   "price": 19.99,
-   "was": 39.99,
+   "url": "https://forums.redflagdeals.com/amazon-ca-yes4all-ab-exercise-mat-abdominal-wedge-25-99-43-2835489/",
+   "title": "Yes4All Ab Exercise Mat Abdominal Wedge $25.99 (-43%)",
+   "price": 25.99,
+   "was": 45.47,
    "votes": 0,
-   "posts": 1,
-   "time": "2026-12-04T17:35:46+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-led-drawing-board-w-markers-19-99-2835484/",
-   "asin": "B0FS1557RG",
-   "pct": 50,
+   "posts": 2,
+   "time": "2026-12-04T19:11:34+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-yes4all-ab-exercise-mat-abdominal-wedge-25-99-43-2835489/",
+   "asin": "B07XT752P3",
+   "pct": 43,
    "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0FS1557RG?tag=coupdecoeurqc-20",
+   "link": "https://www.amazon.ca/dp/B07XT752P3?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B0FS1557RG.jpg"
+   "img": "/img/p/B07XT752P3.jpg"
   }
  ]
 }
