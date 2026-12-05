@@ -1,12 +1,12 @@
 {
- "date": "2026-12-04T19:14-04:00",
+ "date": "2026-12-04T22:04-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-11-28T00:01:29+00:00",
-    "2026-11-28T16:16:32+00:00"
+    "2026-11-28T16:16:32+00:00",
+    "2026-11-28T16:46:31+00:00"
    ],
    [
     "2026-12-04T17:35:46+00:00",
@@ -14,11 +14,11 @@
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   39,
+   38,
    16,
    [
-    "2026-11-28T00:01:29+00:00",
-    "2026-11-28T16:16:32+00:00"
+    "2026-11-28T16:16:32+00:00",
+    "2026-11-29T01:10:57+00:00"
    ],
    [
     "2026-12-04T19:11:34+00:00",
@@ -39,7 +39,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   40,
+   41,
    [
     "2026-11-26T21:53:24+00:00",
     "2026-11-26T22:30:24+00:00"
@@ -86,7 +86,7 @@
    ]
   ],
   "avant_filtre_date": 148,
-  "apres_filtre_date": 34
+  "apres_filtre_date": 33
  },
  "items": [
   {
@@ -94,7 +94,7 @@
    "title": "Gorilla Glue Super Glue Gel 15g, $5.25 ATL price",
    "price": 5.25,
    "was": 9.91,
-   "votes": 89,
+   "votes": 94,
    "posts": 21,
    "time": "2026-12-04T14:28:16+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-gorilla-glue-super-glue-gel-15g-5-25-atl-price-2835457/",
@@ -131,7 +131,7 @@
    "price": 129.69,
    "was": 270.0,
    "votes": 38,
-   "posts": 23,
+   "posts": 25,
    "time": "2026-12-02T16:29:02+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-leatherman-charge-tti-129-69-2835160/",
    "asin": "B003E1QPZG",
@@ -148,8 +148,8 @@
    "title": "83\" LG b5 OLED 2500$",
    "price": 2500.0,
    "was": 3500.0,
-   "votes": 30,
-   "posts": 25,
+   "votes": 29,
+   "posts": 27,
    "time": "2026-12-04T07:44:48+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-83-lg-b5-oled-2500-2835424/",
    "asin": "B0F8DR1KMY",
@@ -360,6 +360,24 @@
    "img": "/img/p/B00J9AANLS.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-amazon-fire-tv-cube-lowest-price-year-2835450/",
+   "title": "Amazon Fire TV Cube - lowest price in a year",
+   "price": 119.99,
+   "was": 249.99,
+   "votes": 10,
+   "posts": 42,
+   "time": "2026-12-04T13:39:13+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-fire-tv-cube-lowest-price-year-2835450/",
+   "asin": "B09BZVX3J7",
+   "pct": 52,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B09BZVX3J7?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B09BZVX3J7.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-lego-back-future-delorean-marty-doc-brown-2834699/",
    "title": "Lego - Back to the Future DeLorean, Marty and Doc Brown",
    "price": 23.87,
@@ -412,24 +430,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B09QQ15LZV.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-amazon-fire-tv-cube-lowest-price-year-2835450/",
-   "title": "Amazon Fire TV Cube - lowest price in a year",
-   "price": 119.99,
-   "was": 249.99,
-   "votes": 9,
-   "posts": 41,
-   "time": "2026-12-04T13:39:13+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-fire-tv-cube-lowest-price-year-2835450/",
-   "asin": "B09BZVX3J7",
-   "pct": 52,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B09BZVX3J7?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B09BZVX3J7.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-ugreen-magflow-25w-pocket-sized-2-1-foldable-charger-41-99-2835029/",
@@ -486,6 +486,24 @@
    "img": "/img/p/B082BD6K4N.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-led-drawing-board-w-markers-19-99-2835484/",
+   "title": "LED Drawing Board /w Markers - $19.99",
+   "price": 19.99,
+   "was": 39.99,
+   "votes": 6,
+   "posts": 6,
+   "time": "2026-12-04T17:35:46+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-led-drawing-board-w-markers-19-99-2835484/",
+   "asin": "B0FS1557RG",
+   "pct": 50,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0FS1557RG?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FS1557RG.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-wasoto-heated-glove-liners-89-99-40-2835273/",
    "title": "WASOTO Heated Glove Liners $89.99 (-40%)",
    "price": 89.99,
@@ -502,42 +520,6 @@
    "morts": 2,
    "doute": true,
    "img": "/img/p/B0HCHX948S.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-led-drawing-board-w-markers-19-99-2835484/",
-   "title": "LED Drawing Board /w Markers - $19.99",
-   "price": 19.99,
-   "was": 39.99,
-   "votes": 5,
-   "posts": 6,
-   "time": "2026-12-04T17:35:46+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-led-drawing-board-w-markers-19-99-2835484/",
-   "asin": "B0FS1557RG",
-   "pct": 50,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0FS1557RG?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FS1557RG.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-lego-friends-heartlake-city-ice-cream-truck-toy-14-38-2834497/",
-   "title": "LEGO Friends Heartlake City Ice Cream Truck Toy $14.38",
-   "price": 14.38,
-   "was": 24.99,
-   "votes": 4,
-   "posts": 0,
-   "time": "2026-11-28T00:01:29+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-lego-friends-heartlake-city-ice-cream-truck-toy-14-38-2834497/",
-   "asin": "B0DJ17HW5V",
-   "pct": 42,
-   "cat": "beaute",
-   "link": "https://www.amazon.ca/dp/B0DJ17HW5V?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0DJ17HW5V.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-ninja-slushi-professional-frozen-drink-maker-fs301c-black-88-oz-279-99-38-off-2835019/",
@@ -563,7 +545,7 @@
    "price": 23.95,
    "was": 37.49,
    "votes": 3,
-   "posts": 1,
+   "posts": 2,
    "time": "2026-12-04T16:07:30+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-timothys-extra-dark-roast-k-cup-coffee-pods-48-count-23-95-0-50-per-cup-2835471/",
    "asin": "B0851FS48T",
