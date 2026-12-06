@@ -1,6 +1,241 @@
 {
- "genere": "2026-12-06T21:32+00:00",
+ "genere": "2026-12-06T21:52+00:00",
  "produits": [
+  {
+   "asin": "B0H944JZHC",
+   "titre": "BUTFORFIT Montre intelligente avec écran tactile de 3,73 cm",
+   "prix_affiche": 39.98
+  },
+  {
+   "asin": "B0HNWDT1Y6",
+   "titre": "Haut-parleur Bluetooth portable, étanche IP7 pour l'extérieur 20 heures",
+   "prix_affiche": 39.99
+  },
+  {
+   "asin": "B0G4VC3NC5",
+   "titre": "Lefant Robot aspirateur et balai M5, aspiration 15 000 Pa, base à vidange",
+   "prix_affiche": 449.99
+  },
+  {
+   "asin": "B0GZ2P6YLT",
+   "titre": "Aspirateur balai sans fil pour la maison – Filtre HEPA, brosse anti-nœuds, 55 minutes",
+   "prix_affiche": 129.99
+  },
+  {
+   "asin": "B0BJQ7F16T",
+   "titre": "UGREEN Batterie externe pour ordinateur portable 145 W 25 000 mAh 3 ports",
+   "prix_affiche": 75.98
+  },
+  {
+   "asin": "B01M1SJNVU",
+   "titre": "Kit d'outil rotatif haute performance Dremel 4300-5/40 avec éclairage LED",
+   "prix_affiche": 98.0
+  },
+  {
+   "asin": "B0HBPYYF5H",
+   "titre": "UBDXBD Tablette Android 2026 avec clavier, tablette Android 16 11\"",
+   "prix_affiche": 159.99
+  },
+  {
+   "asin": "B09P51V2LH",
+   "titre": "Leebein Brosse de nettoyage rotative électrique, brosse de nettoyage sans fil",
+   "prix_affiche": 44.99
+  },
+  {
+   "asin": "B0BT4DP7SC",
+   "titre": "Logitech Pebble Keys 2 K380s Clavier Bluetooth sans fil – Graphite ton sur",
+   "prix_affiche": 34.99
+  },
+  {
+   "asin": "B08F8SN5BC",
+   "titre": "Fitnclean Vanille de Madagascar Grains de vanille de grade B (26 ea)| 11,4 cm – 14 cm",
+   "prix_affiche": 23.78
+  },
+  {
+   "asin": "B09YHBRHC4",
+   "titre": "Ecozy Réveil-matin avec simulateur d'aube pour gros dormeurs",
+   "prix_affiche": 44.63
+  },
+  {
+   "asin": "B00NKYYMAW",
+   "titre": "Mounting Dream Tilting TV Wall Mount for Most 37-90 Inch TVs up to 132lbs",
+   "prix_affiche": 32.27
+  },
+  {
+   "asin": "B0BQZCC69Y",
+   "titre": "Tiny Love Centre d'activités stationnaires 5 en 1 Here I Grow - Boho Chic",
+   "prix_affiche": 151.79
+  },
+  {
+   "asin": "B0CPSBD68W",
+   "titre": "Pack de 2 blocs de chargeur USB C, chargeur mural à double port de type C à charge",
+   "prix_affiche": 12.99
+  },
+  {
+   "asin": "B0D636PJ52",
+   "titre": "Life360 Tile Slim Lot de 2 localisateurs de portefeuille",
+   "prix_affiche": 43.99
+  },
+  {
+   "asin": "B0B647SQ52",
+   "titre": "Keurig K-Slim Cafetière à dosettes K-Cup à portion unique",
+   "prix_affiche": 94.99
+  },
+  {
+   "asin": "B09VK5GVVS",
+   "titre": "Réveil à projection, horloge numérique avec projecteur rotatif à 180°",
+   "prix_affiche": 23.99
+  },
+  {
+   "asin": "B0FH64RK6B",
+   "titre": "Holy Stone HS790 Drone avec caméra GPS 6K pour adultes, vidéo 4K/30FPS",
+   "prix_affiche": 349.0
+  },
+  {
+   "asin": "B09B2K1RZM",
+   "titre": "Maxi-Cosi Lara Poussette ultra compacte, adaptée au transport en avion et conforme pour",
+   "prix_affiche": 209.99
+  },
+  {
+   "asin": "B0GQT8DSLT",
+   "titre": "AVIKEN Protège-matelas imperméable, respirant et rafraîchissant pour grand",
+   "prix_affiche": 34.07
+  },
+  {
+   "asin": "B0FCXSFF8H",
+   "titre": "SIMIYA - Lot de 5 paires de chaussettes en laine mérinos extra épaisses, chaudes",
+   "prix_affiche": 19.98
+  },
+  {
+   "asin": "B09KGBWF4M",
+   "titre": "Kit de combustion du bois pour débutants – Cadeaux sympas – Projets d'artisanat",
+   "prix_affiche": 35.99
+  },
+  {
+   "asin": "B0113UZJE2",
+   "titre": "Etekcity Balance de cuisine numérique 5 kg",
+   "prix_affiche": 15.99
+  },
+  {
+   "asin": "B0GH74B9RQ",
+   "titre": "Hisense 55E7SF - Fire TV Smart Mini-LED 4K de 55 po (modèle 2026), couleur QLED",
+   "prix_affiche": 658.99
+  },
+  {
+   "asin": "B088CJ143C",
+   "titre": "Oral-B iO Gum & Sensitive Lot de 2 têtes de brosse à dents électrique pour un nettoyage",
+   "prix_affiche": 29.97
+  },
+  {
+   "asin": "B0C4BZ28PG",
+   "titre": "Barre de son Amazon Fire TV, comprenant des haut-parleurs 2.0",
+   "prix_affiche": 149.99
+  },
+  {
+   "asin": "B0CH33F5P2",
+   "titre": "UGREEN Chargeur portable magnétique 10 000 mAh 7,5 W avec PD 20 W",
+   "prix_affiche": 37.99
+  },
+  {
+   "asin": "B0GHQNYKH6",
+   "titre": "PetBusy Jouets pour chat avec [5000 mg A+herbe à chat naturelle et",
+   "prix_affiche": 12.91
+  },
+  {
+   "asin": "B0F446LYD5",
+   "titre": "Philips i9000 Prestige Rasoir électrique Bleu mystique",
+   "prix_affiche": 229.95
+  },
+  {
+   "asin": "B0CCCV8GR5",
+   "titre": "YOLOK Sapin de Noël artificiel de 1,8 m avec 1150 pointes de branches et support",
+   "prix_affiche": 69.98
+  },
+  {
+   "asin": "B0CL5FG7QJ",
+   "titre": "Garmin Xero® C1 Pro, chronographe compact, installation simple, lectures précises",
+   "prix_affiche": 549.99
+  },
+  {
+   "asin": "B0D3V3653P",
+   "titre": "V992 Voiture télécommandée transformable, voiture robot RC, échelle 1:14",
+   "prix_affiche": 47.49
+  },
+  {
+   "asin": "B0DZXK525Y",
+   "titre": "ECOVACS DEEBOT T80 Omni Aspirateur-balai et serpillière, aspiration de 18 000 Pa",
+   "prix_affiche": 474.99
+  },
+  {
+   "asin": "B0H5RJ2KHT",
+   "titre": "Lot de 42 000 strass multicolores en résine pour éblouissement, 3 mm",
+   "prix_affiche": 21.99
+  },
+  {
+   "asin": "B0BLMQ8BXB",
+   "titre": "HOTO Ensemble de tournevis électriques, 25 pièces",
+   "prix_affiche": 39.99
+  },
+  {
+   "asin": "B0D3C3DJ78",
+   "titre": "Gbnryg Détecteur de métaux pour adultes, étanche, 5 modes de détection",
+   "prix_affiche": 119.98
+  },
+  {
+   "asin": "B00EKT4MCY",
+   "titre": "Kiehl's Ultimate Strength Hand Salve",
+   "prix_affiche": 24.0
+  },
+  {
+   "asin": "B01MR5U5J2",
+   "titre": "De'Longhi : Dragon TRD40615ECA - appareil de chauffage électrique 1500 W",
+   "prix_affiche": 143.99
+  },
+  {
+   "asin": "B07X62WVM4",
+   "titre": "Cliganic USDA Baume à lèvres bio en sachet cadeau de Noël, coffret cadeau des Fêtes",
+   "prix_affiche": 11.99
+  },
+  {
+   "asin": "B0764HS4SL",
+   "titre": "Fullstar Pro Original - Hachoir à légumes et coupe-légumes en spirale - 4",
+   "prix_affiche": 39.99
+  },
+  {
+   "asin": "B0DYRDKGSM",
+   "titre": "Hisense 43R63N-43\" 4K UHD HDR LED Roku Smart TV-2024",
+   "prix_affiche": 479.95
+  },
+  {
+   "asin": "B086TVFX1D",
+   "titre": "Garmin Varia RTL515 Radar de recul pour vélo avec feu arrière",
+   "prix_affiche": 199.99
+  },
+  {
+   "asin": "B0FLYD1Z2P",
+   "titre": "Calendrier numérique, calendrier électronique de 54,9 cm et tableau des corvées",
+   "prix_affiche": 347.28
+  },
+  {
+   "asin": "B0CS6WVLJ7",
+   "titre": "KitchenAid KGC3155BM Cuiseur à riz et céréales 8 tasses",
+   "prix_affiche": 249.99
+  },
+  {
+   "asin": "B0DNQ8VPT7",
+   "titre": "ENJOYBASICS Étagère à chaussures extensible, 3 niveaux, de 45,2 à 83,21 cm",
+   "prix_affiche": 24.99
+  },
+  {
+   "asin": "B0H8D1R4X3",
+   "titre": "Softan Fleece Sheet Set, Soft Plush Bed Sheets, Full, Blue Plaid",
+   "prix_affiche": 54.64
+  },
+  {
+   "asin": "B0B2RF8T4G",
+   "titre": "Carreaux magnétiques, 100 blocs de construction, ensemble de construction aimants",
+   "prix_affiche": 47.98
+  },
   {
    "asin": "B0BHBYCLZM",
    "titre": "YMI Junior Full Leng pour femme",
@@ -8327,11 +8562,6 @@
    "prix_affiche": 89.99
   },
   {
-   "asin": "B01M1SJNVU",
-   "titre": "Kit d'outil rotatif haute performance Dremel 4300-5/40 avec éclairage LED",
-   "prix_affiche": 98.0
-  },
-  {
    "asin": "B0CTBCDD6D",
    "titre": "JBL Tune 720BT - Casque supra-auriculaire sans fil avec son JBL Pure Bass",
    "prix_affiche": 59.98
@@ -8530,11 +8760,6 @@
    "asin": "B0GZ2HX911",
    "titre": "Batterie externe 50 000 mAh, chargeur portable 95 W à charge rapide",
    "prix_affiche": 52.98
-  },
-  {
-   "asin": "B0BQZCC69Y",
-   "titre": "Tiny Love Centre d'activités stationnaires 5 en 1 Here I Grow - Boho Chic",
-   "prix_affiche": 151.79
   },
   {
    "asin": "B0BV19S4QW",
