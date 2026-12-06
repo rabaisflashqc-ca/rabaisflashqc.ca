@@ -729,14 +729,14 @@ def _bought(x): return _num(r"[Pp]lus de ([\d\s ]+?)\s*achet", x.get("why"))
 def _reviews(x): return _num(r"\(([\d\s ]+) avis\)", x.get("why"))
 
 def top5():
-    fp = fresh_strip(24)
+    fp = fresh_strip(30)
     if fp:
         TOP_ASINS.clear(); TOP_ASINS.update(x["asin"] for x in fp)
         n = len(fp)
-        cards = "".join(rfd_card(x, "🔥 Petit prix" if x["price"] <= 30 else "⭐ Grande marque") for x in fp)
+        cards = "".join(rfd_card(x, "🧸 Jouet à la mode" if x.get("_voie") == "j" else ("🔥 Petit prix" if x["price"] <= 30 else "⭐ Grande marque")) for x in fp)
         dup = cards.replace('<li class="deal', '<li aria-hidden="true" class="deal').replace('<a ', '<a tabindex="-1" ')
         return [], (f'<section class="topbox" id="top5" aria-label="Les gros rabais du moment"><h2>🔥 Les gros rabais du moment</h2>'
-                    f'<p class="topsub">{n} offres vérifiées aujourd\'hui, petits prix et grandes marques à plus de 150 $. Ça défile tout seul, touche une carte pour l\'arrêter. Ça change souvent!</p>'
+                    f'<p class="topsub">{n} offres vérifiées aujourd\'hui, jouets à la mode, grandes marques à plus de 150 $ et petits prix. Ça défile tout seul, touche une carte pour l\'arrêter. Ça change souvent!</p>'
                     f'<div class="stripw"><ol class="top5 strip" id="strip" aria-label="Offres du moment">{cards}{dup}</ol></div>'
                     '<div class="share">📣 Partage les rabais : '
                     '<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Frabaisflashqc.ca%2F" target="_blank" rel="noopener">Facebook</a>'
@@ -1138,9 +1138,13 @@ _GRANDES = re.compile(_TOP_MARQUES.pattern[:-3] + r"|roborock|eufy|anker|soundco
 
 _JUNK = re.compile(r"skin|sticker|decal|vinyl|étui|etui|\bcase\b|coque|protector|screen guard|cover for|housse pour|câble|cable|adapter|adaptateur|dock for|mount|support pour|oil filter|filtre|wall panel|socket|wrench|impact|spark|brake|gasket|bolt|hose|fitting|valve|bearing|piston|lug nut|replacement|compatible", re.I)
 
-def fresh_strip(n=24):
-    """Bande défilante de l'accueil (demande d'Alex du 29 nov.) : moitié PETITS PRIX (30 $ et moins, gros %) et moitié
-    GRANDES MARQUES à plus de 150 $, en alternance, avec photo, deals frais. Une marque et au plus 3 par catégorie."""
+_JOUETS = re.compile(r"LEGO|Hot Wheels|Barbie|Pok[ée]mon|Pat.?Patrouille|PAW Patrol|Playmobil|Nerf|Squishmallow|Fisher.?Price|VTech|Melissa ?& ?Doug|Magna.?Tiles|Funko|Bitzee|HEX ?Bots|Jouet|\bToys?\b|Monopoly|Jeu de soci|Board Game|Puzzle|Poupée|Peluche|Minecraft|Super Mario|Crayola|Play-?Doh|L\.O\.L|Gabby|Bluey|Spidey|Transformers|Tonka|Little Tikes|Step2|Radio Flyer|Bruder|Schleich|Ravensburger|3Doodler|Monster High|Thomas & Friends|Kpop Demon", re.I)
+_PAS_JOUET = re.compile(r"Dress|Costume|Boots|Sandals|Pyjama|Pajama|T-?Shirt|Sweat|Hoodie|Socks|Bas |Robe|pour homme|pour femme|Dog Toy|pour chien|Essentials Disney|Storage|Rug|Tapis|Curtain|Rideau", re.I)
+
+def fresh_strip(n=30):
+    """Bande défilante de l'accueil. Demande d'Alex (29 nov.) : petits prix et grandes marques à plus de 150 $.
+    Demande d'Alex (6 déc.) : plus de JOUETS à la mode pour attirer le clic des parents, et plus de produits à forte valeur.
+    Trois voies en alternance : grande marque > 150 $, jouet à la mode, petit prix de marque. Une marque par carte."""
     L = load_scan()
     now = datetime.datetime.now(datetime.timezone.utc)
     hors = HORS_SAISON(now)
@@ -1149,24 +1153,36 @@ def fresh_strip(n=24):
     _recent = [x for x in pool if (now - datetime.datetime.fromisoformat(x["seen"]).astimezone(datetime.timezone.utc)).total_seconds() < 30 * 3600]
     if len(_recent) >= 40: pool = _recent  # bannière : prix lus dans les dernières 30 h seulement
     propre = lambda x: "…" not in (x.get("title") or "") and not _JUNK.search(x.get("title") or "") and len(x.get("title") or "") >= 18
-    # fort potentiel de vente : grande marque reconnue, bon rabais, bonne commission, titre complet
-    small = sorted([x for x in pool if 10 <= x["price"] <= 30 and 30 <= x["pct"] <= 65 and propre(x) and _GRANDES.search(x.get("title") or "")],
+    lisible = lambda x: not _JUNK.search(x.get("title") or "") and len((x.get("title") or "").replace("…", "").strip()) >= 12
+    jouet = lambda x: bool(_JOUETS.search(x.get("title") or "")) and not _PAS_JOUET.search(x.get("title") or "")
+    # jouets : les rabais d'au moins 20 % sur 72 h (pas seulement 30 h), parce qu'ils sont rares dans les scans
+    pool_j = [x for x in L if rfd_ok(x, now, hors) and (x.get("pct") or 0) >= 20 and (x.get("price") or 0) >= 12
+              and (x.get("img_url") or x.get("img") or x.get("asin") in PHOTOS_OK)]
+    toys = sorted([x for x in pool_j if jouet(x) and lisible(x) and x["price"] <= 300 and x["pct"] <= 70],
+                  key=lambda x: (-(x["pct"] + min(x["price"], 150) / 5)))
+    small = sorted([x for x in pool if 10 <= x["price"] <= 30 and 30 <= x["pct"] <= 65 and propre(x) and _GRANDES.search(x.get("title") or "") and not jouet(x)
+                    and not re.search(r"Milwaukee Leather", x.get("title") or "", re.I)],
                    key=lambda x: -(x["pct"] + 3 * _comm(x)))
-    big = sorted([x for x in pool if x["price"] > 150 and 25 <= x["pct"] <= 60 and propre(x) and _GRANDES.search(x.get("title") or "")], key=lambda x: (-gain(x), -x["pct"]))
-    if len(small) + len(big) < 6: return []
+    # forte valeur : prix de plus de 100 $, sur les deals des 72 dernières heures (ils sont rares dans un seul scan)
+    big = sorted([x for x in pool_j if x["price"] > 100 and 25 <= x["pct"] <= 65 and lisible(x) and _GRANDES.search(x.get("title") or "")
+                  and not jouet(x) and not re.search(r"Milwaukee Leather", x.get("title") or "", re.I)],
+                 key=lambda x: (-gain(x), -x["pct"]))
+    if len(small) + len(big) + len(toys) < 6: return []
     picks, brands, cats = [], set(), {}
     def add(x, ccap):
         b, c = _marque_top(x), x["cat"]
         if x in picks or b in brands or cats.get(c, 0) >= ccap: return False
         picks.append(x); brands.add(b); cats[c] = cats.get(c, 0) + 1; return True
-    si, bi = iter(small), iter(big); half = n // 2
-    cnt = {"s": 0, "b": 0}
+    quota = {"b": round(n * .4), "j": round(n * .35), "s": n - round(n * .4) - round(n * .35)}
+    its = {"b": iter(big), "j": iter(toys), "s": iter(small)}
+    cnt = {"b": 0, "j": 0, "s": 0}
     while len(picks) < n:
         got = False
-        for key, it in (("b", bi), ("s", si)):  # alterne : une grande marque, un petit prix
-            if cnt[key] >= half: continue
-            for x in it:
-                if add(x, 4 if key == "s" else 3): cnt[key] += 1; got = True; break
+        for key in ("b", "j", "s"):  # alterne : grande marque, jouet, petit prix
+            if cnt[key] >= quota[key]: continue
+            for x in its[key]:
+                if add(x, 99 if key == "j" else (4 if key == "s" else 5)):
+                    x["_voie"] = key; cnt[key] += 1; got = True; break
         if not got: break
     return picks
 
