@@ -1,5 +1,5 @@
 {
- "date": "2026-12-05T21:13-04:00",
+ "date": "2026-12-05T23:12-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -14,8 +14,8 @@
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   33,
-   18,
+   32,
+   17,
    [
     "2026-11-29T15:32:31+00:00",
     "2026-11-29T17:24:40+00:00"
@@ -29,8 +29,8 @@
    44,
    16,
    [
-    "2026-11-30T23:12:30+00:00",
-    "2026-12-01T01:30:24+00:00"
+    "2026-11-30T00:57:18+00:00",
+    "2026-11-30T01:22:42+00:00"
    ],
    [
     "2026-12-05T13:07:15+00:00",
@@ -39,54 +39,54 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   42,
+   43,
    [
-    "2026-11-26T22:30:24+00:00",
-    "2026-11-26T23:03:39+00:00"
+    "2026-11-26T21:14:13+00:00",
+    "2026-11-26T21:53:24+00:00"
    ],
    [
-    "2026-11-30T00:57:18+00:00",
-    "2026-11-30T01:22:42+00:00"
+    "2026-11-29T15:32:31+00:00",
+    "2026-11-29T17:24:40+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-24T07:59:42+00:00",
-    "2026-11-24T12:19:43+00:00"
+    "2026-11-24T03:30:42+00:00",
+    "2026-11-24T07:33:09+00:00"
    ],
    [
-    "2026-11-26T21:14:13+00:00",
-    "2026-11-26T21:53:24+00:00"
+    "2026-11-26T20:12:48+00:00",
+    "2026-11-26T21:08:18+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-21T16:22:25+00:00",
-    "2026-11-21T16:47:06+00:00"
+    "2026-11-21T15:48:19+00:00",
+    "2026-11-21T16:17:59+00:00"
    ],
    [
-    "2026-11-24T03:30:42+00:00",
-    "2026-11-24T07:33:09+00:00"
+    "2026-11-24T02:57:30+00:00",
+    "2026-11-24T03:18:28+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-20T01:18:57+00:00",
-    "2026-11-20T01:27:26+00:00"
+    "2026-11-19T23:20:08+00:00",
+    "2026-11-19T23:22:04+00:00"
    ],
    [
-    "2026-11-21T15:48:19+00:00",
-    "2026-11-21T16:17:59+00:00"
+    "2026-11-21T14:51:42+00:00",
+    "2026-11-21T15:14:14+00:00"
    ]
   ],
-  "avant_filtre_date": 146,
-  "apres_filtre_date": 30
+  "avant_filtre_date": 147,
+  "apres_filtre_date": 29
  },
  "items": [
   {
@@ -108,6 +108,24 @@
    "img": "/img/p/B07W6C9R4K.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-leatherman-charge-tti-129-69-2835160/",
+   "title": "Leatherman charge+ TTI - $129.69",
+   "price": 129.69,
+   "was": 270.0,
+   "votes": 42,
+   "posts": 28,
+   "time": "2026-12-02T16:29:02+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-leatherman-charge-tti-129-69-2835160/",
+   "asin": "B003E1QPZG",
+   "pct": 52,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B003E1QPZG?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B003E1QPZG.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-oxo-salad-spinner-25-79-lowest-10-years-2834903/",
    "title": "OXO Salad Spinner $25.79 (Lowest in 10 years)",
    "price": 25.79,
@@ -124,24 +142,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B00004OCKR.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-leatherman-charge-tti-129-69-2835160/",
-   "title": "Leatherman charge+ TTI - $129.69",
-   "price": 129.69,
-   "was": 270.0,
-   "votes": 41,
-   "posts": 28,
-   "time": "2026-12-02T16:29:02+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-leatherman-charge-tti-129-69-2835160/",
-   "asin": "B003E1QPZG",
-   "pct": 52,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B003E1QPZG?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B003E1QPZG.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-83-lg-b5-oled-2500-2835424/",
@@ -198,14 +198,14 @@
    "img": "/img/p/B0CSFPL6JN.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-gorilla-glue-original-118ml-4-oz-8-51-single-use-coupon-2835464/",
-   "title": "Gorilla Glue Original 118ml/4 oz ($8.51 with single-use coupon)",
+   "url": "https://forums.redflagdeals.com/amazon-ca-gorilla-glue-original-118ml-4-oz-9-97-2835464/",
+   "title": "Gorilla Glue Original 118ml/4 oz ($9.97)",
    "price": 8.51,
    "was": 12.12,
    "votes": 18,
    "posts": 6,
    "time": "2026-12-04T15:09:21+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-gorilla-glue-original-118ml-4-oz-8-51-single-use-coupon-2835464/",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-gorilla-glue-original-118ml-4-oz-9-97-2835464/",
    "asin": "B07W8LJBWP",
    "pct": 30,
    "cat": "maison",
@@ -214,6 +214,42 @@
    "morts": 4,
    "doute": true,
    "img": "/img/p/B07W8LJBWP.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-columbia-mens-bugaboot-iii-sale-125-98-180-2835404/",
+   "title": "Columbia Men's Bugaboot III on sale $125.98($180)",
+   "price": 125.98,
+   "was": 180.0,
+   "votes": 13,
+   "posts": 2,
+   "time": "2026-12-04T05:22:49+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-columbia-mens-bugaboot-iii-sale-125-98-180-2835404/",
+   "asin": "B0CLWBDFM1",
+   "pct": 30,
+   "cat": "mode",
+   "link": "https://www.amazon.ca/dp/B0CLWBDFM1?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0CLWBDFM1.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-amazon-fire-tv-cube-lowest-price-year-2835450/",
+   "title": "Amazon Fire TV Cube - lowest price in a year",
+   "price": 119.99,
+   "was": 249.99,
+   "votes": 13,
+   "posts": 64,
+   "time": "2026-12-04T13:39:13+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-fire-tv-cube-lowest-price-year-2835450/",
+   "asin": "B09BZVX3J7",
+   "pct": 52,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B09BZVX3J7?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B09BZVX3J7.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-kids-lego-sets-20-25-off-under-10-2835128/",
@@ -234,48 +270,12 @@
    "img": "/img/p/B0FMS891HB.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-columbia-mens-bugaboot-iii-sale-125-98-180-2835404/",
-   "title": "Columbia Men's Bugaboot III on sale $125.98($180)",
-   "price": 125.98,
-   "was": 180.0,
-   "votes": 12,
-   "posts": 2,
-   "time": "2026-12-04T05:22:49+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-columbia-mens-bugaboot-iii-sale-125-98-180-2835404/",
-   "asin": "B0CLWBDFM1",
-   "pct": 30,
-   "cat": "mode",
-   "link": "https://www.amazon.ca/dp/B0CLWBDFM1?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0CLWBDFM1.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-amazon-fire-tv-cube-lowest-price-year-2835450/",
-   "title": "Amazon Fire TV Cube - lowest price in a year",
-   "price": 119.99,
-   "was": 249.99,
-   "votes": 12,
-   "posts": 64,
-   "time": "2026-12-04T13:39:13+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-fire-tv-cube-lowest-price-year-2835450/",
-   "asin": "B09BZVX3J7",
-   "pct": 52,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B09BZVX3J7?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B09BZVX3J7.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-keurig-brewer-cleaner-includes-14-oz-descaling-solution-9-98-2835275/",
    "title": "Keurig Brewer Cleaner Includes 14 oz. Descaling Solution - $9.98",
    "price": 9.98,
    "was": 15.98,
    "votes": 11,
-   "posts": 13,
+   "posts": 14,
    "time": "2026-12-03T13:39:30+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-keurig-brewer-cleaner-includes-14-oz-descaling-solution-9-98-2835275/",
    "asin": "B079G5MR3L",
@@ -491,7 +491,7 @@
    "price": 255.0,
    "was": 530.0,
    "votes": 3,
-   "posts": 5,
+   "posts": 6,
    "time": "2026-12-05T22:05:55+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-graco-4ever-car-seat-299-99-255-completion-discount-2835621/",
    "asin": "B09TRVX9CR",
@@ -538,24 +538,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07BLYMG6C.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-heceltt-403ft-1000-led-multicolor-christmas-string-lights-ci-24-99-50-off-2835574/",
-   "title": "Heceltt 403ft 1000 LED Multicolor Christmas String Lights – $24.99 (50% off)",
-   "price": 24.99,
-   "was": 49.98,
-   "votes": 2,
-   "posts": 7,
-   "time": "2026-12-05T04:57:11+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-heceltt-403ft-1000-led-multicolor-christmas-string-lights-ci-24-99-50-off-2835574/",
-   "asin": "B0H36W6VTF",
-   "pct": 50,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0H36W6VTF?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0H36W6VTF.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-elegoo-rapid-petg-black-filament-4kg-ci-49-49-72-99-2835127/",
