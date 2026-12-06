@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06T14:00-04:00",
+ "date": "2026-12-06T14:54-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -14,8 +14,8 @@
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   35,
-   20,
+   34,
+   21,
    [
     "2026-11-30T00:57:18+00:00",
     "2026-11-30T01:22:42+00:00"
@@ -27,7 +27,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   18,
+   19,
    [
     "2026-12-02T05:48:45+00:00",
     "2026-12-02T12:10:23+00:00"
@@ -85,8 +85,8 @@
     "2026-11-21T18:22:42+00:00"
    ]
   ],
-  "avant_filtre_date": 146,
-  "apres_filtre_date": 31
+  "avant_filtre_date": 145,
+  "apres_filtre_date": 30
  },
  "items": [
   {
@@ -149,7 +149,7 @@
    "price": 2500.0,
    "was": 3500.0,
    "votes": 30,
-   "posts": 29,
+   "posts": 30,
    "time": "2026-12-04T07:44:48+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-83-lg-b5-oled-2500-2835424/",
    "asin": "B0F8DR1KMY",
@@ -198,6 +198,24 @@
    "img": "/img/p/B07W8LJBWP.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-tapo-2k-pan-tilt-indoor-pet-camera-no-subscription-local-microsd-c210p2-sale-29-99-49-99-2835648/",
+   "title": "Tapo 2K Pan/Tilt Indoor Pet Camera, No Subscription, local microSD C210P2 on sale $29.99($49.99)",
+   "price": 29.99,
+   "was": 49.99,
+   "votes": 19,
+   "posts": 13,
+   "time": "2026-12-06T06:33:59+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-tapo-2k-pan-tilt-indoor-pet-camera-no-subscription-local-microsd-c210p2-sale-29-99-49-99-2835648/",
+   "asin": "B09Y8TLP25",
+   "pct": 40,
+   "cat": "animaux",
+   "link": "https://www.amazon.ca/dp/B09Y8TLP25?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B09Y8TLP25.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-hex-bots-glow-dark-wall-crawler-gecko-remote-control-toy-2835164/",
    "title": "HEX Bots Glow-in-the-Dark Wall Crawler Gecko Remote Control Toy",
    "price": 19.97,
@@ -214,24 +232,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0CSFPL6JN.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-tapo-2k-pan-tilt-indoor-pet-camera-no-subscription-local-microsd-c210p2-sale-29-99-49-99-2835648/",
-   "title": "Tapo 2K Pan/Tilt Indoor Pet Camera, No Subscription, local microSD C210P2 on sale $29.99($49.99)",
-   "price": 29.99,
-   "was": 49.99,
-   "votes": 17,
-   "posts": 10,
-   "time": "2026-12-06T06:33:59+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-tapo-2k-pan-tilt-indoor-pet-camera-no-subscription-local-microsd-c210p2-sale-29-99-49-99-2835648/",
-   "asin": "B09Y8TLP25",
-   "pct": 40,
-   "cat": "animaux",
-   "link": "https://www.amazon.ca/dp/B09Y8TLP25?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B09Y8TLP25.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-amazon-fire-tv-cube-lowest-price-year-2835450/",
@@ -257,7 +257,7 @@
    "price": 125.98,
    "was": 180.0,
    "votes": 13,
-   "posts": 2,
+   "posts": 3,
    "time": "2026-12-04T05:22:49+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-columbia-mens-bugaboot-iii-sale-125-98-180-2835404/",
    "asin": "B0CLWBDFM1",
@@ -329,7 +329,7 @@
    "price": 35.0,
    "was": 50.0,
    "votes": 10,
-   "posts": 6,
+   "posts": 7,
    "time": "2026-12-04T05:13:01+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-under-armour-mens-woven-vital-workout-pants-pant-sale-35-50-2835399/",
    "asin": "B082BD6K4N",
@@ -436,7 +436,7 @@
    "title": "Timothy's Extra Dark Roast K-Cup Coffee Pods, 48 Count - $23.95 ($0.50 per cup)",
    "price": 23.95,
    "was": 37.49,
-   "votes": 5,
+   "votes": 6,
    "posts": 4,
    "time": "2026-12-04T16:07:30+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-timothys-extra-dark-roast-k-cup-coffee-pods-48-count-23-95-0-50-per-cup-2835471/",
@@ -468,24 +468,6 @@
    "img": "/img/p/B0HCHX948S.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-graco-4ever-car-seat-299-99-255-completion-discount-2835621/",
-   "title": "Graco 4ever car seat $299.99 ($255 completion discount)",
-   "price": 255.0,
-   "was": 530.0,
-   "votes": 4,
-   "posts": 6,
-   "time": "2026-12-05T22:05:55+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-graco-4ever-car-seat-299-99-255-completion-discount-2835621/",
-   "asin": "B09TRVX9CR",
-   "pct": 52,
-   "cat": "plein-air",
-   "link": "https://www.amazon.ca/dp/B09TRVX9CR?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B09TRVX9CR.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-ninja-slushi-professional-frozen-drink-maker-fs301c-black-88-oz-279-99-38-off-2835019/",
    "title": "Ninja SLUSHi Professional Frozen Drink Maker (FS301C, Black, 88 oz) - $279.99 (38% off)",
    "price": 279.99,
@@ -502,6 +484,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0D88SMLS2.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-graco-4ever-car-seat-299-99-255-completion-discount-2835621/",
+   "title": "Graco 4ever car seat $299.99 ($255 completion discount)",
+   "price": 255.0,
+   "was": 530.0,
+   "votes": 3,
+   "posts": 6,
+   "time": "2026-12-05T22:05:55+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-graco-4ever-car-seat-299-99-255-completion-discount-2835621/",
+   "asin": "B09TRVX9CR",
+   "pct": 52,
+   "cat": "plein-air",
+   "link": "https://www.amazon.ca/dp/B09TRVX9CR?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B09TRVX9CR.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-zilla-reptile-terrarium-heavy-duty-screen-clips-2-pk-3-09-83-2835151/",
@@ -610,24 +610,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B00169VA9O.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-samsung-galaxy-tab-s10-fe-gray-128gb-cad-version-sale-499-98-779-99-2835656/",
-   "title": "Samsung Galaxy Tab S10 FE Gray 128GB (CAD Version) on sale $ 499.98($779.99)",
-   "price": 499.98,
-   "was": 779.99,
-   "votes": 0,
-   "posts": 4,
-   "time": "2026-12-06T07:22:53+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-samsung-galaxy-tab-s10-fe-gray-128gb-cad-version-sale-499-98-779-99-2835656/",
-   "asin": "B0F1DBMHNV",
-   "pct": 36,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0F1DBMHNV?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0F1DBMHNV.jpg"
   }
  ]
 }
