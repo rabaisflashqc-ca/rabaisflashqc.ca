@@ -1,6 +1,26 @@
 {
- "genere": "2026-12-07T15:32+00:00",
+ "genere": "2026-12-07T16:06+00:00",
  "produits": [
+  {
+   "asin": "B09LD8T445",
+   "titre": "Philips Sonicare Philips Sonicare 4100 Rechargeable Electric Toothbrush, 1 Brush Head, White | 700% More Plaque Removal¹, Press",
+   "prix_affiche": 49.95
+  },
+  {
+   "asin": "B09LD7WRVS",
+   "titre": "Philips Sonicare Philips Sonicare 4100 Rechargeable Electric Toothbrush, 1 Brush Head, Black | 700% More Plaque Removal¹, Press",
+   "prix_affiche": 49.95
+  },
+  {
+   "asin": "B0HDZNY7PH",
+   "titre": "LONKEEN 5D Electric Shaver for Men: IPX7 Waterproof Wet or Dry | USB Fast Charge for Travel - Pop-up Trimmer & Precise",
+   "prix_affiche": 49.99
+  },
+  {
+   "asin": "B00006ANDK",
+   "titre": "Oral-B Oral-B Sensitive Gum Care, Replacement Brush Heads, 3 Counts",
+   "prix_affiche": 19.97
+  },
   {
    "asin": "B0CPT8W3RV",
    "titre": "grace & stella grace & stella Under Eye Masks With Retinol - Revitalizing Under Eye Patches for The Wrinkles & Dark Circles -",
@@ -10,21 +30,6 @@
    "asin": "B0FJSNWNLW",
    "titre": "grace & stella grace and stella Eye Roller with Cooling Metal Rollerball - Under Eye Cream for Dark Circles - With Caffeine a",
    "prix_affiche": 9.45
-  },
-  {
-   "asin": "B0C6XJMSGP",
-   "titre": "Botanic Hearth Botanic Hearth Rosemary Hair Oil for Hair & Scalp, 6.7 Fl Oz | Lightweight Hair Oil for Daily Hair Care, Suita",
-   "prix_affiche": 17.99
-  },
-  {
-   "asin": "B014E2D6BY",
-   "titre": "grace & stella grace & stella Under Eye Mask - Birthday Gifts for Women, Gifts for Mom, Under Eye Patches to Reduce Dark Circ",
-   "prix_affiche": 19.45
-  },
-  {
-   "asin": "B0D9PMVR92",
-   "titre": "grace & stella grace & stella Under Eye Brightener Roller - Airplane Travel Essentials - Travel Size Toiletries - Retinol & C",
-   "prix_affiche": 9.7
   },
   {
    "asin": "B0GY5Z5BT4",
@@ -42,6 +47,11 @@
    "prix_affiche": 39.99
   },
   {
+   "asin": "B0H9XVBNB7",
+   "titre": "Monster ‌Monster Mission 300 Wireless Gaming Headset, 2.4GHz & Bluetooth Low Latency, 7.1 Surround Sound, Audio Positi",
+   "prix_affiche": 59.99
+  },
+  {
    "asin": "B0F7Z43QKK",
    "titre": "Amazon Amazon Fire TV Stick 4K Plus (newest model), streaming device, hundreds of thousands of movies and TV episodes",
    "prix_affiche": 44.99
@@ -52,9 +62,24 @@
    "prix_affiche": 31.99
   },
   {
+   "asin": "B0DQXNCHDX",
+   "titre": "HOSHANHO HOSHANHO 5 Pieces Knife Set, Professional Ultra Sharp Kitchen Knife Sets | Japanese High Carbon Stainless Stee",
+   "prix_affiche": 125.35
+  },
+  {
+   "asin": "B0CKMF6GPZ",
+   "titre": "HOSHANHO HOSHANHO Fillet Knife 7 Inch, Super Sharp Japanese Fish Boning Knife | Professional High Carbon Stainless Stee",
+   "prix_affiche": 37.98
+  },
+  {
    "asin": "B09BZVX3J7",
    "titre": "Amazon Amazon Fire TV Cube (newest model), Hands-free streaming device with Alexa, Wi-Fi 6E, 4K Ultra HD, find shows",
    "prix_affiche": 119.99
+  },
+  {
+   "asin": "B0BSGQL41X",
+   "titre": "Sony Sony WH-CH520 Wireless On-Ear Bluetooth Headphones with Mic, Cappuccino | Comfortable Lightweight Design, Up t",
+   "prix_affiche": 48.0
   },
   {
    "asin": "B0H96FFSY6",
@@ -67,6 +92,31 @@
    "prix_affiche": 93.99
   },
   {
+   "asin": "B0GZ2P6YLT",
+   "titre": "Ernamol Cordless Stick Vacuum Cleaner for Home: 550W 50KPa 56 Min Runtime,Powerful Suction with HEPA Filter, Anti-Tang",
+   "prix_affiche": 129.99
+  },
+  {
+   "asin": "B0D4Z9C562",
+   "titre": "BOSE Bose QuietComfort Headphones - Wireless Bluetooth Headphones, Active Over Ear Noise Cancelling and Mic, USB-C",
+   "prix_affiche": 249.0
+  },
+  {
+   "asin": "B0DZHR44J9",
+   "titre": "BOSE Bose QuietComfort Headphones - Wireless Bluetooth Headphones, Active Over Ear Noise Cancelling and Mic, USB-C",
+   "prix_affiche": 249.0
+  },
+  {
+   "asin": "B0G3S46MSK",
+   "titre": "Bluey Bluey Fuzzies Advent Calendar Pack, 8 Exclusive Collectible Mini-Figures with Flocked Finish, Incl. Stickers,",
+   "prix_affiche": 15.0
+  },
+  {
+   "asin": "B0BJQ7F16T",
+   "titre": "UGREEN UGREEN 145W Laptop Power Bank 25000mAh, 3-Port Portable Charger USB C | PD3.1 Fast Charge 2C1A Compatible with",
+   "prix_affiche": 75.98
+  },
+  {
    "asin": "B0G4XM6T36",
    "titre": "Melissa & Doug Melissa & Doug Disney Mickey & Friends 3-in-1 Take-Along Wooden Toy | Portable Wooden House, 6 Disney Figures,",
    "prix_affiche": 28.05
@@ -75,6 +125,21 @@
    "asin": "B0CTBCDD6D",
    "titre": "JBL JBL Tune 720BT - Wireless Over-Ear Headphones with JBL Pure Bass Sound, Bluetooth 5.3, Up to 76H Battery Life",
    "prix_affiche": 59.98
+  },
+  {
+   "asin": "B0HBPYYF5H",
+   "titre": "UBDXBD 2026 Android Tablet with Keyboard, 11 inch Android 16 Tablet | 32GB+128GB+1TB Expand, Electronic Tablet with O",
+   "prix_affiche": 159.99
+  },
+  {
+   "asin": "B0FJMVXCKX",
+   "titre": "Jazwares Star Wars Micro Galaxy Squadron Fiend Fighter",
+   "prix_affiche": 23.03
+  },
+  {
+   "asin": "B0FK1BMRQT",
+   "titre": "Mattel Brick Shop Mattel Brick Shop Masters of the Universe Battle of Castle Grayskull | Building Set, 867 Pieces and 16 Figures",
+   "prix_affiche": 49.99
   },
   {
    "asin": "B0DHLHMK9V",
@@ -87,14 +152,24 @@
    "prix_affiche": 79.99
   },
   {
+   "asin": "B09TRVX9CR",
+   "titre": "Graco Graco 4Ever All-in-One Convertible Car Seat, 4-in-1 Baby to Big Kid Car Seat from 1.8-54 kg (4-120 lb), Protec",
+   "prix_affiche": 299.97
+  },
+  {
    "asin": "B0FQQTN6L7",
    "titre": "Keurig Keurig K-Mini Go Single Serve K-Cup Pod Coffee Maker, 1.24 L removable reservoir, Gray",
    "prix_affiche": 69.99
   },
   {
-   "asin": "B08FDPW8KR",
-   "titre": "Ortizan Ortizan Portable Bluetooth Speaker, IPX7 Waterproof Wireless Shower Speaker | 24W Loud Stereo Sound, Deep Bass",
-   "prix_affiche": 41.98
+   "asin": "B08DBM534X",
+   "titre": "Bissell BISSELL SpotClean ProHeat Portable Carpet & Upholstery Cleaner, 2694B | HydroRinse Self-Cleaning Tool, HeatWav",
+   "prix_affiche": 89.99
+  },
+  {
+   "asin": "B0DMSPF13X",
+   "titre": "TOSY TOSY Magnet Pyramid Glow - 1 Billion Shapes, 12-Piece Transformable Cube, Glowing Magnetic Creative Puzzle, UV",
+   "prix_affiche": 25.64
   },
   {
    "asin": "B0DPRDW9X5",
@@ -102,24 +177,29 @@
    "prix_affiche": 24.98
   },
   {
-   "asin": "B0FMYYFBQ2",
-   "titre": "LEGO LEGO Speed Champions F1 ACADEMY LEGO Race Car 77258 | Building Toys for Boys & Girls, Ages 10+, Toy Race Car f",
-   "prix_affiche": 23.72
+   "asin": "B0G2P7GBX7",
+   "titre": "Transformers Transformers Collaborative Hot Wheels® x Transformers GT-Scorcher, Deluxe Class 5-Inch Robot Action Figure Con",
+   "prix_affiche": 24.98
   },
   {
-   "asin": "B0B647SQ52",
-   "titre": "Keurig Keurig K-Slim Single Serve K-Cup Pod Coffee Maker, Featuring Simple Push Button Controls and MultiStream Techn",
-   "prix_affiche": 94.99
+   "asin": "B00Z0UWV98",
+   "titre": "Logitech G Logitech G920 Racing Wheel and Pedals for Xbox X|S/Xbox One/PC | Stainless steel paddle shifters, leather stee",
+   "prix_affiche": 269.99
   },
   {
-   "asin": "B0D8P3VZ3L",
-   "titre": "Artecho Artecho Acrylic Paint Pens 24 Colors | Dual Tip Acrylic Paint Markers with Brush Tip and Fine Tip for Rock Pai",
-   "prix_affiche": 11.96
+   "asin": "B09B2K1RZM",
+   "titre": "Maxi-Cosi Maxi-Cosi Lara Ultra Compact Travel Stroller, Black | Ultra-compact stroller with one-hand fold, carry-on-frie",
+   "prix_affiche": 209.99
   },
   {
-   "asin": "B0BT8BKJX7",
-   "titre": "Playmobil Playmobil Tactical Unit - Rescue Aircraft",
-   "prix_affiche": 93.88
+   "asin": "B0BHHGVF82",
+   "titre": "Graco Graco SlimFit3 LX 3-in-1 Car Seat ft. Anti-Rebound Bar, Baby to Big Kid Car Seat, 2.2-45 kg (4-100 lb), Gotham",
+   "prix_affiche": 349.0
+  },
+  {
+   "asin": "B0GPS6M8B9",
+   "titre": "YETI YETI Hopper M30 Portable Soft Cooler with MagShield Access, Classic Navy",
+   "prix_affiche": 340.8
   },
   {
    "asin": "B0HFQ6D2DG",
@@ -127,14 +207,19 @@
    "prix_affiche": 79.99
   },
   {
-   "asin": "B09J1FK7RK",
-   "titre": "Tyawon Glass Battery Operated LED Flameless Candles with Remote and Timer, Real Wax Candles Warm Color Flickering Lig",
-   "prix_affiche": 29.68
+   "asin": "B08CSDRB6H",
+   "titre": "Nestle NESTLE Full Size KitKat, Aero, Coffee Crisp & Smarties, 638 g | Individually Wrapped, Prepared in Canada",
+   "prix_affiche": 14.44
   },
   {
    "asin": "B088CJ143C",
    "titre": "Oral-B Oral-B iO Gum & Sensitive Replacement Brush Heads, Electric Toothbrush Heads for Gentle Cleaning & Sensitive G",
    "prix_affiche": 29.97
+  },
+  {
+   "asin": "B0DNRDML7Z",
+   "titre": "Maxi-Cosi Maxi-Cosi Zelia Luxe 5-in-1 Modular Travel System – Bassalt Black | Carriage Mode, Reversible Toddler Seat, Mi",
+   "prix_affiche": 674.99
   },
   {
    "asin": "B09H1X3T2F",
