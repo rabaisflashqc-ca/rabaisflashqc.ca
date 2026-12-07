@@ -14,8 +14,8 @@ TOKEN_URL = "https://api.amazon.com/auth/o2/token"
 API = "https://creatorsapi.amazon/catalog/v1"
 MIN_SAVING = 20      # rabais minimum par défaut (%)
 PER_SEARCH = 10      # produits par recherche
-MAX_TOTAL = 80       # plafond de deals automatiques sur le site
-QUOTA = {"luxe": 35, "volume": 45}   # équilibre : grosses commissions + gros volume
+MAX_TOTAL = 700      # plafond de deals automatiques sur le site
+QUOTA = {"luxe": 250, "volume": 450}   # équilibre : grosses commissions + gros volume
 
 # STRATÉGIE
 # luxe   : forte commission (beauté de luxe, mode, bijoux, montres, bagages) et panier élevé.
@@ -86,6 +86,7 @@ RESOURCES = ["itemInfo.title", "itemInfo.byLineInfo", "images.primary.large", "o
              "offersV2.listings.dealDetails", "offersV2.listings.availability", "offersV2.listings.isBuyBoxWinner"]
 
 
+PAGES = 3            # pages de résultats par recherche (10 produits chacune)
 PAUSE = 1.5          # secondes entre deux recherches (limite Amazon : environ 1 requête/seconde)
 
 
@@ -163,40 +164,48 @@ def main():
     today = datetime.date.today().isoformat()
     found, seen, ok, lim = [], set(), 0, 0
     for tier, cat, kw, minpct, badge in searches(datetime.date.today().month):
-        body = {"partnerTag": TAG, "marketplace": MARKET, "keywords": kw, "itemCount": PER_SEARCH,
-                "minSavingPercent": minpct, "resources": RESOURCES}
-        try:
-            res = post_retry(f"{API}/searchItems", body, headers)
-        except urllib.error.HTTPError as e:
-            msg = e.read()[:300]
-            if b"AssociateNotEligible" in msg:
-                print("Compte pas encore admissible a l'API (10 ventes qualifiees sur 30 jours requises). Deals du site inchanges.")
-                print("Reponse Amazon :", msg.decode("utf-8", "replace")[:250])
-                return
-            print(f"[{kw}] erreur {e.code} :", msg)
-            if e.code == 429:
-                lim += 1
-                if lim >= 5:
-                    print("Trop de refus 429 de suite : arrêt, deals du site inchangés pour ce passage.")
-                    break
-            time.sleep(PAUSE); continue
-        except Exception as e:
-            print(f"[{kw}] erreur :", e); time.sleep(PAUSE); continue
-        ok += 1; lim = 0
-        time.sleep(PAUSE)
-        for it in dig(res, "searchResult", "items") or []:
-            d = to_deal(it, cat, today, tier, minpct, badge)
-            if d and d["asin"] not in seen:
-                seen.add(d["asin"]); found.append(d)
+        stop = False
+        for page in range(1, PAGES + 1):
+            body = {"partnerTag": TAG, "marketplace": MARKET, "keywords": kw, "itemCount": PER_SEARCH,
+                    "itemPage": page, "minSavingPercent": min(minpct, 20), "resources": RESOURCES}
+            try:
+                res = post_retry(f"{API}/searchItems", body, headers)
+            except urllib.error.HTTPError as e:
+                msg = e.read()[:300]
+                if b"AssociateNotEligible" in msg:
+                    print("Compte pas encore admissible a l'API. Deals du site inchanges.")
+                    print("Reponse Amazon :", msg.decode("utf-8", "replace")[:250])
+                    return
+                print(f"[{kw}] p{page} erreur {e.code} :", msg)
+                if e.code == 429:
+                    lim += 1
+                    if lim >= 5:
+                        print("Trop de refus 429 de suite : arrêt de ce passage.")
+                        stop = True
+                time.sleep(PAUSE); break
+            except Exception as e:
+                print(f"[{kw}] p{page} erreur :", e); time.sleep(PAUSE); break
+            ok += 1; lim = 0
+            items = dig(res, "searchResult", "items")
+            items = items if isinstance(items, list) else ([] if not items else [items])
+            for it in items:
+                d = to_deal(it, cat, today, tier, minpct, badge)
+                if d and d["asin"] not in seen:
+                    seen.add(d["asin"]); found.append(d)
+            time.sleep(PAUSE)
+            if len(items) < PER_SEARCH:
+                break
+        if stop:
+            break
     if ok == 0:
         print("Aucune recherche n'a fonctionne : deals du site inchanges.")
         return
-    # Chaque niveau garde ses meilleurs rabais, avec un maximum de 8 par catégorie pour garder le site varié
+    # Chaque niveau garde ses meilleurs rabais, avec un maximum de 40 par catégorie pour garder le site varié
     keep = []
     for tier, n in QUOTA.items():
         per_cat = {}
         for d in sorted((d for d in found if d["tier"] == tier), key=lambda d: -d["pct"]):
-            if per_cat.get(d["cat"], 0) < 8 and len([k for k in keep if k["tier"] == tier]) < n:
+            if per_cat.get(d["cat"], 0) < 40 and len([k for k in keep if k["tier"] == tier]) < n:
                 per_cat[d["cat"]] = per_cat.get(d["cat"], 0) + 1; keep.append(d)
     found = keep[:MAX_TOTAL]
     data = json.loads((ROOT / "data.json").read_text())
