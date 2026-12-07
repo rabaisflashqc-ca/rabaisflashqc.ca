@@ -5,7 +5,7 @@ Lit les identifiants dans les variables d'environnement AMZ_CLIENT_ID et
 AMZ_CLIENT_SECRET (Secrets GitHub). Ne touche pas aux deals ajoutés à la main :
 seuls les deals marqués "source": "api" sont remplacés à chaque passage.
 """
-import json, os, sys, datetime, pathlib, urllib.request, urllib.error
+import json, os, sys, time, datetime, pathlib, urllib.request, urllib.error
 
 ROOT = pathlib.Path(__file__).parent
 TAG = "coupdecoeurqc-20"
@@ -24,6 +24,13 @@ QUOTA = {"luxe": 35, "volume": 45}   # équilibre : grosses commissions + gros v
 #          pour que le rabais saute aux yeux.
 # Format : (niveau, catégorie du site, mots-clés, rabais minimum, badge)
 BASE = [
+    # JOUETS · pour la page /jouets/ (volume, rabais visible)
+    ("volume", "jouets", "LEGO", 15, ""), ("volume", "jouets", "Playmobil", 15, ""),
+    ("volume", "jouets", "Hot Wheels", 15, ""), ("volume", "jouets", "Barbie", 15, ""),
+    ("volume", "jouets", "Fisher-Price bébé", 15, ""), ("volume", "jouets", "casse-tête Ravensburger", 15, ""),
+    ("volume", "jouets", "jeu de société famille", 15, ""), ("volume", "jouets", "Nerf", 15, ""),
+    ("volume", "jouets", "Melissa & Doug", 15, ""), ("volume", "jouets", "Crayola", 15, ""),
+    ("volume", "gaming", "manette PS5 Xbox", 15, ""), ("volume", "gaming", "jeux vidéo Nintendo Switch", 15, ""),
     # LUXE · beauté (la catégorie la plus payante)
     ("luxe", "beaute", "Clarins", 15, ""), ("luxe", "beaute", "Lancôme", 15, ""),
     ("luxe", "beaute", "Kiehl's", 15, ""), ("luxe", "beaute", "Clinique", 15, ""),
@@ -79,11 +86,29 @@ RESOURCES = ["itemInfo.title", "itemInfo.byLineInfo", "images.primary.large", "o
              "offersV2.listings.dealDetails", "offersV2.listings.availability", "offersV2.listings.isBuyBoxWinner"]
 
 
+PAUSE = 1.5          # secondes entre deux recherches (limite Amazon : environ 1 requête/seconde)
+
+
 def post(url, body, headers):
     req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
                                  headers={"Content-Type": "application/json", **headers})
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.loads(r.read())
+
+
+def post_retry(url, body, headers, essais=4):
+    """Comme post(), mais attend et recommence quand Amazon répond 429 (trop de requêtes)."""
+    for n in range(essais):
+        try:
+            return post(url, body, headers)
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or n == essais - 1:
+                raise
+            try:
+                attente = float(e.headers.get("Retry-After") or 0)
+            except ValueError:
+                attente = 0
+            time.sleep(max(attente, 3 * (2 ** n)))
 
 
 def token():
@@ -136,22 +161,29 @@ def main():
         print("Échec de l'authentification Amazon :", e.code, e.read()[:300]); return
     headers = {"Authorization": f"Bearer {bearer}", "x-marketplace": MARKET}
     today = datetime.date.today().isoformat()
-    found, seen, ok = [], set(), 0
+    found, seen, ok, lim = [], set(), 0, 0
     for tier, cat, kw, minpct, badge in searches(datetime.date.today().month):
         body = {"partnerTag": TAG, "marketplace": MARKET, "keywords": kw, "itemCount": PER_SEARCH,
                 "minSavingPercent": minpct, "resources": RESOURCES}
         try:
-            res = post(f"{API}/searchItems", body, headers)
+            res = post_retry(f"{API}/searchItems", body, headers)
         except urllib.error.HTTPError as e:
             msg = e.read()[:300]
             if b"AssociateNotEligible" in msg:
                 print("Compte pas encore admissible a l'API (10 ventes qualifiees sur 30 jours requises). Deals du site inchanges.")
                 print("Reponse Amazon :", msg.decode("utf-8", "replace")[:250])
                 return
-            print(f"[{kw}] erreur {e.code} :", msg); continue
+            print(f"[{kw}] erreur {e.code} :", msg)
+            if e.code == 429:
+                lim += 1
+                if lim >= 5:
+                    print("Trop de refus 429 de suite : arrêt, deals du site inchangés pour ce passage.")
+                    break
+            time.sleep(PAUSE); continue
         except Exception as e:
-            print(f"[{kw}] erreur :", e); continue
-        ok += 1
+            print(f"[{kw}] erreur :", e); time.sleep(PAUSE); continue
+        ok += 1; lim = 0
+        time.sleep(PAUSE)
         for it in dig(res, "searchResult", "items") or []:
             d = to_deal(it, cat, today, tier, minpct, badge)
             if d and d["asin"] not in seen:
