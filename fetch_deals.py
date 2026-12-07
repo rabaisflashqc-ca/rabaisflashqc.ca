@@ -78,8 +78,20 @@ SEASON = {
 }
 
 
+def _extra():
+    f = ROOT / "mots_cles_api.json"
+    try:
+        return [(t, c, k, m, "") for t, c, k, m in json.loads(f.read_text())]
+    except Exception:
+        return []
+
+
 def searches(month):
-    return BASE + SEASON.get(month, [])
+    vus, out = set(), []
+    for s in BASE + SEASON.get(month, []) + _extra():
+        if s[2].lower() not in vus:
+            vus.add(s[2].lower()); out.append(s)
+    return out
 
 
 RESOURCES = ["itemInfo.title", "itemInfo.byLineInfo", "images.primary.large", "offersV2.listings.price",
