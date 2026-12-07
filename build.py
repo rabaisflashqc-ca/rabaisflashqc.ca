@@ -1529,7 +1529,7 @@ def _age_jouet(t):
 def jouets_extra():
     now = datetime.datetime.now(datetime.timezone.utc); hors = HORS_SAISON(now)
     L = [x for x in load_scan() if rfd_ok(x, now, hors) and x.get("cat") != "animaux" and _JOUETS.search(x["title"]) and not _PAS_JOUET.search(x["title"])
-         and not re.search(r"elegoo|averino|towel|serviette", x["title"], re.I) and not hors.search(x["title"])]
+         and not re.search(r"elegoo|averino|towe|serviette|beach", x["title"], re.I) and not hors.search(x["title"])]
     seen, U = set(), []
     for x in sorted(L, key=lambda x: (0 if x.get("img_url") else 1, -(x.get("pct") or 0))):
         k = x["title"].lower()[:40]
