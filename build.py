@@ -344,7 +344,7 @@ PAGES = [
    "Tout pour être prêt le 31 octobre : costumes pour enfants et adultes, décorations, maquillage et bonbons en vrac, livrés vite avec Prime. Commande tôt, les tailles populaires partent vite!",
    lambda d: d["cat"] == "halloween" or d.get("hw"), [("Déguisements","halloween déguisement"),("Déco d'Halloween","halloween decor"),("Bonbons d'Halloween","halloween bonbons"),("Maquillage d'Halloween","halloween maquillage")]),
 ]
-NAV = [("", "Accueil"), ("recherche","🔎 Chercher"), ("idees-cadeaux","Cadeaux"), ("beaute","Beauté"), ("mode","Mode"), ("enfants","Enfants"), ("epicerie","Épicerie"), ("maison","Maison"), ("plein-air","Plein air"), ("tech","Tech"), ("gaming","Gaming"), ("animaux","Animaux")]
+NAV = [("", "Accueil"), ("recherche","🔎 Chercher"), ("idees-cadeaux","Cadeaux"), ("beaute","Beauté"), ("mode","Mode"), ("jouets","🧸 Jouets"), ("enfants","Enfants"), ("epicerie","Épicerie"), ("maison","Maison"), ("plein-air","Plein air"), ("tech","Tech"), ("gaming","Gaming"), ("animaux","Animaux")]
 
 CSS = """
 :root{--red:#C1121F;--deep:#8E0B16;--yel:#FFC72C;--ink:#1A1A1A;--muted:#5C5C5C;--line:#ECD7D9;--paper:#fff}
@@ -1506,6 +1506,50 @@ def a_verifier():
     try: (ROOT / "suivi" / "a_verifier.json").write_text(json.dumps({"genere": now.isoformat(timespec="minutes"), "produits": L}, ensure_ascii=False, indent=1))
     except Exception: pass
 
+# --- Page /jouets/ : tous les âges, boutons d'âge et de thèmes (demande d'Alex, 7 déc. : lien sponsorisé de 7 jours) ---
+_AGES = [("bebe","👶 0-2 ans"),("3-5","🧸 3-5 ans"),("6-9","🚀 6-9 ans"),("10+","🎮 10 ans et ados"),("adulte","🧩 Adultes et famille")]
+_THEMES_JOUETS = [("idees-cadeaux","🎁 Idées cadeaux"),("maison","🏠 Maison"),("beaute","💄 Beauté"),("tech","🎧 Tech"),("gaming","🎮 Gaming"),("mode","👗 Mode"),
+                  ("plein-air","🏕️ Plein air"),("animaux","🐾 Animaux"),("epicerie","🛒 Épicerie"),("recherche","🔎 Tout chercher")]
+def _age_jouet(t):
+    s = t.lower()
+    if re.search(r"b[ée]b[ée]|baby|infant|toddler|nourrisson|\b\d+\s*(?:-\s*\d+\s*)?mois|months?", s): return "bebe"
+    if re.search(r"adult|adulte|jigsaw|casse-t[êe]te|puzzle|botanicals|icons|architecture|board game|jeu de soci|monopoly|ravensburger|\b1[8-9]\+|\b[2-9]\d\s*ans", s): return "adulte"
+    m = re.search(r"(?:ages?|[àa] partir de|\bde)\s*(\d{1,2})|(\d{1,2})\s*(?:\+|ans|years?|yrs?)", s)
+    a = int(next(g for g in m.groups() if g)) if m else None
+    if a is None:
+        if re.search(r"fisher.?price|vtech|little people|tiny love", s): return "bebe"
+        if re.search(r"technic|speed champions|ninjago|creator|star wars|marvel|harry potter|minecraft|pokémon|pokemon|playstation|nintendo", s): return "10+"
+        if re.search(r"hot wheels|playmobil|barbie|paw patrol|pat.?patrouille|bluey|play-?doh|duplo|peppa|cocomelon|gabby|squishmallow|melissa", s): return "3-5"
+        return "6-9"
+    if a <= 2: return "bebe"
+    if a <= 5: return "3-5"
+    if a <= 9: return "6-9"
+    return "10+"
+
+def jouets_extra():
+    now = datetime.datetime.now(datetime.timezone.utc); hors = HORS_SAISON(now)
+    L = [x for x in load_scan() if rfd_ok(x, now, hors) and x.get("cat") != "animaux" and _JOUETS.search(x["title"]) and not _PAS_JOUET.search(x["title"])
+         and not re.search(r"elegoo|averino|towel|serviette", x["title"], re.I) and not hors.search(x["title"])]
+    seen, U = set(), []
+    for x in sorted(L, key=lambda x: (0 if x.get("img_url") else 1, -(x.get("pct") or 0))):
+        k = x["title"].lower()[:40]
+        if k in seen: continue
+        seen.add(k); U.append(x)
+    U = U[:120]
+    cnt = {g: 0 for g, _ in _AGES}
+    cards = []
+    for x in U:
+        g = _age_jouet(x["title"]); cnt[g] += 1
+        cards.append(rfd_card(x).replace('<li class="deal"', f'<li class="deal" data-age="{g}"', 1))
+    chips = '<button type="button" class="on" data-v="">Tous les âges (' + str(len(U)) + ')</button>' + "".join(f'<button type="button" data-v="{g}">{n} ({cnt[g]})</button>' for g, n in _AGES if cnt[g])
+    themes = "".join(f'<a href="/{s}/">{n}</a>' for s, n in _THEMES_JOUETS)
+    css = ('<style>.jch{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.jch button{font:inherit;font-size:16px;font-weight:700;padding:9px 14px;border-radius:999px;border:2px solid #C1121F;background:#fff;color:#8E0B16;cursor:pointer}'
+           '.jch button.on{background:#C1121F;color:#fff}.jth{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 22px}.jth a{text-decoration:none;font-weight:700;font-size:16px;padding:9px 14px;border-radius:999px;background:#FFF3CF;border:2px solid #FFC72C;color:#5A0A10}</style>')
+    js = ('<script>(function(){var b=document.querySelectorAll("#jch button"),l=document.querySelectorAll("#jl li");b.forEach(function(x){x.addEventListener("click",function(){b.forEach(function(y){y.classList.remove("on")});x.classList.add("on");var v=x.dataset.v;l.forEach(function(li){li.style.display=(!v||li.dataset.age===v)?"":"none"})})})})();</script>')
+    return (css + '<h2>🎯 Choisis l\'âge</h2><div class="jch" id="jch">' + chips + '</div>'
+            '<ul class="deals" id="jl">' + "".join(cards) + '</ul>' + js
+            + '<h2>🛍️ Pas juste des jouets? Magasine par thème</h2><div class="jth">' + themes + '</div>')
+
 def main():
     OUT.mkdir(exist_ok=True)
     a_verifier()
@@ -1566,6 +1610,11 @@ def main():
         items = order([d for d in DEALS if f(d)])
         if g in GUIDE_PRIX: extra = rfd_prix_block(*GUIDE_PRIX[g]) + extra
         write(slug, page(slug, title, h1, intro, items, extra, "", brands)); urls.append(slug)
+    _je = jouets_extra()
+    _pj = page("jouets", "Rabais jouets pour tous les âges sur Amazon.ca | Rabais Flash QC", "Jouets en rabais, pour tous les âges",
+               "LEGO, Hot Wheels, Playmobil, casse-tête, jeux de société : les vrais rabais jouets d'Amazon.ca, du bébé à l'ado. Choisis l'âge et fonce. Tu veux autre chose? Les thèmes sont juste en dessous.", [], _je, "", [])
+    _pj = re.sub(r'<ul class="deals"><li class="empty">.*?</li></ul>', "", _pj, count=1, flags=re.S)
+    write("jouets", _pj); urls.append("jouets")
     write("offres-du-jour", offres_du_jour_page()); urls.append("offres-du-jour")
     n_rq = index_recherche()
     write("recherche", simple("recherche", f"Chercher parmi {n_rq} rabais Amazon vérifiés | Rabais Flash QC", f"🔎 Fouille les {n_rq} rabais du moment",
