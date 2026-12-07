@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06T23:24-04:00",
+ "date": "2026-12-07T00:10-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -15,7 +15,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    32,
-   21,
+   22,
    [
     "2026-12-01T17:39:58+00:00",
     "2026-12-01T19:13:33+00:00"
@@ -27,7 +27,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   19,
+   20,
    [
     "2026-12-02T15:18:13+00:00",
     "2026-12-02T15:29:09+00:00"
@@ -85,8 +85,8 @@
     "2026-11-21T20:11:31+00:00"
    ]
   ],
-  "avant_filtre_date": 146,
-  "apres_filtre_date": 31
+  "avant_filtre_date": 145,
+  "apres_filtre_date": 30
  },
  "items": [
   {
@@ -166,7 +166,7 @@
    "title": "Tapo 2K Pan/Tilt Indoor Pet Camera, No Subscription, local microSD C210P2 on sale $29.99($49.99)",
    "price": 29.99,
    "was": 49.99,
-   "votes": 27,
+   "votes": 28,
    "posts": 17,
    "time": "2026-12-06T06:33:59+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-tapo-2k-pan-tilt-indoor-pet-camera-no-subscription-local-microsd-c210p2-sale-29-99-49-99-2835648/",
@@ -360,6 +360,24 @@
    "img": "/img/p/B0FS1557RG.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-coleman-pro-heavy-duty-insulated-1-gallon-3-7l-water-jug-54-46-2835577/",
+   "title": "Coleman Pro Heavy-Duty Insulated 1 Gallon / 3.7L Water Jug [$54.46]",
+   "price": 54.46,
+   "was": null,
+   "votes": 10,
+   "posts": 6,
+   "time": "2026-12-05T05:50:11+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-coleman-pro-heavy-duty-insulated-1-gallon-3-7l-water-jug-54-46-2835577/",
+   "asin": "B0BXB8PLRT",
+   "pct": null,
+   "cat": "epicerie",
+   "link": "https://www.amazon.ca/dp/B0BXB8PLRT?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0BXB8PLRT.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-turnway-inflatable-sleeping-pad-w-foot-pump-19-99-50-2835447/",
    "title": "TurnWay Inflatable Sleeping Pad w/ Foot Pump $19.99 (-50%)",
    "price": 19.99,
@@ -376,24 +394,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B09QQ15LZV.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-coleman-pro-heavy-duty-insulated-1-gallon-3-7l-water-jug-54-46-2835577/",
-   "title": "Coleman Pro Heavy-Duty Insulated 1 Gallon / 3.7L Water Jug [$54.46]",
-   "price": 54.46,
-   "was": null,
-   "votes": 9,
-   "posts": 6,
-   "time": "2026-12-05T05:50:11+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-coleman-pro-heavy-duty-insulated-1-gallon-3-7l-water-jug-54-46-2835577/",
-   "asin": "B0BXB8PLRT",
-   "pct": null,
-   "cat": "epicerie",
-   "link": "https://www.amazon.ca/dp/B0BXB8PLRT?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0BXB8PLRT.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-chefman-1-2l-electric-tea-kettle-14-65-off-2835309/",
@@ -610,24 +610,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0FMYYFBQ2.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-sandisk-256gb-phone-drive-android-2-1-usb-c-usb-dual-connector-32-99-2835716/",
-   "title": "SANDISK 256GB Phone Drive for Android, 2-in-1 USB-C & USB-A Dual Connector $32.99",
-   "price": 32.99,
-   "was": 71.45,
-   "votes": 0,
-   "posts": 16,
-   "time": "2026-12-06T22:39:06+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-sandisk-256gb-phone-drive-android-2-1-usb-c-usb-dual-connector-32-99-2835716/",
-   "asin": "B0DFK8CC31",
-   "pct": 54,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0DFK8CC31?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 1,
-   "doute": true,
-   "img": "/img/p/B0DFK8CC31.jpg"
   }
  ]
 }
