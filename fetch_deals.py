@@ -88,7 +88,8 @@ def _extra():
 
 def searches(month):
     vus, out = set(), []
-    for s in BASE + SEASON.get(month, []) + _extra():
+    complet = os.environ.get("AMZ_COMPLET") == "1"
+    for s in BASE + SEASON.get(month, []) + (_extra() if complet else []):
         if s[2].lower() not in vus:
             vus.add(s[2].lower()); out.append(s)
     return out
@@ -221,6 +222,12 @@ def main():
                 per_cat[d["cat"]] = per_cat.get(d["cat"], 0) + 1; keep.append(d)
     found = keep[:MAX_TOTAL]
     data = json.loads((ROOT / "data.json").read_text())
+    anciens = [d for d in data["deals"] if d.get("source") == "api"]
+    if os.environ.get("AMZ_COMPLET") != "1":
+        # Passage rapide : on garde les deals API des 2 derniers jours qui n'ont pas été revus
+        limite = (datetime.date.today() - datetime.timedelta(days=2)).isoformat()
+        vus = {d["asin"] for d in found}
+        found += [d for d in anciens if d["asin"] not in vus and (d.get("added") or "") >= limite]
     manual = [d for d in data["deals"] if d.get("source") != "api"]
     manual_asins = {d.get("asin") for d in manual}
     data["deals"] = manual + [d for d in found if d["asin"] not in manual_asins]

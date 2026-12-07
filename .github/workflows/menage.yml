@@ -1,11 +1,12 @@
 name: Mise à jour des deals
 # Heures du Québec (été comme hiver), gérées par horaire.py :
-#   tous les jours 6 h 30, 11 h 30, 19 h 30 · fin de semaine 8 h 30
+#   tous les jours 5 h 30 (scan API complet), 6 h 30, 11 h 30, 19 h 30 · fin de semaine 8 h 30
 #   Vendredi fou (20 nov. au 2 déc.) et Boxing Day (24 au 28 déc.) : aussi 9 h 30, 15 h 30, 21 h 30
 on:
   schedule:
     - cron: "30 0 * * *"
     - cron: "30 1 * * *"
+    - cron: "30 9 * * *"
     - cron: "30 10 * * *"
     - cron: "30 11 * * *"
     - cron: "30 12 * * 0,6"
@@ -18,6 +19,11 @@ on:
     - cron: "30 20 * * *"
     - cron: "30 23 * * *"
   workflow_dispatch:
+    inputs:
+      complet:
+        description: "Scan API complet (environ 30 min)"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -33,12 +39,15 @@ jobs:
           python-version: "3.12"
       - name: Est-ce une heure prévue?
         id: h
+        env:
+          COMPLET: ${{ inputs.complet }}
         run: python3 horaire.py
       - name: Chercher les deals sur Amazon
         if: steps.h.outputs.go == '1'
         env:
           AMZ_CLIENT_ID: ${{ secrets.AMZ_CLIENT_ID }}
           AMZ_CLIENT_SECRET: ${{ secrets.AMZ_CLIENT_SECRET }}
+          AMZ_COMPLET: ${{ steps.h.outputs.complet }}
         run: python3 fetch_deals.py 2>&1 | tee api_status.txt
       - if: steps.h.outputs.go == '1'
         run: python3 build.py

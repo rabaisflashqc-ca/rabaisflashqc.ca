@@ -8,7 +8,8 @@ import datetime, os, sys
 from zoneinfo import ZoneInfo
 
 # Heure de mise à jour : 30 min avant chaque publication Facebook
-TOUS_LES_JOURS = ["06:30", "11:30", "19:30"]        # posts 7 h, 12 h (bonus), 20 h
+SCAN_COMPLET = "05:30"                               # scan API complet (environ 30 min), prêt avant 6 h 30
+TOUS_LES_JOURS = [SCAN_COMPLET, "06:30", "11:30", "19:30"]   # posts 7 h, 12 h (bonus), 20 h
 FIN_DE_SEMAINE = ["08:30"]                           # post 9 h samedi et dimanche
 EVENEMENTS = ["09:30", "15:30", "21:30"]             # semaine du Vendredi fou et Boxing Day
 PERIODES = [((11, 20), (12, 2)), ((12, 24), (12, 28))]
@@ -29,12 +30,13 @@ def main():
     out = os.environ.get("GITHUB_OUTPUT", os.devnull)
     open(out, "a").write(f"slot={tranche(now.hour)}\n")
     if os.environ.get("GITHUB_EVENT_NAME") != "schedule":
-        print("Lancement manuel : on roule."); open(out, "a").write("go=1\n"); return 0
+        print("Lancement manuel : on roule.")
+        open(out, "a").write("go=1\n" + ("complet=1\n" if os.environ.get("COMPLET") == "true" else "complet=0\n")); return 0
     for hm in prevues(now):
         t = now.replace(hour=int(hm[:2]), minute=int(hm[3:]), second=0, microsecond=0)
         if -10 <= (now - t).total_seconds() / 60 <= FENETRE:  # tolère un démarrage un peu en avance
-            print(f"Mise à jour de {hm} (il est {now:%H:%M} au Québec)."); 
-            open(os.environ.get("GITHUB_OUTPUT", os.devnull), "a").write("go=1\n"); return 0
+            print(f"Mise à jour de {hm} (il est {now:%H:%M} au Québec).")
+            open(out, "a").write("go=1\n" + ("complet=1\n" if hm == SCAN_COMPLET else "complet=0\n")); return 0
     print(f"Il est {now:%H:%M} au Québec : pas une heure prévue, on saute.")
     open(os.environ.get("GITHUB_OUTPUT", os.devnull), "a").write("go=0\n"); return 0
 
