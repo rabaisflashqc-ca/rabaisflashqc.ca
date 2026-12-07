@@ -1,0 +1,34 @@
+name: Test API Amazon
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Jeton + une recherche
+        env:
+          AMZ_CLIENT_ID: ${{ secrets.AMZ_CLIENT_ID }}
+          AMZ_CLIENT_SECRET: ${{ secrets.AMZ_CLIENT_SECRET }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.error
+          def post(url, body, h):
+              r = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST", headers={"Content-Type": "application/json", **h})
+              return json.loads(urllib.request.urlopen(r, timeout=30).read())
+          if not os.environ.get("AMZ_CLIENT_ID"):
+              print("RESULTAT: cles absentes"); raise SystemExit
+          try:
+              t = post("https://api.amazon.com/auth/o2/token", {"grant_type":"client_credentials","client_id":os.environ["AMZ_CLIENT_ID"],"client_secret":os.environ["AMZ_CLIENT_SECRET"],"scope":"creatorsapi::default"}, {})["access_token"]
+              print("RESULTAT jeton: OK")
+          except urllib.error.HTTPError as e:
+              print("RESULTAT jeton: ECHEC", e.code, e.read()[:300]); raise SystemExit
+          try:
+              r = post("https://creatorsapi.amazon/catalog/v1/searchItems", {"partnerTag":"coupdecoeurqc-20","marketplace":"www.amazon.ca","keywords":"LEGO","itemCount":5,"resources":["itemInfo.title","offersV2.listings.price"]}, {"Authorization":"Bearer "+t,"x-marketplace":"www.amazon.ca"})
+              items = (r.get("searchResult") or {}).get("items") or []
+              print("RESULTAT recherche: OK,", len(items), "produits")
+              for i in items[:5]: print(" -", i.get("asin"), ((i.get("itemInfo") or {}).get("title") or {}).get("displayValue","")[:70])
+          except urllib.error.HTTPError as e:
+              print("RESULTAT recherche: ECHEC", e.code, e.read()[:300])
+          PY
