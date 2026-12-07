@@ -1526,28 +1526,64 @@ def _age_jouet(t):
     if a <= 9: return "6-9"
     return "10+"
 
+_TYPES = [("jv","🎮 Jeux vidéo"),("lego","🧱 LEGO"),("puzzle","🧩 Puzzles"),("art","🎨 Coloriage et bricolage"),("societe","🎲 Jeux de société"),
+          ("autos","🏎️ Autos et figurines"),("poupee","🧸 Poupées et peluches"),("autre","✨ Autres jouets")]
+_ART = re.compile(r"colou?ring|coloriage|crayon|crayola|markers?|feutres?|paint(?:ing)? (?:set|kit|by)|peinture|craft kit|bricolage|play-?doh|pâte [àa] modeler|sticker book|autocollants|aquarelle|watercolor|sketch|dessin|drawing|slime|perles|beads", re.I)
+_JV = re.compile(r"nintendo|playstation|\bps[45]\b|xbox|switch|manette|controller|gamepad|console|casque (?:de )?jeu|gaming|jeu vid|video game|steam deck|razer|hyperx|turtle beach|logitech g", re.I)
+def _type_jouet(x):
+    t = x["title"]
+    if x.get("cat") == "gaming" or _JV.search(t): return "jv"
+    if re.search(r"\blego\b|duplo|magna.?tiles|building (?:set|blocks)|briques|blocs? de construction", t, re.I): return "lego"
+    if re.search(r"puzzle|jigsaw|casse-t[êe]te|ravensburger", t, re.I): return "puzzle"
+    if _ART.search(t): return "art"
+    if re.search(r"board game|jeu de soci|monopoly|card game|jeu de cartes|\buno\b|party game|trivia", t, re.I): return "societe"
+    if re.search(r"hot wheels|monster truck|tonka|figurine|figure|schleich|transformers|playmobil|funko|hex ?bots|nerf|bruder|car\b|voiture|truck", t, re.I): return "autos"
+    if re.search(r"barbie|poup[ée]e|doll|squishmallow|peluche|plush|stuffed|bluey|l\.o\.l|monster high|kpop|gabby", t, re.I): return "poupee"
+    return "autre"
+# Tuiles « encore plus de choix » : pages de rabais Amazon.ca filtrées par thème (Amazon les met à jour en continu, aucun scan requis)
+def _az(q, i=""):
+    return "https://www.amazon.ca/-/fr/s?k=" + urllib.parse.quote_plus(q) + (f"&i={i}" if i else "") + "&" + _DF + _T
+_MORE_JOUETS = [("🎮","Consoles et manettes",_az("manette console","videogames")),("🕹️","Jeux vidéo",_az("jeu vidéo","videogames")),("🧱","LEGO",_az("LEGO","toys")),
+    ("🧩","Puzzles et casse-têtes",_az("puzzle casse-tête","toys")),("🎨","Coloriage et bricolage",_az("coloriage bricolage crayons","toys")),("🎲","Jeux de société",_az("jeu de société","toys")),
+    ("🏎️","Hot Wheels et autos",_az("Hot Wheels autos","toys")),("🪆","Poupées et Barbie",_az("poupée Barbie","toys")),("🧸","Peluches",_az("peluche","toys")),
+    ("👶","Jouets bébé",_az("jouets bébé","baby")),("🔬","Sciences et construction",_az("jouet sciences STEM construction","toys")),("🚲","Plein air enfants",_az("jouets extérieur enfants","toys")),
+    ("🎭","Déguisements",_az("déguisement enfant","toys")),("🎧","Casques et écouteurs ados",_az("casque ados gaming","electronics")),("⚡","Offres éclair du jour","https://www.amazon.ca/-/fr/deals?tag="+TAG)]
+
 def jouets_extra():
     now = datetime.datetime.now(datetime.timezone.utc); hors = HORS_SAISON(now)
-    L = [x for x in load_scan() if rfd_ok(x, now, hors) and x.get("cat") != "animaux" and _JOUETS.search(x["title"]) and not _PAS_JOUET.search(x["title"])
-         and not re.search(r"elegoo|averino|towe|serviette|beach", x["title"], re.I) and not hors.search(x["title"])]
+    def bon(x):
+        t = x["title"]
+        if not rfd_ok(x, now, hors) or hors.search(t) or x.get("cat") == "animaux": return False
+        if re.search(r"elegoo|averino|towe|serviette|beach|router|trim|sink|drill|wrench|suit|mirror", t, re.I): return False
+        if x.get("cat") == "gaming": return True
+        if _PAS_JOUET.search(t): return False
+        return bool(_JOUETS.search(t)) or (bool(_ART.search(t)) and x.get("cat") in ("jouets", "enfants")) or (bool(_JV.search(t)) and x.get("cat") in ("jouets", "enfants", "tech")) or bool(re.search(r"nintendo|playstation|xbox|manette|controller|steam deck|turtle beach", t, re.I))
+    L = [x for x in load_scan() if bon(x)]
     seen, U = set(), []
     for x in sorted(L, key=lambda x: (0 if x.get("img_url") else 1, -(x.get("pct") or 0))):
         k = x["title"].lower()[:40]
         if k in seen: continue
         seen.add(k); U.append(x)
-    U = U[:120]
-    cnt = {g: 0 for g, _ in _AGES}
-    cards = []
+    U = U[:150]
+    ca = {g: 0 for g, _ in _AGES}; ct = {g: 0 for g, _ in _TYPES}; cards = []
     for x in U:
-        g = _age_jouet(x["title"]); cnt[g] += 1
-        cards.append(rfd_card(x).replace('<li class="deal"', f'<li class="deal" data-age="{g}"', 1))
-    chips = '<button type="button" class="on" data-v="">Tous les âges (' + str(len(U)) + ')</button>' + "".join(f'<button type="button" data-v="{g}">{n} ({cnt[g]})</button>' for g, n in _AGES if cnt[g])
+        g = "10+" if x.get("cat") == "gaming" or _type_jouet(x) == "jv" else _age_jouet(x["title"]); ty = _type_jouet(x)
+        ca[g] += 1; ct[ty] += 1
+        cards.append(rfd_card(x).replace('<li class="deal"', f'<li class="deal" data-age="{g}" data-type="{ty}"', 1))
+    ag = '<button type="button" class="on" data-v="">Tous les âges (' + str(len(U)) + ')</button>' + "".join(f'<button type="button" data-v="{g}">{n} ({ca[g]})</button>' for g, n in _AGES if ca[g])
+    tp = '<button type="button" class="on" data-v="">Tout</button>' + "".join(f'<button type="button" data-v="{g}">{n} ({ct[g]})</button>' for g, n in _TYPES if ct[g])
     themes = "".join(f'<a href="/{s}/">{n}</a>' for s, n in _THEMES_JOUETS)
-    css = ('<style>.jch{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.jch button{font:inherit;font-size:16px;font-weight:700;padding:9px 14px;border-radius:999px;border:2px solid #C1121F;background:#fff;color:#8E0B16;cursor:pointer}'
-           '.jch button.on{background:#C1121F;color:#fff}.jth{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 22px}.jth a{text-decoration:none;font-weight:700;font-size:16px;padding:9px 14px;border-radius:999px;background:#FFF3CF;border:2px solid #FFC72C;color:#5A0A10}</style>')
-    js = ('<script>(function(){var b=document.querySelectorAll("#jch button"),l=document.querySelectorAll("#jl li");b.forEach(function(x){x.addEventListener("click",function(){b.forEach(function(y){y.classList.remove("on")});x.classList.add("on");var v=x.dataset.v;l.forEach(function(li){li.style.display=(!v||li.dataset.age===v)?"":"none"})})})})();</script>')
-    return (css + '<h2>🎯 Choisis l\'âge</h2><div class="jch" id="jch">' + chips + '</div>'
+    more = "".join(f'<a class="bt" href="{e(u)}" target="_blank" rel="sponsored nofollow noopener"><i>{ic}</i><b>{e(n)}</b><span>Voir les rabais →</span></a>' for ic, n, u in _MORE_JOUETS)
+    css = ('<style>.jch{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.jch button{font:inherit;font-size:16px;font-weight:700;padding:8px 13px;border-radius:999px;border:2px solid #C1121F;background:#fff;color:#8E0B16;cursor:pointer}'
+           '.jch button.on{background:#C1121F;color:#fff}.jth{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 22px}.jth a{text-decoration:none;font-weight:700;font-size:16px;padding:9px 14px;border-radius:999px;background:#FFF3CF;border:2px solid #FFC72C;color:#5A0A10}.jvide{display:none;margin:14px 0;font-weight:700}</style>')
+    js = ('<script>(function(){var A="",T="",l=document.querySelectorAll("#jl li"),v=document.getElementById("jvide");function f(){var n=0;l.forEach(function(li){var ok=(!A||li.dataset.age===A)&&(!T||li.dataset.type===T);li.style.display=ok?"":"none";if(ok)n++});v.style.display=n?"none":"block"}'
+          'function bind(id,set){var b=document.querySelectorAll("#"+id+" button");b.forEach(function(x){x.addEventListener("click",function(){b.forEach(function(y){y.classList.remove("on")});x.classList.add("on");set(x.dataset.v);f()})})}'
+          'bind("jch",function(x){A=x});bind("jtp",function(x){T=x})})();</script>')
+    return (css + '<h2>🎯 Choisis l\'âge</h2><div class="jch" id="jch">' + ag + '</div>'
+            '<h2>🎲 Choisis le genre</h2><div class="jch" id="jtp">' + tp + '</div>'
+            '<p class="jvide" id="jvide">Rien dans ce mélange pour l\'instant. Essaie un autre âge, ou regarde les tuiles « Encore plus de choix » plus bas 👇</p>'
             '<ul class="deals" id="jl">' + "".join(cards) + '</ul>' + js
+            + '<section class="brands"><h2>🔥 Encore plus de choix sur Amazon.ca</h2><p class="topsub">Consoles, manettes, LEGO, puzzles, coloriage et plus encore. Un clic et tu vois <b>tout ce qui est en rabais</b>, mis à jour par Amazon en continu.</p><div class="btg">' + more + '</div></section>'
             + '<h2>🛍️ Pas juste des jouets? Magasine par thème</h2><div class="jth">' + themes + '</div>')
 
 def main():
