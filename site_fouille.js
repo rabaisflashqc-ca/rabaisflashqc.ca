@@ -10,7 +10,7 @@ function n(s){return(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,""
 function rac(w){return w.length>4?w.replace(/(aux|eaux)$/,"al").replace(/[sx]$/,""):w}
 var SYN={casque:["casque","headphone","ecouteur"],ecouteur:["ecouteur","buds","casque"],aspirateur:["aspirateur","vacuum","balai"],friteuse:["friteuse","air fryer","four friteuse"],
 cafe:["cafe","espresso","expresso","nespresso","keurig"],montre:["montre","watch"],tele:["tele","televiseur","tv"],parfum:["parfum","eau de"],
-"haut-parleur":["haut-parleur","enceinte","speaker","boombox"],brosse:["brosse"],jouet:["jouet","lego","barbie","hot wheels","jeu"],pantoufle:["pantoufle","slipper"],
+"haut-parleur":["haut-parleur","enceinte","speaker","boombox"],brosse:["brosse"],jouet:["jouet","lego","barbie","hot wheels","playmobil","fisher-price","nerf","peluche","puzzle","casse-tete","ravensburger","poupee","transformers","pokemon","squishmallow","jeu de societe","board game","figurine","mattel","hasbro"],pantoufle:["pantoufle","slipper"],
 lego:["lego"],bebe:["bebe","nourrisson","siege d auto","tout-petit"]};
 var CATS={"enfants":["enfants","jouets"],"mode":["homme","femme"],"femme":["femme","beaute"]};
 var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
