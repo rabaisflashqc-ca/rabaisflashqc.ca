@@ -1512,7 +1512,7 @@ _THEMES_JOUETS = [("idees-cadeaux","🎁 Idées cadeaux"),("maison","🏠 Maison
                   ("plein-air","🏕️ Plein air"),("animaux","🐾 Animaux"),("epicerie","🛒 Épicerie"),("recherche","🔎 Tout chercher")]
 def _age_jouet(t):
     s = t.lower()
-    if re.search(r"b[ée]b[ée]|baby|infant|toddler|nourrisson|\b\d+\s*(?:-\s*\d+\s*)?mois|months?", s): return "bebe"
+    if re.search(r"b[ée]b[ée]|baby|infant|toddler|tout-petits?|montessori|nourrisson|\\b1 [àa] [23]\\b|\b\d+\s*(?:-\s*\d+\s*)?mois|months?", s): return "bebe"
     if re.search(r"adult|adulte|jigsaw|casse-t[êe]te|puzzle|botanicals|icons|architecture|board game|jeu de soci|monopoly|ravensburger|\b1[8-9]\+|\b[2-9]\d\s*ans", s): return "adulte"
     m = re.search(r"(?:ages?|[àa] partir de|\bde)\s*(\d{1,2})|(\d{1,2})\s*(?:\+|ans|years?|yrs?)", s)
     a = int(next(g for g in m.groups() if g)) if m else None
@@ -1527,8 +1527,8 @@ def _age_jouet(t):
     return "10+"
 
 _TYPES = [("jv","🎮 Jeux vidéo"),("lego","🧱 LEGO"),("puzzle","🧩 Puzzles"),("art","🎨 Coloriage et bricolage"),("societe","🎲 Jeux de société"),
-          ("autos","🏎️ Autos et figurines"),("poupee","🧸 Poupées et peluches"),("autre","✨ Autres jouets")]
-_ART = re.compile(r"colou?ring|coloriage|crayon|crayola|markers?|feutres?|paint(?:ing)? (?:set|kit|by)|peinture|craft kit|bricolage|play-?doh|pâte [àa] modeler|sticker book|autocollants|aquarelle|watercolor|sketch|dessin|drawing|slime|perles|beads", re.I)
+          ("autos","🏎️ Autos et figurines"),("educ","🔬 Éducatif et sciences"),("poupee","🧸 Poupées et peluches"),("autre","✨ Autres jouets")]
+_ART = re.compile(r"artisanat|loisirs cr[ée]atifs|arts? et m[ée]tiers|argile|kit de (?:fabrication|peinture|collage|broderie)|colou?ring|coloriage|crayon|crayola|markers?|feutres?|paint(?:ing)? (?:set|kit|by)|peinture|craft kit|bricolage|play-?doh|pâte [àa] modeler|sticker book|autocollants|aquarelle|watercolor|sketch|dessin|drawing|slime|perles|beads", re.I)
 _JV = re.compile(r"nintendo|playstation|\bps[45]\b|xbox|switch|manette|controller|gamepad|console|casque (?:de )?jeu|gaming|jeu vid|video game|steam deck|razer|hyperx|turtle beach|logitech g", re.I)
 def _type_jouet(x):
     t = x["title"]
@@ -1536,6 +1536,7 @@ def _type_jouet(x):
     if re.search(r"\blego\b|duplo|magna.?tiles|building (?:set|blocks)|briques|blocs? de construction", t, re.I): return "lego"
     if re.search(r"puzzle|jigsaw|casse-t[êe]te|ravensburger", t, re.I): return "puzzle"
     if _ART.search(t): return "art"
+    if re.search(r"montessori|stem|sciences?|scientifique|microscope|t[ée]lescope|exp[ée]riences|national geographic|robot|codage|magn[ée]tiques?|carreaux|apprentissage|[ée]ducatif", t, re.I): return "educ"
     if re.search(r"board game|jeu de soci|monopoly|card game|jeu de cartes|\buno\b|party game|trivia", t, re.I): return "societe"
     if re.search(r"hot wheels|monster truck|tonka|figurine|figure|schleich|transformers|playmobil|funko|hex ?bots|nerf|bruder|car\b|voiture|truck", t, re.I): return "autos"
     if re.search(r"barbie|poup[ée]e|doll|squishmallow|peluche|plush|stuffed|bluey|l\.o\.l|monster high|kpop|gabby", t, re.I): return "poupee"
@@ -1555,7 +1556,7 @@ def jouets_extra():
         t = x["title"]
         if not rfd_ok(x, now, hors) or hors.search(t) or x.get("cat") == "animaux": return False
         if re.search(r"elegoo|averino|towe|serviette|beach|router|trim|sink|drill|wrench|suit|mirror", t, re.I): return False
-        if x.get("cat") == "gaming": return True
+        if x.get("cat") in ("gaming", "jouets"): return not _PAS_JOUET.search(t)
         if _PAS_JOUET.search(t): return False
         return bool(_JOUETS.search(t)) or (bool(_ART.search(t)) and x.get("cat") in ("jouets", "enfants")) or (bool(_JV.search(t)) and x.get("cat") in ("jouets", "enfants", "tech")) or bool(re.search(r"nintendo|playstation|xbox|manette|controller|steam deck|turtle beach", t, re.I))
     L = [x for x in load_scan() if bon(x)]
@@ -1564,7 +1565,7 @@ def jouets_extra():
         k = x["title"].lower()[:40]
         if k in seen: continue
         seen.add(k); U.append(x)
-    U = U[:150]
+    U = U[:400]
     ca = {g: 0 for g, _ in _AGES}; ct = {g: 0 for g, _ in _TYPES}; cards = []
     for x in U:
         g = "10+" if x.get("cat") == "gaming" or _type_jouet(x) == "jv" else _age_jouet(x["title"]); ty = _type_jouet(x)
