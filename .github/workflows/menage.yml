@@ -69,5 +69,5 @@ jobs:
               echo "Échec du push après 3 tentatives." >&2
               exit 1
             fi
-            git pull --rebase --autostash origin main
+            git rebase --abort 2>/dev/null || true; git pull --rebase -X theirs origin main
           done
