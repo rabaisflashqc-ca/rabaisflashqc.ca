@@ -73,7 +73,11 @@ def _sans_prix(d):
     return {k: v for k, v in d.items() if k not in ("price", "was", "pct", "amzPct", "live", "flag", "vsAvg", "verifie")}
 def _appliquer_keepa(d):
     k = KEEPA_FRAIS.get(d.get("asin"))
-    if not k: return _sans_prix(d)
+    if not k:
+        # 8 déc. (accord d'Alex) : le prix lu par l'API Amazon au scan du jour est un prix officiel, il reste affiché 2 jours
+        if d.get("source") == "api" and d.get("price") and 5 <= (d.get("pct") or 0) <= 80 and _age(d) <= 2:
+            return {**d, "live": True, "amzPct": d.get("amzPct") or d["pct"], "verifie": d["added"] + "T06:30:00-05:00"}
+        return _sans_prix(d)
     p, w = float(k["price"]), (float(k["was"]) if k.get("was") else None)
     pct = round((1 - p / w) * 100) if w and w > p else 0
     if pct < 5: return _sans_prix(d)
