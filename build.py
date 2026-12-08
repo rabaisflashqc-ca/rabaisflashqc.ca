@@ -739,7 +739,7 @@ def top5():
     if fp:
         TOP_ASINS.clear(); TOP_ASINS.update(x["asin"] for x in fp)
         n = len(fp)
-        cards = "".join(rfd_card(x, "🧸 Jouet à la mode" if x.get("_voie") == "j" else ("🔥 Petit prix" if x["price"] <= 30 else "⭐ Grande marque")) for x in fp)
+        cards = "".join(rfd_card(x, "🧸 Jouet à la mode" if x.get("_voie") == "j" else "💄 Beauté" if x.get("_voie") == "e" else "⭐ Gros rabais" if x.get("_voie") == "c" else ("🔥 Petit prix" if x["price"] <= 30 else "⭐ Grande marque")) for x in fp)
         dup = cards.replace('<li class="deal', '<li aria-hidden="true" class="deal').replace('<a ', '<a tabindex="-1" ')
         return [], (f'<section class="topbox" id="top5" aria-label="Les gros rabais du moment"><h2>🔥 Les gros rabais du moment</h2>'
                     f'<p class="topsub">{n} offres vérifiées aujourd\'hui, jouets à la mode, grandes marques à plus de 150 $ et petits prix. Ça défile tout seul, touche une carte pour l\'arrêter. Ça change souvent!</p>'
@@ -1143,6 +1143,32 @@ _JOUETS = re.compile(r"LEGO|Hot Wheels|Barbie|Pok[ée]mon|Pat.?Patrouille|PAW Pa
 _PAS_JOUET = re.compile(r"Dress|Costume|Boots|Sandals|Pyjama|Pajama|T-?Shirt|Sweat|Hoodie|Socks|Bas |Robe|pour homme|pour femme|Dog Toy|pour chien|Essentials Disney|Storage|Rug|Tapis|Curtain|Rideau", re.I)
 
 def fresh_strip(n=30):
+    """Bannière de l'accueil (demande d'Alex, 8 déc.) : d'abord les produits à forte commission des deals API du jour, puis beauté, puis jouets.
+    Une marque par carte. Si l'API n'a rien de frais, on retombe sur l'ancienne bannière (Keepa)."""
+    now = datetime.datetime.now(datetime.timezone.utc); hors = HORS_SAISON(now)
+    L = []
+    for d in data["deals"]:
+        t = d.get("name") or ""
+        if (d.get("source") != "api" or not d.get("price") or not d.get("img") or d.get("asin") in RETIRES or _age(d) > 1
+                or not (25 <= (d.get("pct") or 0) <= 65) or d["cat"] in ("epicerie", "halloween", "animaux") or d["price"] < 12
+                or _JUNK.search(t) or len(t) < 18 or hors.search(t)): continue
+        L.append({**d, "title": t, "img_url": d["img"], "live": True, "amzPct": d["pct"], "seen": d["added"] + "T06:30:00-05:00"})
+    jouet = lambda x: bool(_JOUETS.search(x["title"])) and not _PAS_JOUET.search(x["title"]) and x["price"] <= 300
+    com = sorted([x for x in L if x["cat"] not in ("beaute", "jouets") and 25 <= x["price"] <= 800], key=lambda x: -(gain(x) + x["pct"] / 10))
+    bea = sorted([x for x in L if x["cat"] == "beaute"], key=lambda x: -(gain(x) + x["pct"] / 10))
+    jou = sorted([x for x in L if x["cat"] == "jouets" and jouet(x)], key=lambda x: -(x["pct"] + min(x["price"], 150) / 5))
+    if len(com) < 6 or len(bea) < 3 or len(jou) < 3: return fresh_strip_old(n)
+    picks, brands = [], set()
+    for lot, q, voie in ((com, round(n * .4), "c"), (bea, round(n * .3), "e"), (jou, n - round(n * .4) - round(n * .3), "j")):
+        k = 0
+        for x in lot:
+            b = _marque_top(x)
+            if k >= q: break
+            if b in brands: continue
+            brands.add(b); x["_voie"] = voie; picks.append(x); k += 1
+    return picks
+
+def fresh_strip_old(n=30):
     """Bande défilante de l'accueil. Demande d'Alex (29 nov.) : petits prix et grandes marques à plus de 150 $.
     Demande d'Alex (6 déc.) : plus de JOUETS à la mode pour attirer le clic des parents, et plus de produits à forte valeur.
     Trois voies en alternance : grande marque > 150 $, jouet à la mode, petit prix de marque. Une marque par carte."""
