@@ -8,7 +8,7 @@ import datetime, os, sys
 from zoneinfo import ZoneInfo
 
 # Heure de mise à jour : 30 min avant chaque publication Facebook
-SCAN_COMPLET = "05:30"                               # scan API complet (environ 30 min), prêt avant 6 h 30
+SCAN_COMPLET = "04:00"                               # scan API complet (environ 1 h 30), prêt bien avant 6 h 30
 TOUS_LES_JOURS = [SCAN_COMPLET, "06:30", "11:30", "19:30"]   # posts 7 h, 12 h (bonus), 20 h
 FIN_DE_SEMAINE = ["08:30"]                           # post 9 h samedi et dimanche
 EVENEMENTS = ["09:30", "15:30", "21:30"]             # semaine du Vendredi fou et Boxing Day

@@ -1,12 +1,13 @@
 name: Mise à jour des deals
 # Heures du Québec (été comme hiver), gérées par horaire.py :
-#   tous les jours 5 h 30 (scan API complet), 6 h 30, 11 h 30, 19 h 30 · fin de semaine 8 h 30
+#   tous les jours 4 h (scan API complet), 6 h 30, 11 h 30, 19 h 30 · fin de semaine 8 h 30
 #   Vendredi fou (20 nov. au 2 déc.) et Boxing Day (24 au 28 déc.) : aussi 9 h 30, 15 h 30, 21 h 30
 on:
   schedule:
     - cron: "30 0 * * *"
     - cron: "30 1 * * *"
-    - cron: "30 9 * * *"
+    - cron: "0 8 * * *"
+    - cron: "0 9 * * *"
     - cron: "30 10 * * *"
     - cron: "30 11 * * *"
     - cron: "30 12 * * 0,6"
@@ -21,7 +22,7 @@ on:
   workflow_dispatch:
     inputs:
       complet:
-        description: "Scan API complet (environ 30 min)"
+        description: "Scan API complet (environ 1 h 30)"
         type: boolean
         default: false
 permissions:

@@ -14,8 +14,8 @@ TOKEN_URL = "https://api.amazon.com/auth/o2/token"
 API = "https://creatorsapi.amazon/catalog/v1"
 MIN_SAVING = 20      # rabais minimum par défaut (%)
 PER_SEARCH = 10      # produits par recherche
-MAX_TOTAL = 1800     # plafond de deals automatiques sur le site
-QUOTA = {"luxe": 700, "volume": 1100}   # équilibre : grosses commissions + gros volume
+MAX_TOTAL = 6000    # plafond de deals automatiques sur le site
+QUOTA = {"luxe": 2500, "volume": 3500}   # équilibre : grosses commissions + gros volume
 
 # STRATÉGIE
 # luxe   : forte commission (beauté de luxe, mode, bijoux, montres, bagages) et panier élevé.
@@ -81,7 +81,13 @@ SEASON = {
 def _extra():
     f = ROOT / "mots_cles_api.json"
     try:
-        return [(t, c, k, m, "") for t, c, k, m in json.loads(f.read_text())]
+        out = []
+        for e in json.loads(f.read_text()):
+            t, c, k, m = e[:4]
+            mode = e[4] if len(e) > 4 else "kw"
+            idx = e[5] if len(e) > 5 else ""
+            out.append((t, c, k, m, "", mode, idx))
+        return out
     except Exception:
         return []
 
@@ -90,8 +96,9 @@ def searches(month):
     vus, out = set(), []
     complet = os.environ.get("AMZ_COMPLET") == "1"
     for s in BASE + SEASON.get(month, []) + (_extra() if complet else []):
-        if s[2].lower() not in vus:
-            vus.add(s[2].lower()); out.append(s)
+        cle = (s[2].lower(), s[5] if len(s) > 5 else "kw", s[6] if len(s) > 6 else "")
+        if cle not in vus:
+            vus.add(cle); out.append(s)
     return out
 
 
@@ -99,8 +106,11 @@ RESOURCES = ["itemInfo.title", "itemInfo.byLineInfo", "images.primary.large", "o
              "offersV2.listings.dealDetails", "offersV2.listings.availability", "offersV2.listings.isBuyBoxWinner"]
 
 
-PAGES = 3            # pages de résultats par recherche (10 produits chacune)
-PAUSE = 1.5          # secondes entre deux recherches (limite Amazon : environ 1 requête/seconde)
+PAGES = 3            # pages par recherche, passages rapides (10 produits chacune)
+PAGES_COMPLET = 10   # pages par recherche, scan complet du matin (maximum Amazon)
+MIN_UTILES = 3       # on passe à la page suivante seulement si celle-ci avait au moins 3 rabais
+MAX_REQ = 6000       # garde-fou : quota Amazon de 8640 requêtes par jour (on garde de la marge)
+PAUSE = 1.1          # secondes entre deux recherches (limite Amazon : environ 1 requête/seconde)
 
 
 def post(url, body, headers):
@@ -176,11 +186,22 @@ def main():
     headers = {"Authorization": f"Bearer {bearer}", "x-marketplace": MARKET}
     today = datetime.date.today().isoformat()
     found, seen, ok, lim = [], set(), 0, 0
-    for tier, cat, kw, minpct, badge in searches(datetime.date.today().month):
+    complet = os.environ.get("AMZ_COMPLET") == "1"
+    nb_req = 0
+    for s in searches(datetime.date.today().month):
+        tier, cat, kw, minpct, badge = s[:5]
+        mode = s[5] if len(s) > 5 else "kw"
+        idx = s[6] if len(s) > 6 else ""
         stop = False
-        for page in range(1, PAGES + 1):
-            body = {"partnerTag": TAG, "marketplace": MARKET, "keywords": kw, "itemCount": PER_SEARCH,
+        for page in range(1, (PAGES_COMPLET if complet else PAGES) + 1):
+            if nb_req >= MAX_REQ:
+                print(f"Plafond de {MAX_REQ} requêtes atteint (quota Amazon) : arrêt."); stop = True; break
+            body = {"partnerTag": TAG, "marketplace": MARKET, "itemCount": PER_SEARCH,
                     "itemPage": page, "minSavingPercent": min(minpct, 20), "resources": RESOURCES}
+            body["brand" if mode == "brand" else "keywords"] = kw
+            if idx:
+                body["searchIndex"] = idx
+            nb_req += 1
             try:
                 res = post_retry(f"{API}/searchItems", body, headers)
             except urllib.error.HTTPError as e:
@@ -201,24 +222,28 @@ def main():
             ok += 1; lim = 0
             items = dig(res, "searchResult", "items")
             items = items if isinstance(items, list) else ([] if not items else [items])
+            utiles = 0
             for it in items:
                 d = to_deal(it, cat, today, tier, minpct, badge)
-                if d and d["asin"] not in seen:
-                    seen.add(d["asin"]); found.append(d)
+                if d:
+                    utiles += 1
+                    if d["asin"] not in seen:
+                        seen.add(d["asin"]); found.append(d)
             time.sleep(PAUSE)
-            if len(items) < PER_SEARCH:
+            # page suivante seulement si celle-ci rapportait encore des rabais
+            if len(items) < PER_SEARCH or utiles < MIN_UTILES:
                 break
         if stop:
             break
     if ok == 0:
         print("Aucune recherche n'a fonctionne : deals du site inchanges.")
         return
-    # Chaque niveau garde ses meilleurs rabais, avec un maximum de 120 par catégorie pour garder le site varié
+    # Chaque niveau garde ses meilleurs rabais, avec un maximum de 600 par catégorie pour garder le site varié
     keep = []
     for tier, n in QUOTA.items():
         per_cat = {}
         for d in sorted((d for d in found if d["tier"] == tier), key=lambda d: -d["pct"]):
-            if per_cat.get(d["cat"], 0) < 120 and len([k for k in keep if k["tier"] == tier]) < n:
+            if per_cat.get(d["cat"], 0) < 600 and len([k for k in keep if k["tier"] == tier]) < n:
                 per_cat[d["cat"]] = per_cat.get(d["cat"], 0) + 1; keep.append(d)
     found = keep[:MAX_TOTAL]
     data = json.loads((ROOT / "data.json").read_text())
@@ -232,7 +257,7 @@ def main():
     manual_asins = {d.get("asin") for d in manual}
     data["deals"] = manual + [d for d in found if d["asin"] not in manual_asins]
     (ROOT / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
-    print(f"{len(found)} deals automatiques trouvés.")
+    print(f"{len(found)} deals automatiques trouvés ({nb_req} requêtes).")
 
 
 if __name__ == "__main__":
