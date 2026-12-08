@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07T20:04-04:00",
+ "date": "2026-12-07T20:51-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -14,23 +14,23 @@
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   33,
-   24,
+   32,
+   23,
    [
     "2026-12-01T17:39:58+00:00",
     "2026-12-01T23:37:04+00:00"
    ],
    [
-    "2026-12-07T12:58:35+00:00",
-    "2026-12-07T16:41:13+00:00"
+    "2026-12-07T12:41:34+00:00",
+    "2026-12-07T12:58:35+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   20,
+   19,
    [
-    "2026-12-03T15:53:36+00:00",
-    "2026-12-03T16:34:37+00:00"
+    "2026-12-03T13:39:30+00:00",
+    "2026-12-03T15:53:36+00:00"
    ],
    [
     "2026-12-07T20:46:44+00:00",
@@ -39,53 +39,53 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   34,
+   35,
    [
-    "2026-11-27T14:26:13+00:00",
-    "2026-11-27T14:28:32+00:00"
+    "2026-11-27T14:16:36+00:00",
+    "2026-11-27T14:26:13+00:00"
    ],
    [
-    "2026-12-03T12:40:22+00:00",
-    "2026-12-03T13:39:30+00:00"
+    "2026-12-03T12:15:41+00:00",
+    "2026-12-03T12:40:22+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-25T03:36:10+00:00",
-    "2026-11-25T03:42:31+00:00"
+    "2026-11-24T18:35:19+00:00",
+    "2026-11-25T03:36:10+00:00"
    ],
    [
-    "2026-11-27T13:03:54+00:00",
-    "2026-11-27T14:16:36+00:00"
+    "2026-11-27T12:48:19+00:00",
+    "2026-11-27T13:03:54+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-22T13:40:05+00:00",
-    "2026-11-22T17:06:59+00:00"
+    "2026-11-22T04:29:21+00:00",
+    "2026-11-22T13:03:40+00:00"
    ],
    [
-    "2026-11-24T16:43:15+00:00",
-    "2026-11-24T18:35:19+00:00"
+    "2026-11-24T16:35:33+00:00",
+    "2026-11-24T16:43:15+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-20T14:06:30+00:00",
-    "2026-11-20T14:09:31+00:00"
+    "2026-11-20T13:45:30+00:00",
+    "2026-11-20T14:02:31+00:00"
    ],
    [
-    "2026-11-22T04:29:21+00:00",
-    "2026-11-22T13:03:40+00:00"
+    "2026-11-22T02:15:52+00:00",
+    "2026-11-22T03:42:18+00:00"
    ]
   ],
-  "avant_filtre_date": 146,
+  "avant_filtre_date": 147,
   "apres_filtre_date": 34
  },
  "items": [
@@ -126,24 +126,6 @@
    "img": "/img/p/B003E1QPZG.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-83-lg-b5-oled-2500-2835424/",
-   "title": "83\" LG b5 OLED 2500$",
-   "price": 2500.0,
-   "was": 3500.0,
-   "votes": 32,
-   "posts": 40,
-   "time": "2026-12-04T07:44:48+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-83-lg-b5-oled-2500-2835424/",
-   "asin": "B0F8DR1KMY",
-   "pct": 29,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0F8DR1KMY?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0F8DR1KMY.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-tapo-2k-pan-tilt-indoor-pet-camera-no-subscription-local-microsd-c210p2-sale-29-99-49-99-2835648/",
    "title": "Tapo 2K Pan/Tilt Indoor Pet Camera, No Subscription, local microSD C210P2 on sale $29.99($49.99)",
    "price": 29.99,
@@ -162,6 +144,24 @@
    "img": "/img/p/B09Y8TLP25.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-bosch-glm100-23-100-ft-blaze-laser-distance-measure-includes-2-aa-batteries-distance-measuring-laser-56-34-99-2835788/",
+   "title": "Bosch GLM100-23 100 Ft Blaze Laser Distance Measure, Includes 2 AA Batteries, Distance Measuring Laser -56% $34.99",
+   "price": 34.99,
+   "was": 79.98,
+   "votes": 23,
+   "posts": 20,
+   "time": "2026-12-07T14:14:58+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-bosch-glm100-23-100-ft-blaze-laser-distance-measure-includes-2-aa-batteries-distance-measuring-laser-56-34-99-2835788/",
+   "asin": "B0C76CPGC7",
+   "pct": 56,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0C76CPGC7?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0C76CPGC7.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-13-99-elite-gourmet-egc007chw-easy-electric-7-egg-cooker-bpa-free-classic-white-2834922/",
    "title": "13.99 Elite Gourmet EGC007CHW Easy Electric 7-Egg Cooker, BPA-Free, Classic White",
    "price": 13.99,
@@ -178,24 +178,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B00F0RDRFS.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-bosch-glm100-23-100-ft-blaze-laser-distance-measure-includes-2-aa-batteries-distance-measuring-laser-56-34-99-2835788/",
-   "title": "Bosch GLM100-23 100 Ft Blaze Laser Distance Measure, Includes 2 AA Batteries, Distance Measuring Laser -56% $34.99",
-   "price": 34.99,
-   "was": 79.98,
-   "votes": 22,
-   "posts": 20,
-   "time": "2026-12-07T14:14:58+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-bosch-glm100-23-100-ft-blaze-laser-distance-measure-includes-2-aa-batteries-distance-measuring-laser-56-34-99-2835788/",
-   "asin": "B0C76CPGC7",
-   "pct": 56,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0C76CPGC7?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0C76CPGC7.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-gorilla-glue-original-118ml-4-oz-9-97-2835464/",
@@ -275,7 +257,7 @@
    "price": 119.99,
    "was": 249.99,
    "votes": 15,
-   "posts": 87,
+   "posts": 88,
    "time": "2026-12-04T13:39:13+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-fire-tv-cube-lowest-price-year-2835450/",
    "asin": "B09BZVX3J7",
@@ -322,24 +304,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0FMS891HB.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-under-armour-mens-woven-vital-workout-pants-pant-sale-35-50-2835399/",
-   "title": "Under Armour Mens Woven Vital Workout Pants Pant on sale $35($50)",
-   "price": 35.0,
-   "was": 50.0,
-   "votes": 11,
-   "posts": 9,
-   "time": "2026-12-04T05:13:01+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-under-armour-mens-woven-vital-workout-pants-pant-sale-35-50-2835399/",
-   "asin": "B082BD6K4N",
-   "pct": 30,
-   "cat": "mode",
-   "link": "https://www.amazon.ca/dp/B082BD6K4N?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B082BD6K4N.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-coleman-pro-heavy-duty-insulated-1-gallon-3-7l-water-jug-54-46-2835577/",
@@ -400,8 +364,8 @@
    "title": "J.K. Adams Maple French Rolling Pin $15.1 (-41%)",
    "price": 15.1,
    "was": 25.69,
-   "votes": 8,
-   "posts": 0,
+   "votes": 9,
+   "posts": 1,
    "time": "2026-12-07T20:41:19+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-j-k-adams-maple-french-rolling-pin-15-1-41-2835843/",
    "asin": "B00DSOAAL4",
@@ -581,17 +545,17 @@
    "price": 31.99,
    "was": 45.99,
    "votes": 3,
-   "posts": 6,
+   "posts": 8,
    "time": "2026-12-07T16:41:13+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-goveelife-wifi-digital-thermometer-hygrometer-31-99-2835808/",
-   "asin": "B0CBRP47JR",
+   "asin": "B08746Z6X3",
    "pct": 30,
    "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0CBRP47JR?tag=coupdecoeurqc-20",
+   "link": "https://www.amazon.ca/dp/B08746Z6X3?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B0CBRP47JR.jpg"
+   "img": "/img/p/B08746Z6X3.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-elegoo-rapid-petg-black-filament-4kg-ci-49-49-72-99-2835127/",
@@ -664,6 +628,42 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0FMYYFBQ2.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-sandisk-256gb-phone-drive-android-2-1-usb-c-usb-dual-connector-32-99-2835716/",
+   "title": "SANDISK 256GB Phone Drive for Android, 2-in-1 USB-C & USB-A Dual Connector $32.99",
+   "price": 32.99,
+   "was": 71.45,
+   "votes": 0,
+   "posts": 20,
+   "time": "2026-12-06T22:39:06+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-sandisk-256gb-phone-drive-android-2-1-usb-c-usb-dual-connector-32-99-2835716/",
+   "asin": "B0DFK8CC31",
+   "pct": 54,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0DFK8CC31?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0DFK8CC31.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-acer-eda270u-27-wqhd-2560-x-1440-1500r-curved-widescreen-gaming-display-sale-179-99-249-99-2835750/",
+   "title": "Acer EDA270U 27\" WQHD (2560 x 1440) 1500R Curved Widescreen Gaming Display on sale $179.99($249.99)",
+   "price": 179.99,
+   "was": 249.99,
+   "votes": 0,
+   "posts": 0,
+   "time": "2026-12-07T05:45:35+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-acer-eda270u-27-wqhd-2560-x-1440-1500r-curved-widescreen-gaming-display-sale-179-99-249-99-2835750/",
+   "asin": "B0CJVK87Y7",
+   "pct": 28,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0CJVK87Y7?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0CJVK87Y7.jpg"
   }
  ]
 }
