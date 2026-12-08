@@ -1563,11 +1563,23 @@ def jouets_extra():
         if k in seen: continue
         seen.add(k); U.append(x)
     U = U[:400]
+    # deals jouets de l'API Amazon (demande d'Alex, 8 déc.) : cartes standard du site, mêmes filtres d'âge et de genre
+    _api, _vus = [], {x["title"].lower()[:40] for x in U}
+    for d in sorted([d for d in data["deals"] if d.get("cat") == "jouets" and d.get("source") == "api" and d.get("price") and (d.get("pct") or 0) >= 20 and _age(d) <= 2 and d.get("asin") not in RETIRES], key=lambda d: -_attrait({**d, "live": True})):
+        t = d.get("name") or ""; k = t.lower()[:40]
+        if not t or k in _vus or hors.search(t) or _PAS_JOUET.search(t) or re.search(r"elegoo|averino|towe|serviette|beach|router|trim|sink|drill|wrench|suit|mirror", t, re.I): continue
+        _vus.add(k); _api.append({**d, "title": t, "live": True, "amzPct": d.get("amzPct") or d["pct"]})
+    _api = _api[:500]
     ca = {g: 0 for g, _ in _AGES}; ct = {g: 0 for g, _ in _TYPES}; cards = []
     for x in U:
         g = "10+" if x.get("cat") == "gaming" or _type_jouet(x) == "jv" else _age_jouet(x["title"]); ty = _type_jouet(x)
         ca[g] += 1; ct[ty] += 1
         cards.append(rfd_card(x).replace('<li class="deal"', f'<li class="deal" data-age="{g}" data-type="{ty}"', 1))
+    for x in _api:
+        ty = _type_jouet(x); g = "10+" if ty == "jv" else _age_jouet(x["title"])
+        ca[g] += 1; ct[ty] += 1
+        cards.append(deal_html(x).replace('<li class="deal"', f'<li class="deal" data-age="{g}" data-type="{ty}"', 1))
+    U = U + _api
     ag = '<button type="button" class="on" data-v="">Tous les âges (' + str(len(U)) + ')</button>' + "".join(f'<button type="button" data-v="{g}">{n} ({ca[g]})</button>' for g, n in _AGES if ca[g])
     tp = '<button type="button" class="on" data-v="">Tout</button>' + "".join(f'<button type="button" data-v="{g}">{n} ({ct[g]})</button>' for g, n in _TYPES if ct[g])
     themes = "".join(f'<a href="/{s}/">{n}</a>' for s, n in _THEMES_JOUETS)
