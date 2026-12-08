@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-08T11:29+00:00",
+ "genere": "2026-12-08T12:46+00:00",
  "produits": [
   {
    "asin": "B09LD8T445",
@@ -17,6 +17,46 @@
    "prix_affiche": 49.99
   },
   {
+   "asin": "B00006ANDK",
+   "titre": "Oral-B Oral-B Sensitive Gum Care, Replacement Brush Heads, 3 Counts",
+   "prix_affiche": 19.97
+  },
+  {
+   "asin": "B0CPT8W3RV",
+   "titre": "grace & stella grace & stella Under Eye Masks With Retinol - Revitalizing Under Eye Patches for The Wrinkles & Dark Circles -",
+   "prix_affiche": 18.95
+  },
+  {
+   "asin": "B0FJSNWNLW",
+   "titre": "grace & stella grace and stella Eye Roller with Cooling Metal Rollerball - Under Eye Cream for Dark Circles - With Caffeine a",
+   "prix_affiche": 9.45
+  },
+  {
+   "asin": "B0C6XJMSGP",
+   "titre": "Botanic Hearth Botanic Hearth Rosemary Hair Oil for Hair & Scalp, 6.7 Fl Oz | Lightweight Hair Oil for Daily Hair Care, Suita",
+   "prix_affiche": 17.99
+  },
+  {
+   "asin": "B014E2D6BY",
+   "titre": "grace & stella grace & stella Under Eye Mask - Birthday Gifts for Women, Gifts for Mom, Under Eye Patches to Reduce Dark Circ",
+   "prix_affiche": 19.45
+  },
+  {
+   "asin": "B0D9PMVR92",
+   "titre": "grace & stella grace & stella Under Eye Brightener Roller - Airplane Travel Essentials - Travel Size Toiletries - Retinol & C",
+   "prix_affiche": 9.7
+  },
+  {
+   "asin": "B0G6LT6G1Y",
+   "titre": "PHILIPS Philips Head Shaver Pro 7000 Series, Electric Shaver | 360° Flexing Head, ComfortCut Blades, PowerAdapt Sensor",
+   "prix_affiche": 109.95
+  },
+  {
+   "asin": "B0G6MB4VDG",
+   "titre": "PHILIPS Philips All-in-One 5000 Trimmer, 20-Piece Kit, Black | Beard Styler & Hair Clipper, 20 Attachments, Self-Sharp",
+   "prix_affiche": 44.95
+  },
+  {
    "asin": "B0GY5Z5BT4",
    "titre": "Dyson Dyson V16 Piston Animal Submarine™ Cordless Wet and Dry Vacuum | 315AW, 70 min runtime, 3 Advanced cleaner hea",
    "prix_affiche": 999.99
@@ -25,11 +65,6 @@
    "asin": "B0DXKCK21X",
    "titre": "Umite Chef Enameled Cast Iron Dutch Oven - Umite Chef 5QT Pot with Lid & Cotton Potholders - Heavy-Duty Cookware for Brea",
    "prix_affiche": 51.29
-  },
-  {
-   "asin": "B09Y91CSXD",
-   "titre": "HOSHANHO HOSHANHO Kitchen Knife, Professional Japanese High-Class Chef's Knife 8\" | Japanese High Carbon Steel Non-slip",
-   "prix_affiche": 39.99
   },
   {
    "asin": "B0H9XVBNB7",
@@ -42,6 +77,11 @@
    "prix_affiche": 44.99
   },
   {
+   "asin": "B0F7K67DY2",
+   "titre": "Amazon Amazon Fire TV Stick HD (newest model), free & live TV, Alexa Voice Remote, powered by the TV, effortless setu",
+   "prix_affiche": 31.99
+  },
+  {
    "asin": "B0DQXNCHDX",
    "titre": "HOSHANHO HOSHANHO 5 Pieces Knife Set, Professional Ultra Sharp Kitchen Knife Sets | Japanese High Carbon Stainless Stee",
    "prix_affiche": 125.35
@@ -50,6 +90,31 @@
    "asin": "B0CKMF6GPZ",
    "titre": "HOSHANHO HOSHANHO Fillet Knife 7 Inch, Super Sharp Japanese Fish Boning Knife | Professional High Carbon Stainless Stee",
    "prix_affiche": 37.98
+  },
+  {
+   "asin": "B0CQ1CVW3Z",
+   "titre": "JBL JBL Live 670NC - Wireless On-Ear Headphones with Adaptive Noise Cancelling with Smart Ambient, Up to 65H Batte",
+   "prix_affiche": 79.98
+  },
+  {
+   "asin": "B09BZVX3J7",
+   "titre": "Amazon Amazon Fire TV Cube (newest model), Hands-free streaming device with Alexa, Wi-Fi 6E, 4K Ultra HD, find shows",
+   "prix_affiche": 119.99
+  },
+  {
+   "asin": "B0BSGQL41X",
+   "titre": "Sony Sony WH-CH520 Wireless On-Ear Bluetooth Headphones with Mic, Cappuccino | Comfortable Lightweight Design, Up t",
+   "prix_affiche": 48.0
+  },
+  {
+   "asin": "B0BS1QB15L",
+   "titre": "Sony Sony WH-CH520 Wireless Headphones Bluetooth On-Ear Headset with Microphone, White",
+   "prix_affiche": 48.0
+  },
+  {
+   "asin": "B0DLGRSFY2",
+   "titre": "Playmobil PLAYMOBIL Pirate Raft with Treasure",
+   "prix_affiche": 19.97
   },
   {
    "asin": "B0H96FFSY6",
@@ -67,9 +132,24 @@
    "prix_affiche": 129.99
   },
   {
+   "asin": "B0CWVX1GNX",
+   "titre": "Sony Sony ULT WEAR Over-Ear Noise Canceling Wireless Headphones, Black | Massive Bass, Comfortable Design, 30-Hour",
+   "prix_affiche": 173.0
+  },
+  {
    "asin": "B0HF969S9R",
    "titre": "grace & stella grace & stella Lip Balm Butter Trio, 3 Lip Balms & Moisturizers in 1 Set | 3 Flavors, Vanilla Ice Cream, Toffe",
    "prix_affiche": 29.95
+  },
+  {
+   "asin": "B0D4Z9C562",
+   "titre": "BOSE Bose QuietComfort Headphones - Wireless Bluetooth Headphones, Active Over Ear Noise Cancelling and Mic, USB-C",
+   "prix_affiche": 249.0
+  },
+  {
+   "asin": "B0DZHR44J9",
+   "titre": "BOSE Bose QuietComfort Headphones - Wireless Bluetooth Headphones, Active Over Ear Noise Cancelling and Mic, USB-C",
+   "prix_affiche": 249.0
   },
   {
    "asin": "B0G3S46MSK",
@@ -77,9 +157,19 @@
    "prix_affiche": 15.0
   },
   {
+   "asin": "B0BJQ7F16T",
+   "titre": "UGREEN UGREEN 145W Laptop Power Bank 25000mAh, 3-Port Portable Charger USB C | PD3.1 Fast Charge 2C1A Compatible with",
+   "prix_affiche": 75.98
+  },
+  {
    "asin": "B0G4XM6T36",
    "titre": "Melissa & Doug Melissa & Doug Disney Mickey & Friends 3-in-1 Take-Along Wooden Toy | Portable Wooden House, 6 Disney Figures,",
    "prix_affiche": 28.05
+  },
+  {
+   "asin": "B0CTBCDD6D",
+   "titre": "JBL JBL Tune 720BT - Wireless Over-Ear Headphones with JBL Pure Bass Sound, Bluetooth 5.3, Up to 76H Battery Life",
+   "prix_affiche": 59.98
   },
   {
    "asin": "B0H8N377KT",
@@ -87,9 +177,19 @@
    "prix_affiche": 329.99
   },
   {
+   "asin": "B0HBPYYF5H",
+   "titre": "UBDXBD 2026 Android Tablet with Keyboard, 11 inch Android 16 Tablet | 32GB+128GB+1TB Expand, Electronic Tablet with O",
+   "prix_affiche": 159.99
+  },
+  {
    "asin": "B0GJ6R749L",
    "titre": "Ninja Ninja® UltraCrush Professional Blender, 1000W, 72oz/2.1L XL pitcher, BP201C | Ice crushing power, Total Crushi",
    "prix_affiche": 79.99
+  },
+  {
+   "asin": "B00WG75AKA",
+   "titre": "DEWALT DEWALT 20V MAX* SDS Rotary Hammer Drill Kit, 5-Ah Batteries (DCH273P2) | 5Ah Batteries",
+   "prix_affiche": 473.0
   },
   {
    "asin": "B09TRVX9CR",
@@ -102,9 +202,104 @@
    "prix_affiche": 69.99
   },
   {
+   "asin": "B0BT4DP7SC",
+   "titre": "Logitech Logitech Pebble Keys 2 K380s Wireless Bluetooth Keyboard - Tonal Graphite | Slim portable compact Bluetooth ke",
+   "prix_affiche": 34.99
+  },
+  {
+   "asin": "B0FRT1K56P",
+   "titre": "Razer Razer Basilisk V3 Pro 35K Wireless Gaming Mouse, Phantom White | HyperScroll Tilt Wheel, 35K DPI Optical Senso",
+   "prix_affiche": 134.99
+  },
+  {
+   "asin": "B0FG7Y65CP",
+   "titre": "aeac Smart Watch for Women Answer/Make Call 1.32'' AMOLED Screen（Pink Gold） | Fitness Tracker with Heart Rate/Sleep",
+   "prix_affiche": 59.84
+  },
+  {
+   "asin": "B08DBM534X",
+   "titre": "Bissell BISSELL SpotClean ProHeat Portable Carpet & Upholstery Cleaner, 2694B | HydroRinse Self-Cleaning Tool, HeatWav",
+   "prix_affiche": 89.99
+  },
+  {
+   "asin": "B0CDC6LH5W",
+   "titre": "Garmin Garmin Venu 3, GPS Smartwatch, AMOLED Display, Advanced Health and Fitness Features, Up to 14 Days of Battery,",
+   "prix_affiche": 399.0
+  },
+  {
+   "asin": "B0HPBPDMMZ",
+   "titre": "Shark Shark FlexStyle® Air Styling & Drying System Value Set, Teal, HD450TLC | No Heat Damage, 5-in-1, Auto-Wrap Cur",
+   "prix_affiche": 249.99
+  },
+  {
+   "asin": "B0GX1NX377",
+   "titre": "Missleep Missleep Cervical Neck Pillow,Memory Foam Pillows for Relieving Neck and Shoulder Pain, Neck Support Pillow fo",
+   "prix_affiche": 49.99
+  },
+  {
+   "asin": "B0DPRDW9X5",
+   "titre": "Transformers Transformers Collaborative Hot Wheels x Transformers Bone Shaker, Deluxe Class 5-Inch Robot Action Figure Conv",
+   "prix_affiche": 24.98
+  },
+  {
+   "asin": "B0G2P7GBX7",
+   "titre": "Transformers Transformers Collaborative Hot Wheels® x Transformers GT-Scorcher, Deluxe Class 5-Inch Robot Action Figure Con",
+   "prix_affiche": 24.98
+  },
+  {
+   "asin": "B0FDFF1YKW",
+   "titre": "BABESIDE BABESIDE 20inch Realistic Reborn Baby Dolls with Poseable Limbs Rooted Hair | Lifelike Real Life Baby Feeling,",
+   "prix_affiche": 56.98
+  },
+  {
+   "asin": "B0BYNDL3SW",
+   "titre": "Chuya Chuya Baby Teether Toys Teething Toys 3-6 6-12 Months,Baby Remote Teether | TV Remote Control Shape Teething R",
+   "prix_affiche": 8.99
+  },
+  {
+   "asin": "B0GXYMNF8Z",
+   "titre": "Alupssuc Alupssuc 6ft Classic Spruce Artificial Prelit Christmas Tree | 260 Warm White & Color LED Changing Lights, 948",
+   "prix_affiche": 115.99
+  },
+  {
+   "asin": "B0G5QKTYPR",
+   "titre": "LEGO LEGO Minifigures Shrek Series 6-Pack 66815 | Mystery Box Set, 6 Collectible Shrek Toys, Boys & Girls, Ages 6+,",
+   "prix_affiche": 28.74
+  },
+  {
    "asin": "B00Z0UWV98",
    "titre": "Logitech G Logitech G920 Racing Wheel and Pedals for Xbox X|S/Xbox One/PC | Stainless steel paddle shifters, leather stee",
    "prix_affiche": 269.99
+  },
+  {
+   "asin": "B0DFDQ3THF",
+   "titre": "Shark Shark SpeedStyle Pro Hair Dryer System, High-Velocity, HD731C | Scalp Shield mode for root comfort, IQ Speed S",
+   "prix_affiche": 189.99
+  },
+  {
+   "asin": "B0FS8W6ZHQ",
+   "titre": "Bissell BISSELL PowerClean TurboBrush Pet Carpet Cleaner, 3939C | 4-Row DeepReach PowerBrush, Compact Design, Removabl",
+   "prix_affiche": 129.99
+  },
+  {
+   "asin": "B09XJW3NN2",
+   "titre": "Pharata Pharata Humidifiers for Bedroom Large Room, 2.5L Cool Mist Humidifier | Top Fill Oil Diffuser with Ultrasonic",
+   "prix_affiche": 33.98
+  },
+  {
+   "asin": "B0C78GJZS6",
+   "titre": "Dan&Darci Light-Up Terrarium Kit for Kids - STEM Science Kits - Birthday & Easter Gift for Kids - Educational DIY Toy fo",
+   "prix_affiche": 23.72
+  },
+  {
+   "asin": "B0B647SQ52",
+   "titre": "Keurig Keurig K-Slim Single Serve K-Cup Pod Coffee Maker, Featuring Simple Push Button Controls and MultiStream Techn",
+   "prix_affiche": 94.99
+  },
+  {
+   "asin": "B0D5FRXYMJ",
+   "titre": "Chefman Chefman Air Fryer – 4 QT Compact Airfryer for Quick & Easy Meals, Features Hi-Fry Technology for Extra Crisp,",
+   "prix_affiche": 62.48
   },
   {
    "asin": "B09B2K1RZM",
@@ -117,6 +312,16 @@
    "prix_affiche": 349.0
   },
   {
+   "asin": "B0H9ZVYXYM",
+   "titre": "Shark Shark DePuffi™ Cold+Hot Facial Sculpting, Massage & Relief Device, FH220CPK | Depuff and contour your face. Ea",
+   "prix_affiche": 199.99
+  },
+  {
+   "asin": "B087G4T7VN",
+   "titre": "Vtopmart Vtopmart Large Pantry Food Storage Containers, 4 Pcs 5.2L/176oz, Black | Plastic Airtight, For Flour, Cereal,",
+   "prix_affiche": 28.99
+  },
+  {
    "asin": "B0GPS6M8B9",
    "titre": "YETI YETI Hopper M30 Portable Soft Cooler with MagShield Access, Classic Navy",
    "prix_affiche": 340.8
@@ -127,6 +332,21 @@
    "prix_affiche": 79.99
   },
   {
+   "asin": "B0H2HC36V7",
+   "titre": "Shark Shark FacialPro Glow & Depuffi At Home Skincare Devices, Lilac, FH320CPL | Gently exfoliate, clear pores, deep",
+   "prix_affiche": 399.99
+  },
+  {
+   "asin": "B0H8ZRQ7MY",
+   "titre": "Shark Shark® BreatheClear™ Air Purifier MAX with NeverChange™, HP362CMX | Whole-home coverage up to 1,650 sq. ft., h",
+   "prix_affiche": 399.99
+  },
+  {
+   "asin": "B09TWY96CV",
+   "titre": "BLACK+DECKER BLACK+DECKER 4V MAX Cordless, USB Rechargeable, Electric Fabric Scissors (BCSC115FF)",
+   "prix_affiche": 32.99
+  },
+  {
    "asin": "B08CSDRB6H",
    "titre": "Nestle NESTLE Full Size KitKat, Aero, Coffee Crisp & Smarties, 638 g | Individually Wrapped, Prepared in Canada",
    "prix_affiche": 14.44
@@ -135,6 +355,26 @@
    "asin": "B088CJ143C",
    "titre": "Oral-B Oral-B iO Gum & Sensitive Replacement Brush Heads, Electric Toothbrush Heads for Gentle Cleaning & Sensitive G",
    "prix_affiche": 29.97
+  },
+  {
+   "asin": "B09JWFHX3Z",
+   "titre": "Mimoglad Office Chair, Ergonomic Desk Chair with Adjustable Lumbar Support & Seat Height, High Back Mesh Computer Chair",
+   "prix_affiche": 113.39
+  },
+  {
+   "asin": "B0CP8BPXKR",
+   "titre": "MEATER MEATER Pro: Smart Bluetooth Wireless Meat Thermometer Digital | 550°C Heat Resistance | Long Range | Certified",
+   "prix_affiche": 109.99
+  },
+  {
+   "asin": "B08D66HCXW",
+   "titre": "LHKNL LHKNL Headlamp Flashlight, 1200 Lumen Ultra-Light Bright LED Rechargeable Headlight with White Red Light,2-Pac",
+   "prix_affiche": 25.98
+  },
+  {
+   "asin": "B0BLVT2Y9N",
+   "titre": "Blukar Blukar LED Headlamp Rechargeable, 2000L Super Bright Headlight Flashlight | 8 Modes & Stepless Dimming, Spotli",
+   "prix_affiche": 20.69
   },
   {
    "asin": "B09H1X3T2F",
