@@ -14,8 +14,8 @@ TOKEN_URL = "https://api.amazon.com/auth/o2/token"
 API = "https://creatorsapi.amazon/catalog/v1"
 MIN_SAVING = 20      # rabais minimum par défaut (%)
 PER_SEARCH = 10      # produits par recherche
-MAX_TOTAL = 700      # plafond de deals automatiques sur le site
-QUOTA = {"luxe": 250, "volume": 450}   # équilibre : grosses commissions + gros volume
+MAX_TOTAL = 1800     # plafond de deals automatiques sur le site
+QUOTA = {"luxe": 700, "volume": 1100}   # équilibre : grosses commissions + gros volume
 
 # STRATÉGIE
 # luxe   : forte commission (beauté de luxe, mode, bijoux, montres, bagages) et panier élevé.
@@ -213,12 +213,12 @@ def main():
     if ok == 0:
         print("Aucune recherche n'a fonctionne : deals du site inchanges.")
         return
-    # Chaque niveau garde ses meilleurs rabais, avec un maximum de 40 par catégorie pour garder le site varié
+    # Chaque niveau garde ses meilleurs rabais, avec un maximum de 120 par catégorie pour garder le site varié
     keep = []
     for tier, n in QUOTA.items():
         per_cat = {}
         for d in sorted((d for d in found if d["tier"] == tier), key=lambda d: -d["pct"]):
-            if per_cat.get(d["cat"], 0) < 40 and len([k for k in keep if k["tier"] == tier]) < n:
+            if per_cat.get(d["cat"], 0) < 120 and len([k for k in keep if k["tier"] == tier]) < n:
                 per_cat[d["cat"]] = per_cat.get(d["cat"], 0) + 1; keep.append(d)
     found = keep[:MAX_TOTAL]
     data = json.loads((ROOT / "data.json").read_text())
