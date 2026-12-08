@@ -1152,7 +1152,7 @@ def fresh_strip(n=30):
         if (d.get("source") != "api" or not d.get("price") or not d.get("img") or d.get("asin") in RETIRES or _age(d) > 1
                 or not (25 <= (d.get("pct") or 0) <= 65) or d["cat"] in ("epicerie", "halloween", "animaux") or d["price"] < 12
                 or _JUNK.search(t) or len(t) < 18 or hors.search(t)): continue
-        L.append({**d, "title": t, "img_url": d["img"], "live": True, "amzPct": d["pct"], "seen": d["added"] + "T06:30:00-05:00"})
+        L.append({**d, "title": t, "img_url": d["img"], "live": True, "amzPct": d["pct"], "was": d.get("was") or round(d["price"] / (1 - d["pct"] / 100), 2), "seen": d["added"] + "T06:30:00-05:00"})
     jouet = lambda x: bool(_JOUETS.search(x["title"])) and not _PAS_JOUET.search(x["title"]) and x["price"] <= 300
     com = sorted([x for x in L if x["cat"] not in ("beaute", "jouets") and 25 <= x["price"] <= 800], key=lambda x: -(gain(x) + x["pct"] / 10))
     bea = sorted([x for x in L if x["cat"] == "beaute"], key=lambda x: -(gain(x) + x["pct"] / 10))
