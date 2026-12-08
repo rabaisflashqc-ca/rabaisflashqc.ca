@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Génère le site statique rabaisflashqc.ca à partir de data.json."""
 from zoneinfo import ZoneInfo
-import re, json, html, os, datetime, pathlib, urllib.parse
+import re, json, html, os, sys, datetime, pathlib, urllib.parse
+import seo_pages
 
 ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "docs"
@@ -1636,6 +1637,7 @@ def main():
             items = [x for x in items if x["cat"] != "halloween"][:12]
             after = ('<h2>Les offres de tes marques préférées</h2><p class="more">' + pills + '</p>'
                      '<h2>📖 Nos guides d\'achat</h2><p class="more">' + "".join(f'<a href="/{a["slug"]}/">{e(a["h1"])}</a>' for a in ARTICLES) + '</p>'
+                     + seo_pages.liens_accueil(sys.modules[__name__]) +
                      '<h2>Voir tous les deals par thème</h2><p class="more">' + "".join(f'<a href="/{sl}/">{e(n)}</a>' for sl, n in NAV if sl and sl not in ("vendredi-fou",)) + '</p>')
         write(slug, page(slug, title, h1, intro, items, extra, after, [] if slug == "" else STORE_CAT.get(slug, []))); urls.append(slug)
     for g, title, h1, intro, tiles, f, brands in GUIDES:
@@ -1678,6 +1680,7 @@ def main():
         f"<p>Dernière mise à jour : {TODAY}.</p>")); urls.append("confidentialite")
     for a in ARTICLES:
         write(a["slug"], article(a)); urls.append(a["slug"])
+    urls += seo_pages.generer(sys.modules[__name__])  # pages SEO /rabais/... (8 déc. 2026)
     index_recherche()
     (OUT / "CNAME").write_text("rabaisflashqc.ca\n")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n")
