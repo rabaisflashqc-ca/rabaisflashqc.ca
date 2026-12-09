@@ -1,24 +1,12 @@
 name: Mise à jour des deals
 # Heures du Québec (été comme hiver), gérées par horaire.py :
-#   tous les jours 4 h (scan API complet), 6 h 30, 11 h 30, 19 h 30 · fin de semaine 8 h 30
+#   tous les jours : scan API complet dès 3 h (rattrapé jusqu'à 7 h s'il a été sauté),
+#   puis mises à jour rapides aux 2 h de 6 h 30 à 22 h 30 · fin de semaine aussi 8 h 30
 #   Vendredi fou (20 nov. au 2 déc.) et Boxing Day (24 au 28 déc.) : aussi 9 h 30, 15 h 30, 21 h 30
 on:
   schedule:
-    - cron: "30 0 * * *"
-    - cron: "30 1 * * *"
-    - cron: "0 8 * * *"
-    - cron: "0 9 * * *"
-    - cron: "30 10 * * *"
-    - cron: "30 11 * * *"
-    - cron: "30 12 * * 0,6"
-    - cron: "30 13 * * *"
-    - cron: "30 14 * * *"
-    - cron: "30 15 * * *"
-    - cron: "30 16 * * *"
-    - cron: "30 19 * * *"
-    - cron: "30 2 * * *"
-    - cron: "30 20 * * *"
-    - cron: "30 23 * * *"
+    - cron: "30 * * * *"
+    - cron: "0 7-12 * * *"
   workflow_dispatch:
     inputs:
       complet:
@@ -49,7 +37,9 @@ jobs:
           AMZ_CLIENT_ID: ${{ secrets.AMZ_CLIENT_ID }}
           AMZ_CLIENT_SECRET: ${{ secrets.AMZ_CLIENT_SECRET }}
           AMZ_COMPLET: ${{ steps.h.outputs.complet }}
-        run: python3 fetch_deals.py 2>&1 | tee api_status.txt
+        run: |
+          python3 fetch_deals.py 2>&1 | tee api_status.txt
+          if [ "$AMZ_COMPLET" = "1" ]; then TZ=America/Toronto date +%Y-%m-%d > scan_complet.txt; fi
       - if: steps.h.outputs.go == '1'
         run: python3 build.py
       - name: Préparer le pack de publication du jour
@@ -65,7 +55,7 @@ jobs:
         run: |
           git config user.name "Rabais Flash QC"
           git config user.email "rabaisflashqc-ca@users.noreply.github.com"
-          git add -A -- data.json docs api_status.txt top_state.json suivi
+          git add -A -- data.json docs api_status.txt scan_complet.txt top_state.json suivi
           if git diff --cached --quiet; then
             echo "Aucun changement à publier."
             exit 0

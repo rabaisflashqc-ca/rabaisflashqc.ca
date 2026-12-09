@@ -8,8 +8,12 @@ import datetime, os, sys
 from zoneinfo import ZoneInfo
 
 # Heure de mise à jour : 30 min avant chaque publication Facebook
-SCAN_COMPLET = "04:00"                               # scan API complet (environ 1 h), prêt bien avant 6 h 30
-TOUS_LES_JOURS = [SCAN_COMPLET, "06:30", "11:30", "19:30"]   # posts 7 h, 12 h (bonus), 20 h
+SCAN_COMPLET = "03:00"                               # scan API complet (environ 1 h 30), prêt bien avant 6 h 30
+# Rattrapage : si le scan complet n'a pas roulé (GitHub saute parfois un déclencheur), il part
+# à la première occasion entre 3 h et 7 h, une seule fois par jour (voir scan_complet.txt).
+RATTRAPAGE = ("03:00", "07:00")
+# Mises à jour rapides : aux 2 heures de 6 h 30 à 22 h 30, plus les heures des posts
+TOUS_LES_JOURS = ["06:30", "08:30", "10:30", "11:30", "12:30", "14:30", "16:30", "18:30", "19:30", "20:30", "22:30"]
 FIN_DE_SEMAINE = ["08:30"]                           # post 9 h samedi et dimanche
 EVENEMENTS = ["09:30", "15:30", "21:30"]             # semaine du Vendredi fou et Boxing Day
 PERIODES = [((11, 20), (12, 2)), ((12, 24), (12, 28))]
@@ -32,11 +36,16 @@ def main():
     if os.environ.get("GITHUB_EVENT_NAME") != "schedule":
         print("Lancement manuel : on roule.")
         open(out, "a").write("go=1\n" + ("complet=1\n" if os.environ.get("COMPLET") == "true" else "complet=0\n")); return 0
+    fait = os.path.exists("scan_complet.txt") and open("scan_complet.txt").read().strip() == now.strftime("%Y-%m-%d")
+    a, b = RATTRAPAGE
+    if not fait and a <= now.strftime("%H:%M") < b:
+        print(f"Scan complet du matin (il est {now:%H:%M} au Québec).")
+        open(out, "a").write("go=1\ncomplet=1\n"); return 0
     for hm in prevues(now):
         t = now.replace(hour=int(hm[:2]), minute=int(hm[3:]), second=0, microsecond=0)
         if -10 <= (now - t).total_seconds() / 60 <= FENETRE:  # tolère un démarrage un peu en avance
             print(f"Mise à jour de {hm} (il est {now:%H:%M} au Québec).")
-            open(out, "a").write("go=1\n" + ("complet=1\n" if hm == SCAN_COMPLET else "complet=0\n")); return 0
+            open(out, "a").write("go=1\ncomplet=0\n"); return 0
     print(f"Il est {now:%H:%M} au Québec : pas une heure prévue, on saute.")
     open(os.environ.get("GITHUB_OUTPUT", os.devnull), "a").write("go=0\n"); return 0
 
