@@ -18,6 +18,15 @@ FIN_DE_SEMAINE = ["08:30"]                           # post 9 h samedi et dimanc
 EVENEMENTS = ["09:30", "15:30", "21:30"]             # semaine du Vendredi fou et Boxing Day
 PERIODES = [((11, 20), (12, 2)), ((12, 24), (12, 28))]
 FENETRE = 40  # minutes de retard tolérées (GitHub démarre parfois en retard)
+AVANCE = 20   # minutes d'avance tolérées (déclencheurs à :17 et :47, loin des heures de pointe de GitHub)
+
+def passage_recent():
+    """Vrai si data.json a été publié il y a moins de 45 min (évite deux passes pour la même heure)."""
+    import subprocess, time
+    try:
+        t = int(subprocess.run(["git", "log", "-1", "--format=%ct", "--", "data.json"], capture_output=True, text=True).stdout.strip() or 0)
+    except Exception: return False
+    return time.time() - t < 45 * 60
 
 def prevues(now):
     h = list(TOUS_LES_JOURS)
@@ -43,7 +52,7 @@ def main():
         open(out, "a").write("go=1\ncomplet=1\n"); return 0
     for hm in prevues(now):
         t = now.replace(hour=int(hm[:2]), minute=int(hm[3:]), second=0, microsecond=0)
-        if -10 <= (now - t).total_seconds() / 60 <= FENETRE:  # tolère un démarrage un peu en avance
+        if -AVANCE <= (now - t).total_seconds() / 60 <= FENETRE and not passage_recent():
             print(f"Mise à jour de {hm} (il est {now:%H:%M} au Québec).")
             open(out, "a").write("go=1\ncomplet=0\n"); return 0
     print(f"Il est {now:%H:%M} au Québec : pas une heure prévue, on saute.")
