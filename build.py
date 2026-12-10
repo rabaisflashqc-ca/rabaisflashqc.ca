@@ -901,11 +901,28 @@ def hero_accueil():
 )
     return kick, bas, strip
 
+def _api_index(now, hors, vus):
+    """9 déc. : deals dont le prix vient de l'API officielle Amazon (scan du jour, affichés 2 jours, accord d'Alex du 8 déc.).
+    Ils sont déjà sur les pages de catégorie; on les ajoute au chercheur et au compte. Pas de prix d'avant inventé : was reste vide."""
+    out = []
+    for d in DEALS:
+        if d.get("source") != "api" or not d.get("live") or not d.get("price") or not d.get("verifie"): continue
+        if d["asin"] in vus or d["asin"] in RETIRES or not (15 <= (d.get("pct") or 0) <= 85): continue
+        t = d.get("name") or d.get("title") or ""
+        if not t or hors.search(t) or HORS_AUDIENCE.search(t): continue
+        vus.add(d["asin"])
+        out.append({"asin": d["asin"], "title": t, "cat": d.get("cat", ""), "price": d["price"], "was": None, "pct": d["pct"],
+                    "seen": d["verifie"], "verifie": d["verifie"], "img_url": d.get("img") or "", "source": "api"})
+    return out
+
+def _index_tous(now, hors):
+    L = [x for x in load_scan() if rfd_ok(x, now, hors) and (x.get("pct") or 0) >= 15]
+    return L + _api_index(now, hors, {x["asin"] for x in L})
+
 def index_recherche():
     """Index de TOUS les deals vérifiés affichables, pour le chercheur de rabais intelligent (site_recherche.js -> /recherche.js)."""
     now = datetime.datetime.now(datetime.timezone.utc); hors = HORS_SAISON(now); out = []
-    for x in load_scan():
-        if not rfd_ok(x, now, hors) or (x.get("pct") or 0) < 15: continue
+    for x in _index_tous(now, hors):
         vt, vc = verdict(x)
         ph = next((st for st in (x["asin"], f'{x["asin"]}-2', f'{x["asin"]}-3') if st in PHOTOS_OK), None)
         s = datetime.datetime.fromisoformat(x.get("verifie") or x.get("posted") or x["seen"]).astimezone(ZoneInfo("America/Toronto"))
@@ -1250,7 +1267,7 @@ def fresh_top5():
 
 def index_recherche_n():
     now = datetime.datetime.now(datetime.timezone.utc); hors = HORS_SAISON(now)
-    return [x for x in load_scan() if rfd_ok(x, now, hors) and (x.get("pct") or 0) >= 15]
+    return _index_tous(now, hors)
 
 def rfd_block(cats=None):
     L = load_scan()
