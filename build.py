@@ -881,7 +881,7 @@ def hero_accueil():
     now = datetime.datetime.now(datetime.timezone.utc); hors = HORS_SAISON(now)
     L = [x for x in load_scan() if rfd_ok(x, now, hors)]
     hot = [x for x in L if verdict(x)[1] == "v hot"]
-    n = len(L)
+    n = n_verifies()
     kick = ''  # allégé le 8 déc. : la pastille répétait le titre
     _m = ["🎄 Joyeux temps des Fêtes", "🎁 Sauve gros sur tes cadeaux de Noël", "🛡️ Rabais triés pour toi", "⚜️ Entreprise du Québec"]
     strip = ''  # allégé le 8 déc. : bande défilante retirée (petit texte, répétait le héros)
@@ -918,6 +918,14 @@ def _api_index(now, hors, vus):
 def _index_tous(now, hors):
     L = [x for x in load_scan() if rfd_ok(x, now, hors) and (x.get("pct") or 0) >= 15]
     return L + _api_index(now, hors, {x["asin"] for x in L})
+
+_NV = []
+def n_verifies():
+    """Nombre unique de deals vérifiés affichables : le même chiffre sur l'accueil, Offres du jour et le chercheur (demande d'Alex, 9 déc.)."""
+    if not _NV:
+        now = datetime.datetime.now(datetime.timezone.utc)
+        _NV.append(len(_index_tous(now, HORS_SAISON(now))))
+    return _NV[0]
 
 def index_recherche():
     """Index de TOUS les deals vérifiés affichables, pour le chercheur de rabais intelligent (site_recherche.js -> /recherche.js)."""
@@ -1448,7 +1456,7 @@ def offres_du_jour_page():
         chips.append(f'<a href="#{key}">{lab}</a>')
         rows.append(f'<section id="{key}"><h2>{lab} <em>{len(xs)}</em></h2><ul class="g">' + "".join(card(x) for x in xs) + '</ul></section>')
     n = len(pris); mx = max(x["pct"] for x in L); title = "Les offres du jour sur Amazon.ca, triées par thème | Rabais Flash QC"
-    desc = f"{n} deals vérifiés aujourd'hui, jusqu'à -{mx} % : marques connues, vrais rabais, photos et prix datés, classés par thème."
+    desc = f"{n_verifies()} deals vérifiés, jusqu'à -{mx} % : marques connues, vrais rabais, photos et prix datés, classés par thème."
     css = """*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#12060a;color:#1d1d1f}
 a{color:inherit}.hero{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 50% 0,#e01e2f 0,#a50d1c 45%,#4a0610 100%);color:#fff;text-align:center;padding:26px 16px 30px}
 .hero:before,.hero:after{content:"";position:absolute;inset:-50%;background-image:radial-gradient(#ffd45a 1.2px,transparent 1.6px),radial-gradient(#fff 1px,transparent 1.4px);background-size:90px 90px,140px 140px;background-position:0 0,40px 60px;opacity:.35;animation:nei 26s linear infinite}
@@ -1491,7 +1499,7 @@ var a=location.hash.slice(1);if(/^[A-Z0-9]{10}$/.test(a)){var d=document.querySe
             f'<meta name="description" content="{e(desc)}"><link rel="canonical" href="{DOMAIN}/offres-du-jour/"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">'
             f'<meta property="og:image" content="{DOMAIN}/partage-noel.jpg"><meta name="theme-color" content="#a50d1c"><style>{css}</style></head><body>'
             f'<header class="hero"><a class="logo" href="/">⚡ RABAIS <b>FLASH</b> QC</a><h1>Les offres du jour<span>jusqu\'à -{mx}&nbsp;%</span></h1>'
-            f'<p><b>Les rabais qui valent vraiment le clic.</b> {n} deals vérifiés aujourd\'hui, triés pour les familles du Québec, avec notre verdict sur chaque carte.</p><div class="cd" id="cd" aria-live="off"></div></header>'
+            f'<p><b>Les rabais qui valent vraiment le clic.</b> {n_verifies()} deals vérifiés, triés pour les familles du Québec, avec notre verdict sur chaque carte. Voici les {n} offres du jour par thème.</p><div class="cd" id="cd" aria-live="off"></div></header>'
             f'<nav class="bar" aria-label="Thèmes">{"".join(chips)}</nav><main><div class="w">'
             f'<span class="kick">⭐ LE COUP DE CŒUR DU JOUR</span><ul style="margin:0;padding:0">{card(vedette, True)}</ul>'
             '<div class="fl" style="margin-top:20px"><span>Mon budget :</span><button aria-pressed="true">Tout voir</button><button aria-pressed="false" data-max="25">Moins de 25 $</button>'
