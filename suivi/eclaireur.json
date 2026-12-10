@@ -1,92 +1,92 @@
 {
- "date": "2026-12-09T21:48-04:00",
+ "date": "2026-12-10T01:15-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-12-03T12:15:41+00:00",
-    "2026-12-03T12:40:22+00:00"
+    "2026-12-03T12:40:22+00:00",
+    "2026-12-03T13:39:30+00:00"
    ],
    [
-    "2026-12-09T19:01:39+00:00",
-    "2026-12-09T22:26:19+00:00"
+    "2026-12-10T03:03:33+00:00",
+    "2026-12-10T03:28:29+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   42,
-   27,
+   23,
+   23,
    [
     "2026-12-03T12:15:41+00:00",
-    "2026-12-03T12:40:22+00:00"
+    "2026-12-03T19:17:03+00:00"
    ],
    [
     "2026-12-09T19:01:39+00:00",
-    "2026-12-09T22:07:25+00:00"
+    "2026-12-10T03:36:44+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   19,
+   18,
    [
-    "2026-12-05T05:50:11+00:00",
-    "2026-12-05T13:07:15+00:00"
+    "2026-12-05T22:05:55+00:00",
+    "2026-12-06T06:25:19+00:00"
    ],
    [
-    "2026-12-09T22:07:25+00:00",
-    "2026-12-09T22:26:19+00:00"
+    "2026-12-10T03:28:29+00:00",
+    "2026-12-10T03:36:44+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   31,
+   29,
    [
-    "2026-11-27T20:06:14+00:00",
-    "2026-11-27T20:22:55+00:00"
+    "2026-11-27T20:30:28+00:00",
+    "2026-11-28T00:01:29+00:00"
    ],
    [
-    "2026-12-04T20:34:40+00:00",
-    "2026-12-05T04:19:10+00:00"
+    "2026-12-05T05:50:11+00:00",
+    "2026-12-05T13:07:15+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-26T14:18:42+00:00",
-    "2026-11-26T15:54:15+00:00"
+    "2026-11-26T16:34:34+00:00",
+    "2026-11-26T17:15:20+00:00"
    ],
    [
-    "2026-11-27T18:30:09+00:00",
-    "2026-11-27T19:55:57+00:00"
+    "2026-11-27T20:06:14+00:00",
+    "2026-11-27T20:22:55+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-23T15:58:21+00:00",
-    "2026-11-23T16:23:56+00:00"
+    "2026-11-23T16:29:00+00:00",
+    "2026-11-23T16:38:42+00:00"
    ],
    [
-    "2026-11-26T13:08:20+00:00",
-    "2026-11-26T13:25:50+00:00"
+    "2026-11-26T14:18:42+00:00",
+    "2026-11-26T15:54:15+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-20T17:08:40+00:00",
-    "2026-11-20T17:58:22+00:00"
+    "2026-11-20T19:32:19+00:00",
+    "2026-11-21T01:08:36+00:00"
    ],
    [
-    "2026-11-23T13:06:51+00:00",
-    "2026-11-23T14:24:27+00:00"
+    "2026-11-23T15:58:21+00:00",
+    "2026-11-23T16:23:56+00:00"
    ]
   ],
-  "avant_filtre_date": 143,
-  "apres_filtre_date": 38
+  "avant_filtre_date": 144,
+  "apres_filtre_date": 41
  },
  "items": [
   {
@@ -126,6 +126,24 @@
    "img": "/img/p/B074L8RV1F.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-amazon-fire-tv-cube-lowest-price-year-2835450/",
+   "title": "Amazon Fire TV Cube - lowest price in a year",
+   "price": 119.99,
+   "was": 249.99,
+   "votes": 20,
+   "posts": 120,
+   "time": "2026-12-04T13:39:13+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-fire-tv-cube-lowest-price-year-2835450/",
+   "asin": "B09BZVX3J7",
+   "pct": 52,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B09BZVX3J7?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B09BZVX3J7.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-gorilla-glue-original-118ml-4-oz-9-97-2835464/",
    "title": "Gorilla Glue Original 118ml/4 oz ($9.97)",
    "price": 8.51,
@@ -144,22 +162,22 @@
    "img": "/img/p/B07W8LJBWP.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-amazon-fire-tv-cube-lowest-price-year-2835450/",
-   "title": "Amazon Fire TV Cube - lowest price in a year",
-   "price": 119.99,
-   "was": 249.99,
+   "url": "https://forums.redflagdeals.com/amazon-ca-jenga-original-wood-block-game-stacking-tower-9-41-2836156/",
+   "title": "Jenga Original Wood Block Game | Stacking Tower | ($9.41)",
+   "price": 9.41,
+   "was": 22.99,
    "votes": 18,
-   "posts": 119,
-   "time": "2026-12-04T13:39:13+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-fire-tv-cube-lowest-price-year-2835450/",
-   "asin": "B09BZVX3J7",
-   "pct": 52,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B09BZVX3J7?tag=coupdecoeurqc-20",
+   "posts": 11,
+   "time": "2026-12-09T22:26:19+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-jenga-original-wood-block-game-stacking-tower-9-41-2836156/",
+   "asin": "B0D87PKYYK",
+   "pct": 59,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0D87PKYYK?tag=coupdecoeurqc-20",
    "deja": true,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B09BZVX3J7.jpg"
+   "img": "/img/p/B0D87PKYYK.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-chefman-1-2l-electric-tea-kettle-14-65-off-2835309/",
@@ -198,30 +216,12 @@
    "img": "/img/p/B0CLWBDFM1.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-jenga-original-wood-block-game-stacking-tower-9-41-2836156/",
-   "title": "Jenga Original Wood Block Game | Stacking Tower | ($9.41)",
-   "price": 9.41,
-   "was": 22.99,
-   "votes": 16,
-   "posts": 11,
-   "time": "2026-12-09T22:26:19+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-jenga-original-wood-block-game-stacking-tower-9-41-2836156/",
-   "asin": "B0D87PKYYK",
-   "pct": 59,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0D87PKYYK?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0D87PKYYK.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-five-5-blink-outdoor-4-camera-sync-module-ci-wireless-smart-security-99-99-2835932/",
    "title": "Five (5) Blink Outdoor 4 camera + Sync Module – Wireless smart security $99.99",
    "price": 99.99,
    "was": 419.99,
    "votes": 14,
-   "posts": 21,
+   "posts": 22,
    "time": "2026-12-08T14:45:10+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-five-5-blink-outdoor-4-camera-sync-module-ci-wireless-smart-security-99-99-2835932/",
    "asin": "B0D6ZWRZSP",
@@ -232,6 +232,60 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0D6ZWRZSP.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-transformers-toys-studio-series-deluxe-class-transformers-one-bumblebee-b-127-4-5-inch-18-99-35-99-2835936/",
+   "title": "Transformers Toys Studio Series Deluxe Class Transformers One Bumblebee (B-127), 4.5-inch - $18.99 (was $35.99)",
+   "price": 18.99,
+   "was": 35.99,
+   "votes": 14,
+   "posts": 4,
+   "time": "2026-12-08T15:09:32+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-transformers-toys-studio-series-deluxe-class-transformers-one-bumblebee-b-127-4-5-inch-18-99-35-99-2835936/",
+   "asin": "B094DPVDQJ",
+   "pct": 47,
+   "cat": "enfants",
+   "link": "https://www.amazon.ca/dp/B094DPVDQJ?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B094DPVDQJ.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-stainless-steel-cat-litter-box-ci-44-99-31-off-2836034/",
+   "title": "Stainless Steel Cat Litter Box – $44.99 (31% off)",
+   "price": 44.99,
+   "was": 65.2,
+   "votes": 14,
+   "posts": 11,
+   "time": "2026-12-09T03:11:33+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-stainless-steel-cat-litter-box-ci-44-99-31-off-2836034/",
+   "asin": "B0FM88XVKP",
+   "pct": 31,
+   "cat": "animaux",
+   "link": "https://www.amazon.ca/dp/B0FM88XVKP?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FM88XVKP.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-cheerble-2-1-cat-toy-5-99-2836121/",
+   "title": "Cheerble 2 in 1 Cat Toy - $5.99",
+   "price": 5.99,
+   "was": 9.99,
+   "votes": 14,
+   "posts": 2,
+   "time": "2026-12-09T18:25:27+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-cheerble-2-1-cat-toy-5-99-2836121/",
+   "asin": "B0FJ8PVSGK",
+   "pct": 40,
+   "cat": "animaux",
+   "link": "https://www.amazon.ca/dp/B0FJ8PVSGK?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FJ8PVSGK.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-keurig-brewer-cleaner-includes-14-oz-descaling-solution-9-98-2835275/",
@@ -250,60 +304,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B079G5MR3L.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-transformers-toys-studio-series-deluxe-class-transformers-one-bumblebee-b-127-4-5-inch-18-99-35-99-2835936/",
-   "title": "Transformers Toys Studio Series Deluxe Class Transformers One Bumblebee (B-127), 4.5-inch - $18.99 (was $35.99)",
-   "price": 18.99,
-   "was": 35.99,
-   "votes": 13,
-   "posts": 4,
-   "time": "2026-12-08T15:09:32+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-transformers-toys-studio-series-deluxe-class-transformers-one-bumblebee-b-127-4-5-inch-18-99-35-99-2835936/",
-   "asin": "B094DPVDQJ",
-   "pct": 47,
-   "cat": "enfants",
-   "link": "https://www.amazon.ca/dp/B094DPVDQJ?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B094DPVDQJ.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-stainless-steel-cat-litter-box-ci-44-99-31-off-2836034/",
-   "title": "Stainless Steel Cat Litter Box – $44.99 (31% off)",
-   "price": 44.99,
-   "was": 65.2,
-   "votes": 13,
-   "posts": 11,
-   "time": "2026-12-09T03:11:33+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-stainless-steel-cat-litter-box-ci-44-99-31-off-2836034/",
-   "asin": "B0FM88XVKP",
-   "pct": 31,
-   "cat": "animaux",
-   "link": "https://www.amazon.ca/dp/B0FM88XVKP?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FM88XVKP.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-cheerble-2-1-cat-toy-5-99-2836121/",
-   "title": "Cheerble 2 in 1 Cat Toy - $5.99",
-   "price": 5.99,
-   "was": 9.99,
-   "votes": 12,
-   "posts": 2,
-   "time": "2026-12-09T18:25:27+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-cheerble-2-1-cat-toy-5-99-2836121/",
-   "asin": "B0FJ8PVSGK",
-   "pct": 40,
-   "cat": "animaux",
-   "link": "https://www.amazon.ca/dp/B0FJ8PVSGK?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FJ8PVSGK.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-coleman-pro-heavy-duty-insulated-1-gallon-3-7l-water-jug-54-46-2835577/",
@@ -328,7 +328,7 @@
    "title": "INIU USB A to USB C Cable, 3-Pack 33%off, $9.99",
    "price": 9.99,
    "was": 14.91,
-   "votes": 10,
+   "votes": 11,
    "posts": 10,
    "time": "2026-12-07T23:08:27+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-iniu-usb-usb-c-cable-3-pack-33-off-9-99-2835853/",
@@ -400,8 +400,8 @@
    "title": "Oral-B Sensitive Gum Care, Replacement Brush Heads, 3 Counts on sale $19.97($29.99)",
    "price": 19.97,
    "was": 29.99,
-   "votes": 8,
-   "posts": 8,
+   "votes": 9,
+   "posts": 9,
    "time": "2026-12-07T05:32:05+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-oral-b-sensitive-gum-care-replacement-brush-heads-3-counts-sale-19-97-29-99-2835749/",
    "asin": "B0DSSYJQD9",
@@ -455,7 +455,7 @@
    "price": 5.1,
    "was": 7.27,
    "votes": 8,
-   "posts": 3,
+   "posts": 5,
    "time": "2026-12-09T14:55:33+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-listerine-smart-rinse-bubble-gum-kids-mouthwash-5-10-2836092/",
    "asin": "B08T3RQYC9",
@@ -484,6 +484,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0851FS48T.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-samsung-p9-microsd-express-card-512gb-159-99-2836183/",
+   "title": "Samsung P9 microSD Express Card 512GB ($159.99)",
+   "price": 159.99,
+   "was": null,
+   "votes": 6,
+   "posts": 3,
+   "time": "2026-12-10T03:28:29+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-samsung-p9-microsd-express-card-512gb-159-99-2836183/",
+   "asin": "B0FT995SPF",
+   "pct": null,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0FT995SPF?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FT995SPF.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-jumanji-30th-anniversary-edition-12-74-2836006/",
@@ -558,6 +576,24 @@
    "img": "/img/p/B0FKTTRJ5S.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-viofo-a229-pro-4k-2k-hdr-dash-cam-front-rear-dual-starvis-2-sensors-359-99-2836172/",
+   "title": "VIOFO A229 Pro 4K+2K HDR Dash Cam Front and Rear, Dual STARVIS 2 Sensors $359.99",
+   "price": 359.99,
+   "was": 449.99,
+   "votes": 4,
+   "posts": 5,
+   "time": "2026-12-10T02:32:33+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-viofo-a229-pro-4k-2k-hdr-dash-cam-front-rear-dual-starvis-2-sensors-359-99-2836172/",
+   "asin": "B0CKYFSKNN",
+   "pct": 20,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0CKYFSKNN?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0CKYFSKNN.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-goveelife-wifi-digital-thermometer-hygrometer-31-99-2835808/",
    "title": "GoveeLife WiFi Digital Thermometer/Hygrometer - $31.99",
    "price": 31.99,
@@ -599,7 +635,7 @@
    "price": 32.1,
    "was": 57.95,
    "votes": 2,
-   "posts": 10,
+   "posts": 11,
    "time": "2026-12-08T12:46:17+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-miniwell-gravity-water-filter-straw-w-water-reservoir-32-1-45-2835919/",
    "asin": "B07C3TR6JK",
