@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10T06:21-04:00",
+ "date": "2026-12-10T07:14-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -9,13 +9,13 @@
     "2026-12-03T13:39:30+00:00"
    ],
    [
-    "2026-12-10T03:28:29+00:00",
-    "2026-12-10T09:43:19+00:00"
+    "2026-12-10T09:43:19+00:00",
+    "2026-12-10T11:00:03+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   24,
-   24,
+   25,
+   25,
    [
     "2026-12-03T12:15:41+00:00",
     "2026-12-03T19:17:03+00:00"
@@ -27,66 +27,66 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   18,
+   17,
    [
-    "2026-12-06T06:25:19+00:00",
-    "2026-12-06T06:53:51+00:00"
+    "2026-12-06T06:53:51+00:00",
+    "2026-12-06T07:02:08+00:00"
    ],
    [
-    "2026-12-10T03:36:44+00:00",
-    "2026-12-10T09:43:19+00:00"
+    "2026-12-10T09:43:19+00:00",
+    "2026-12-10T11:00:03+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
    28,
    [
-    "2026-11-28T00:01:29+00:00",
-    "2026-11-28T16:16:32+00:00"
+    "2026-11-28T16:16:32+00:00",
+    "2026-11-28T16:46:31+00:00"
    ],
    [
-    "2026-12-05T13:07:15+00:00",
-    "2026-12-05T22:05:55+00:00"
+    "2026-12-05T22:05:55+00:00",
+    "2026-12-06T06:25:19+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-26T17:15:20+00:00",
-    "2026-11-26T18:11:58+00:00"
+    "2026-11-26T18:11:58+00:00",
+    "2026-11-26T18:36:17+00:00"
    ],
    [
-    "2026-11-27T20:22:55+00:00",
-    "2026-11-27T20:30:28+00:00"
+    "2026-11-27T20:30:28+00:00",
+    "2026-11-28T00:01:29+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-23T16:38:42+00:00",
-    "2026-11-23T17:08:33+00:00"
+    "2026-11-23T17:08:33+00:00",
+    "2026-11-23T19:26:56+00:00"
    ],
    [
-    "2026-11-26T15:54:15+00:00",
-    "2026-11-26T16:34:34+00:00"
+    "2026-11-26T16:34:34+00:00",
+    "2026-11-26T17:15:20+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-21T01:08:36+00:00",
-    "2026-11-21T01:37:50+00:00"
+    "2026-11-21T01:37:50+00:00",
+    "2026-11-21T03:01:33+00:00"
    ],
    [
-    "2026-11-23T16:23:56+00:00",
-    "2026-11-23T16:29:00+00:00"
+    "2026-11-23T16:29:00+00:00",
+    "2026-11-23T16:38:42+00:00"
    ]
   ],
   "avant_filtre_date": 144,
-  "apres_filtre_date": 42
+  "apres_filtre_date": 43
  },
  "items": [
   {
@@ -149,7 +149,7 @@
    "price": 9.41,
    "was": 22.99,
    "votes": 21,
-   "posts": 11,
+   "posts": 13,
    "time": "2026-12-09T22:26:19+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-jenga-original-wood-block-game-stacking-tower-9-41-2836156/",
    "asin": "B0D87PKYYK",
@@ -347,7 +347,7 @@
    "price": 97.99,
    "was": 259.99,
    "votes": 10,
-   "posts": 24,
+   "posts": 25,
    "time": "2026-12-08T18:55:41+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-ring-floodlight-cam-wired-plus-109-99-spotlight-cam-plus-97-99-2835969/",
    "asin": "B08F6C1DDT",
@@ -720,6 +720,24 @@
    "img": "/img/p/B0BXB8PLRT.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-hoto-24-1-mini-screwdriver-set-ci-18-99-reg-29-99-2836206/",
+   "title": "HOTO 24-in-1 Mini Screwdriver Set – $18.99 (Reg. $29.99)",
+   "price": 18.99,
+   "was": 29.99,
+   "votes": 1,
+   "posts": 2,
+   "time": "2026-12-10T09:43:19+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-hoto-24-1-mini-screwdriver-set-ci-18-99-reg-29-99-2836206/",
+   "asin": "B0DMNDCNNJ",
+   "pct": 37,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0DMNDCNNJ?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0DMNDCNNJ.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-lego-speed-champions-f1-academy-race-car-77258-201-pieces-23-72-32-off-2835585/",
    "title": "LEGO Speed Champions F1 Academy Race Car (77258), 201 Pieces - $23.72 (32% off)",
    "price": 23.72,
@@ -772,24 +790,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0CJVK87Y7.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-hoto-24-1-mini-screwdriver-set-ci-18-99-reg-29-99-2836206/",
-   "title": "HOTO 24-in-1 Mini Screwdriver Set – $18.99 (Reg. $29.99)",
-   "price": 18.99,
-   "was": 29.99,
-   "votes": 0,
-   "posts": 2,
-   "time": "2026-12-10T09:43:19+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-hoto-24-1-mini-screwdriver-set-ci-18-99-reg-29-99-2836206/",
-   "asin": "B0DMNDCNNJ",
-   "pct": 37,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0DMNDCNNJ?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0DMNDCNNJ.jpg"
   }
  ]
 }
