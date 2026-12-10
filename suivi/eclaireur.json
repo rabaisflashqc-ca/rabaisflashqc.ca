@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09T20:13-04:00",
+ "date": "2026-12-09T21:08-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -15,7 +15,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    43,
-   26,
+   27,
    [
     "2026-12-03T12:15:41+00:00",
     "2026-12-03T12:40:22+00:00"
@@ -27,7 +27,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   18,
+   19,
    [
     "2026-12-05T05:50:11+00:00",
     "2026-12-05T13:07:15+00:00"
@@ -85,8 +85,8 @@
     "2026-11-23T14:24:27+00:00"
    ]
   ],
-  "avant_filtre_date": 144,
-  "apres_filtre_date": 39
+  "avant_filtre_date": 143,
+  "apres_filtre_date": 38
  },
  "items": [
   {
@@ -149,7 +149,7 @@
    "price": 119.99,
    "was": 249.99,
    "votes": 18,
-   "posts": 118,
+   "posts": 119,
    "time": "2026-12-04T13:39:13+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-fire-tv-cube-lowest-price-year-2835450/",
    "asin": "B09BZVX3J7",
@@ -196,6 +196,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0CLWBDFM1.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-jenga-original-wood-block-game-stacking-tower-9-41-2836156/",
+   "title": "Jenga Original Wood Block Game | Stacking Tower | ($9.41)",
+   "price": 9.41,
+   "was": 22.99,
+   "votes": 15,
+   "posts": 11,
+   "time": "2026-12-09T22:26:19+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-jenga-original-wood-block-game-stacking-tower-9-41-2836156/",
+   "asin": "B0D87PKYYK",
+   "pct": 59,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0D87PKYYK?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0D87PKYYK.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-five-5-blink-outdoor-4-camera-sync-module-ci-wireless-smart-security-99-99-2835932/",
@@ -270,6 +288,24 @@
    "img": "/img/p/B0FM88XVKP.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-cheerble-2-1-cat-toy-5-99-2836121/",
+   "title": "Cheerble 2 in 1 Cat Toy - $5.99",
+   "price": 5.99,
+   "was": 9.99,
+   "votes": 12,
+   "posts": 2,
+   "time": "2026-12-09T18:25:27+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-cheerble-2-1-cat-toy-5-99-2836121/",
+   "asin": "B0FJ8PVSGK",
+   "pct": 40,
+   "cat": "animaux",
+   "link": "https://www.amazon.ca/dp/B0FJ8PVSGK?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FJ8PVSGK.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-coleman-pro-heavy-duty-insulated-1-gallon-3-7l-water-jug-54-46-2835577/",
    "title": "Coleman Pro Heavy-Duty Insulated 1 Gallon / 3.7L Water Jug [$54.46]",
    "price": 54.46,
@@ -324,24 +360,6 @@
    "img": "/img/p/B08F6C1DDT.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-jenga-original-wood-block-game-stacking-tower-9-41-2836156/",
-   "title": "Jenga Original Wood Block Game | Stacking Tower | ($9.41)",
-   "price": 9.41,
-   "was": 22.99,
-   "votes": 10,
-   "posts": 9,
-   "time": "2026-12-09T22:26:19+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-jenga-original-wood-block-game-stacking-tower-9-41-2836156/",
-   "asin": "B0D87PKYYK",
-   "pct": 59,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0D87PKYYK?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0D87PKYYK.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-turnway-inflatable-sleeping-pad-w-foot-pump-19-99-50-2835447/",
    "title": "TurnWay Inflatable Sleeping Pad w/ Foot Pump $19.99 (-50%)",
    "price": 19.99,
@@ -376,24 +394,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0FS1557RG.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-cheerble-2-1-cat-toy-5-99-2836121/",
-   "title": "Cheerble 2 in 1 Cat Toy - $5.99",
-   "price": 5.99,
-   "was": 9.99,
-   "votes": 9,
-   "posts": 2,
-   "time": "2026-12-09T18:25:27+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-cheerble-2-1-cat-toy-5-99-2836121/",
-   "asin": "B0FJ8PVSGK",
-   "pct": 40,
-   "cat": "animaux",
-   "link": "https://www.amazon.ca/dp/B0FJ8PVSGK?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FJ8PVSGK.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-oral-b-sensitive-gum-care-replacement-brush-heads-3-counts-sale-19-97-29-99-2835749/",
@@ -540,6 +540,24 @@
    "img": "/img/p/B09TRVX9CR.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-monster-jam-all-stars-monster-trucks-1-64-scale-4-pack-15-82-24-83-2836085/",
+   "title": "Monster Jam All Stars Monster Trucks, 1:64 Scale, 4-Pack - $15.82 (was $24.83)",
+   "price": 15.82,
+   "was": 24.83,
+   "votes": 4,
+   "posts": 2,
+   "time": "2026-12-09T14:27:33+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-monster-jam-all-stars-monster-trucks-1-64-scale-4-pack-15-82-24-83-2836085/",
+   "asin": "B0FKTTRJ5S",
+   "pct": 36,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0FKTTRJ5S?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FKTTRJ5S.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-goveelife-wifi-digital-thermometer-hygrometer-31-99-2835808/",
    "title": "GoveeLife WiFi Digital Thermometer/Hygrometer - $31.99",
    "price": 31.99,
@@ -556,24 +574,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B08746Z6X3.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-monster-jam-all-stars-monster-trucks-1-64-scale-4-pack-15-82-24-83-2836085/",
-   "title": "Monster Jam All Stars Monster Trucks, 1:64 Scale, 4-Pack - $15.82 (was $24.83)",
-   "price": 15.82,
-   "was": 24.83,
-   "votes": 3,
-   "posts": 2,
-   "time": "2026-12-09T14:27:33+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-monster-jam-all-stars-monster-trucks-1-64-scale-4-pack-15-82-24-83-2836085/",
-   "asin": "B0FKTTRJ5S",
-   "pct": 36,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0FKTTRJ5S?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FKTTRJ5S.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-bissell-little-green-hydrosteam-portable-carpet-cleaner-3618b-sale-179-99-279-97-2835748/",
@@ -736,24 +736,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0CJVK87Y7.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-bose-soundlink-flex-2nd-gen-portable-bluetooth-speaker-ci-149-40-off-2836133/",
-   "title": "Bose SoundLink Flex (2nd Gen) Portable Bluetooth Speaker – $149 ($40 Off)",
-   "price": 149.0,
-   "was": 189.0,
-   "votes": 0,
-   "posts": 3,
-   "time": "2026-12-09T19:01:39+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-bose-soundlink-flex-2nd-gen-portable-bluetooth-speaker-ci-149-40-off-2836133/",
-   "asin": "B0D6WB7BV6",
-   "pct": 21,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0D6WB7BV6?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0D6WB7BV6.jpg"
   }
  ]
 }
