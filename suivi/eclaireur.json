@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11T03:18-04:00",
+ "date": "2026-12-11T04:04-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -27,7 +27,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   10,
+   11,
    [
     "2026-12-08T15:09:32+00:00",
     "2026-12-08T18:55:41+00:00"
@@ -85,8 +85,8 @@
     "2026-11-24T16:35:33+00:00"
    ]
   ],
-  "avant_filtre_date": 144,
-  "apres_filtre_date": 54
+  "avant_filtre_date": 143,
+  "apres_filtre_date": 53
  },
  "items": [
   {
@@ -148,7 +148,7 @@
    "title": "LEGO 40820 Up-Scaled Santa Minifigure 761 pieces - $47.99",
    "price": 47.99,
    "was": 79.99,
-   "votes": 20,
+   "votes": 21,
    "posts": 5,
    "time": "2026-12-11T01:23:27+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-lego-40820-up-scaled-santa-minifigure-761-pieces-47-99-2836324/",
@@ -472,7 +472,7 @@
    "title": "LEGO Icons Poinsettia near ATL 38.99",
    "price": 38.99,
    "was": 64.99,
-   "votes": 7,
+   "votes": 8,
    "posts": 8,
    "time": "2026-12-11T01:08:14+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-lego-icons-poinsettia-near-atl-38-99-2836321/",
@@ -869,7 +869,7 @@
    "price": 67.99,
    "was": 109.99,
    "votes": 1,
-   "posts": 3,
+   "posts": 4,
    "time": "2026-12-11T03:36:02+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-anker-soundcore-life-q30-hybrid-anc-headphones-50h-playtime-bluetooth-5-3-sale-67-99-109-99-atl-2836333/",
    "asin": "B0BJ5WHQTN",
@@ -887,7 +887,7 @@
    "price": 14.99,
    "was": 54.99,
    "votes": 1,
-   "posts": 3,
+   "posts": 5,
    "time": "2026-12-11T06:00:25+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-blink-mini-2-plug-smart-security-camera-hd-night-view-color-sale-14-99-54-99-atl-2836346/",
    "asin": "B0BWWZP49F",
@@ -1006,24 +1006,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B077YR9FFG.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-gillette-fusion-5-blades-refill-12-pack-2836349/",
-   "title": "Gillette Fusion 5 Blades Refill - 12 Pack",
-   "price": 43.46,
-   "was": 61.99,
-   "votes": 0,
-   "posts": 0,
-   "time": "2026-12-11T06:57:53+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-gillette-fusion-5-blades-refill-12-pack-2836349/",
-   "asin": "B07NTVPK21",
-   "pct": 30,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B07NTVPK21?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B07NTVPK21.jpg"
   }
  ]
 }
