@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-11T08:48+00:00",
+ "genere": "2026-12-11T09:27+00:00",
  "produits": [
   {
    "asin": "B0HNP7SWCM",
@@ -30,6 +30,11 @@
    "asin": "B0CL9P7Z85",
    "titre": "SIMIYA SIMIYA Sports Bras for Women Yoga Comfort Seamless Wireless Sports Bra | Light Support Stretchy Sport Bra with",
    "prix_affiche": 19.98
+  },
+  {
+   "asin": "B00AO4E9DG",
+   "titre": "TRESemmé Tresemme Keratin Smooth Heat Protection Shine Spray 235 ml | For heat styling, Helps protect against heat dama",
+   "prix_affiche": 6.97
   },
   {
    "asin": "B0CJ29CTFF",
@@ -502,11 +507,6 @@
    "prix_affiche": 34.99
   },
   {
-   "asin": "B0F8PG89LN",
-   "titre": "fitflop fitflop RTG Metallic-Leather Sneakers in Platino, Size US 8",
-   "prix_affiche": 107.4
-  },
-  {
    "asin": "B0H8CK5XLK",
    "titre": "Jockey Jockey Women's Underwear No Panty Line Promise Tactel Hi Cut, Luxe Animal, 7",
    "prix_affiche": 12.99
@@ -650,6 +650,11 @@
    "asin": "B07B41TY57",
    "titre": "New Balance New Balance Women's 608 V5 Casual Comfort Cross Trainer, White/Light Blue, 8 W",
    "prix_affiche": 69.98
+  },
+  {
+   "asin": "B0BRJWFM6L",
+   "titre": "PHARMBANNER Folliculitis & Seborrheic Dermatitis Shampoo – Anti-Dandruff Scalp Care for Itchy, Flaky, Dry Scalp, Helps Rel",
+   "prix_affiche": 29.99
   },
   {
    "asin": "B0CKK8XWTX",
@@ -992,6 +997,11 @@
    "prix_affiche": 19.98
   },
   {
+   "asin": "B0C65HX1Q9",
+   "titre": "MAGCOMSEN MAGCOMSEN Black Shirt Women V-Neck Cotton Short-Sleeve T-Shirt Classic-Fit Breathable Casual Basic Tee Cool To",
+   "prix_affiche": 19.98
+  },
+  {
    "asin": "B0F8QQ3R89",
    "titre": "Angelhood Angelhood Wireless Front Closure Jelly Bras for Women Seamless T-shirt bra | Front-clasp for easy on and off,",
    "prix_affiche": 19.99
@@ -1064,17 +1074,22 @@
   {
    "asin": "B0DQHVN15Q",
    "titre": "Optimum Nutrition Gold Standard 100% Isolate Whey Protein Powder | Hydrolyzed & Ultra-Filtered Whey Protein Isolate | 25g Protei",
-   "prix_affiche": 108.06
+   "prix_affiche": 108.12
   },
   {
-   "asin": "2381351655",
-   "titre": "VEGA TAROT SAUVAGE ET INCONNU DES ARCHÉTYPES (COFFRET 78 CARTES + GUIDE)",
-   "prix_affiche": 47.59
+   "asin": "B087ZVWKRH",
+   "titre": "Kate Spade New York kate spade new york with Love Ring Dish, Jewelry Organizer | metal with porcelain accent | 4 inch height | kno",
+   "prix_affiche": 44.07
   },
   {
    "asin": "B00JUM2V4W",
    "titre": "Hanes Hanes Men's Pullover EcoSmart Hooded Sweatshirt, Black, X-Large | 7.8 oz Cotton Poly Fleece, Front Pouch Pocke",
    "prix_affiche": 24.55
+  },
+  {
+   "asin": "2381351655",
+   "titre": "VEGA TAROT SAUVAGE ET INCONNU DES ARCHÉTYPES (COFFRET 78 CARTES + GUIDE)",
+   "prix_affiche": 47.59
   },
   {
    "asin": "B0DHXK4KBH",
@@ -1357,14 +1372,14 @@
    "prix_affiche": 58.1
   },
   {
-   "asin": "B0CHXGY211",
-   "titre": "Clinique Clinique Smart Clinical Repair Lifting Face + Neck Cream with Peptides + Hyaluronic Acid | Anti-Aging + Hydrat",
-   "prix_affiche": 74.9
-  },
-  {
    "asin": "B002SQ4G8G",
    "titre": "Clinique Clinique Even Better Makeup Medium Coverage Foundation Broad Spectrum SPF 15 | Evens Skin Tone + Reduces Dark",
    "prix_affiche": 34.3
+  },
+  {
+   "asin": "B0CHXGY211",
+   "titre": "Clinique Clinique Smart Clinical Repair Lifting Face + Neck Cream with Peptides + Hyaluronic Acid | Anti-Aging + Hydrat",
+   "prix_affiche": 74.9
   },
   {
    "asin": "B0B2QRWSKT",
@@ -1390,6 +1405,11 @@
    "asin": "B07W7XK55Q",
    "titre": "Panasonic Panasonic ESLV67 Premium 5-Blade Wet/Dry Shaver with Sensor, Black",
    "prix_affiche": 174.99
+  },
+  {
+   "asin": "B0CLMB1LB5",
+   "titre": "Kate Spade New York Kate Spade New York Magnetic Card Holder - Compatible with MagSafe - Black | Stylish Phone Wallet - Compatible",
+   "prix_affiche": 40.0
   },
   {
    "asin": "B0DJ2W9JYF",
@@ -1422,14 +1442,9 @@
    "prix_affiche": 14.67
   },
   {
-   "asin": "B07WSRW9WD",
-   "titre": "Hanes Hanes Women's EcoSmart Crewneck Sweatshirt, Bold Blue Heather, Large",
-   "prix_affiche": 14.49
-  },
-  {
    "asin": "B0HCRJXCKC",
    "titre": "Lucky Brand Lucky Brand Men's 59 Long Sleeve Henley, Jet Black, Large",
-   "prix_affiche": 34.4
+   "prix_affiche": 34.28
   },
   {
    "asin": "B0D4MKZ99X",
@@ -1487,19 +1502,9 @@
    "prix_affiche": 182.6
   },
   {
-   "asin": "B07PQ7CQFB",
-   "titre": "Roxy Roxy Women's 2\" Boardshorts – UPF 50+ Quick-Dry 4-Way Stretch Recycled Swim Shorts, Bikini Cover-Up, Mood Indi",
-   "prix_affiche": 33.13
-  },
-  {
    "asin": "B09L42NQK2",
    "titre": "Roxy Roxy Women's Short Sleeve Compression Fit Rashguard UPF 50+ Quick Dry Recycled Swim Shirt, Mood Indigo, Small",
    "prix_affiche": 29.33
-  },
-  {
-   "asin": "B08D721YYK",
-   "titre": "Roxy Roxy Women's Long Sleeve Zipped Rashguard – UPF 50+, Stretch Fit, Swim, Surfsuit, Quick-Dry Swim Shirt, Black,",
-   "prix_affiche": 63.56
   },
   {
    "asin": "B0CKFLDNH7",
@@ -1512,14 +1517,19 @@
    "prix_affiche": 28.34
   },
   {
+   "asin": "B0FVMKPPY1",
+   "titre": "Roxy Roxy Women's 2\" Boardshorts – UPF 50+ Quick-Dry 4-Way Stretch Recycled Swim Shorts, Bikini Cover-Up, Sangria S",
+   "prix_affiche": 34.64
+  },
+  {
    "asin": "B0G4SLZM9M",
    "titre": "Roxy Roxy Women's Board Shorts –Tummy Control, 4-Way Stretch, Quick-Dry 2\" Swim Shorts, UPF 50+ Beach Shorts, Blue",
    "prix_affiche": 31.72
   },
   {
-   "asin": "B0FVM3VVTV",
-   "titre": "Roxy Roxy Women's Short Sleeve Loose Fit Rashguard UPF 50+ Quick-Dry Recycled Swim Shirt, Dutch Blue, Medium",
-   "prix_affiche": 37.16
+   "asin": "B0FVMJTFT6",
+   "titre": "Roxy Roxy Women's 2\" Boardshorts – UPF 50+ Quick-Dry 4-Way Stretch Recycled Swim Shorts, Bikini Cover-Up, Ethereal",
+   "prix_affiche": 32.48
   },
   {
    "asin": "B0F1W8B1PK",
@@ -1600,21 +1610,6 @@
    "asin": "B0HBX188WQ",
    "titre": "heekpek HEEKPEK Women Long Puffer Coat Thickened Quilted Jacket Winter Warm Parka Down Jacket Full Zip Padded Outwear",
    "prix_affiche": 70.02
-  },
-  {
-   "asin": "B0DZCQMGKK",
-   "titre": "VOENXE VOENXE Seamless Women Thong Underwear, High Waisted No Show Thongs, 5 Pack | High Rise Invisible Ladies Pantie",
-   "prix_affiche": 13.99
-  },
-  {
-   "asin": "B0CJVMPKKS",
-   "titre": "ATBITER ATBITER Women Thin Cotton Crew Socks,Ankle Bootie Casual Dress Socks 6Pairs | Black Above Ankle High Cute Calf",
-   "prix_affiche": 18.99
-  },
-  {
-   "asin": "B0CJVM6DPP",
-   "titre": "ATBITER ATBITER Women Thin Cotton Crew Socks,Ankle Bootie Casual Dress Socks 6Pairs | Grey Above Ankle High Cute Calf",
-   "prix_affiche": 18.99
   },
   {
    "asin": "B0DB18Y5XT",
@@ -1714,12 +1709,17 @@
   {
    "asin": "B07MMQNXTK",
    "titre": "Optimum Nutrition Optimum Nutrition Gold Standard 100% Isolate Protein Powder | Fast Digesting Ultra Filtered Whey Protein Isola",
-   "prix_affiche": 113.4
+   "prix_affiche": 113.29
   },
   {
    "asin": "B0FG596KTD",
    "titre": "Kate Spade New York kate spade new york Women's Morgan MagSafe Wallet/Card Holder for Phone, Cream",
    "prix_affiche": 50.0
+  },
+  {
+   "asin": "B0FKC1S37J",
+   "titre": "Kate Spade New York kate spade new york iPhone 17 Pro Max Case - Flowerbed Blue Gems | Compatible with MagSafe - Designer Case for",
+   "prix_affiche": 55.0
   },
   {
    "asin": "B0C3LNBWMF",
@@ -1747,9 +1747,14 @@
    "prix_affiche": 16.68
   },
   {
-   "asin": "B0CH1GZMXX",
-   "titre": "Hanes Hanes Women's EcoSmart V-Notch Crewneck Sweatshirt, Fleece Pullover Sweatshirt for Women",
-   "prix_affiche": 14.49
+   "asin": "B00ZUNI16W",
+   "titre": "Hanes Hanes Women's EcoSmart Crewneck Sweatshirt, Ebony, XX-Large",
+   "prix_affiche": 14.79
+  },
+  {
+   "asin": "B01I8JLNAA",
+   "titre": "Hanes Hanes Womens EcoSmart Crewneck Sweatshirt, Pale Pink, XX-Large US",
+   "prix_affiche": 13.74
   },
   {
    "asin": "B0GK29SS5X",
@@ -1987,6 +1992,11 @@
    "prix_affiche": 135.93
   },
   {
+   "asin": "B08D715CJL",
+   "titre": "Roxy Roxy Women's Long Sleeve Zipped Rashguard – UPF 50+, Stretch Fit, Swim, Surfsuit, Quick-Dry Swim Shirt, Black,",
+   "prix_affiche": 39.14
+  },
+  {
    "asin": "B0FVLVJ6D9",
    "titre": "Roxy Roxy Women's Long Sleeve Zipped Rashguard – UPF 50+, Stretch Fit, Swim, Surfsuit, Quick-Dry Swim Shirt, E-Blue",
    "prix_affiche": 32.66
@@ -2010,11 +2020,6 @@
    "asin": "B0869CLL1G",
    "titre": "Sun Bum Sun Bum Baby Bum Mineral SPF 50 Sunscreen Lotion - Travel Size, 89ml | Vegan, Hawaii Act 104 Compliant (No Oct",
    "prix_affiche": 11.5
-  },
-  {
-   "asin": "B0HGWGG5RF",
-   "titre": "Kemsky Kemsky Ionic Hair Dryer Fast Drying, 300M Ionic, 110, 000 RPM High-Speed | 2 Speed & 4 Modles, lightweight, Pr",
-   "prix_affiche": 64.99
   },
   {
    "asin": "B072YVWBXH",
@@ -2062,9 +2067,9 @@
    "prix_affiche": 399.99
   },
   {
-   "asin": "B0DL8K4XNR",
-   "titre": "Litfun Litfun Women's Genuine Suede Fur Lined Slippers Fuzzy Winter House Shoes | Fluffy Warm Indoor Outdoor Slippers",
-   "prix_affiche": 51.29
+   "asin": "B0FS1H465D",
+   "titre": "Litfun Litfun Genuine Suede Mini Boots for Women Faux Fur Lined Winter Ankle Boots | Snow Boots with Warm Lining, Mem",
+   "prix_affiche": 50.98
   },
   {
    "asin": "B089HTQXX4",
@@ -2132,11 +2137,6 @@
    "prix_affiche": 17.0
   },
   {
-   "asin": "B0BRXW4TLN",
-   "titre": "fitflop FitFlop LULU Adjustable Leather Sandals, in Size US 9",
-   "prix_affiche": 98.88
-  },
-  {
    "asin": "B08MCM5ZXC",
    "titre": "Furla Furla Magnifica EDP Spray Women 3.4 oz",
    "prix_affiche": 60.93
@@ -2197,9 +2197,9 @@
    "prix_affiche": 21.99
   },
   {
-   "asin": "B0FS1H465D",
-   "titre": "Litfun Litfun Genuine Suede Mini Boots for Women Faux Fur Lined Winter Ankle Boots | Snow Boots with Warm Lining, Mem",
-   "prix_affiche": 50.98
+   "asin": "B0DBDMY12K",
+   "titre": "YanZhou YanZhou Canvas Tote Bag for Women, Large Capacity Corduroy Quilted Tote Bag with Inner Pockets, Durable & Styl",
+   "prix_affiche": 10.19
   },
   {
    "asin": "B0DBDMY12K",
@@ -2382,6 +2382,11 @@
    "prix_affiche": 27.19
   },
   {
+   "asin": "B0CKWP1Z9J",
+   "titre": "Paula's Choice Paula's Choice CLINICAL 1% Retinol Treatment Cream, 30 mL | Retinol Cream with Peptides, Vitamin C, & Licorice",
+   "prix_affiche": 70.5
+  },
+  {
    "asin": "B000C1Z3LS",
    "titre": "Clinique Clinique Happy Eau de Parfum Spray - Perfume For Women | Notes of Citrus-Bright + Floral-Fresh, 100ml",
    "prix_affiche": 100.1
@@ -2400,11 +2405,6 @@
    "asin": "B07XPF52DS",
    "titre": "VICHY Vichy Dercos Kera-Solutions Hydrating SHAMPOO For Dry and Damaged Hair with Sensitive Scalp, Keratin Hair Trea",
    "prix_affiche": 20.21
-  },
-  {
-   "asin": "B0CKWP1Z9J",
-   "titre": "Paula's Choice Paula's Choice CLINICAL 1% Retinol Treatment Cream, 30 mL | Retinol Cream with Peptides, Vitamin C, & Licorice",
-   "prix_affiche": 70.5
   },
   {
    "asin": "B08KQFTDH9",
@@ -2657,6 +2657,11 @@
    "prix_affiche": 82.49
   },
   {
+   "asin": "B09G4VWJHT",
+   "titre": "Hanes Hanes Mens Underwear Briefs, Cool Dri Moisture-Wicking Cotton No-Ride-up for Men, Multi-Packs Available Boxer,",
+   "prix_affiche": 37.03
+  },
+  {
    "asin": "B0CLT4JBG2",
    "titre": "Samsonite Samsonite Omni 2 Spinner Carry-On, Model Number - 141130-7722, Arctic Silver",
    "prix_affiche": 149.95
@@ -2700,11 +2705,6 @@
    "asin": "B07S6XVL7W",
    "titre": "fitflop FitFlop LULU LEATHER TOE POST Light Tan US10",
    "prix_affiche": 90.11
-  },
-  {
-   "asin": "B0D35FL4V1",
-   "titre": "fitflop fitflop Super-Q Knit Slip-On Laced Trainers, Size US 8 Black",
-   "prix_affiche": 111.98
   },
   {
    "asin": "B07C4Q84XN",
@@ -2787,14 +2787,14 @@
    "prix_affiche": 41.25
   },
   {
-   "asin": "B0H8CMWNXK",
-   "titre": "Jockey Jockey Women's Underwear Seamfree Boyshort, Almond Jacquard, L",
-   "prix_affiche": 15.75
-  },
-  {
    "asin": "B0H7PBM78Z",
    "titre": "Jockey Jockey Women's Underwear Organic Cotton Stretch Hipster - 3 Pack, Mushroom Toss, S",
    "prix_affiche": 26.99
+  },
+  {
+   "asin": "B0H8CMWNXK",
+   "titre": "Jockey Jockey Women's Underwear Seamfree Boyshort, Almond Jacquard, L",
+   "prix_affiche": 15.75
   },
   {
    "asin": "B0HC11SZLK",
@@ -2880,6 +2880,11 @@
    "asin": "B0C2Z44JLK",
    "titre": "Majestic Pure Majestic Pure Vitamin E Oil 100% Pure & Natural Body Oil - 8 Fl Oz | Cold Pressed & Hexane Free Hair Growth Oi",
    "prix_affiche": 14.99
+  },
+  {
+   "asin": "B0FRL8W3D6",
+   "titre": "Auelife Auelife Lavender Sandalwood Essential Oil for Diffusers for Home, 118ml | Lavender Essential Oils for Candles",
+   "prix_affiche": 17.99
   },
   {
    "asin": "B00BMEI9RO",
@@ -3077,6 +3082,11 @@
    "prix_affiche": 21.4
   },
   {
+   "asin": "B0FDVJ4BBK",
+   "titre": "medicube Medicube Kojic Acid Turmeric Toning Cleanser for Women - 4.23 oz | Dark Spot Corrector Face Wash for Hyperpigm",
+   "prix_affiche": 23.95
+  },
+  {
    "asin": "B08LJTB2KC",
    "titre": "Philips Sonicare Philips One By Sonicare Battery Electric Toothbrush, Miami Coral, HY1100/01, 1 Count",
    "prix_affiche": 26.64
@@ -3112,9 +3122,9 @@
    "prix_affiche": 15.19
   },
   {
-   "asin": "B0H2CG1YN8",
-   "titre": "UNDER THE SEA UNDER THE SEA Cotton Underwear Womens Plus Size Mid Rise Panties 6 Pack | Lightly Seamless,Black Cheeky,High W",
-   "prix_affiche": 18.98
+   "asin": "B0DTP65C5W",
+   "titre": "DREAM PAIRS DREAM PAIRS Women Cowboy Cowgirl Mid Calf Boots,Tan,8 | Pointed Toe,Chunky Heel,Western,Floral Embroidery,Cush",
+   "prix_affiche": 49.99
   },
   {
    "asin": "B0DTP65C5W",
@@ -3235,11 +3245,6 @@
    "asin": "B0F6GJSTB2",
    "titre": "Spanx ASSETS by SPANX Mid-Thigh Shorts, Chestnut Brown, S | Ultra-Firm Seamless Mid-Thigh Short with Tummy, Thigh, a",
    "prix_affiche": 31.0
-  },
-  {
-   "asin": "B077MQLJ7F",
-   "titre": "Teva Teva Women's Midform Universal Platform Sandal, Black, 8 Medium",
-   "prix_affiche": 80.99
   },
   {
    "asin": "B0CVYZ6WPH",
@@ -3365,11 +3370,6 @@
    "asin": "B07DB5XN23",
    "titre": "Ambielly Ambielly Winter Women Socks 5 Pairs Vintage Wool Blend Thermal Crew Socks | Casual Cozy Boot Knit Design Sock",
    "prix_affiche": 19.95
-  },
-  {
-   "asin": "B0HFWT2H8H",
-   "titre": "RSLOVE RSLOVE Christmas Stockings for Women - Candy Cane Striped Knee High Socks Red One Size",
-   "prix_affiche": 9.99
   },
   {
    "asin": "B0BYMHSK51",
@@ -3542,11 +3542,6 @@
    "prix_affiche": 122.2
   },
   {
-   "asin": "B0FDVJ4BBK",
-   "titre": "medicube Medicube Kojic Acid Turmeric Toning Cleanser for Women - 4.23 oz | Dark Spot Corrector Face Wash for Hyperpigm",
-   "prix_affiche": 24.44
-  },
-  {
    "asin": "B0HDBGK6T9",
    "titre": "Fuanxo 2-in-1 Color Changing Foundation Stick, Face Makeup with Built-In Brush | Moisturizing Long-Lasting Makeup for",
    "prix_affiche": 13.99
@@ -3612,11 +3607,6 @@
    "prix_affiche": 35.99
   },
   {
-   "asin": "B0GJB25JTS",
-   "titre": "SAVALOS SAVALOS Merino Wool Hiking Socks for Women, Thermal Warm Winter Cozy Socks | Arch Support, Cushioned, Moisture",
-   "prix_affiche": 19.99
-  },
-  {
    "asin": "B0B5QWXHQR",
    "titre": "MAGCOMSEN MAGCOMSEN Women Sun Shirt Long Sleeve Rash Guard Quick Dry Tops Quarter Zip Pullover Hiking Workout Running At",
    "prix_affiche": 27.99
@@ -3650,11 +3640,6 @@
    "asin": "B08SXRSYSL",
    "titre": "LAURA GELLER NEW YORK LAURA GELLER Spackle Makeup Primer - Hydrate - Super-Size 2 Fl Oz",
    "prix_affiche": 25.99
-  },
-  {
-   "asin": "B0D9N37GTP",
-   "titre": "DREAM PAIRS DREAM PAIRS Women's Winter Snow Boots Comfortable,Tan,8.5 | Non-Slip,Warm Cozy Fur,Insulated,Lace Up,for Outdo",
-   "prix_affiche": 59.99
   },
   {
    "asin": "B0HDW41TZ7",
@@ -3757,11 +3742,6 @@
    "prix_affiche": 30.4
   },
   {
-   "asin": "B0GTMG6ZWP",
-   "titre": "Hanes Boys’ Ankle Value Socks Pack of 12, Assorted, Size Medium",
-   "prix_affiche": 12.61
-  },
-  {
    "asin": "B078F9WBR2",
    "titre": "Spanx SPANX SPANXshape Suit Your Fancy Plunge Low-Back Bodysuit, Very Black, XS | Squeeze-Free Shapewear for Comfort",
    "prix_affiche": 156.57
@@ -3785,11 +3765,6 @@
    "asin": "B0F79NFSY2",
    "titre": "fitflop fitflop DELICATO Soft Leather Mary Janes in All Black, Size US 8",
    "prix_affiche": 141.9
-  },
-  {
-   "asin": "B0FW11Z7YP",
-   "titre": "fitflop fitflop Women's Delicato Mary Jane in Silver, US 9",
-   "prix_affiche": 133.65
   },
   {
    "asin": "B08XZ3CCN6",
@@ -3855,11 +3830,6 @@
    "asin": "B085R6SXRN",
    "titre": "Hanes Hanes Girls 9 Pack Tagless Hipster Panties, Assorted, 6 US",
    "prix_affiche": 10.05
-  },
-  {
-   "asin": "B0GTTSB4YX",
-   "titre": "Dawnrole Dawnrole Seamless Underwear for Women Mid Rise No Show Underwear Women 6 Pack",
-   "prix_affiche": 14.99
   },
   {
    "asin": "B0HJ1FFXB7",
@@ -4012,6 +3982,11 @@
    "prix_affiche": 84.0
   },
   {
+   "asin": "B00029RCM8",
+   "titre": "Lancôme Lancôme Dual Finish Multi-tasking Longwear Powder Foundation - Matte Finish - Long-wearing - Full Coverage - P",
+   "prix_affiche": 53.6
+  },
+  {
    "asin": "B0BNWBT2G2",
    "titre": "Lancôme Lancôme Teint Idole Ultra Wear Buildable Full Coverage Foundation - Longwearing & Waterproof - Natural Matte F",
    "prix_affiche": 57.6
@@ -4040,6 +4015,16 @@
    "asin": "B06X9DFBNK",
    "titre": "Lancôme Lancôme​ La Vie Est Belle Scented Body Lotion - Smoothes, Illuminates & Hydrates Skin - With Iris, Patchouli,",
    "prix_affiche": 57.6
+  },
+  {
+   "asin": "B071GC2JHX",
+   "titre": "Lancôme Lancôme​ Tonique Douceur Face Toner - Soothing & Refreshing Skin - With Skin-Softening Distilled Flower-Water",
+   "prix_affiche": 65.6
+  },
+  {
+   "asin": "B016JVI942",
+   "titre": "Lancôme Lancôme Dual Finish Powder Foundation - Buildable Sheer to Full Coverage Foundation - Natural Matte Finish - 3",
+   "prix_affiche": 53.6
   },
   {
    "asin": "B071GC2JHX",
@@ -4160,6 +4145,11 @@
    "asin": "B0FG9XNDGZ",
    "titre": "Lancôme Génifique Lotion Ultimate Serum-in-essence - With Hyaluronic Acid - All Skin Types (150 ml)",
    "prix_affiche": 104.0
+  },
+  {
+   "asin": "B0DTQ8FGQX",
+   "titre": "RICHGRAND Beef Tallow Face Cream, Whipped Tallow and Honey Balm for Face and Body, Grass Fed Natural Skincare Moisturize",
+   "prix_affiche": 19.98
   },
   {
    "asin": "B0DHLR2TJM",
@@ -4382,11 +4372,6 @@
    "prix_affiche": 39.97
   },
   {
-   "asin": "B0GS35QQ9H",
-   "titre": "Cuisinart Cuisinart 13-Piece Ceramic Nonstick Cookware Set, Detachable Handle D53C | PURELYCERAMIC, Pots & Pans Set, Sta",
-   "prix_affiche": 119.98
-  },
-  {
    "asin": "B00FGP3JAW",
    "titre": "Webber Naturals Webber Naturals Coenzyme Q10 (CoQ10) Supplement, 200 mg, 60 Softgels | Migraine Support, High Potency Antioxid",
    "prix_affiche": 23.99
@@ -4444,7 +4429,7 @@
   {
    "asin": "B0B1JMM7BW",
    "titre": "Tommy Hilfiger Tommy Hilfiger Men?s Athletic Socks ? Cushion Quarter Cut Ankle Socks (12 Pack), Size 7-12, All White",
-   "prix_affiche": 62.45
+   "prix_affiche": 67.21
   },
   {
    "asin": "B0G69QM77M",
@@ -4472,19 +4457,29 @@
    "prix_affiche": 8.77
   },
   {
+   "asin": "B000JWAXCY",
+   "titre": "Hanes Hanes Mens 6pk Sport Cuts Crew Sock, Black, 6-12 US",
+   "prix_affiche": 15.17
+  },
+  {
    "asin": "B01F8LOC18",
    "titre": "Hanes Hanes Men's ComfortSoft 4 Pack Cotton Crewneck T-Shirt, White, Large",
    "prix_affiche": 18.37
   },
   {
-   "asin": "B000JWAXCO",
-   "titre": "Hanes Hanes Mens 6pk Sport Cuts Crew Athletic Socks, White, 6 12 US",
-   "prix_affiche": 15.17
+   "asin": "B08XZK8W1M",
+   "titre": "Hanes Hanes Men's Ankle Socks, BLACK, 6 US",
+   "prix_affiche": 8.77
   },
   {
-   "asin": "B06XYR2GBW",
-   "titre": "Hanes Hanes mens 4 Pack Boxer Briefs, Black/Grey, XXX-Large US",
+   "asin": "B06XYBJPX9",
+   "titre": "Hanes Hanes mens 4 Pack Boxer Briefs, Black/Grey, XX-Large US",
    "prix_affiche": 17.57
+  },
+  {
+   "asin": "B08XZHS8FG",
+   "titre": "Hanes Hanes Men's Ankle Socks, WHITE, 6 US",
+   "prix_affiche": 8.77
   },
   {
    "asin": "B08MBDW1L7",
@@ -4492,14 +4487,29 @@
    "prix_affiche": 15.99
   },
   {
+   "asin": "B0D8QLTBHK",
+   "titre": "Hanes Hanes Men’s Ribbed Tank, Cotton Undershirt Tank, 6-Pack, Assorted, Size Large",
+   "prix_affiche": 18.37
+  },
+  {
+   "asin": "B06XWP3Y9X",
+   "titre": "Hanes Hanes Women's 6-Pair Comfort Fit Ankle Socks, Black, 5-9",
+   "prix_affiche": 10.39
+  },
+  {
    "asin": "B0DCWZSBK8",
    "titre": "Hanes Hanes Everyday Lightweight Men's Thermal Pant, Black, Size Large",
    "prix_affiche": 16.77
   },
   {
-   "asin": "B0D8QMSDN9",
-   "titre": "Hanes Hanes Men’s Ribbed Tank, Cotton Undershirt Tank, 6-Pack, Assorted, Size Small",
-   "prix_affiche": 18.37
+   "asin": "B08643CSXS",
+   "titre": "Hanes Hanes boys 4 Pack Crew T Shirt, White, Medium US",
+   "prix_affiche": 11.22
+  },
+  {
+   "asin": "B0FKK271RT",
+   "titre": "Hanes Hanes Essentials Men's Cotton T-Shirt Pack of 1, Athletic Navy, Large",
+   "prix_affiche": 8.49
   },
   {
    "asin": "B0BXT5XC5X",
@@ -4507,14 +4517,14 @@
    "prix_affiche": 21.26
   },
   {
-   "asin": "B0FKJQCF38",
-   "titre": "Hanes Hanes Essentials Men's Cotton T-Shirt Pack of 1, Charcoal Heather, Medium",
-   "prix_affiche": 8.76
+   "asin": "B08XZHGGJ4",
+   "titre": "Hanes Hanes Men's Cust Low Cut Socks, BLACK, 6 US",
+   "prix_affiche": 8.77
   },
   {
-   "asin": "B08643CSXS",
-   "titre": "Hanes Hanes boys 4 Pack Crew T Shirt, White, Medium US",
-   "prix_affiche": 11.22
+   "asin": "B08XZHS8FF",
+   "titre": "Hanes Hanes Men's Cust Low Cut Socks, WHITE, 6 US",
+   "prix_affiche": 9.57
   },
   {
    "asin": "B01F8LOE7A",
@@ -4527,6 +4537,11 @@
    "prix_affiche": 17.57
   },
   {
+   "asin": "B0C6V6W516",
+   "titre": "Hanes Hanes Boys X-Temp 4-Way Stretch Tagless Performance Boxer Briefs, Pack of 3, Assorted Colours, Size Medium",
+   "prix_affiche": 9.85
+  },
+  {
    "asin": "B0BXT4XGZY",
    "titre": "Hanes Hanes Womens Value Pack, Ankle Soft Moisture-wicking Socks, Available In 10 And 14-packs, Black - 14 Pack, 5-9",
    "prix_affiche": 18.6
@@ -4537,9 +4552,19 @@
    "prix_affiche": 17.85
   },
   {
-   "asin": "B08GTRRVK4",
-   "titre": "Hanes Hanes boys Tank T Shirt, White, Medium US",
-   "prix_affiche": 14.36
+   "asin": "B0DCX5ZG4X",
+   "titre": "Hanes Hanes Everyday Lightweight Men's Thermal Crew, Black, Size Large",
+   "prix_affiche": 16.77
+  },
+  {
+   "asin": "B07H7LJJT1",
+   "titre": "Hanes Hanes mens 6 Pack Sport Cuts Ankle Socks, White, 12 US",
+   "prix_affiche": 15.17
+  },
+  {
+   "asin": "B0BZJL9S2F",
+   "titre": "Hanes Hanes Total Support Pouch Men's Trunks, Anti-Chaffing, Moisture-Wicking Underwear Odor Control, Pack of 3, Ass",
+   "prix_affiche": 17.57
   },
   {
    "asin": "B0FSMTJ3T7",
@@ -4552,14 +4577,9 @@
    "prix_affiche": 16.68
   },
   {
-   "asin": "B085R8QYYC",
-   "titre": "Hanes Hanes girls 9 Pack Tagless Briefs, Assorted, 12 US",
-   "prix_affiche": 9.92
-  },
-  {
-   "asin": "B0C6V6CB15",
-   "titre": "Hanes Hanes Boys X-Temp 4-Way Stretch Tagless Performance Boxer Briefs, Pack of 3, Assorted Colours, Size Small",
-   "prix_affiche": 9.72
+   "asin": "B08GF2ZT43",
+   "titre": "Hanes Hanes Boys' Toddler 5-Pack White Tank 4T",
+   "prix_affiche": 11.02
   },
   {
    "asin": "B08GDP6G3W",
@@ -4567,24 +4587,14 @@
    "prix_affiche": 14.9
   },
   {
-   "asin": "B00UV7Z6Y2",
-   "titre": "Hanes Hanes Women's 6 Pack Core Cotton Hi Cut Panty, Assorted, Large(Color Might Vary )",
-   "prix_affiche": 11.97
-  },
-  {
-   "asin": "B014D3KSS8",
-   "titre": "Hanes Hanes Womens 6-Pack Ankle Socks Black Shoe Size: 5-9 One Size",
-   "prix_affiche": 11.0
-  },
-  {
    "asin": "B0BXT72944",
    "titre": "Hanes Hanes Womens Value Pack, No Show Soft Moisture-wicking Socks, Available In 10 And 14-packs, Black - 14 Pack, 5",
    "prix_affiche": 17.77
   },
   {
-   "asin": "B004Z258F6",
-   "titre": "Hanes Hanes Women's No Show Sock, White, Sock Size 9-11 Shoe Size 5-9 (Pack of 10)",
-   "prix_affiche": 12.48
+   "asin": "B07CF58LBX",
+   "titre": "Hanes Hanes boys 12 Pack Crew Socks, White, Small Shoe Size 4.5-8.5 US",
+   "prix_affiche": 13.59
   },
   {
    "asin": "B085RNVFCJ",
@@ -4592,14 +4602,54 @@
    "prix_affiche": 9.68
   },
   {
-   "asin": "B0GPRKTM1L",
-   "titre": "Hanes Toddler Girls' Potty Trainer Brief Pack of 3, Assorted, Size 2/3",
-   "prix_affiche": 8.81
+   "asin": "B00UV7Z6Y2",
+   "titre": "Hanes Hanes Women's 6 Pack Core Cotton Hi Cut Panty, Assorted, Large(Color Might Vary )",
+   "prix_affiche": 11.97
+  },
+  {
+   "asin": "B07BZ9HKK4",
+   "titre": "Hanes Hanes girls 12 Pack Ankle Socks, Assorted 1, Medium Shoe Size 10.5-4 US",
+   "prix_affiche": 11.27
+  },
+  {
+   "asin": "B014D3KSS8",
+   "titre": "Hanes Hanes Womens 6-Pack Ankle Socks Black Shoe Size: 5-9 One Size",
+   "prix_affiche": 11.0
   },
   {
    "asin": "B0BPDRPRZJ",
    "titre": "Hanes Hanes Originals Men's Trunk Briefs, Stretch Cotton Moisture-Wicking Underwear, Modern Fit Low Rise, Assorted B",
    "prix_affiche": 17.19
+  },
+  {
+   "asin": "B0GPRKTM1L",
+   "titre": "Hanes Toddler Girls' Potty Trainer Brief Pack of 3, Assorted, Size 2/3",
+   "prix_affiche": 8.81
+  },
+  {
+   "asin": "B004Z258F6",
+   "titre": "Hanes Hanes Women's No Show Sock, White, Sock Size 9-11 Shoe Size 5-9 (Pack of 10)",
+   "prix_affiche": 12.48
+  },
+  {
+   "asin": "B086RL429L",
+   "titre": "Hanes Hanes girls Hanes toddler core cotton Briefs, Assorted, 2-3T US",
+   "prix_affiche": 7.99
+  },
+  {
+   "asin": "B0FSNMD288",
+   "titre": "Hanes Hanes Women's Thermal Crew, Comfortable Warmth Everyday Lightweight Thermal Underwear Crew Shirt, Pack of 1, S",
+   "prix_affiche": 15.77
+  },
+  {
+   "asin": "B07CF54Y9F",
+   "titre": "Hanes Hanes girls 12 Pack Ankle Socks, Assorted 1, Large Shoe Size 4-10 US",
+   "prix_affiche": 11.59
+  },
+  {
+   "asin": "B0GTMXKXJX",
+   "titre": "Hanes Boys’ Ankle Value Socks Pack of 12, Assorted, Size Large",
+   "prix_affiche": 12.79
   },
   {
    "asin": "B0FQGV5K9R",
@@ -4737,11 +4787,6 @@
    "prix_affiche": 47.0
   },
   {
-   "asin": "B0F74JJSMF",
-   "titre": "fitflop FitFlop Lulu Leather Toe-Post Sandals in metallic Cosmic Blue, Size US 5",
-   "prix_affiche": 96.0
-  },
-  {
    "asin": "B0F74FLRNX",
    "titre": "fitflop FitFlop iQUSHION Sparkle Flip-Flops, in Size US 6",
    "prix_affiche": 56.0
@@ -4765,11 +4810,6 @@
    "asin": "B0CVML26GZ",
    "titre": "Bulldog Skincare for Men Bulldog Skincare Energizing Face Wash for Men, Brightening, 150mL | Daily facial cleanser with maize, For radi",
    "prix_affiche": 9.98
-  },
-  {
-   "asin": "B003NLV6W4",
-   "titre": "Lancôme Lancôme Miracle Eau de Parfum - Long-Lasting Perfume for Women - Spicy Floral Fragrance with Fresh, Dewy Notes",
-   "prix_affiche": 132.0
   },
   {
    "asin": "B0BLWTQ7JC",
@@ -4897,6 +4937,11 @@
    "prix_affiche": 24.42
   },
   {
+   "asin": "B0H45HZRDT",
+   "titre": "Tanming Tanming Womens Cropped Trench Coat Casual Outerwear Jacket(Beige-XL) | Lapel Collar, Plaid Cuff Lining, Button",
+   "prix_affiche": 55.99
+  },
+  {
    "asin": "B0HDYDRB7V",
    "titre": "EVALESS EVALESS Fall Sweaters for Women Cozy Winter Turtleneck Sweater,White,S | High Neck Color Block Long Sleeve Kni",
    "prix_affiche": 39.99
@@ -4942,14 +4987,14 @@
    "prix_affiche": 32.99
   },
   {
-   "asin": "B01BIT2DGU",
-   "titre": "Wonderbra Wonderbra Womens Plus Support Underwire Full Coverage Bra, White, 38DD US",
-   "prix_affiche": 15.45
-  },
-  {
    "asin": "B08FV9YJMZ",
    "titre": "Wonderbra Wonderbra Womens Plus Support Underwire Full Coverage Bra, BLACK JACQUARD, 38D US",
    "prix_affiche": 15.44
+  },
+  {
+   "asin": "B01BIT2DGU",
+   "titre": "Wonderbra Wonderbra Womens Plus Support Underwire Full Coverage Bra, White, 38DD US",
+   "prix_affiche": 15.45
   },
   {
    "asin": "B09ZG88DJ8",
@@ -4959,6 +5004,11 @@
   {
    "asin": "B01BIT7FFO",
    "titre": "Wonderbra Wonderbra Womens Side Shaping Seamless Underwire Bra, Seashell, 36DD US",
+   "prix_affiche": 23.73
+  },
+  {
+   "asin": "B00UVXGANW",
+   "titre": "Wonderbra Wonderbra Womens Classic Support Wire-free Bras, Black, 44DD US",
    "prix_affiche": 23.73
   },
   {
@@ -4972,18 +5022,13 @@
    "prix_affiche": 22.37
   },
   {
-   "asin": "B00UVXGANW",
-   "titre": "Wonderbra Wonderbra Womens Classic Support Wire-free Bras, Black, 44DD US",
+   "asin": "B00UVXF1XC",
+   "titre": "Wonderbra Wonderbra Womens Full Support Cushioned Strap Wireless Bra, White, 42DD US",
    "prix_affiche": 23.73
   },
   {
    "asin": "B01BIT7MHK",
    "titre": "Wonderbra Wonderbra Womens Side Shaping Seamless Underwire Bra, Silver Sconce, 40DD US",
-   "prix_affiche": 23.73
-  },
-  {
-   "asin": "B00UVXF1XC",
-   "titre": "Wonderbra Wonderbra Womens Full Support Cushioned Strap Wireless Bra, White, 42DD US",
    "prix_affiche": 23.73
   },
   {
@@ -5012,13 +5057,13 @@
    "prix_affiche": 19.99
   },
   {
-   "asin": "B00UV7YY86",
-   "titre": "Hanes Hanes Women's 6 Pack Core Cotton Brief Panty, White, Medium",
+   "asin": "B00UV7Z77I",
+   "titre": "Hanes Hanes Women's 6 Pack Bikini Panty, Assorted, Small",
    "prix_affiche": 11.97
   },
   {
-   "asin": "B00UV7Z77I",
-   "titre": "Hanes Hanes Women's 6 Pack Bikini Panty, Assorted, Small",
+   "asin": "B00UV7YY86",
+   "titre": "Hanes Hanes Women's 6 Pack Core Cotton Brief Panty, White, Medium",
    "prix_affiche": 11.97
   },
   {
@@ -5027,39 +5072,9 @@
    "prix_affiche": 7.99
   },
   {
-   "asin": "B0FSRFVZGV",
-   "titre": "Sexy Code 1701 Sexy Code 1701 Seamless Underwear Briefs for Women Invisible Panties Full Coverage No Show Low-Rise Ladies Bik",
-   "prix_affiche": 7.99
-  },
-  {
-   "asin": "B0G2LT3Q2N",
-   "titre": "FINETOO FINETOO Cotton Underwear Women High Waisted Ribbed Breathable Briefs 6 Pack | Breathable Ribbed Cotton,95% Cot",
-   "prix_affiche": 19.99
-  },
-  {
-   "asin": "B0F4QDLWFX",
-   "titre": "VOENXE VOENXE Seamless Underwear Women,No Show Bikini Panties,Breathable Invisible | 5 Pack Comfortable Ladies Briefs",
-   "prix_affiche": 19.99
-  },
-  {
-   "asin": "B011UD5AMI",
-   "titre": "Wonderbra Wonderbra Womens Firm Control Full Panty Shapewear-briefs, Skintone, X-Large US",
-   "prix_affiche": 12.77
-  },
-  {
    "asin": "B0DSZH48W2",
    "titre": "MOGGEI MOGGEI Womens Merino Wool Socks for Hiking Thermal Warm Thick Winter Cozy Crew Cabin Ladies Comfy Work Gift Bo",
    "prix_affiche": 19.99
-  },
-  {
-   "asin": "B06XWP3Y9X",
-   "titre": "Hanes Hanes Women's 6-Pair Comfort Fit Ankle Socks, Black, 5-9",
-   "prix_affiche": 10.39
-  },
-  {
-   "asin": "B09V9HXNCN",
-   "titre": "Hanes Hanes Women's Quarter Ankle Socks, Pack of 10 Dress Casual Socks, Black, 9 11 US",
-   "prix_affiche": 12.6
   },
   {
    "asin": "B09V91WG3J",
@@ -5067,14 +5082,19 @@
    "prix_affiche": 13.36
   },
   {
-   "asin": "B09V9GFXV6",
-   "titre": "Hanes Hanes Women's Crew Sock, Pack of 10 Dress Casual Socks, White, 9 11 US",
-   "prix_affiche": 13.27
+   "asin": "B09V9HXNCN",
+   "titre": "Hanes Hanes Women's Quarter Ankle Socks, Pack of 10 Dress Casual Socks, Black, 9 11 US",
+   "prix_affiche": 12.6
   },
   {
    "asin": "B0H5K1P79C",
    "titre": "Josnown Josnown Womens Cushioned Quarter Ankle Socks 6 Pairs Combed Cotton | Mini Crew Athletic Socks for Running, Gym",
    "prix_affiche": 19.99
+  },
+  {
+   "asin": "B09V9GFXV6",
+   "titre": "Hanes Hanes Women's Crew Sock, Pack of 10 Dress Casual Socks, White, 9 11 US",
+   "prix_affiche": 13.27
   },
   {
    "asin": "B00JHDH63U",
@@ -5084,11 +5104,6 @@
   {
    "asin": "B0894WKW2G",
    "titre": "CS CELERSPORT CS CELERSPORT 6 Pack Women's Ankle Running Socks Cushioned Low Cut Tab Athletic Socks, Black Mixed, Medium",
-   "prix_affiche": 19.99
-  },
-  {
-   "asin": "B08DCS8CT7",
-   "titre": "CS CELERSPORT CS CELERSPORT 6 Pack Men's Ankle Socks with Cushion Athletic Running Socks, Black, Shoe Size: 9-12",
    "prix_affiche": 19.99
   },
   {
@@ -5249,7 +5264,7 @@
   {
    "asin": "B0993TWLY3",
    "titre": "Fleetwood Mac Rock Off officially licensed products Fleetwood Mac Ladies T-Shirt: Rumours (Black) Size L",
-   "prix_affiche": 20.15
+   "prix_affiche": 20.16
   },
   {
    "asin": "B0C956B4ZX",
@@ -5357,24 +5372,14 @@
    "prix_affiche": 39.98
   },
   {
-   "asin": "B08B57RSBY",
-   "titre": "Hanky Panky hanky panky, Breathe High Rise Thong Value 3 Pack, Black/Taupe/Bliss, Small | Microfibre knit fabric, seamless",
-   "prix_affiche": 81.01
-  },
-  {
-   "asin": "B08BYGQFRP",
-   "titre": "Hanky Panky hanky panky, Breathe High Rise Thong Value 3 Pack, Black/Taupe/Bliss, Medium",
-   "prix_affiche": 69.88
-  },
-  {
    "asin": "B0DDR6CNSM",
    "titre": "Alex and Ani Alex and Ani March Birthstone Aquamarine Curb Chain Bracelet, Shiny Gold",
    "prix_affiche": 37.82
   },
   {
-   "asin": "B0HLBK3R4D",
-   "titre": "Alex and Ani Milk and Cookies Jar necklace",
-   "prix_affiche": 62.27
+   "asin": "B08BYGQFRP",
+   "titre": "Hanky Panky hanky panky, Breathe High Rise Thong Value 3 Pack, Black/Taupe/Bliss, Medium",
+   "prix_affiche": 69.88
   },
   {
    "asin": "B0DDR1VTSL",
@@ -5857,11 +5862,6 @@
    "prix_affiche": 105.94
   },
   {
-   "asin": "B0GN4WP8WF",
-   "titre": "Cetaphil Cetaphil Advanced Defense AM Face Serum for Sensitive Skin 1 fl oz | Antioxidant serum, Gallic Acid & Vitamin",
-   "prix_affiche": 28.9
-  },
-  {
    "asin": "B0D5YSVQNJ",
    "titre": "grace & stella grace and stella Eye Patches (Purple, 48 Pairs) - Retinol Under Eye Patches - Under Eye Mask for Puffy Eyes an",
    "prix_affiche": 39.95
@@ -5880,6 +5880,11 @@
    "asin": "B0CDLW7PZ5",
    "titre": "CeraVe CeraVe Vitamin C Serum with Hyaluronic Acid, Ceramides & Vitamin B5, 30mL | Skin-Renewing 10% Pure Brightening",
    "prix_affiche": 33.14
+  },
+  {
+   "asin": "B0GN4WP8WF",
+   "titre": "Cetaphil Cetaphil Advanced Defense AM Face Serum for Sensitive Skin 1 fl oz | Antioxidant serum, Gallic Acid & Vitamin",
+   "prix_affiche": 28.9
   },
   {
    "asin": "B081DHVFW1",
@@ -6042,21 +6047,6 @@
    "prix_affiche": 123.94
   },
   {
-   "asin": "B074HFF48P",
-   "titre": "fitflop FitFlop Women's Lulu Leather Toe-Post in Black, Size US 5",
-   "prix_affiche": 81.1
-  },
-  {
-   "asin": "B0CMSFYXD1",
-   "titre": "fitflop FitFlop RelieFF Recovery Toe-Post Sandals, in Size US 8",
-   "prix_affiche": 66.26
-  },
-  {
-   "asin": "B08BYHFRVQ",
-   "titre": "Hanky Panky hanky panky, Breathe Eve Natural Rise Thong Value 3 Pack",
-   "prix_affiche": 60.71
-  },
-  {
    "asin": "B0DDRKT2FF",
    "titre": "Alex and Ani Alex and Ani November Birthstone Topaz Curb Chain Bracelet, Silver",
    "prix_affiche": 37.41
@@ -6132,6 +6122,61 @@
    "prix_affiche": 99.99
   },
   {
+   "asin": "B0DY14VSJ8",
+   "titre": "Danysu Danysu Low Waist Mini Skorts Cute White Skirts for Women Concert Outfits M | Side Slit, Low Rise, Mini Length,",
+   "prix_affiche": 19.99
+  },
+  {
+   "asin": "B0GX6QZMDW",
+   "titre": "BTFBM BTFBM Lace Trim Satin Skirts for Women Elegant | Lightweight, High Waist, A-Line, Flowy Maxi Skirt, Wedding, C",
+   "prix_affiche": 39.99
+  },
+  {
+   "asin": "B0FK9HPV9M",
+   "titre": "PENUUP Lace Thongs for Women Sexy Ladies Panties Breathable Hipster Underwear | Low rise, Sexy Lace, breathable, soft",
+   "prix_affiche": 9.99
+  },
+  {
+   "asin": "B0HG1J6LQW",
+   "titre": "READY TO LOVE READY TO LOVE Cotton Underwear Women High Waisted Soft Ladies Panties 5Pack | Full Coverage Breathable Briefs,",
+   "prix_affiche": 24.99
+  },
+  {
+   "asin": "B07G996FY9",
+   "titre": "CS CELERSPORT CS CELERSPORT Ankle Athletic Running Socks Low Cut Sport Tab Sock for Men and Women (6 Pairs), Medium, White",
+   "prix_affiche": 19.99
+  },
+  {
+   "asin": "B0HCYRF76C",
+   "titre": "SIMIYA SIMIYA Merino Wool Socks Women Winter Thermal Thick Warm Hiking 5 Pairs | Cosy Soft, Arch Support, Thickened S",
+   "prix_affiche": 24.99
+  },
+  {
+   "asin": "B08LH1B9SQ",
+   "titre": "CS CELERSPORT CelerSport 6 Pack Women's Ankle Socks with Cushion, Sport Athletic Running Socks, 6 Pair White, Medium",
+   "prix_affiche": 19.99
+  },
+  {
+   "asin": "B0D6QP4F4J",
+   "titre": "DOBREVA DOBREVA Women's Strappy One Piece Swimsuit Black Medium | Soft Stretch Fabric, Cutout Bathing Suit, Open Back,",
+   "prix_affiche": 52.99
+  },
+  {
+   "asin": "B0F43T1Z9Z",
+   "titre": "BYAWAY BYAWAY High Impact Sports Bra for Women High Support Molded Cups Strappy Women’s Sports Bra for Workout,Traini",
+   "prix_affiche": 24.99
+  },
+  {
+   "asin": "B07QNS3HZJ",
+   "titre": "Carhartt Carhartt Men's Acrylic Watch Hat A18, Winter White One Size",
+   "prix_affiche": 24.0
+  },
+  {
+   "asin": "B08H75HG2B",
+   "titre": "Etsfmoa Etsfmoa Unisex Bluetooth Beanie Hat with Light,Gifts for Men Dad,Winter Cap | bluetooth hat with Wireless Head",
+   "prix_affiche": 19.99
+  },
+  {
    "asin": "B00B05G6H0",
    "titre": "STAUB STAUB Pans 10-Inch Cast Iron Frying Pan - All Cooktops, Pouring Spout, Cherry, 1004415",
    "prix_affiche": 169.99
@@ -6180,6 +6225,11 @@
    "asin": "B0DHLS6DJ9",
    "titre": "Blink Blink Outdoor 4 – Wireless smart security camera, two-year battery life, 1080p HD day and infrared night live",
    "prix_affiche": 44.99
+  },
+  {
+   "asin": "B0HRY5ZQ1C",
+   "titre": "oraolo Monster Portable Bluetooth Speaker, IPX7 Waterproof Wireless Bike Speaker with RGB Lights, Powerful Sound, 10H",
+   "prix_affiche": 35.99
   },
   {
    "asin": "B09HVRTMFX",
@@ -6270,6 +6320,11 @@
    "asin": "B0CBFKSK6C",
    "titre": "OLEVS OLEVS Chronograph Watch Men Blue Stainless Steel Waterproof Mens Watches Diamond Multifunction Analog Watches",
    "prix_affiche": 58.0
+  },
+  {
+   "asin": "B0HHDVF37X",
+   "titre": "BUGANI BUGANI Bluetooth Speaker M99, Portable Speaker Stereo Sound, IPX5 Waterproof Wireless Speaker, Built-in Microp",
+   "prix_affiche": 38.99
   },
   {
    "asin": "B0GGDN4CYC",
@@ -6392,6 +6447,11 @@
    "prix_affiche": 15.99
   },
   {
+   "asin": "B0HHS35671",
+   "titre": "dotn Shower Bluetooth Speaker, IPX7 Waterproof Wireless Speaker with Suction Cup, Time & Battery Display, RGB Light",
+   "prix_affiche": 36.99
+  },
+  {
    "asin": "B0GGDYPF48",
    "titre": "Ring Ring Battery Doorbell (newest model), Speckled Gray with Chime (newest model), White",
    "prix_affiche": 69.99
@@ -6490,6 +6550,11 @@
    "asin": "B0GNP4G7PS",
    "titre": "Blink Blink Wired Doorbell 2K+ (all-new) and Mini 2K+ (newest model) — 2K video resolution, enhanced audio, in-home",
    "prix_affiche": 50.99
+  },
+  {
+   "asin": "B0HNWDT1Y6",
+   "titre": "dotn Portable Bluetooth Speaker, 20H Wireless Speaker IP7 Waterproof Outdoor | Bluetooth 5.4, Built-in Mic, 4 RGB L",
+   "prix_affiche": 39.99
   },
   {
    "asin": "B0B6GKV165",
@@ -6750,6 +6815,11 @@
    "asin": "B0H9GDJZBZ",
    "titre": "Blink Blink Mini 2K+ Wired Floodlight Camera and Wired Doorbell 2K+ (newest model) — 3000-lumen smart security, 2K v",
    "prix_affiche": 106.98
+  },
+  {
+   "asin": "B074L8RV1F",
+   "titre": "Melissa & Doug Melissa & Doug Examine and Treat Pet Vet Play Set, 24-Piece Animal Doctor Playset with Dog & Cat Plushies, Pet",
+   "prix_affiche": 17.97
   },
   {
    "asin": "B09BW36FW6",
@@ -7282,6 +7352,11 @@
    "prix_affiche": 20.63
   },
   {
+   "asin": "B0BMLXSNG8",
+   "titre": "Glynzak Glynzak Wireless Bluetooth Headphones Over Ear V6.0 HiFi Stereo with Mic | 65H Playtime Headset and 6EQ Modes",
+   "prix_affiche": 24.98
+  },
+  {
    "asin": "B0DLH9923F",
    "titre": "Fisher-Price Fisher-Price Wood Montessori Rockin’ Balance Board, Kids Ages 3+ Years | 31.7 Inch Wooden Board, American Mont",
    "prix_affiche": 47.99
@@ -7327,6 +7402,11 @@
    "prix_affiche": 24.98
   },
   {
+   "asin": "B096BPQWTX",
+   "titre": "PAW PATROL Paw Patrol Rubble Little Boys Fleece Zip Up Pullover Hoodie 6",
+   "prix_affiche": 28.33
+  },
+  {
    "asin": "B0DSCKDDQG",
    "titre": "Bitzee Bitzee Jurassic World Interactive Fossil Pod Toy & Digital Pet, Ages 5+ | Hatch 25 Dinosaurs, Reacts to Touch,",
    "prix_affiche": 23.52
@@ -7370,6 +7450,11 @@
    "asin": "B0G42RDWFP",
    "titre": "Barbie ​Barbie Malibu Family & Friends Limitless Adventure Blonde Fashion Doll | with Baggage Claim, Luggage, Trolly,",
    "prix_affiche": 22.0
+  },
+  {
+   "asin": "B0CXKSCY1G",
+   "titre": "Sony Sony ULT Field 1 Wireless Bluetooth Portable Waterproof Speaker, Orange | 12 Hr Battery, IP67 Rated Waterproof",
+   "prix_affiche": 98.0
   },
   {
    "asin": "B0CTBCDD6D",
@@ -7452,9 +7537,14 @@
    "prix_affiche": 139.99
   },
   {
+   "asin": "B0FGC43YCL",
+   "titre": "Brother Brother Work Smart 1360 Wireless Color Inkjet All-in-One Printer with Automatic Duplex Printing and 1.8” Color",
+   "prix_affiche": 99.99
+  },
+  {
    "asin": "B0F1W2XPQW",
    "titre": "Beats Beats USB-C to USB-C Woven Cable 2-Pack, Fast Charging, 1.5m - Bolt Black | 2 Durable Woven Cables, Tangle-Fre",
-   "prix_affiche": 24.95
+   "prix_affiche": 24.97
   },
   {
    "asin": "B0G5BMQVWX",
@@ -7547,11 +7637,6 @@
    "prix_affiche": 229.95
   },
   {
-   "asin": "B01MTB55WH",
-   "titre": "Anker Anker soundcore 2 Bluetooth Speaker, 24H Playtime, Bluetooth 6 | IPX7 Waterproof, 12W Stereo Sound, BassUp, 66",
-   "prix_affiche": 39.99
-  },
-  {
    "asin": "B07CMS5Q6N",
    "titre": "Logitech G Logitech G305 LIGHTSPEED Wireless Gaming Mouse, Hero 12K Sensor - White | 12,000 DPI, lightweight, 6 programma",
    "prix_affiche": 39.99
@@ -7595,6 +7680,11 @@
    "asin": "B0DHYGYK5B",
    "titre": "PlayStation Horizon Zero Dawn Remastered - PlayStation 5",
    "prix_affiche": 29.96
+  },
+  {
+   "asin": "B0G2T2QNXD",
+   "titre": "BEYBLADE Beyblade X Infinity Rail Battle Set (Amazon Exclusive) | Beystadium Arena, 2 Right-Spinning Takara Tomy Battli",
+   "prix_affiche": 44.99
   },
   {
    "asin": "B0DB6HRZ7C",
@@ -7707,6 +7797,11 @@
    "prix_affiche": 28.0
   },
   {
+   "asin": "B0HFB8JYK3",
+   "titre": "Sony Sony WH-CH530 Wireless On-Ear Bluetooth Headphones with Microphone, Black Comfortable Lightweight Design, Up t",
+   "prix_affiche": 58.0
+  },
+  {
    "asin": "B0GMTNSFR3",
    "titre": "JBL JBL Tune 730BT - JBL Pure Bass Sound, JBL App, 2 beamforming mics, Up to 76 Hours of Battery Life, Multi-Point",
    "prix_affiche": 69.98
@@ -7725,6 +7820,11 @@
    "asin": "B0GH2XCD51",
    "titre": "PAW PATROL PAW Patrol: The Dino Movie, Dino Mobile Headquarters, 2-in-1 Playset | Transforming 22-Inch Tall HQ Playset, L",
    "prix_affiche": 59.72
+  },
+  {
+   "asin": "B004FGFB2W",
+   "titre": "Invicta I by Invicta Men's 90242-002 Chronograph Silver Dial Black Leather Watch",
+   "prix_affiche": 52.41
   },
   {
    "asin": "B09JVV2X67",
@@ -7787,6 +7887,11 @@
    "prix_affiche": 46.99
   },
   {
+   "asin": "B0HFBKF243",
+   "titre": "Sony Sony WH-CH530 Wireless On-Ear Bluetooth Headphones with Microphone, Cobalt Comfortable Lightweight Design, Up",
+   "prix_affiche": 58.0
+  },
+  {
    "asin": "B0DK7QSPS4",
    "titre": "Peppa Pig Peppa Pig Peppa's Big Family House Playset with 3 Figures, 11 Accessories, 2025 Version with Baby Evie, Presch",
    "prix_affiche": 25.95
@@ -7825,11 +7930,6 @@
    "asin": "B089Q1TYBC",
    "titre": "Dylmine ALLENS Tetra Apple - 2 Unit(s)-Each Unit is 8 X(200ML)",
    "prix_affiche": 8.96
-  },
-  {
-   "asin": "B00JDL0TA8",
-   "titre": "Tramontina Tramontina Signature Tri-Ply Clad Stainless Steel 10-Pc Pots and Pans Set | Cookware Kitchen Set, Induction-Re",
-   "prix_affiche": 271.29
   },
   {
    "asin": "B0C7G4NDN9",
@@ -7880,6 +7980,16 @@
    "asin": "B0F1J12B7J",
    "titre": "Bissell BISSELL PowerClean FurFinder 200W Self-Standing Cordless Vacuum, 4052B | Pet Proven Certified, Tangle-Free Bru",
    "prix_affiche": 179.99
+  },
+  {
+   "asin": "B0D63657GY",
+   "titre": "Life360 Life360 Tile - Bluetooth Tracker, Keys Finder and Item Locator for Keys, Bags and More. Phone Finder. Both iOS",
+   "prix_affiche": 20.99
+  },
+  {
+   "asin": "B0D635KHVH",
+   "titre": "Life360 Life360 Tile - Bluetooth Tracker, Keys Finder and Item Locator for Keys, Bags and More. Phone Finder. Both iOS",
+   "prix_affiche": 20.99
   },
   {
    "asin": "B0BKTDLLZG",
@@ -7952,9 +8062,14 @@
    "prix_affiche": 99.99
   },
   {
-   "asin": "B09YLCXLKY",
-   "titre": "Sony Sony WI-C100 Wireless in-Ear Bluetooth Headphones with Built-in Microphone, Blue",
-   "prix_affiche": 29.99
+   "asin": "B0FY424WW5",
+   "titre": "JBL JBL Endurance Run 3 Wired - in-Ear Headphones Designed for Sport, IP65 dustproof and Water-Resistant, JBL Pure",
+   "prix_affiche": 17.98
+  },
+  {
+   "asin": "B01JPOLKDW",
+   "titre": "Logitech Logitech M330 Silent Plus Full Size 2.4 GHz Wireless Mouse - Black | Silent, lightweight, 2.4 GHz USB-A Nano R",
+   "prix_affiche": 17.99
   },
   {
    "asin": "B0FY424WW5",
@@ -8207,6 +8322,11 @@
    "prix_affiche": 14.7
   },
   {
+   "asin": "B0CQ53RVTW",
+   "titre": "Soundcore Anker soundcore Boom 2 Portable Speaker, 24H Playtime, Bluetooth 6.0 | IPX7 Waterproof, 80W Stereo Sound, Subw",
+   "prix_affiche": 109.99
+  },
+  {
    "asin": "B0CSKL9LS6",
    "titre": "Squishmallows Squishmallows Original 8-Inch Jack Skellington - Nightmare Before Christmas - Official Jazwares Plush - Collec",
    "prix_affiche": 19.95
@@ -8240,11 +8360,6 @@
    "asin": "B0BY3MDWXZ",
    "titre": "CRAFTSMAN CRAFTSMAN Stackable Storage Organizers with Removable Dividers, 2 Pack Hardware Box Storage for Screws, Nuts,",
    "prix_affiche": 19.98
-  },
-  {
-   "asin": "B0CQ53RVTW",
-   "titre": "Soundcore Anker soundcore Boom 2 Portable Speaker, 24H Playtime, Bluetooth 6.0 | IPX7 Waterproof, 80W Stereo Sound, Subw",
-   "prix_affiche": 109.99
   },
   {
    "asin": "B09944VF6S",
@@ -8343,6 +8458,11 @@
   },
   {
    "asin": "B0GHY1H2JS",
+   "titre": "JBL JBL Go 5 - Ultra-Portable Waterproof & Drop-Proof Speaker with JBL Legendary Sound & Ambient Edge Lighting, Ai",
+   "prix_affiche": 49.98
+  },
+  {
+   "asin": "B0GHYJ7BS9",
    "titre": "JBL JBL Go 5 - Ultra-Portable Waterproof & Drop-Proof Speaker with JBL Legendary Sound & Ambient Edge Lighting, Ai",
    "prix_affiche": 49.98
   },
@@ -8642,6 +8762,11 @@
    "prix_affiche": 5.99
   },
   {
+   "asin": "0736437304",
+   "titre": "Golden/Disney Cars 3 Little Golden Book (Disney/Pixar Cars 3)",
+   "prix_affiche": 5.99
+  },
+  {
    "asin": "B0FJR5Y3QS",
    "titre": "Marvel Marvel Studios Spider-Man Day ActionVerse Stretch & Blast Buggy, 4.5-Inch Action Figure & Vehicle Toy Set, Sup",
    "prix_affiche": 23.08
@@ -8807,14 +8932,14 @@
    "prix_affiche": 419.98
   },
   {
-   "asin": "B0G2TB75V8",
-   "titre": "Hasbro Gaming Monopoly: A Court of Thorns and Roses Edition Board Game for Adults | Officially Licensed | Inspired by Bestse",
-   "prix_affiche": 35.26
-  },
-  {
    "asin": "B0DNGB7RTW",
    "titre": "Furby Furby DJ Furby Interactive Toy, Neon Star, Snuggly Electronic Plush, Music, Lights, Motion, & Games, Speaks En",
    "prix_affiche": 55.92
+  },
+  {
+   "asin": "B0G2TB75V8",
+   "titre": "Hasbro Gaming Monopoly: A Court of Thorns and Roses Edition Board Game for Adults | Officially Licensed | Inspired by Bestse",
+   "prix_affiche": 35.26
   },
   {
    "asin": "B0G3X75YWJ",
@@ -9112,19 +9237,9 @@
    "prix_affiche": 129.99
   },
   {
-   "asin": "B088DGBRMC",
-   "titre": "AOTHOD Silicone Cooking Utensils Set - 446°F Heat Resistant Kitchen Utensils,Turner Tongs,Spatula,Spoon,Brush,Whisk,K",
-   "prix_affiche": 29.99
-  },
-  {
    "asin": "B0CYT6GBZ4",
    "titre": "CHIVALZ CHIVALZ 6L Humidifiers for Bedroom, Cool Mist, 26dB, 50H Runtime, White | Top Fill Humidifiers for Home, Baby",
    "prix_affiche": 53.9
-  },
-  {
-   "asin": "B00XK9CO16",
-   "titre": "Utopia Bedding Queen Fitted Sheet, Ultra Soft Fits Up to 15 Inch Deep Pocket, White | Hotel Comfort, Cooling & Breathable Cot",
-   "prix_affiche": 16.99
   },
   {
    "asin": "B0BZ42TJVT",
@@ -9317,6 +9432,11 @@
    "prix_affiche": 52.79
   },
   {
+   "asin": "B0BCVFGN7M",
+   "titre": "Lifewit Lifewit 95L Under Bed Storage Bins, Foldable Clothing Storage, Grey | 4 Packs Underbed Storage Bags, Closet Or",
+   "prix_affiche": 26.99
+  },
+  {
    "asin": "B0FHXLNGT3",
    "titre": "GYROCOPTERS Gyrocopters 2026 Flash 6.0 Electric Scooter for Adult & Teen with SMART APP | Sleek Upgraded Design, Speed 30k",
    "prix_affiche": 223.95
@@ -9325,6 +9445,11 @@
    "asin": "B00HIWWKPQ",
    "titre": "Intex Intex Dinoland Inflatable Play Center, 131\" X 90\" X 44\", for Ages 3+ | 57135EP - Blow Up Water Park with Slide",
    "prix_affiche": 69.0
+  },
+  {
+   "asin": "B09WY3GHHL",
+   "titre": "PETESCORT PETESCORT Strong Heavy Duty Dog Leash for Large Dogs with Padded Handle - 6FT,10FT,15FT,30FT,50FT Long Dog Lea",
+   "prix_affiche": 13.15
   },
   {
    "asin": "B0F34MDJF2",
@@ -9350,6 +9475,11 @@
    "asin": "B0CK24N6WR",
    "titre": "Playmobil Playmobil My Figures: Fire Rescue",
    "prix_affiche": 20.2
+  },
+  {
+   "asin": "B0G3X9VN7C",
+   "titre": "Mattel Brick Shop Mattel Brick Shop Hot Wheels ’24 Aston Martin Vantage GT3 Building Set | 793 Pieces, Realistic Details, Custom",
+   "prix_affiche": 39.97
   },
   {
    "asin": "B0DPRD96BP",
@@ -9477,6 +9607,11 @@
    "prix_affiche": 19.98
   },
   {
+   "asin": "B0F1BKDFRL",
+   "titre": "Arlo Arlo Solar Panel Charger | Arlo Certified Accessory | Weather Resistant, Easy Install, Black (2025 Released)",
+   "prix_affiche": 49.99
+  },
+  {
    "asin": "B0C9W9RLFV",
    "titre": "Leviton Leviton Countdown Timer Switch for Household Lights, heaters and Exhaust Fans, 30 min, 1-2-4 Hour, No Neutral",
    "prix_affiche": 30.03
@@ -9535,11 +9670,6 @@
    "asin": "B09KX9P829",
    "titre": "Logitech Logitech Signature M650 L Full Size Wireless Mouse Large Sized - Black | Full Size, for Large Hands, 2-Year Ba",
    "prix_affiche": 39.99
-  },
-  {
-   "asin": "B07B2Z73GR",
-   "titre": "Logitech Logitech MK540 Full Size Advanced Wireless Keyboard and Mouse Combo French | Full size quiet keyboard with num",
-   "prix_affiche": 49.99
   },
   {
    "asin": "B0BT36VBGM",
@@ -9642,11 +9772,6 @@
    "prix_affiche": 31.26
   },
   {
-   "asin": "B0FRVPGRRN",
-   "titre": "A|X Armani Exchange A|X Armani Exchange Men's Sync Automatic Gunmetal Stainless Steel Watch (Model: AX4195)",
-   "prix_affiche": 305.96
-  },
-  {
    "asin": "B01MG6GKF3",
    "titre": "Travelpro Travelpro Platinum Elite Checked Luggage Spinner, Black, 25-Inch | Expandable Softside with USB Port, Built-in",
    "prix_affiche": 446.33
@@ -9695,6 +9820,11 @@
    "asin": "B0B8S1GJQ8",
    "titre": "MEGAWISE MEGAWISE 3.5L Quiet Cool Mist Humidifier, Top Fill, 7-Colour Night Light | Adjustable mist output for bedrooms",
    "prix_affiche": 33.26
+  },
+  {
+   "asin": "B01IE7P2VW",
+   "titre": "Utopia Bedding Queen Fitted Sheet, Ultra Soft Fits Up to 15 Inch Deep Pocket, Grey | Hotel Comfort, Cooling & Breathable Cott",
+   "prix_affiche": 16.14
   },
   {
    "asin": "B0GXYMNF8Z",
@@ -9769,6 +9899,11 @@
   {
    "asin": "B0DPH7QSKR",
    "titre": "Cirorld Cirorld Mens Ankle Running Socks, Athletic Cushioned Low Cut Moisture Wicking Cotton Short Sports Socks, 6 Pai",
+   "prix_affiche": 19.99
+  },
+  {
+   "asin": "B0H9K66KVG",
+   "titre": "pandaplay pandaplay Merino Wool Hiking Socks, Winter Thermal Crew Socks Men & Women | 50% merino wool. Thick winter sock",
    "prix_affiche": 19.99
   },
   {
@@ -9972,13 +10107,13 @@
    "prix_affiche": 9.5
   },
   {
-   "asin": "1426336659",
-   "titre": "National Geographic Kids National Geographic Kids Knights and Castles Sticker Activity Book: Over 1,000 Stickers!",
+   "asin": "1426327773",
+   "titre": "National Geographic Kids National Geographic Kids Reptiles and Amphibians Sticker Activity Book: Over 1,000 Stickers!",
    "prix_affiche": 9.5
   },
   {
-   "asin": "1426327773",
-   "titre": "National Geographic Kids National Geographic Kids Reptiles and Amphibians Sticker Activity Book: Over 1,000 Stickers!",
+   "asin": "1426336659",
+   "titre": "National Geographic Kids National Geographic Kids Knights and Castles Sticker Activity Book: Over 1,000 Stickers!",
    "prix_affiche": 9.5
   },
   {
@@ -10100,6 +10235,11 @@
    "asin": "B08KFNKHRD",
    "titre": "Melissa & Doug Melissa & Doug Love Your Look Pretend Nail Care Play Set – 22 Pieces for Mess-Free Play Mani-Pedis (Does NOT C",
    "prix_affiche": 30.8
+  },
+  {
+   "asin": "B01CQTWNWU",
+   "titre": "Melissa & Doug Melissa & Doug Created by Me 2-Pack Wooden Vehicle Craft Kit | 2 DIY Wooden Vehicle Kits, Race Car, Monster Tr",
+   "prix_affiche": 18.1
   },
   {
    "asin": "B0CP9YPBBL",
@@ -10275,6 +10415,11 @@
    "asin": "B0DYG6SQ2R",
    "titre": "Playmobil PLAYMOBIL Police Station Extension",
    "prix_affiche": 69.7
+  },
+  {
+   "asin": "B08GX3YB5V",
+   "titre": "PIIOSER 4Pcs Construction Monster Truck Toys, Monster Trucks Friction Powered Car | Excavator, Mixer, Crane, Dump Truc",
+   "prix_affiche": 20.89
   },
   {
    "asin": "B00D3IMESM",
@@ -10457,11 +10602,6 @@
    "prix_affiche": 76.99
   },
   {
-   "asin": "B0FDX3QCNC",
-   "titre": "Iris + Arlo Iris + Arlo Plexiglass Large Cabin Dispenser | Pads, Panty Liners, Tampons | Regular, Super | Reusable, Durabl",
-   "prix_affiche": 31.49
-  },
-  {
    "asin": "B07BQ28TQ6",
    "titre": "Zojirushi ZOJI BB-PDC20BA Home Bakery Virtuoso Plus Breadmaker, 2 lb. loaf of bread, Stainless Steel / Black",
    "prix_affiche": 513.58
@@ -10485,11 +10625,6 @@
    "asin": "B0HC3DRVVS",
    "titre": "Google Google Pixel 11 - Unlocked Smartphone - Obsidian - 256 GB | Gemini Intelligence, Triple Rear Camera, 30+ Hour",
    "prix_affiche": 880.0
-  },
-  {
-   "asin": "B0BWSHV1PB",
-   "titre": "Google Google Nest Thermostat - Sand | Smart Thermostat for Home, Programmable Wi-Fi Thermostat",
-   "prix_affiche": 125.99
   },
   {
    "asin": "B0CFPWLGF2",
@@ -10697,6 +10832,11 @@
    "prix_affiche": 72.07
   },
   {
+   "asin": "B0GCJ5TBQN",
+   "titre": "SAXX Underwear Co. SAXX Underwear Co. Men's Ultra Super Soft Boxer Brief Fly 3-Pack, Crater Camo/Grey/Black, Medium",
+   "prix_affiche": 72.07
+  },
+  {
    "asin": "B09NNVS1CW",
    "titre": "SAXX Underwear Co. SAXX Underwear Co. Men's Ultra Super Soft Boxer Brief Fly 3-Pack, Navy/City Blue/Heritage, Large",
    "prix_affiche": 72.07
@@ -10712,9 +10852,9 @@
    "prix_affiche": 92.37
   },
   {
-   "asin": "B0GCJ5TBQN",
-   "titre": "SAXX Underwear Co. SAXX Underwear Co. Men's Ultra Super Soft Boxer Brief Fly 3-Pack, Crater Camo/Grey/Black, Medium",
-   "prix_affiche": 72.07
+   "asin": "B0B3Y1S9KR",
+   "titre": "SAXX Underwear Co. SAXX Underwear Co. Men's Non-Stop Stretch Cotton Boxer Brief Fly 3-Pack, Black/Deep Navy/White, Medium",
+   "prix_affiche": 58.77
   },
   {
    "asin": "B0G8SWZPZF",
@@ -10725,21 +10865,6 @@
    "asin": "B0G8SWWZYS",
    "titre": "Tommy John Tommy John Women's Second Skin Brief, Maple Sugar, Medium",
    "prix_affiche": 52.04
-  },
-  {
-   "asin": "B0GPR6YY1R",
-   "titre": "Ben Sherman Ben Sherman Men's Sports Fit Polo Shirt–UPF+ Sun Protection, Moisture-Wicking, Odor Resistant, Passion, Medium",
-   "prix_affiche": 35.56
-  },
-  {
-   "asin": "B0GPR2P1NH",
-   "titre": "Ben Sherman Ben Sherman Men's Sports Fit Polo Shirt–UPF+ Sun Protection, Moisture-Wicking, Odor Resistant, Light Grey, X-L",
-   "prix_affiche": 33.52
-  },
-  {
-   "asin": "B0GPQQ1R41",
-   "titre": "Ben Sherman Ben Sherman Men's Sports Fit Polo Shirt–UPF+ Sun Protection, Moisture-Wicking, Odor Resistant, Stone Wash, Lar",
-   "prix_affiche": 46.03
   },
   {
    "asin": "B0FZD533X9",
@@ -10785,6 +10910,11 @@
    "asin": "B0968D6PC1",
    "titre": "STREBITO STREBITO Precision Screwdriver Set 124-Piece Small Screwdriver Set Magnetic Repair Tool Kit for Laptop, iPhone",
    "prix_affiche": 25.99
+  },
+  {
+   "asin": "B0BWSHV1PB",
+   "titre": "Google Google Nest Thermostat - Sand | Smart Thermostat for Home, Programmable Wi-Fi Thermostat",
+   "prix_affiche": 125.99
   },
   {
    "asin": "B0B13V1J68",
@@ -10837,6 +10967,11 @@
    "prix_affiche": 72.07
   },
   {
+   "asin": "B0FQFQ2CJX",
+   "titre": "Hanes Hanes Moves Men’s Anti-Chafe Boxer Brief Underwear,X-Temp, Black/Grey, 3-Pack, Assorted, Size Large",
+   "prix_affiche": 15.37
+  },
+  {
    "asin": "B0G3H1NPRY",
    "titre": "PRETTYGARDEN PRETTYGARDEN Women's Fall Blazers Business Casual Outfits Black,S | Ruched 3/4 Sleeve,Shawl Lapel,Collared Ope",
    "prix_affiche": 55.99
@@ -10855,11 +10990,6 @@
    "asin": "B0C85FPPH2",
    "titre": "Zigzagger Zigzagger Men's Slip On Moccasin Slippers House Shoes, Cold Tawny, CA 9-10 | Indoor/Outdoor, Warm Fuzzy Comfy,",
    "prix_affiche": 29.99
-  },
-  {
-   "asin": "B0FG7Y65CP",
-   "titre": "aeac Smart Watch for Women Answer/Make Call 1.32'' AMOLED Screen（Pink Gold） | Fitness Tracker with Heart Rate/Sleep",
-   "prix_affiche": 69.99
   },
   {
    "asin": "B0BX4GZ5WC",
@@ -11157,6 +11287,11 @@
    "prix_affiche": 46.3
   },
   {
+   "asin": "B0FRVPGRRN",
+   "titre": "A|X Armani Exchange A|X Armani Exchange Men's Sync Automatic Gunmetal Stainless Steel Watch (Model: AX4195)",
+   "prix_affiche": 325.11
+  },
+  {
    "asin": "B0G4NKT14Q",
    "titre": "Starbucks STARBUCKS Espresso Roast, NESPRESSO Coffee Pods, Original, 55 g | Bold Dark Roast, For Original Line",
    "prix_affiche": 7.47
@@ -11242,6 +11377,11 @@
    "prix_affiche": 11.65
   },
   {
+   "asin": "B0CGY3FHDR",
+   "titre": "LEGO LEGO Creator 3 in 1 Retro Camera Toy, Transforms from Toy Camera to Retro Video Camera to Retro TV Set, Photog",
+   "prix_affiche": 18.03
+  },
+  {
    "asin": "B0BT8BKJX7",
    "titre": "Playmobil Playmobil Tactical Unit - Rescue Aircraft",
    "prix_affiche": 93.7
@@ -11312,14 +11452,14 @@
    "prix_affiche": 7.9
   },
   {
-   "asin": "B07KBP8D6K",
-   "titre": "Melissa & Doug Melissa & Doug Take-Along Town Wooden Tabletop Play Set | 18 Pieces, Portable Wooden Playset, 4 Rescue Vehicle",
-   "prix_affiche": 43.9
-  },
-  {
    "asin": "B07KBQJV5H",
    "titre": "Melissa & Doug Melissa & Doug Take-Along Railroad Wooden Tabletop Play Set | 17 Pieces, Portable Playset, Railroad Pretend Pl",
    "prix_affiche": 43.91
+  },
+  {
+   "asin": "B07KBP8D6K",
+   "titre": "Melissa & Doug Melissa & Doug Take-Along Town Wooden Tabletop Play Set | 18 Pieces, Portable Wooden Playset, 4 Rescue Vehicle",
+   "prix_affiche": 43.9
   },
   {
    "asin": "B01B1UWB68",
@@ -11342,14 +11482,14 @@
    "prix_affiche": 23.1
   },
   {
-   "asin": "B078Y44VTS",
-   "titre": "Melissa & Doug Melissa & Doug On the Go Water Wow! Dinosaurs Reusable Coloring Book Toy | 4 Dinosaur-Themed Boards, Refillabl",
-   "prix_affiche": 7.9
-  },
-  {
    "asin": "B07YBRFTFP",
    "titre": "Melissa & Doug Melissa & Doug Mine to Love Fashion Doll Clothes | 6 Pcs, Pretend Play Doll Dress Up, Shirt, Dress, Leggings,",
    "prix_affiche": 23.0
+  },
+  {
+   "asin": "B078Y44VTS",
+   "titre": "Melissa & Doug Melissa & Doug On the Go Water Wow! Dinosaurs Reusable Coloring Book Toy | 4 Dinosaur-Themed Boards, Refillabl",
+   "prix_affiche": 7.9
   },
   {
    "asin": "B07J6TJR2G",
@@ -11365,6 +11505,11 @@
    "asin": "B07G14HTBZ",
    "titre": "Keurig Keurig K-Mini Single Serve K-Cup Pod Coffee Maker, Made from at Least 20% Recycled Plastic, Matte Black",
    "prix_affiche": 79.0
+  },
+  {
+   "asin": "B0G2G398M2",
+   "titre": "DUDGSIS DUDGSIS Portable Bluetooth Speaker Wireless, 20W Loud Sound,15H Playtime | Bluetooth 5.3, IPX7 Waterproof Mini",
+   "prix_affiche": 28.98
   },
   {
    "asin": "B0FK5R64ZF",
@@ -11405,6 +11550,11 @@
    "asin": "B0DY7G7C8P",
    "titre": "Tineco Tineco Floor One S9 Artist Steam Wet Dry Vacuum Cleaner, High-Temp Steam Cleaning, 22kPa Suction, 360° SmoothD",
    "prix_affiche": 759.0
+  },
+  {
+   "asin": "B013WQ6UTI",
+   "titre": "Vornado Vornado VFAN Jr. Vintage Air Circulator, Vintage White",
+   "prix_affiche": 79.42
   },
   {
    "asin": "B013WQ6UTI",
@@ -11485,11 +11635,6 @@
    "asin": "B0FYHZGPHX",
    "titre": "Nintendo Animal Crossing™: New Horizons Nintendo Switch™ 2 Edition (CAN Version)",
    "prix_affiche": 64.99
-  },
-  {
-   "asin": "B0CGY3FHDR",
-   "titre": "LEGO LEGO Creator 3 in 1 Retro Camera Toy, Transforms from Toy Camera to Retro Video Camera to Retro TV Set, Photog",
-   "prix_affiche": 18.03
   },
   {
    "asin": "B0G2SYJSJ4",
@@ -11732,11 +11877,6 @@
    "prix_affiche": 29.98
   },
   {
-   "asin": "B0B786L7K4",
-   "titre": "GUND GUND Sanrio Cinnamoroll 6-Inch Plush Toy for Ages 1+ | Promotes Exciting Character Roleplay, Early Sensory Dis",
-   "prix_affiche": 14.4
-  },
-  {
    "asin": "B00SXBLKUM",
    "titre": "Melissa & Doug Melissa & Doug Created by Me! Cut, Sculpt, and Roll Modeling Dough Kit with 8 Tools and 4 Colors of Modeling D",
    "prix_affiche": 23.0
@@ -11817,6 +11957,11 @@
    "prix_affiche": 22.0
   },
   {
+   "asin": "B08TTCHNP2",
+   "titre": "W-KING W-KING Bluetooth Speaker Loud, 180W Peak Party Portable Outdoor Speaker | 24H, 115dB Huge Haut Parleur Wireles",
+   "prix_affiche": 145.98
+  },
+  {
    "asin": "B08ZB827CZ",
    "titre": "Breville Breville BES450BSS Bambino Espresso Machine, Brushed Stainless Steel | Make cafe-quality espresso, lattes and",
    "prix_affiche": 329.99
@@ -11879,7 +12024,7 @@
   {
    "asin": "B0H1DL18J9",
    "titre": "Kwikset Kwikset Dakota Front Door Lock Handle and Deadbolt Set, Entry Handleset Exterior with Polo Interior Door Knob,",
-   "prix_affiche": 105.45
+   "prix_affiche": 105.54
   },
   {
    "asin": "B0HF57P58M",
@@ -12137,6 +12282,11 @@
    "prix_affiche": 199.99
   },
   {
+   "asin": "B09D14YFR9",
+   "titre": "ZUOLACO Dot 4th Generation Table Holder, ZUOLACO Desktop Stand Mount for Dot 4th Gen, Base Bracket with Light Guide, D",
+   "prix_affiche": 22.99
+  },
+  {
    "asin": "B079FP6942",
    "titre": "Cetaphil Cetaphil Hydrating Anti-Aging Night Cream, Hyaluronic Acid, 48g | Face moisturizer for dry skin, vitamin C & E",
    "prix_affiche": 17.96
@@ -12262,6 +12412,11 @@
    "prix_affiche": 61.68
   },
   {
+   "asin": "B0013UU9WK",
+   "titre": "ARM & HAMMER Simply Saline Adult Nasal Mist, Original, Giant Size, 4.5 Oz",
+   "prix_affiche": 14.01
+  },
+  {
    "asin": "B09HN1BXRG",
    "titre": "Coleman Coleman Classic Recharge LED Lantern, 400/800 Lumens, Durable, Impact & Water-Resistant with Rechargeable Batt",
    "prix_affiche": 79.48
@@ -12280,6 +12435,11 @@
    "asin": "B002PAPT22",
    "titre": "Invicta Invicta Men's 6621 II Collection Chronograph Stainless Steel Blue Dial Watch",
    "prix_affiche": 79.13
+  },
+  {
+   "asin": "B0C8Q7FMXD",
+   "titre": "Invicta Invicta Men's Speedway 51mm Silicone Quartz Watch, Black, 51.00, Quartz Watch",
+   "prix_affiche": 102.6
   },
   {
    "asin": "1952338239",
@@ -12355,11 +12515,6 @@
    "asin": "B07MP1JB2Z",
    "titre": "LEXIVON LEXIVON 2 in 1 Digital Laser Tape Measure | 130ft/40m Laser Distance Meter Display On Backlit LCD Screen with",
    "prix_affiche": 44.47
-  },
-  {
-   "asin": "B0CF9X6SZ2",
-   "titre": "JellyMallow 5 lbs 24\" Weighted Stuffed Animals Panda Plushie, Cute Panda Weighted Plush Pillow Giant Stuffed Animals for K",
-   "prix_affiche": 34.99
   },
   {
    "asin": "B0DBVKN4Z3",
@@ -12777,11 +12932,6 @@
    "prix_affiche": 33.7
   },
   {
-   "asin": "B0997VSXBR",
-   "titre": "Little Tikes Little tikes Go & Grow Unicorn Indoor & Outdoor Ride-On Scoot for Preschool Kids Toddlers and Children to Deve",
-   "prix_affiche": 42.7
-  },
-  {
    "asin": "B0HC4T1S1N",
    "titre": "Step2 Step2 Nutcracker Prince Paintable DIY Holiday Statue, 4-Foot Tall, 2 Pack, White",
    "prix_affiche": 119.97
@@ -12807,6 +12957,11 @@
    "prix_affiche": 223.98
   },
   {
+   "asin": "B09H14LP4G",
+   "titre": "Transformers Hasbro Transformers Toys Generations Legacy Series Titan Cybertron Universe Metroplex Action Figure - Ages 15",
+   "prix_affiche": 223.98
+  },
+  {
    "asin": "B0CSH136KV",
    "titre": "Transformers Transformers Toys Legacy Evolution Leader Armada Universe Galvatron Toy, 7-inch, Action Figure for Boys and Gi",
    "prix_affiche": 57.39
@@ -12815,11 +12970,6 @@
    "asin": "B00IWO1S84",
    "titre": "BRIO BRIO 63458700 Builder Construction Set",
    "prix_affiche": 48.69
-  },
-  {
-   "asin": "B00004T1BW",
-   "titre": "BRIO BRIO B33254 Super Supports",
-   "prix_affiche": 14.99
   },
   {
    "asin": "B0CSPFGZ5Y",
@@ -12947,11 +13097,6 @@
    "prix_affiche": 37.5
   },
   {
-   "asin": "B0842BM33Y",
-   "titre": "YETI YETI Tundra 35 Cooler, Navy",
-   "prix_affiche": 296.25
-  },
-  {
    "asin": "B0DSQBHYT5",
    "titre": "Dockers DOCKERS Men's James Faux Leather Jacket (Regular, Big & Tall Sizes), Black, Large",
    "prix_affiche": 106.9
@@ -12982,6 +13127,11 @@
    "prix_affiche": 37.46
   },
   {
+   "asin": "B0GY8XVCYX",
+   "titre": "SAXX Underwear Co. SAXX Underwear Co. Men's Core Cotton Boxer Brief Fly 5-Pack, Black/Dark Denim/Huckleberry/Spruce/Sea Foam, Med",
+   "prix_affiche": 58.46
+  },
+  {
    "asin": "B0GQJ8DYSN",
    "titre": "SAXX Underwear Co. SAXX Underwear Co. Men's 3Six Five Cotton Boxer Brief 3pk, Bel Air/Washed Indigo/Black, XL",
    "prix_affiche": 37.46
@@ -13005,11 +13155,6 @@
    "asin": "B0GY97S8W4",
    "titre": "SAXX Underwear Co. SAXX Underwear Co. Men's Core Cotton Trunk Fly 3-Pack, Black, Large",
    "prix_affiche": 39.34
-  },
-  {
-   "asin": "B0GQJH75FT",
-   "titre": "SAXX Underwear Co. SAXX Underwear Co. Men's 3Six Five Cotton Boxer Brief 3pk, Mineral Red/Reef Blue/Shade, XXL",
-   "prix_affiche": 37.46
   },
   {
    "asin": "B083PTTL8C",
@@ -13172,11 +13317,6 @@
    "prix_affiche": 44.99
   },
   {
-   "asin": "B079KJLDF2",
-   "titre": "Mattel Games Mattel Games UNO Harry Potter Card Game, Ages 7+, Players 2-10 | Movie-Themed Deck With Favorite Characters an",
-   "prix_affiche": 8.2
-  },
-  {
    "asin": "B084NY14RD",
    "titre": "Mattel Games Mattel Games UNO Mario Kart Card Game, Ages 7+, Players 2-10 | Video Game Inspired Deck with Favorite Characte",
    "prix_affiche": 8.2
@@ -13287,14 +13427,9 @@
    "prix_affiche": 39.34
   },
   {
-   "asin": "B09G4VWJHT",
-   "titre": "Hanes Hanes Mens Underwear Briefs, Cool Dri Moisture-Wicking Cotton No-Ride-up for Men, Multi-Packs Available Boxer,",
-   "prix_affiche": 37.03
-  },
-  {
-   "asin": "B0GQJMH6S4",
-   "titre": "SAXX Underwear Co. SAXX Underwear Co. Men's 3Six Five Cotton Boxer Brief 3pk, Bel Air/Washed Indigo/Black, XXL",
-   "prix_affiche": 37.46
+   "asin": "B0CCRQ7NGB",
+   "titre": "BULLIANT BULLIANT Men Running Ankle Socks 6Pack-Cushioned Support-Low Cut No Show | Fully Terry Sole | Arch Support | S",
+   "prix_affiche": 14.99
   },
   {
    "asin": "B0DPW3DZFJ",
@@ -13357,6 +13492,16 @@
    "prix_affiche": 49.99
   },
   {
+   "asin": "B0CLHJ6LC1",
+   "titre": "Melissa & Doug Melissa & Doug Wooden Pizza Food Truck Activity Center | 53 Pcs, Wooden Food Truck with Oven, Slicable Pretend",
+   "prix_affiche": 137.99
+  },
+  {
+   "asin": "B004PBJOD4",
+   "titre": "Melissa & Doug Melissa & Doug Felt Pizza 42-Piece Mix & Match Toy Food Set | 42 Pieces, Pizza Pan, Delivery Box, 40 Felt Pizz",
+   "prix_affiche": 26.72
+  },
+  {
    "asin": "B004PBJOD4",
    "titre": "Melissa & Doug Melissa & Doug Felt Pizza 42-Piece Mix & Match Toy Food Set | 42 Pieces, Pizza Pan, Delivery Box, 40 Felt Pizz",
    "prix_affiche": 26.72
@@ -13412,11 +13557,6 @@
    "prix_affiche": 51.29
   },
   {
-   "asin": "B00OQ5V4EQ",
-   "titre": "CORELLE Livingware 28 oz.Country Cottage Soup/Cereal Bowl [Set of 6] by CORELLE",
-   "prix_affiche": 68.19
-  },
-  {
    "asin": "B0FB31ZLR9",
    "titre": "ATTACK SHARK Attack Shark X11SE Ultra-Light Wireless Gaming Mouse, Tri-Mode-2.4G/USB-C Wired/BT, PixArt PAW3311 Gaming Sens",
    "prix_affiche": 37.99
@@ -13462,13 +13602,18 @@
    "prix_affiche": 64.99
   },
   {
-   "asin": "B07FNDFRMQ",
-   "titre": "Brother Brother Original TN223Y Standard Yield Yellow Toner Cartridge, Original Toner Replacement cartridges, Toner fo",
+   "asin": "B0CPL2N5H6",
+   "titre": "Brother Brother HL-L2460DW Wireless Monochrome Laser Printer for Home Office –Duplex on Ink & Toner with a Refresh Sub",
+   "prix_affiche": 189.99
+  },
+  {
+   "asin": "B07FNDHXK3",
+   "titre": "Brother Brother Original TN223C Standard Yield Cyan Toner Cartridge, Original Toner Replacement cartridges, Toner for",
    "prix_affiche": 84.98
   },
   {
-   "asin": "B07FN8QWF4",
-   "titre": "Brother Brother Original TN223M Standard Yield Magenta Toner Cartridge, Toner for Brother Laser Printers HL-L3210CW, H",
+   "asin": "B07FNDFRMQ",
+   "titre": "Brother Brother Original TN223Y Standard Yield Yellow Toner Cartridge, Original Toner Replacement cartridges, Toner fo",
    "prix_affiche": 84.98
   },
   {
@@ -13552,11 +13697,6 @@
    "prix_affiche": 15.13
   },
   {
-   "asin": "B0876TP8PL",
-   "titre": "BRIO BRIO 34593 Builder Light Set | Wooden Toy Train Set for Kids Age 3 and Up",
-   "prix_affiche": 68.05
-  },
-  {
    "asin": "1566958083",
    "titre": "NATIONAL GEOGRAPHIC National Geographic World Classic Map (Folded with Flags and Facts)",
    "prix_affiche": 16.11
@@ -13634,7 +13774,7 @@
   {
    "asin": "B0001DMTPU",
    "titre": "Lee Kum Kee Lee Kum Kee Hoisin Sauce - 20 oz.",
-   "prix_affiche": 13.61
+   "prix_affiche": 13.54
   },
   {
    "asin": "B0F3G6NQ15",
@@ -13675,16 +13815,6 @@
    "asin": "B0H94M7JQ4",
    "titre": "SHARDOR SHARDOR 3.5 Bar Espresso Machine with Milk Frother for Cappuccino and Latte | Die-Cast Aluminum Boiler, 800W F",
    "prix_affiche": 68.39
-  },
-  {
-   "asin": "B0D4TDBZN3",
-   "titre": "SENSARTE SENSARTE 17 Piece Ceramic Detachable Handle Pots and Pans Set Almond Beige | Removable Handle Cookware Set, In",
-   "prix_affiche": 129.99
-  },
-  {
-   "asin": "B0GVMHKX4T",
-   "titre": "KOCH SYSTEME CS KOCH SYSTEME CS 1+2+3QT Stainless Steel Pot Set with Lids, Sauce Pot Set | 6 Piece 18/10 Saucepan with Tri-Ply",
-   "prix_affiche": 59.99
   },
   {
    "asin": "B0817LMPDX",
@@ -13782,6 +13912,11 @@
    "prix_affiche": 124.99
   },
   {
+   "asin": "B0CW318259",
+   "titre": "KRIDDO KRIDDO 2-in-1 Toddler Tricycle with Push Handle: Ages 18 Months to 5 Years | Extended Push Handle for Easy Pus",
+   "prix_affiche": 67.99
+  },
+  {
    "asin": "B0F495HHG2",
    "titre": "Toyvian Toyvian Children's Inflatable Pool, Small PVC Family Swimming Pool | Sky-Blue Pet Water Play for Family Fun, S",
    "prix_affiche": 15.59
@@ -13820,6 +13955,11 @@
    "asin": "B0H79RR18N",
    "titre": "Josnown Josnown Men's Cushioned Crew Socks 6 Pack Work & Athletic | Full Terry Cushion, Moisture Wicking, Arch Support",
    "prix_affiche": 18.98
+  },
+  {
+   "asin": "B0CQWDDH8Q",
+   "titre": "Runhit Runhit Long Sleeve Compression Shirts for Men，UPF 50+ Gym Men's Compression Shirts, Running Workout Rash Guard",
+   "prix_affiche": 15.29
   },
   {
    "asin": "B0CQWDDH8Q",
@@ -13947,6 +14087,11 @@
    "prix_affiche": 879.2
   },
   {
+   "asin": "B0HMTKH9B5",
+   "titre": "Arlo Arlo Essential Solar Security Camera 2K - Outdoor, Wireless Charging, 1-Cam | Solar-Powered; Wire-Free; 2K & C",
+   "prix_affiche": 99.99
+  },
+  {
    "asin": "B0D6PRXBRD",
    "titre": "DASH DASH Multimaker Mini System Two 4\" Nonstick Removable Waffle Plates Set (Unicorn & Dinosaur) - 2Pc Plate Pack",
    "prix_affiche": 13.99
@@ -14045,6 +14190,11 @@
    "asin": "B0CJVP7NBR",
    "titre": "Peppa Pig Peppa Pig Peppa’s Muddy Puddles Party Singing and Dancing Doll, Interactive Electronic Preschool Toys for 3 Ye",
    "prix_affiche": 29.99
+  },
+  {
+   "asin": "1423113462",
+   "titre": "Hyperion The Heroes of Olympus, Book One: The Lost Hero",
+   "prix_affiche": 13.85
   },
   {
    "asin": "B0CSH1H7BM",
@@ -14152,11 +14302,6 @@
    "prix_affiche": 26.97
   },
   {
-   "asin": "B00EJISBA0",
-   "titre": "Invicta INVICTA Men's 14875 Specialty Chronograph Black Textured Dial Stainless Steel Watch",
-   "prix_affiche": 90.41
-  },
-  {
    "asin": "B0H3C3476F",
    "titre": "Arrow Video Troy [Limited Edition] [4K Ultra HD]",
    "prix_affiche": 49.47
@@ -14205,11 +14350,6 @@
    "asin": "B0D17PKBVV",
    "titre": "POMORON POMORON Air Purifiers for Bedroom Home Office, H13 Filter, MJ012H, White | 3 Layer Filtration, Activated Carbo",
    "prix_affiche": 49.99
-  },
-  {
-   "asin": "B0D9PTN74F",
-   "titre": "KNKA KNKA Air Purifiers for Home Bedroom Up to 1123 Ft² in 1 Hr, APH3000, White | Washable Pre-Filter, AQI Display,",
-   "prix_affiche": 99.98
   },
   {
    "asin": "B0CY2JY2VZ",
@@ -14277,6 +14417,11 @@
    "prix_affiche": 53.99
   },
   {
+   "asin": "B096N4478C",
+   "titre": "DEWALT DEWALT Dust Separator with 6 Gallon Poly Tank, 99.5% Efficiency Cyclone Dust Collector, High-Performance Cycle",
+   "prix_affiche": 129.99
+  },
+  {
    "asin": "B094P1C8YJ",
    "titre": "Asmodee Werewolves (Bilingual French/English Version)- A Game by Asmodee | Ages 10+ - 8 to 18 Players - 30 to 45 Minut",
    "prix_affiche": 10.76
@@ -14299,7 +14444,7 @@
   {
    "asin": "B0C2JPCW53",
    "titre": "hand2mind hand2mind Starter Science Graduated Cylinder Set",
-   "prix_affiche": 21.7
+   "prix_affiche": 21.76
   },
   {
    "asin": "B09C92C7L8",
@@ -14315,11 +14460,6 @@
    "asin": "B0FGJJ8H34",
    "titre": "Luckades Mini Foosball Table Game, Luckades Soccer Toys for 3 4 5 6 7 8-12 Year Old Boy Gifts Toys for Kids Age 3-5 4-6",
    "prix_affiche": 29.99
-  },
-  {
-   "asin": "B09WY3GHHL",
-   "titre": "PETESCORT PETESCORT Strong Heavy Duty Dog Leash for Large Dogs with Padded Handle - 6FT,10FT,15FT,30FT,50FT Long Dog Lea",
-   "prix_affiche": 15.47
   },
   {
    "asin": "B07P2N8HQH",
@@ -14382,6 +14522,16 @@
    "prix_affiche": 34.99
   },
   {
+   "asin": "B0DD4FTRJV",
+   "titre": "Ninja Ninja® Blast Max Portable Blender, 22 oz (650 mL) Lavender, BC251CLD | Cord-free ice crushing power, travel es",
+   "prix_affiche": 69.97
+  },
+  {
+   "asin": "B0DD4HNVJT",
+   "titre": "Ninja Ninja® Blast Max Portable Blender, 22 oz (650 ml), Navy, BC251CNV | Travel essentials, Ninja PowerBlast Techno",
+   "prix_affiche": 69.97
+  },
+  {
    "asin": "B0F674Y3FZ",
    "titre": "Garmin Garmin Instinct® 3 Tactical Edition, 45mm, Solar Charged Display, Rugged Outdoor GPS Smartwatch",
    "prix_affiche": 489.99
@@ -14397,6 +14547,11 @@
    "prix_affiche": 529.99
   },
   {
+   "asin": "B0CY6S748H",
+   "titre": "Sonos Roam 2 - Black - Portable Waterproof Bluetooth Speaker | 10-Hr Battery | IP67 Waterproof | WiFi & AirPlay 2 |",
+   "prix_affiche": 179.0
+  },
+  {
    "asin": "B0FQYLF5NV",
    "titre": "Nintendo Hyrule Warriors: Age of Imprisonment (CAN Version) - Physical Edition",
    "prix_affiche": 77.98
@@ -14410,6 +14565,11 @@
    "asin": "B0G5QKD8ZS",
    "titre": "LEGO LEGO Star Wars Advent Calendar 2026 75456 | Christmas Advent Calendar for Kids, Building Toy, Boys & Girls, Ag",
    "prix_affiche": 48.96
+  },
+  {
+   "asin": "B0G2TGPS7S",
+   "titre": "Marvel Disney Jr. Series Marvel’s Iron Man and his Awesome Friends Ultimate Giant-Sized Armor Iron Jet Toy Set, 3-Inc",
+   "prix_affiche": 39.02
   },
   {
    "asin": "B0GQT48KR8",
@@ -14447,11 +14607,6 @@
    "prix_affiche": 39.86
   },
   {
-   "asin": "B0G2TGPS7S",
-   "titre": "Marvel Disney Jr. Series Marvel’s Iron Man and his Awesome Friends Ultimate Giant-Sized Armor Iron Jet Toy Set, 3-Inc",
-   "prix_affiche": 39.02
-  },
-  {
    "asin": "B0CXPRLLZ8",
    "titre": "SmartGames SmartGames - IQ Gears - 1 Player Logic Game | 120 Challenges Easy to Expert Progressive Play Ages 7 to Adults",
    "prix_affiche": 17.98
@@ -14465,11 +14620,6 @@
    "asin": "B0CQTJR6MZ",
    "titre": "BRIO BRIO World – 36098 Dinosaur Circle Set | Toy Train for Kids Aged 3 Years Up",
    "prix_affiche": 39.23
-  },
-  {
-   "asin": "B003AVMUTU",
-   "titre": "BRIO BRIO Travel Train",
-   "prix_affiche": 27.32
   },
   {
    "asin": "1426371810",
@@ -14557,6 +14707,11 @@
    "prix_affiche": 110.99
   },
   {
+   "asin": "B01CYJXEDE",
+   "titre": "Invicta Invicta Men's 'Pro Diver' Quartz Stainless Steel Casual Watch, Color: Silver-Toned (Model: 22020)",
+   "prix_affiche": 66.99
+  },
+  {
    "asin": "B07G5T64KG",
    "titre": "Terra Delyssa Terra Delyssa Organic Extra Virgin Olive Oil - 1 L",
    "prix_affiche": 20.0
@@ -14595,11 +14750,6 @@
    "asin": "B0D49Z1D6T",
    "titre": "In Do The Trick Scooter Indo V2 Pro Trampoline Trick Scooter - Kids, Teens & Adults | Wheeless Design, Trampoline Compatible, No Floor",
    "prix_affiche": 139.99
-  },
-  {
-   "asin": "B0CW318259",
-   "titre": "KRIDDO KRIDDO 2-in-1 Toddler Tricycle with Push Handle: Ages 18 Months to 5 Years | Extended Push Handle for Easy Pus",
-   "prix_affiche": 69.99
   },
   {
    "asin": "B0D7RJJPFC",
@@ -14675,11 +14825,6 @@
    "asin": "B005Z44H1Y",
    "titre": "DecalGirl Decalgirl Kindle Skin - Zebra",
    "prix_affiche": 14.99
-  },
-  {
-   "asin": "B0BW28GFZ2",
-   "titre": "Sonos Sonos Era 300 Wireless Smart Speaker with Dolby Atmos - White | 6-Driver Design | Bluetooth | WiFi | Trueplay",
-   "prix_affiche": 499.0
   },
   {
    "asin": "B0DL6GN4HB",
@@ -14800,11 +14945,6 @@
    "asin": "B0CWVWXJXZ",
    "titre": "Dr. Scholl's Dr. Scholl's Callus Remover Electronic Foot File, Electric Hard Skin Removal for Feet, Effortless Soft Smooth",
    "prix_affiche": 14.18
-  },
-  {
-   "asin": "B0013UU9WK",
-   "titre": "ARM & HAMMER Simply Saline Adult Nasal Mist, Original, Giant Size, 4.5 Oz",
-   "prix_affiche": 15.0
   },
   {
    "asin": "B0DWHL3NXN",
@@ -14937,6 +15077,11 @@
    "prix_affiche": 57.99
   },
   {
+   "asin": "B0DD4FR67R",
+   "titre": "Ormalla Ormalla Heated Dog Water Bowl, Outdoor Heated Pet Bowl for Dog, Cat, Chicken and Squirrel, Thermal Bowl with C",
+   "prix_affiche": 29.99
+  },
+  {
    "asin": "B085RHRQV7",
    "titre": "Hanes Hanes boys 5 Pack Breathable Boxer Briefs, Assorted, Large US",
    "prix_affiche": 12.66
@@ -14955,6 +15100,11 @@
    "asin": "B0G5YRRZ9F",
    "titre": "ApexWalk ApexWalk Men Oxford Shoes Dress Shoes Men's Oxfords Square Toe Dress Shoes for Men Formal Black 10",
    "prix_affiche": 54.99
+  },
+  {
+   "asin": "B076K8LHG8",
+   "titre": "Gaorui Men Fashion Dress Business Shoe Pointed Toe Floral Patent Leather Lace Up Oxford Black Brown Red Grey, Blue, 8",
+   "prix_affiche": 28.28
   },
   {
    "asin": "B08GCR5WSS",
@@ -14995,6 +15145,11 @@
    "asin": "B0GC4XP6S2",
    "titre": "Hot Wheels ​Hot Wheels City Mega Loop Car Wash Playset & Color Shifters Vehicle | Track Set with 1:64 Scale Vehicle that",
    "prix_affiche": 47.85
+  },
+  {
+   "asin": "B0DQY88QNZ",
+   "titre": "Hot Wheels Hot Wheels Stunt Track Mid-Air Crash and 1:64 Scale Die-Cast Toy Car | Toy Car Track Set with Motorized Booste",
+   "prix_affiche": 52.63
   },
   {
    "asin": "B0FGFM22K3",
@@ -15052,11 +15207,6 @@
    "prix_affiche": 31.99
   },
   {
-   "asin": "B0CNGSJ55H",
-   "titre": "Melofaver Melofaver Wooden Ice Cream Play Set, Ice Cream Toys Gifts for Kids Ages 3-5 | Wooden Ice Cream Counter Playset",
-   "prix_affiche": 39.18
-  },
-  {
    "asin": "B0GZZR1SP4",
    "titre": "DEQIANG DEQIANG Solid Wood Headphone Stand with Dual Controller Holder | Gaming desktop storage organizer with magneti",
    "prix_affiche": 38.39
@@ -15099,7 +15249,7 @@
   {
    "asin": "B0829KDY9X",
    "titre": "Tapo Tapo 1080p Pan/Tilt Indoor Security Camera, AI Track, No Subscription, C200 | Full HD Baby & Pet Camera, Night",
-   "prix_affiche": 27.98
+   "prix_affiche": 27.99
   },
   {
    "asin": "B0DSC8JF59",
@@ -15112,14 +15262,14 @@
    "prix_affiche": 139.99
   },
   {
-   "asin": "B0BW2LV57K",
-   "titre": "Sonos Sonos Era 300 Wireless Smart Speaker with Dolby Atmos - Black | 6-Driver Design | Bluetooth | WiFi | Trueplay",
-   "prix_affiche": 499.0
-  },
-  {
    "asin": "B0GJRV3MZC",
    "titre": "Sonos Sonos Play Portable WiFi and Bluetooth Speaker - Black | 24-Hr Battery with Included Charging Base | Stereo Pa",
    "prix_affiche": 319.0
+  },
+  {
+   "asin": "B0BW2LV57K",
+   "titre": "Sonos Sonos Era 300 Wireless Smart Speaker with Dolby Atmos - Black | 6-Driver Design | Bluetooth | WiFi | Trueplay",
+   "prix_affiche": 499.0
   },
   {
    "asin": "B0CJGHK96N",
@@ -15242,6 +15392,11 @@
    "prix_affiche": 232.95
   },
   {
+   "asin": "B00EJISBA0",
+   "titre": "Invicta INVICTA Men's 14875 Specialty Chronograph Black Textured Dial Stainless Steel Watch",
+   "prix_affiche": 93.3
+  },
+  {
    "asin": "B07TGFFTLL",
    "titre": "Invicta Invicta I-Force Stainless Steel Men's Quartz Watch - 50mm, Black, Quartz Watch,Chronograph",
    "prix_affiche": 116.46
@@ -15332,6 +15487,11 @@
    "prix_affiche": 151.95
   },
   {
+   "asin": "B07BMBRPKH",
+   "titre": "Travelpro Travelpro Maxlite 5 Softside Carry-On Underseat, Black, 15-Inch | 2-Wheel Rolling Design, Personal Item Size,",
+   "prix_affiche": 151.95
+  },
+  {
    "asin": "B0B88SPKLK",
    "titre": "Travelpro Travelpro Maxlite 5 Softside Underseat Tote, Beige, 18-Inch | Lightweight Carry-On, Personal Item Size, Fits U",
    "prix_affiche": 103.95
@@ -15340,11 +15500,6 @@
    "asin": "B0B7Z9KWL3",
    "titre": "Travelpro Travelpro Maxlite 5 Softside Carry-On Weekender Duffel Bag, Black, 19-Inch | Travel Bag With Drop-Bottom Separ",
    "prix_affiche": 135.95
-  },
-  {
-   "asin": "B0DNZMT8S4",
-   "titre": "Travelpro Travelpro Altitude Large Expandable Laptop Backpack, Black, 30-36L | Spacious 16-Inch Compartment, Water Resis",
-   "prix_affiche": 319.81
   },
   {
    "asin": "B0FLM6C7L5",
@@ -15452,11 +15607,6 @@
    "prix_affiche": 52.78
   },
   {
-   "asin": "B0H5QN9H6P",
-   "titre": "ZITY ZITY Mens Winter Jackets Coat Full-Zip Thickened Insulated Fleece Lining Multi-Pocket Army Green XL",
-   "prix_affiche": 75.99
-  },
-  {
    "asin": "B0H6ZPZ7QX",
    "titre": "Peakwell Peakwell Men's Winter Fleece Sweater Hoodie (Black, L) | Sherpa Fleece Lined, Heavyweight Fabric, Warmth, 3-Pa",
    "prix_affiche": 47.98
@@ -15465,11 +15615,6 @@
    "asin": "B0H6ZM2TKF",
    "titre": "Peakwell Peakwell Men's Winter Fleece Sweater Hoodie (Dark Grey, M) | Sherpa Fleece Lined, Heavyweight Fabric, Warmth,",
    "prix_affiche": 47.98
-  },
-  {
-   "asin": "B0FKK271RT",
-   "titre": "Hanes Hanes Essentials Men's Cotton T-Shirt Pack of 1, Athletic Navy, Large",
-   "prix_affiche": 8.49
   },
   {
    "asin": "B0916FRF4M",
@@ -15527,6 +15672,11 @@
    "prix_affiche": 17.57
   },
   {
+   "asin": "B06XYR2GBW",
+   "titre": "Hanes Hanes mens 4 Pack Boxer Briefs, Black/Grey, XXX-Large US",
+   "prix_affiche": 17.57
+  },
+  {
    "asin": "B0GT24J535",
    "titre": "Hanes Hanes Originals Men's Stretch Boxer Briefs, Pack of 4, Assorted, Large",
    "prix_affiche": 14.32
@@ -15547,19 +15697,19 @@
    "prix_affiche": 14.69
   },
   {
-   "asin": "B000JWAXCY",
-   "titre": "Hanes Hanes Mens 6pk Sport Cuts Crew Sock, Black, 6-12 US",
-   "prix_affiche": 15.17
-  },
-  {
    "asin": "B08XZH5GT6",
    "titre": "Hanes Hanes Mens Red Label Pack Of 6 Cushion Crew Socks, WHITE, 6 US",
    "prix_affiche": 8.77
   },
   {
-   "asin": "B08XZK8W1M",
-   "titre": "Hanes Hanes Men's Ankle Socks, BLACK, 6 US",
-   "prix_affiche": 8.77
+   "asin": "B000JWAXCO",
+   "titre": "Hanes Hanes Mens 6pk Sport Cuts Crew Athletic Socks, White, 6 12 US",
+   "prix_affiche": 15.17
+  },
+  {
+   "asin": "B08XXV6CVH",
+   "titre": "Hanes Hanes mens 6pk Sport Cuts Crew Athletic Socks, Grey, 6 12 US",
+   "prix_affiche": 15.17
   },
   {
    "asin": "B0DFLG28KV",
@@ -15592,8 +15742,8 @@
    "prix_affiche": 43.19
   },
   {
-   "asin": "B0GSZ5GTG4",
-   "titre": "fixwink Fixwink Smart Watch for Women Men (Answer/Make Call), 1.83\" HD Fitness Tracker with Heart Rate/SpO2/Sleep Moni",
+   "asin": "B0FX8KRLSY",
+   "titre": "VRPEFIT Smart Watch for Men Women with Bluetooth Call, Alexa Built-in, Heart Rate & Sleep Monitor, 1.83\" DIY Dial Fitn",
    "prix_affiche": 39.99
   },
   {
