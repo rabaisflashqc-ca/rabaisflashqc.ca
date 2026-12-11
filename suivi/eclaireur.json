@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11T04:04-04:00",
+ "date": "2026-12-11T05:52-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -27,7 +27,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   11,
+   12,
    [
     "2026-12-08T15:09:32+00:00",
     "2026-12-08T18:55:41+00:00"
@@ -85,8 +85,8 @@
     "2026-11-24T16:35:33+00:00"
    ]
   ],
-  "avant_filtre_date": 143,
-  "apres_filtre_date": 53
+  "avant_filtre_date": 142,
+  "apres_filtre_date": 52
  },
  "items": [
   {
@@ -156,7 +156,7 @@
    "pct": 40,
    "cat": "enfants",
    "link": "https://www.amazon.ca/dp/B0G2T5PP7W?tag=coupdecoeurqc-20",
-   "deja": false,
+   "deja": true,
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0G2T5PP7W.jpg"
@@ -473,7 +473,7 @@
    "price": 38.99,
    "was": 64.99,
    "votes": 8,
-   "posts": 8,
+   "posts": 9,
    "time": "2026-12-11T01:08:14+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-lego-icons-poinsettia-near-atl-38-99-2836321/",
    "asin": "B0CYM2Y154",
@@ -570,7 +570,7 @@
    "pct": 54,
    "cat": "enfants",
    "link": "https://www.amazon.ca/dp/B0G8J62MT6?tag=coupdecoeurqc-20",
-   "deja": false,
+   "deja": true,
    "morts": 3,
    "doute": true,
    "img": "/img/p/B0G8J62MT6.jpg"
@@ -610,6 +610,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B09TRVX9CR.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-yeti-rambler-20-oz-vacuum-insulated-tumbler-w-magslider-lid-sale-31-50-45-2836329/",
+   "title": "YETI Rambler 20 oz Vacuum Insulated Tumbler w/MagSlider Lid on sale $31.50($45)",
+   "price": 31.5,
+   "was": 45.0,
+   "votes": 4,
+   "posts": 4,
+   "time": "2026-12-11T03:10:07+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-yeti-rambler-20-oz-vacuum-insulated-tumbler-w-magslider-lid-sale-31-50-45-2836329/",
+   "asin": "B0H3CRP1SR",
+   "pct": 30,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0H3CRP1SR?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0H3CRP1SR.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-goveelife-wifi-digital-thermometer-hygrometer-31-99-2835808/",
@@ -702,22 +720,22 @@
    "img": "/img/p/B0HKJW2VGL.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-yeti-rambler-20-oz-vacuum-insulated-tumbler-w-magslider-lid-sale-31-50-45-2836329/",
-   "title": "YETI Rambler 20 oz Vacuum Insulated Tumbler w/MagSlider Lid on sale $31.50($45)",
-   "price": 31.5,
-   "was": 45.0,
+   "url": "https://forums.redflagdeals.com/amazon-ca-delonghi-magnifica-evo-espresso-coffee-machine-milk-frother-sale-549-97-849-49-atl-2836337/",
+   "title": "De'Longhi Magnifica Evo Espresso and Coffee Machine, Milk Frother on sale $549.97($849.49) ATL",
+   "price": 549.97,
+   "was": 849.49,
    "votes": 3,
    "posts": 3,
-   "time": "2026-12-11T03:10:07+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-yeti-rambler-20-oz-vacuum-insulated-tumbler-w-magslider-lid-sale-31-50-45-2836329/",
-   "asin": "B0H3CRP1SR",
-   "pct": 30,
+   "time": "2026-12-11T04:13:32+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-delonghi-magnifica-evo-espresso-coffee-machine-milk-frother-sale-549-97-849-49-atl-2836337/",
+   "asin": "B0B38KFWNK",
+   "pct": 35,
    "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0H3CRP1SR?tag=coupdecoeurqc-20",
+   "link": "https://www.amazon.ca/dp/B0B38KFWNK?tag=coupdecoeurqc-20",
    "deja": true,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B0H3CRP1SR.jpg"
+   "img": "/img/p/B0B38KFWNK.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-bissell-little-green-hydrosteam-portable-carpet-cleaner-3618b-sale-179-99-279-97-2835748/",
@@ -754,24 +772,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07C3TR6JK.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-delonghi-magnifica-evo-espresso-coffee-machine-milk-frother-sale-549-97-849-49-atl-2836337/",
-   "title": "De'Longhi Magnifica Evo Espresso and Coffee Machine, Milk Frother on sale $549.97($849.49) ATL",
-   "price": 549.97,
-   "was": 849.49,
-   "votes": 2,
-   "posts": 3,
-   "time": "2026-12-11T04:13:32+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-delonghi-magnifica-evo-espresso-coffee-machine-milk-frother-sale-549-97-849-49-atl-2836337/",
-   "asin": "B0B38KFWNK",
-   "pct": 35,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0B38KFWNK?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0B38KFWNK.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-2-story-metal-pet-playpen-67-99-2835570/",
@@ -900,6 +900,24 @@
    "img": "/img/p/B0BWWZP49F.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-chefman-panini-press-grill-gourmet-sandwich-maker-non-stick-coated-plates-sale-41-98-69-99-2836347/",
+   "title": "Chefman Panini Press Grill and Gourmet Sandwich Maker, Non-Stick Coated Plates, on sale $41.98($69.99)",
+   "price": 41.98,
+   "was": 69.99,
+   "votes": 1,
+   "posts": 1,
+   "time": "2026-12-11T06:09:48+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-chefman-panini-press-grill-gourmet-sandwich-maker-non-stick-coated-plates-sale-41-98-69-99-2836347/",
+   "asin": "B077YR9FFG",
+   "pct": 40,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B077YR9FFG?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B077YR9FFG.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-sandisk-256gb-phone-drive-android-2-1-usb-c-usb-dual-connector-32-99-2835716/",
    "title": "SANDISK 256GB Phone Drive for Android, 2-in-1 USB-C & USB-A Dual Connector $32.99",
    "price": 32.99,
@@ -970,42 +988,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0HPBPDMMZ.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-keurig-k-mini-go-single-serve-k-cup-pod-coffee-maker-sale-69-99-119-99-atl-2836339/",
-   "title": "Keurig K-Mini Go Single Serve K-Cup Pod Coffee Maker on sale $69.99($119.99) ATL",
-   "price": 69.99,
-   "was": 119.99,
-   "votes": 0,
-   "posts": 1,
-   "time": "2026-12-11T04:27:46+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-keurig-k-mini-go-single-serve-k-cup-pod-coffee-maker-sale-69-99-119-99-atl-2836339/",
-   "asin": "B0GQ574FMD",
-   "pct": 42,
-   "cat": "epicerie",
-   "link": "https://www.amazon.ca/dp/B0GQ574FMD?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0GQ574FMD.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-chefman-panini-press-grill-gourmet-sandwich-maker-non-stick-coated-plates-sale-41-98-69-99-2836347/",
-   "title": "Chefman Panini Press Grill and Gourmet Sandwich Maker, Non-Stick Coated Plates, on sale $41.98($69.99)",
-   "price": 41.98,
-   "was": 69.99,
-   "votes": 0,
-   "posts": 0,
-   "time": "2026-12-11T06:09:48+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-chefman-panini-press-grill-gourmet-sandwich-maker-non-stick-coated-plates-sale-41-98-69-99-2836347/",
-   "asin": "B077YR9FFG",
-   "pct": 40,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B077YR9FFG?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B077YR9FFG.jpg"
   }
  ]
 }
