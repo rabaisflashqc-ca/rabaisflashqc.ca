@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-12T09:01+00:00",
+ "genere": "2026-12-12T09:40+00:00",
  "produits": [
   {
    "asin": "B0HNP7SWCM",
@@ -67,6 +67,11 @@
    "prix_affiche": 43.96
   },
   {
+   "asin": "B0DFWJNR6P",
+   "titre": "Clinique Clinique Smart Clinical Repair Lifting Face + Neck Cream with Peptides + Hyaluronic Acid | Anti-Aging + Hydrat",
+   "prix_affiche": 64.2
+  },
+  {
    "asin": "B09LYMWMXQ",
    "titre": "Aerosoles Aerosoles Women's Camera Heeled Sandal, Eggshell Leather, 9.5",
    "prix_affiche": 97.11
@@ -75,6 +80,11 @@
    "asin": "B0FGFDTDL7",
    "titre": "Crocs Crocs Saturday Sandal W Whi",
    "prix_affiche": 24.49
+  },
+  {
+   "asin": "B0GWPW3K54",
+   "titre": "WEDDINEN WEDDINEN Gold Ankle Bracelets for Women,14K Gold Anklets for Women Waterproof Cuban Link Beads Anklets Set Lay",
+   "prix_affiche": 6.99
   },
   {
    "asin": "B0G591P99B",
@@ -109,11 +119,6 @@
   {
    "asin": "B0HKSXJVWZ",
    "titre": "Xcdgiogw Electric Foil Shavers for Men: Mini Electric Shaver with Big LED Display & 3 Floating Blades - IPX7 Waterproof",
-   "prix_affiche": 19.99
-  },
-  {
-   "asin": "B0GYS95T6L",
-   "titre": "PUENBKO PUENBKO Vacuum Beard Trimmer Waterproof Cordless Adjustable for Men",
    "prix_affiche": 19.99
   },
   {
@@ -192,19 +197,9 @@
    "prix_affiche": 13.99
   },
   {
-   "asin": "B0DFWJNR6P",
-   "titre": "Clinique Clinique Smart Clinical Repair Lifting Face + Neck Cream with Peptides + Hyaluronic Acid | Anti-Aging + Hydrat",
-   "prix_affiche": 74.7
-  },
-  {
    "asin": "B0FX1H7SLT",
    "titre": "adidas adidas Unisex-Kids Pencil Case With 2 Zippers, Dark Blue/White, No Size",
    "prix_affiche": 11.0
-  },
-  {
-   "asin": "B00NVAWTLY",
-   "titre": "Fossil Fossil Men's Nate Quartz Stainless Steel and Leather Chronograph Watch, Color: Black, Dark Brown (Model: JR148",
-   "prix_affiche": 158.15
   },
   {
    "asin": "B07B4ZPGV4",
@@ -362,19 +357,19 @@
    "prix_affiche": 39.0
   },
   {
-   "asin": "B0CLM76QFV",
-   "titre": "Clinique Clinique Long Lasting Quickliner Lip Liner | Non-Drying + No Sharpening , Lipblush",
-   "prix_affiche": 20.4
-  },
-  {
    "asin": "B019D9P4GS",
    "titre": "Clinique Clinique Beyond Perfecting Liquid Lightweight Full Coverage Foundation + Concealer For Dry Combination to Oily",
    "prix_affiche": 32.4
   },
   {
-   "asin": "B0BWSK4CZ3",
-   "titre": "Dove Dove Deep Moisture Body Wash, 24H Lotion-Soft Skin, 325 mL, 4 Pack | For dry skin, paraben and sulfate-free bo",
-   "prix_affiche": 18.93
+   "asin": "B0CLM76QFV",
+   "titre": "Clinique Clinique Long Lasting Quickliner Lip Liner | Non-Drying + No Sharpening , Lipblush",
+   "prix_affiche": 20.4
+  },
+  {
+   "asin": "B0FSF6CKJB",
+   "titre": "Litfun Litfun Fuzzy House Slippers for Women Comfortable Memory Foam Warm Shoes | Fluffy Winter Bedroom Slippers with",
+   "prix_affiche": 29.99
   },
   {
    "asin": "B0D26MM1ZH",
@@ -400,6 +395,11 @@
    "asin": "B0CCPFWCBW",
    "titre": "Clinique Clinique Even Better Clinical Serum Full Coverage Hydrating Foundation Broad Spectrum SPF 25 With Vitamin C, S",
    "prix_affiche": 39.0
+  },
+  {
+   "asin": "B0989YGLZ4",
+   "titre": "M MACA BATES Maca Bates Christmas Grass Green Dog Collar with Cute Solid Sailor Bow Tie for Large Girl Boy Dogs,Adjustbale",
+   "prix_affiche": 14.39
   },
   {
    "asin": "B0GVVM637L",
@@ -555,11 +555,6 @@
    "asin": "B000NN3H9K",
    "titre": "Aveeno Aveeno Skin Relief Body Wash, Fragrance-Free with Triple Oat Formula, Gentle Daily Cleanser for Sensitive Skin",
    "prix_affiche": 7.99
-  },
-  {
-   "asin": "B084HFTRS2",
-   "titre": "Gildan Gildan Men's Cotton Stretch T-Shirts, Multipack, Artic White (Crew 3-Pack), Medium",
-   "prix_affiche": 21.96
   },
   {
    "asin": "0760384061",
@@ -822,9 +817,9 @@
    "prix_affiche": 39.98
   },
   {
-   "asin": "B0C9VHWMNM",
-   "titre": "UGG UGG Women's Classic Ultra Mini Platform Fashion Boot, Sand,9 | Casual boots",
-   "prix_affiche": 129.99
+   "asin": "B0DPJHN8WY",
+   "titre": "UGG W TASMAN II",
+   "prix_affiche": 100.49
   },
   {
    "asin": "B0DPJHRYZ9",
@@ -835,6 +830,16 @@
    "asin": "B0C9VVP2TL",
    "titre": "UGG UGG Women's Classic Ultra Mini Platform Fashion Boot, Sand,7",
    "prix_affiche": 129.99
+  },
+  {
+   "asin": "B0C9VHWMNM",
+   "titre": "UGG UGG Women's Classic Ultra Mini Platform Fashion Boot, Sand,9 | Casual boots",
+   "prix_affiche": 129.99
+  },
+  {
+   "asin": "B0DPRDX7ZS",
+   "titre": "UGG W Classic Micro",
+   "prix_affiche": 109.95
   },
   {
    "asin": "B0DNWCDGQD",
@@ -872,11 +877,6 @@
    "prix_affiche": 46.73
   },
   {
-   "asin": "B0DPJHN8WY",
-   "titre": "UGG W TASMAN II",
-   "prix_affiche": 100.49
-  },
-  {
    "asin": "B0C9VMB338",
    "titre": "UGG UGG Women's Classic Ultra Mini Platform Fashion Boot, Sand,6",
    "prix_affiche": 129.99
@@ -890,11 +890,6 @@
    "asin": "B0BH4S3LQP",
    "titre": "UGG UGG Women's Classic Ultra Mini Platform Boot Black 6 Medium US",
    "prix_affiche": 129.99
-  },
-  {
-   "asin": "B0DPRDX7ZS",
-   "titre": "UGG W Classic Micro",
-   "prix_affiche": 109.95
   },
   {
    "asin": "B0DPRHLWVB",
@@ -1077,11 +1072,6 @@
    "prix_affiche": 108.0
   },
   {
-   "asin": "B004I76HCG",
-   "titre": "Clinique Clinique Clarifying Lotion 1.0, 1, 2, 3 & 4 | Exfoliating Face Toner with Witch Hazel | 5 Formulas for Every S",
-   "prix_affiche": 21.0
-  },
-  {
    "asin": "B087ZVWKRH",
    "titre": "Kate Spade New York kate spade new york with Love Ring Dish, Jewelry Organizer | metal with porcelain accent | 4 inch height | kno",
    "prix_affiche": 43.92
@@ -1237,19 +1227,14 @@
    "prix_affiche": 29.4
   },
   {
-   "asin": "B000Q34RLY",
-   "titre": "Clinique Clinique Aromatics Elixir Eau de Parfum Spray | Notes of Bulgarian Rose, Ylang Ylang, Patchouli, Jasmine + Vet",
-   "prix_affiche": 37.8
-  },
-  {
    "asin": "B01ENSF702",
    "titre": "Clinique Clinique Take The Day Off Micellar Cleansing Makeup Remover Wipes For Face and Eyes | For All Skin Types | No",
    "prix_affiche": 19.6
   },
   {
-   "asin": "B001IZ0ZFQ",
-   "titre": "Clinique Clinique All About Eyes Lightweight Eye Cream With Vitamin C | Hydrating, Brightening, Depuffing + Dark Circle",
-   "prix_affiche": 57.4
+   "asin": "B000Q34RLY",
+   "titre": "Clinique Clinique Aromatics Elixir Eau de Parfum Spray | Notes of Bulgarian Rose, Ylang Ylang, Patchouli, Jasmine + Vet",
+   "prix_affiche": 37.8
   },
   {
    "asin": "B00BNAQDVG",
@@ -1322,6 +1307,11 @@
    "prix_affiche": 25.9
   },
   {
+   "asin": "B0CCCV8XZJ",
+   "titre": "Litfun Litfun Fuzzy House Slippers for Women Comfortable Memory Foam Warm Shoes | Fluffy Winter Bedroom Slippers with",
+   "prix_affiche": 29.98
+  },
+  {
    "asin": "B07TF8DLSB",
    "titre": "ChicSilver ChicSilver 925 Sterling Silver Ankle Bracelets for Women Men 2.8mm Curb Cuban Chain Anklet Simple Dainty Boho",
    "prix_affiche": 37.79
@@ -1340,16 +1330,6 @@
    "asin": "B00LM94NRE",
    "titre": "Neutrogena Neutrogena Rapid Wrinkle Repair Regenerating Cream - Retinol Face & Eye Moisturizer - Hyaluronic Acid Serum -",
    "prix_affiche": 26.95
-  },
-  {
-   "asin": "B004XJNEPW",
-   "titre": "Dove Dove Sensitive Skin Hypoallergenic Body Wash, 24H, 591 mL | For sensitive skin, hypoallergenic, sulfate-free m",
-   "prix_affiche": 7.99
-  },
-  {
-   "asin": "B0BWSLZ632",
-   "titre": "Dove Dove Refreshing Body Wash, Cucumber & Green Tea, 24H, 325 mL, 4 Pack | For healthy-looking skin, sulfate-free",
-   "prix_affiche": 21.88
   },
   {
    "asin": "B0FLYN8WV2",
@@ -1422,6 +1402,11 @@
    "prix_affiche": 14.67
   },
   {
+   "asin": "B071WWY31N",
+   "titre": "Hanes Hanes Men's EcoSmart Sweatshirt, Maroon - 1 Pack, Medium",
+   "prix_affiche": 14.67
+  },
+  {
    "asin": "B0DM3D1N6B",
    "titre": "Brooks Brooks Women’s Adrenaline GTS 25 Supportive Running & Walking Shoe - Black/Black/Ebony - 7.5 Medium",
    "prix_affiche": 125.95
@@ -1439,11 +1424,6 @@
   {
    "asin": "B0DM3PSDQH",
    "titre": "Brooks Brooks Men’s Adrenaline GTS 25 Supportive Running & Walking Shoe - Oyster/Green Gecko/Blue - 10.5 Medium",
-   "prix_affiche": 125.95
-  },
-  {
-   "asin": "B0DM375RGX",
-   "titre": "Brooks Brooks Women’s Adrenaline GTS 25 Supportive Running & Walking Shoe - Black/Grey/White - 9.5 Medium",
    "prix_affiche": 125.95
   },
   {
@@ -1627,6 +1607,11 @@
    "prix_affiche": 4.96
   },
   {
+   "asin": "B09JVQQ99K",
+   "titre": "Litfun Litfun Fuzzy Slippers for Women Memory Foam Indoor House Shoes | Warm Fluffy Lining, Faux Suede Upper, Cushion",
+   "prix_affiche": 26.99
+  },
+  {
    "asin": "B0HDVRZ1ZB",
    "titre": "Dyson Dyson Airwrap™ Multi-styler and dryer Complete Long with Travel bag and Diffuser (Bundle)",
    "prix_affiche": 599.99
@@ -1802,11 +1787,6 @@
    "prix_affiche": 49.99
   },
   {
-   "asin": "B09JVQQ99K",
-   "titre": "Litfun Litfun Fuzzy Slippers for Women Memory Foam Indoor House Shoes | Warm Fluffy Lining, Faux Suede Upper, Cushion",
-   "prix_affiche": 26.99
-  },
-  {
    "asin": "B0H6WQ83VP",
    "titre": "PXEXAI Pxexai Dainty Stainless Steel Single & Double Layer CZ Necklace for Women | Square Zircon Layering Sparkling N",
    "prix_affiche": 9.99
@@ -1832,14 +1812,14 @@
    "prix_affiche": 26.6
   },
   {
-   "asin": "B00022BDV6",
-   "titre": "Clinique Clinique Happy Heart Eau de Parfum Spray - Perfume for Women | Notes of Mandarin, Cucumber, Yellow Primrose, W",
-   "prix_affiche": 77.7
-  },
-  {
    "asin": "B00021VMB8",
    "titre": "Clinique Clinique Lash Doubling Mascara | Lengthening, Defining + Safe for Sensitive Eyes, Black",
    "prix_affiche": 26.6
+  },
+  {
+   "asin": "B00022BDV6",
+   "titre": "Clinique Clinique Happy Heart Eau de Parfum Spray - Perfume for Women | Notes of Mandarin, Cucumber, Yellow Primrose, W",
+   "prix_affiche": 77.7
   },
   {
    "asin": "B0DLKL8235",
@@ -1947,11 +1927,6 @@
    "prix_affiche": 48.95
   },
   {
-   "asin": "B0C8KQLLF5",
-   "titre": "Philips Sonicare Philips One by Sonicare Rechargeable Toothbrush, 1 Brush Head, Black | 2-Minute Guided Timer, QuadPacer, Soft",
-   "prix_affiche": 39.49
-  },
-  {
    "asin": "B0DL55BWTQ",
    "titre": "PRETTYGARDEN PRETTYGARDEN Womens Long Sleeve Quarter Zip Pullover Sweater Casual Loose V Neck Collared Ribbed Knit Jumper T",
    "prix_affiche": 35.2
@@ -1977,14 +1952,9 @@
    "prix_affiche": 399.99
   },
   {
-   "asin": "B0G6QSVYZR",
-   "titre": "Dove Dove Derma Scalp Density Boost Glycerin Shampoo, Fuller Hair, 473 mL | For thin, brittle hair, this daily clea",
-   "prix_affiche": 10.97
-  },
-  {
-   "asin": "B0CQD8KK1V",
-   "titre": "Dove Dove Whole Body Deodorant pH Balancing Cream, Aluminum Free, All Day Odour Control, Coconut & Vanilla Scent, 7",
-   "prix_affiche": 10.99
+   "asin": "B0FS1H465D",
+   "titre": "Litfun Litfun Genuine Suede Mini Boots for Women Faux Fur Lined Winter Ankle Boots | Snow Boots with Warm Lining, Mem",
+   "prix_affiche": 50.98
   },
   {
    "asin": "B0G6LT6G1Y",
@@ -2102,11 +2072,6 @@
    "prix_affiche": 13.89
   },
   {
-   "asin": "B0FS1H465D",
-   "titre": "Litfun Litfun Genuine Suede Mini Boots for Women Faux Fur Lined Winter Ankle Boots | Snow Boots with Warm Lining, Mem",
-   "prix_affiche": 50.98
-  },
-  {
    "asin": "B0DBDMY12K",
    "titre": "YanZhou YanZhou Canvas Tote Bag for Women, Large Capacity Corduroy Quilted Tote Bag with Inner Pockets, Durable & Styl",
    "prix_affiche": 10.19
@@ -2130,6 +2095,11 @@
    "asin": "B01M4R7D9A",
    "titre": "Olay Olay Total Effects Night Firming Cream 7-in-One Face Moisturizer, 50 mL",
    "prix_affiche": 19.97
+  },
+  {
+   "asin": "B0DPRFT9SM",
+   "titre": "UGG UGG W MOXY CHELSEA, BLACK, 09",
+   "prix_affiche": 167.27
   },
   {
    "asin": "B00HB2JQNM",
@@ -2262,8 +2232,13 @@
    "prix_affiche": 19.99
   },
   {
-   "asin": "B0DJ2VC863",
-   "titre": "ZWD ZWD Women's Portable Foldable Ballet Flats Shoes Roll Up Slippers for Travel Wedding (Gold,Large",
+   "asin": "B0DJ2TTKCH",
+   "titre": "ZWD ZWD Women's Portable Foldable Ballet Flats Shoes Roll Up Slippers for Travel Wedding (Champagne Gold,Medium)",
+   "prix_affiche": 19.99
+  },
+  {
+   "asin": "B0DJ2TKGQP",
+   "titre": "ZWD ZWD Women's Portable Foldable Ballet Flats Shoes Roll Up Slippers for Travel Wedding (Rose Gold,Medium)",
    "prix_affiche": 19.99
   },
   {
@@ -2320,6 +2295,11 @@
    "asin": "B0B5FK4PWW",
    "titre": "UGG UGG Women's Goldenstar Clog Sneaker, Chestnut, 8.5",
    "prix_affiche": 123.74
+  },
+  {
+   "asin": "B0G3KTZ82H",
+   "titre": "UGG UGG W TAZZ II, PORTOBELLO, 09",
+   "prix_affiche": 131.24
   },
   {
    "asin": "B0D9N1L35D",
@@ -2380,11 +2360,6 @@
    "asin": "B005OKYNW2",
    "titre": "NIVEA MEN NIVEA MEN Protect & Care Face Wash, Aloe Vera & Pro-Vitamin B5, 150mL",
    "prix_affiche": 7.98
-  },
-  {
-   "asin": "B08YWH9P1S",
-   "titre": "Dove Dove Advanced Care Hand Wash Refill, Shea Butter & Vanilla, 1 L, 2 Pack | For moisturized, cared-for hands, mo",
-   "prix_affiche": 22.28
   },
   {
    "asin": "B009WUVQ8E",
@@ -2757,6 +2732,11 @@
    "prix_affiche": 26.99
   },
   {
+   "asin": "B00DFMF6GI",
+   "titre": "First Response First Response Early Result Pregnancy Test Kit, 2 Tests | Detect pregnancy up to 6 days sooner than your misse",
+   "prix_affiche": 15.0
+  },
+  {
    "asin": "B0GQHGCJDZ",
    "titre": "YBFVXCS 125 Strips 10-in-1 Urine Test Strips for Urinalysis 10 Parameters - Fast Testing Kit for Kidney, Liver, UTI, K",
    "prix_affiche": 29.99
@@ -2810,6 +2790,11 @@
    "asin": "B0BYM2BWFL",
    "titre": "PABBEU PABBEU Silver Plated Hoop Earrings for Women Large Lightweight Chunky Hoops | Hypoallergenic Hoop Earrings for",
    "prix_affiche": 11.99
+  },
+  {
+   "asin": "B09XP7CRPJ",
+   "titre": "Calvin Klein Calvin Klein Estelle Novelty Crossbody, Black Combo, One Size",
+   "prix_affiche": 79.68
   },
   {
    "asin": "B09XP7CRPJ",
@@ -2932,11 +2917,6 @@
    "prix_affiche": 18.99
   },
   {
-   "asin": "B0FDVJ4BBK",
-   "titre": "medicube Medicube Kojic Acid Turmeric Toning Cleanser for Women - 4.23 oz | Dark Spot Corrector Face Wash for Hyperpigm",
-   "prix_affiche": 23.72
-  },
-  {
    "asin": "B078X2J78B",
    "titre": "Nexxus Nexxus Keraphix Damage Healing Conditioner, ProteinFusion, Dry Hair, 400 mL | For chemically treated or heat-s",
    "prix_affiche": 12.97
@@ -3007,6 +2987,11 @@
    "prix_affiche": 49.99
   },
   {
+   "asin": "B0D9S3RXFV",
+   "titre": "bebealy bebealy Genuine Suede Mini Snow Boots for women, Fuzzy Lined Ankle Boots | Warm Winter Boots with Cushioned, L",
+   "prix_affiche": 53.99
+  },
+  {
    "asin": "B0DNP439FP",
    "titre": "Sorel Sorel Women's Joan Rhapsody Chelsea Wedge Boot",
    "prix_affiche": 147.02
@@ -3015,21 +3000,6 @@
    "asin": "B001G60I7C",
    "titre": "Revlon Revlon Super Lustrous Lipstick, 450 Gentlemen Prefer Pink, 0.15 oz",
    "prix_affiche": 9.98
-  },
-  {
-   "asin": "B0FMVK9HKZ",
-   "titre": "Dove Dove Replenish Body Wash, Dragon Fruit & Coconut Cream, 24H, 591 mL | For 24H hydrated, lotion-soft skin, para",
-   "prix_affiche": 8.86
-  },
-  {
-   "asin": "B00I69SGXK",
-   "titre": "Dove Dove Deep Moisture Body Wash, 24H, 591 mL | For dry skin, sulfate-free daily body wash with plant-based moistu",
-   "prix_affiche": 8.86
-  },
-  {
-   "asin": "B0BRTBCQ78",
-   "titre": "Dove Dove Relax Body Wash, Lavender Oil & Chamomile, 24H, 591 mL | For relaxing showers, paraben and sulfate-free b",
-   "prix_affiche": 8.86
   },
   {
    "asin": "B007AD0V9A",
@@ -3152,19 +3122,9 @@
    "prix_affiche": 99.99
   },
   {
-   "asin": "B09QRQZX4C",
-   "titre": "PHILIPS Philips Beard Trimmer 5000 with Lift & Trim PRO System, Electric Beard Trimmer & Beard Styler for Men, BT5511/",
-   "prix_affiche": 49.97
-  },
-  {
    "asin": "B0CQ8RKJH1",
    "titre": "Philips Sonicare Philips Sonicare 4100 Rechargeable Electric Toothbrush, 1 Brush Head, Lilac | 700% More Plaque Removal¹, Press",
    "prix_affiche": 49.95
-  },
-  {
-   "asin": "B0GF359VY7",
-   "titre": "Philips Sonicare Philips Sonicare Brilliant Clean Electric Toothbrush, 1 Brush Head, Black | Whiter Healthier Smile, Smart Scre",
-   "prix_affiche": 99.95
   },
   {
    "asin": "B0D74FQTXR",
@@ -3417,6 +3377,11 @@
    "prix_affiche": 122.6
   },
   {
+   "asin": "B0FDVJ4BBK",
+   "titre": "medicube Medicube Kojic Acid Turmeric Toning Cleanser for Women - 4.23 oz | Dark Spot Corrector Face Wash for Hyperpigm",
+   "prix_affiche": 24.44
+  },
+  {
    "asin": "B0HDBGK6T9",
    "titre": "Fuanxo 2-in-1 Color Changing Foundation Stick, Face Makeup with Built-In Brush | Moisturizing Long-Lasting Makeup for",
    "prix_affiche": 13.99
@@ -3430,21 +3395,6 @@
    "asin": "B0B6QGWDKR",
    "titre": "L'ANGE HAIR L'ANGE HAIR Le Ceramique 1-Pass Flat Iron Hair Straightener | Fast Heating Ceramic Flat Iron | Best Hot Tools",
    "prix_affiche": 42.0
-  },
-  {
-   "asin": "B08G85BDWL",
-   "titre": "Solati Hair Clippers for Men, Professional Electric Haircut Kit, Zero Gapped Clippers, Beard Trimmer Cordless Recharg",
-   "prix_affiche": 27.99
-  },
-  {
-   "asin": "B0CRMR45S2",
-   "titre": "Braun Braun Beard Shaver Series 5 for Men with 3 AquaFlex Blades, SkinGentle Foil, SmartMotor, SmoothShave Blade, 2",
-   "prix_affiche": 101.75
-  },
-  {
-   "asin": "B0DBVYQ792",
-   "titre": "STYLECRAFT StyleCraft Ace Cordless Beard Trimmer for Men with 39 Length Settings | Up to 7000 RPM Motor, Stainless Steel",
-   "prix_affiche": 41.93
   },
   {
    "asin": "B09PQJWK1Q",
@@ -3537,6 +3487,11 @@
    "prix_affiche": 13.0
   },
   {
+   "asin": "B0H4QYKLZL",
+   "titre": "ZKONLY 50 Pack Christmas Lip Balm Bulk Gift Set – 10 Flavors Holiday Party Favors | with Vitamin E and Coconut Oil,Mo",
+   "prix_affiche": 29.99
+  },
+  {
    "asin": "B0HDW41TZ7",
    "titre": "Dyson Limited edition Dyson Airstrait™ straightener in Plum and Copper | Hair Straightener",
    "prix_affiche": 549.99
@@ -3550,21 +3505,6 @@
    "asin": "B0BZTJB1JS",
    "titre": "Dove Dove Advanced Care Deep Moisture Nourishing Hand Wash, 355 ml (Pack Of 4) | For Soft, Smooth Skin",
    "prix_affiche": 14.94
-  },
-  {
-   "asin": "B01ABMVNRK",
-   "titre": "Dove Men + Care Dove Men+Care Antiperspirant Dry Spray, Cool Fresh, 72H, 107 g | For all-day confidence, Vitamin E and a non-i",
-   "prix_affiche": 7.86
-  },
-  {
-   "asin": "B07P7RXQTC",
-   "titre": "Dove Men + Care Dove Men+Care Antiperspirant Dry Spray, Extra Fresh, 72H, 107 g, 3 Pack | For all-day protection, Triple Defen",
-   "prix_affiche": 23.58
-  },
-  {
-   "asin": "B0G6QFZJYM",
-   "titre": "Dove Dove Derma Scalp Oil Control Shampoo with 1% Glycerin & Niacinamide, 473 mL | For roots weighed down by daily",
-   "prix_affiche": 10.97
   },
   {
    "asin": "B074VRG186",
@@ -3667,11 +3607,6 @@
    "prix_affiche": 85.58
   },
   {
-   "asin": "B0HKYKN8ZY",
-   "titre": "Mixa Mixa Panthenol Comfort Anti-Itching Cream | For Very Dry and Atopy-Prone Skin, Babies, Children, and Adults, w",
-   "prix_affiche": 14.99
-  },
-  {
    "asin": "B0CYPV91JS",
    "titre": "wavytalk Wavytalk 5 in 1 Curling Wand Set with Thermal Brush & 0.5\"-1.25\" Barrels | Interchangeable Ceramic Curling Wan",
    "prix_affiche": 62.98
@@ -3762,9 +3697,9 @@
    "prix_affiche": 36.0
   },
   {
-   "asin": "B0C63BGNXC",
-   "titre": "Lancôme Lancôme Rénergie H.P.N. 300-Peptide Face Cream - 50 ml | Hyaluronic Acid, Over 300 Peptides, With Niacinamide,",
-   "prix_affiche": 136.0
+   "asin": "B00GCRKT4M",
+   "titre": "Lancôme Lancôme Rénergie Multi-Action Night Cream - Lifting & Firming",
+   "prix_affiche": 152.0
   },
   {
    "asin": "B0DM3NBKNH",
@@ -3772,9 +3707,9 @@
    "prix_affiche": 92.0
   },
   {
-   "asin": "B00GCRKT4M",
-   "titre": "Lancôme Lancôme Rénergie Multi-Action Night Cream - Lifting & Firming",
-   "prix_affiche": 152.0
+   "asin": "B0C63BGNXC",
+   "titre": "Lancôme Lancôme Rénergie H.P.N. 300-Peptide Face Cream - 50 ml | Hyaluronic Acid, Over 300 Peptides, With Niacinamide,",
+   "prix_affiche": 136.0
   },
   {
    "asin": "B07NRB4NB6",
@@ -3827,14 +3762,14 @@
    "prix_affiche": 40.0
   },
   {
-   "asin": "B09NYJFF16",
-   "titre": "Lancôme Lancôme Teint Idole Ultra Wear All Over Full Coverage Concealer - Natural Matte Finish & Lightweight Under Eye",
-   "prix_affiche": 40.0
-  },
-  {
    "asin": "B00G40FJH4",
    "titre": "Lancôme Lancôme La Base Pro Perfecting & Smoothing Makeup Base - Oil-Free",
    "prix_affiche": 45.6
+  },
+  {
+   "asin": "B09NYJFF16",
+   "titre": "Lancôme Lancôme Teint Idole Ultra Wear All Over Full Coverage Concealer - Natural Matte Finish & Lightweight Under Eye",
+   "prix_affiche": 40.0
   },
   {
    "asin": "B0CVNPTGLV",
@@ -4022,6 +3957,11 @@
    "prix_affiche": 104.0
   },
   {
+   "asin": "B0918FHY6P",
+   "titre": "L'Oréal Professionnel Paris L'Oréal Professionnel Absolut Repair 10-in-1 Oil, Dry Damaged Hair, 90 mL | Leave-In Hair Oil with Wheat Germ",
+   "prix_affiche": 31.2
+  },
+  {
    "asin": "B08SSM21R4",
    "titre": "Redken Redken All Soft Shampoo, For Dry, Brittle Hair | Moisturizes & Provides Intense Softness and Shine for Dry, Br",
    "prix_affiche": 23.99
@@ -4085,6 +4025,11 @@
    "asin": "B0DNWB97F9",
    "titre": "Sorel Sorel Women's Whitney III Mid Waterproof",
    "prix_affiche": 127.98
+  },
+  {
+   "asin": "B00AG37H8Y",
+   "titre": "Fossil Fossil Men's Dean Quartz Stainless Steel Chronograph Watch, Color: Gold/Silver (Model: FS4795IE)",
+   "prix_affiche": 247.5
   },
   {
    "asin": "B09Y91CSXD",
@@ -4182,14 +4127,14 @@
    "prix_affiche": 6.23
   },
   {
-   "asin": "B0988LNS8Z",
-   "titre": "Redken Redken Shampoo & Conditioner Set , Extreme Length, Lightweight, For Strenghtening Damaged Hair, Strengthens Ha",
-   "prix_affiche": 51.18
-  },
-  {
    "asin": "B00YO38G4Q",
    "titre": "Redken Redken One United All-In-One Multi-Benefit Treatment | Detangler Spray, Multi-Benefit Hair Treatment, Nourishe",
    "prix_affiche": 29.59
+  },
+  {
+   "asin": "B0988LNS8Z",
+   "titre": "Redken Redken Shampoo & Conditioner Set , Extreme Length, Lightweight, For Strenghtening Damaged Hair, Strengthens Ha",
+   "prix_affiche": 51.18
   },
   {
    "asin": "B08P67N41H",
@@ -4957,14 +4902,14 @@
    "prix_affiche": 19.99
   },
   {
-   "asin": "B00UV7YY86",
-   "titre": "Hanes Hanes Women's 6 Pack Core Cotton Brief Panty, White, Medium",
-   "prix_affiche": 11.97
-  },
-  {
    "asin": "B0G2LT3Q2N",
    "titre": "FINETOO FINETOO Cotton Underwear Women High Waisted Ribbed Breathable Briefs 6 Pack | Breathable Ribbed Cotton,95% Cot",
    "prix_affiche": 19.99
+  },
+  {
+   "asin": "B00UV7YY86",
+   "titre": "Hanes Hanes Women's 6 Pack Core Cotton Brief Panty, White, Medium",
+   "prix_affiche": 11.97
   },
   {
    "asin": "B0H5W3J8NM",
@@ -5062,6 +5007,11 @@
    "prix_affiche": 47.19
   },
   {
+   "asin": "B0CQGQNSJ7",
+   "titre": "CDE CDE Angel Wings Heart Birthstone Pendant Necklace Gift for Women | Silver/Gold Tone,Ideal Birthday & Anniversa",
+   "prix_affiche": 47.99
+  },
+  {
    "asin": "B0DCKDJS4N",
    "titre": "ANDSO ANDSO Heart Moissanite Pendant Necklaces Birthstone Jewelry Gifts for Women | Gold Plating Birthstone Necklace",
    "prix_affiche": 111.99
@@ -5122,11 +5072,6 @@
    "prix_affiche": 7.98
   },
   {
-   "asin": "B08YWL5MB5",
-   "titre": "Dove Dove Advanced Care Deep Moisture Hand Wash, 1L (Pack Of 3) | For soft, smooth skin Bottle Refill nourishes ski",
-   "prix_affiche": 18.02
-  },
-  {
    "asin": "B08LJ6CBSW",
    "titre": "Philips Sonicare Philips Sonicare Power Flosser 7000 + ExpertClean System, Oral Irrigator, White HX3921/40",
    "prix_affiche": 259.95
@@ -5169,7 +5114,7 @@
   {
    "asin": "B0D48DVBVR",
    "titre": "Crest Crest 3D Whitestrips Professional Effects At-home Teeth Whitening Kit, 20 Treatments,12 Levels Whiter & 3D Whi",
-   "prix_affiche": 56.44
+   "prix_affiche": 56.42
   },
   {
    "asin": "B07D9XQSTB",
@@ -5312,11 +5257,6 @@
    "prix_affiche": 34.99
   },
   {
-   "asin": "B07MGYCGTD",
-   "titre": "Gildan Gildan Unisex-Adult Softstyle Cotton T-Shirt, Style G64000, Multipack, White (2-Pack), Large",
-   "prix_affiche": 14.87
-  },
-  {
    "asin": "0156724006",
    "titre": "Ecco A Poetry Handbook: A Prose Guide to Understanding and Writing Poetry",
    "prix_affiche": 16.99
@@ -5335,16 +5275,6 @@
    "asin": "B0GGH1C9M8",
    "titre": "dreame DREAME Mini High-Speed Hair Dryer, 270g Lightweight, Fast Drying, Customizable Modes, 100,000RPM Motor, NTC Te",
    "prix_affiche": 69.99
-  },
-  {
-   "asin": "B0H42B2TM1",
-   "titre": "Conair Conair Close Trim Precision Beard and Stubble Trimmer with Flex Head, Premium Etched Stainless Steel Blades, R",
-   "prix_affiche": 62.95
-  },
-  {
-   "asin": "B0FNBLH717",
-   "titre": "Gzbdz Gzbdz Men's Electric All-in-One Trimmer,Body Hair Precision Trimmer | Waterproof Mens Grooming Kit,for Beard,F",
-   "prix_affiche": 29.99
   },
   {
    "asin": "B0GL1GCHPP",
@@ -5462,6 +5392,11 @@
    "prix_affiche": 79.99
   },
   {
+   "asin": "B0FYS36LZN",
+   "titre": "Braun Braun Beard Trimmer For Men, All-in-One Series 7 Electric Razor, Waterproof, Cordless, Lifetime Sharp Metal Bl",
+   "prix_affiche": 65.97
+  },
+  {
    "asin": "B01NARPPT8",
    "titre": "Jamieson Jamieson Vitamin D3 1,000 IU Tablets, Supports Immune Health, Strong Bones and Teeth, Vegetarian, Non-GMO, Glu",
    "prix_affiche": 16.47
@@ -5499,7 +5434,7 @@
   {
    "asin": "B0993TWLY3",
    "titre": "Fleetwood Mac Rock Off officially licensed products Fleetwood Mac Ladies T-Shirt: Rumours (Black) Size L",
-   "prix_affiche": 20.56
+   "prix_affiche": 20.57
   },
   {
    "asin": "B071CYT97Q",
@@ -5647,6 +5582,11 @@
    "prix_affiche": 13.99
   },
   {
+   "asin": "B07JDLL4LP",
+   "titre": "Uriage Uriage Xémose Anti-Itch Soothing Oil Balm - Intensive Face & Body Moisturizer For Very Dry, Sensitive Skin Pro",
+   "prix_affiche": 28.8
+  },
+  {
    "asin": "B07WDN1F4S",
    "titre": "spa luxetique Gifts for Women Spa Luxetique 8Pcs Gift Basket Vanilla Christmas Gifts Set | Christmas Gifts for Women Self Ca",
    "prix_affiche": 29.44
@@ -5675,11 +5615,6 @@
    "asin": "B004RDQ4HE",
    "titre": "Conair InfinitiPro by Conair BC178RC Spin Air Rotating Styler, 2 Inch Barrel, Hot Air Brush, Hair dryer Brush, Blow D",
    "prix_affiche": 42.46
-  },
-  {
-   "asin": "B0FYS36LZN",
-   "titre": "Braun Braun Beard Trimmer For Men, All-in-One Series 7 Electric Razor, Waterproof, Cordless, Lifetime Sharp Metal Bl",
-   "prix_affiche": 65.97
   },
   {
    "asin": "B0FG7K9ZHN",
@@ -5732,11 +5667,6 @@
    "prix_affiche": 43.25
   },
   {
-   "asin": "B00DFMF6GI",
-   "titre": "First Response First Response Early Result Pregnancy Test Kit, 2 Tests | Detect pregnancy up to 6 days sooner than your misse",
-   "prix_affiche": 16.47
-  },
-  {
    "asin": "B0C65M43ZV",
    "titre": "BTFBM BTFBM Skirts for Women Flared Elastic High Waist Silk Midi Satin Skirt | Soft,Lightweight,Smooth Shiny,Wrap,El",
    "prix_affiche": 36.99
@@ -5782,14 +5712,19 @@
    "prix_affiche": 65.99
   },
   {
+   "asin": "B0H3ST58T9",
+   "titre": "Lunvky Lunvky 14k Gold Silver Plated Hoop Drop Earrings for Women Teen Small Dainty Stud Earrings Set Dangle Cartilag",
+   "prix_affiche": 13.99
+  },
+  {
    "asin": "B0714LK2WT",
    "titre": "Elemis ELEMIS Pro Collagen Marine Oil Anti wrinkle Face Oil 0.5 Fl Oz",
    "prix_affiche": 105.94
   },
   {
-   "asin": "B0D5YSVQNJ",
-   "titre": "grace & stella grace and stella Eye Patches (Purple, 48 Pairs) - Retinol Under Eye Patches - Under Eye Mask for Puffy Eyes an",
-   "prix_affiche": 39.95
+   "asin": "B0C92T2JTY",
+   "titre": "Vaseline Vaseline Lip Therapy Tube - Rosy Lips - 10 g | Moisturizing Lip Balm, Hydrates for instantly smooth and nouris",
+   "prix_affiche": 4.99
   },
   {
    "asin": "B0C92T2JTY",
@@ -5907,6 +5842,11 @@
    "prix_affiche": 11.5
   },
   {
+   "asin": "B0989ZZ6SB",
+   "titre": "M MACA BATES Maca Bates Christmas Grass Green Dog Collar with Cute Solid Sailor Bow Tie for Extra Large Girl Boy Dogs,Adjus",
+   "prix_affiche": 12.5
+  },
+  {
    "asin": "B09KFBHFXD",
    "titre": "Biotherm Biotherm Aquasource Cica Nutri Cream, Rich Face Moisturizer for Dry Skin with Centella Asiatica, 48H Soothing",
    "prix_affiche": 56.25
@@ -6017,11 +5957,6 @@
    "prix_affiche": 74.95
   },
   {
-   "asin": "B0GXF2PGDD",
-   "titre": "kensen kensen Beard Trimmer for Men, Grooming Kit for Beard Styler & Hair Clipper | 18-in-1 Professional Hair Trimmer",
-   "prix_affiche": 37.99
-  },
-  {
    "asin": "B07KRJWLG8",
    "titre": "Clairol Clairol Natural Instincts Demi-Permanent Hair Dye, 5 Medium Brown | 1 Pack | Ammonia‑Free, Vegan Hair Colour w",
    "prix_affiche": 9.98
@@ -6052,6 +5987,41 @@
    "prix_affiche": 9.99
   },
   {
+   "asin": "B0868DGKVM",
+   "titre": "Vitafit Vitafit Bathroom Scale Body Weight High Accuracy 0.1lb, 400lb,Clear Glass | Professional Factory Since 2001 Di",
+   "prix_affiche": 19.99
+  },
+  {
+   "asin": "B087G9R27X",
+   "titre": "Etekcity Etekcity Smart Scale for Body Weight and Body Fat, Compact Size, Ash-black | Digital bathroom scale tracks bod",
+   "prix_affiche": 24.99
+  },
+  {
+   "asin": "B086XZMJZD",
+   "titre": "Fusion Gillette Fusion5 Mens Razor, Includes 1 Handle, 7 Razor Blade Refills",
+   "prix_affiche": 28.97
+  },
+  {
+   "asin": "B0F3CQRYQF",
+   "titre": "DH Nutrition Probiotics Women & Men - 60 Billion CFU Probiotic + Prebiotics | Delayed Release Capsules Survive Stomach Acid",
+   "prix_affiche": 22.49
+  },
+  {
+   "asin": "B07BSP6GDT",
+   "titre": "Nobi Nutrition Magnesium Citrate Complex 500 MG, High Absorption, Calm & Relax Support | Digestive Health Support Supplement",
+   "prix_affiche": 21.95
+  },
+  {
+   "asin": "B0GZVLXW44",
+   "titre": "Bistee Electric Heating Pad for Back Neck Shoulder Abdomen Knee, 24\"x12\" Dark Gray | Hot Heated Pad for Girl Men Wome",
+   "prix_affiche": 22.28
+  },
+  {
+   "asin": "B0GGHBL2SH",
+   "titre": "Yiffer Yiffer Ketone Test Strips (175 Count),Upgraded 7-Color ketosis strips | Ketone Urine Test for Accurate Ketosis",
+   "prix_affiche": 10.78
+  },
+  {
    "asin": "B0H8DH1PMG",
    "titre": "heekpek HEEKPEK Women Parka Jacket Waterproof Fleece Lined Coat Jacket Adjustable Drawstring Hood Waist Winter Thick C",
    "prix_affiche": 74.99
@@ -6077,34 +6047,119 @@
    "prix_affiche": 19.99
   },
   {
-   "asin": "B0B62MZ1GV",
-   "titre": "CTHH CTHH 4 Pack Leggings for Women - High Waisted No See Through Tummy Control Yoga Pants Workout Gym Tights, Blac",
-   "prix_affiche": 34.84
+   "asin": "B07W8GX1PD",
+   "titre": "Vital Proteins Vital Proteins Marine Collagen 7.8oz, 221 gram | 10g per serving, 1 ingredient, Collagen for Joints & Connecti",
+   "prix_affiche": 46.23
   },
   {
-   "asin": "B0HG1J6LQW",
-   "titre": "READY TO LOVE READY TO LOVE Cotton Underwear Women High Waisted Soft Ladies Panties 5Pack | Full Coverage Breathable Briefs,",
-   "prix_affiche": 24.99
+   "asin": "B07YST59CJ",
+   "titre": "STAUB STAUB La Cocotte 5.25 L Enameled Cast Iron Dutch Oven, White Truffle, Round | Made in France, Self-Basting Lid",
+   "prix_affiche": 292.49
   },
   {
-   "asin": "B0D6QP4F4J",
-   "titre": "DOBREVA DOBREVA Women's Strappy One Piece Swimsuit Black Medium | Soft Stretch Fabric, Cutout Bathing Suit, Open Back,",
-   "prix_affiche": 52.99
+   "asin": "B07C23S1YC",
+   "titre": "Cetaphil Cetaphil Baby Wash & Shampoo Organic Calendula Tear Free ,400ml | 2-in-1 gentle baby wash and shampoo, paraben",
+   "prix_affiche": 13.44
   },
   {
-   "asin": "B0F43T1Z9Z",
-   "titre": "BYAWAY BYAWAY High Impact Sports Bra for Women High Support Molded Cups Strappy Women’s Sports Bra for Workout,Traini",
-   "prix_affiche": 24.99
+   "asin": "B01ABWXU9E",
+   "titre": "Cetaphil Cetaphil Baby Daily Lotion (400ml) - Pediatrician Recommended | Organic calendula, sunflower & almond oils, ge",
+   "prix_affiche": 13.44
   },
   {
-   "asin": "B07QNS3HZJ",
-   "titre": "Carhartt Carhartt Men's Acrylic Watch Hat A18, Winter White One Size",
-   "prix_affiche": 24.0
+   "asin": "B0844S4WS6",
+   "titre": "Cetaphil Cetaphil Baby Shea Butter Daily Lotion for Sensitive Skin, 400ml | Shea butter baby moisturizer, vitamins B5 &",
+   "prix_affiche": 13.44
   },
   {
-   "asin": "B08H75HG2B",
-   "titre": "Etsfmoa Etsfmoa Unisex Bluetooth Beanie Hat with Light,Gifts for Men Dad,Winter Cap | bluetooth hat with Wireless Head",
-   "prix_affiche": 19.99
+   "asin": "B07C23X66H",
+   "titre": "Cetaphil Cetaphil Baby Massage Oil with Organic Calendula & Vitamin E 200ml | Organic calendula, vitamin E, 8hr hydrati",
+   "prix_affiche": 7.97
+  },
+  {
+   "asin": "B017PCGABI",
+   "titre": "Garnier Garnier Micellar Cleansing Water, All-in-One Cleanser & Gentle Makeup Remover, For All Skin Types Including Se",
+   "prix_affiche": 10.97
+  },
+  {
+   "asin": "B017PCGAXQ",
+   "titre": "Garnier Garnier Micellar Cleansing Water, All-in-One Cleanser and Waterproof Makeup Remover, Cleanses and Soothes, For",
+   "prix_affiche": 10.97
+  },
+  {
+   "asin": "B0753475N7",
+   "titre": "Mitchum Mitchum Women's Deodorant, Antiperspirant Stick, Triple Odor Defense Gel, 48 Hr Protection, Unscented, 96g",
+   "prix_affiche": 7.12
+  },
+  {
+   "asin": "B07RGLGK5P",
+   "titre": "Aveeno Aveeno Baby Wash & Shampoo - Gentle 2-in-1 with Natural Oat Extract - 975ml | Gentle Baby Body Wash & Shampoo",
+   "prix_affiche": 19.97
+  },
+  {
+   "asin": "B00PC8OWHM",
+   "titre": "Aveeno Aveeno Baby Eczema Care Daily Moisturizing Body Cream, 330mL | Colloidal Oat & Vitamin B5, for Dry, Itchy Skin",
+   "prix_affiche": 17.87
+  },
+  {
+   "asin": "B06X19TR2S",
+   "titre": "Aveeno Baby Aveeno Baby Calming Comfort Moisturizing Lotion with Relaxing Lavender & Vanilla Scents, Non-Greasy Baby Body",
+   "prix_affiche": 12.97
+  },
+  {
+   "asin": "B0DLLC8HHP",
+   "titre": "Oral-B Oral-B iO2 Electric Toothbrush, for an Easy Switch to Electric, Pure White, Rechargeable Electric Toothbrushes",
+   "prix_affiche": 101.11
+  },
+  {
+   "asin": "B0CLVRL9QJ",
+   "titre": "Remington Remington Balder Boss Cordless Head Shaver, Waterproof, 5 Heads | Waterproof for Wet or Dry Use, 360 Flexing f",
+   "prix_affiche": 96.55
+  },
+  {
+   "asin": "B08VQBLW59",
+   "titre": "Crest Crest 3D Whitestrips 1-Hour Express At-home Teeth Whitening Kit, 10 Treatments, 12 Levels Whiter for Fast Whit",
+   "prix_affiche": 46.94
+  },
+  {
+   "asin": "B00CLF6WZO",
+   "titre": "Webber Naturals Webber Naturals Magnesium 500 mg, 60 Tablets | Enhanced Absorption Mineral, Supports Bone and Muscle Functions",
+   "prix_affiche": 6.97
+  },
+  {
+   "asin": "B004PYYUT4",
+   "titre": "Webber Naturals Webber Naturals Melatonin 5 mg, 180 Quick Dissolve Tablets, Value Size | Extra Strength, For Sleep Support",
+   "prix_affiche": 6.97
+  },
+  {
+   "asin": "B01MSRSRRC",
+   "titre": "Webber Naturals Webber Naturals Melatonin 1 mg, 90 Quick Dissolve Tablets | For Sleep Support",
+   "prix_affiche": 6.97
+  },
+  {
+   "asin": "B00FGP668O",
+   "titre": "Webber Naturals Webber Naturals Melatonin 5 mg, 60 Timed Release Tablets | Extra Strength, For Sleep Support, Vegan",
+   "prix_affiche": 6.97
+  },
+  {
+   "asin": "B00B05G6H0",
+   "titre": "STAUB STAUB Pans 10-Inch Cast Iron Frying Pan - All Cooktops, Pouring Spout, Cherry, 1004415",
+   "prix_affiche": 169.99
+  },
+  {
+   "asin": "B07X6J43HS",
+   "titre": "STAUB STAUB Premium Silicone Multipurpose Serving Spoon for Cookware - Kitchen Utensil, Non-Stick Gadget, Black",
+   "prix_affiche": 15.29
+  },
+  {
+   "asin": "B07PX3XGH2",
+   "titre": "ZWILLING ZWILLING Contemporary Steak Cutlery Set 8 Piece, Stainless Steel | High Carbon Stainless Steel, Forged Serrate",
+   "prix_affiche": 110.49
+  },
+  {
+   "asin": "B0HQJC45W5",
+   "titre": "Vanzon Vanzon Portable Bluetooth Speaker Wireless, 24W Loud Sound,24H Playtime | IPX7 Waterproof Speaker with Deep Ba",
+   "prix_affiche": 37.99
   },
   {
    "asin": "B07K184KXQ",
@@ -6297,11 +6352,6 @@
    "prix_affiche": 68.98
   },
   {
-   "asin": "B0HC69J35L",
-   "titre": "AOYANEI 【Luxury Hotel Comfort】 Winter Quilt, 7-Layer PCM, Machine Washable, King | Cozy Warmth Without Heavy Bulk, Com",
-   "prix_affiche": 139.99
-  },
-  {
    "asin": "B0F4HP8NJY",
    "titre": "Blink Blink Outdoor 4 and Blink Mini 2K+ — Wireless smart security camera with two-year battery and 2K indoor home a",
    "prix_affiche": 68.98
@@ -6444,6 +6494,11 @@
   {
    "asin": "B09RX446DQ",
    "titre": "Amazon Amazon Echo Dot Kids (5th gen), Designed for kids, with parental controls, Designed for Alexa+, Owl",
+   "prix_affiche": 44.99
+  },
+  {
+   "asin": "B0FD46BDLN",
+   "titre": "Amazon Amazon Echo Dot Kids (5th gen), Designed for kids, with parental controls, Designed for Alexa+, Rainbow Swirl",
    "prix_affiche": 44.99
   },
   {
@@ -6692,6 +6747,11 @@
    "prix_affiche": 44.99
   },
   {
+   "asin": "B09B93ZDG4",
+   "titre": "Amazon Amazon Echo Dot (5th gen), Vibrant sounding Alexa speaker, Great for bedrooms, dining rooms and offices, Desig",
+   "prix_affiche": 44.99
+  },
+  {
    "asin": "B0GQ6K7V7H",
    "titre": "Ring Ring Floodlight Cam, Wired (newest model), White with Indoor Cam Plus, White",
    "prix_affiche": 154.99
@@ -6777,6 +6837,11 @@
    "prix_affiche": 19.99
   },
   {
+   "asin": "B09RZKQJ11",
+   "titre": "Melissa & Doug Melissa & Doug Multi-Sensory Pineapple Soft Stacker Infant ToyStacking Toys for Babies, Pineapple Stacking Toy",
+   "prix_affiche": 14.0
+  },
+  {
    "asin": "B0GB2QVSC2",
    "titre": "L.O.L. Surprise! LOL Surprise Music Festival Headliners – Global Music Artist Dolls with Collectible Keychain Heart Ball, On-th",
    "prix_affiche": 11.0
@@ -6790,6 +6855,11 @@
    "asin": "B0F7Z43QKK",
    "titre": "Amazon Amazon Fire TV Stick 4K Plus (newest model), streaming device, hundreds of thousands of movies and TV episodes",
    "prix_affiche": 44.99
+  },
+  {
+   "asin": "B0BFC7WQ6R",
+   "titre": "Amazon Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock, Designed for Alexa+, Black",
+   "prix_affiche": 69.99
   },
   {
    "asin": "B07GLV64S1",
@@ -6952,11 +7022,6 @@
    "prix_affiche": 119.98
   },
   {
-   "asin": "B0GSVQVQ5Y",
-   "titre": "Amazon MGM Studios Mercy [Blu-ray ] (Bilingual)",
-   "prix_affiche": 18.8
-  },
-  {
    "asin": "B00B2GYN4U",
    "titre": "PUNCHCASE By Leslie Hsu PUNCHCASE By Leslie Hsu Hansen Standing Case in Navy/White Trellis Book Cloth (Made for Kindle Fire HD 8.9\")",
    "prix_affiche": 20.99
@@ -7015,6 +7080,11 @@
    "asin": "B09BZVX3J7",
    "titre": "Amazon Amazon Fire TV Cube (newest model), Hands-free streaming device with Alexa, Wi-Fi 6E, 4K Ultra HD, find shows",
    "prix_affiche": 119.99
+  },
+  {
+   "asin": "B09KJW7D6J",
+   "titre": "Amazon Amazon Echo Show 5 Kids (newest model), Designed for kids, with parental controls, Designed for Alexa+, Galaxy",
+   "prix_affiche": 74.99
   },
   {
    "asin": "B0HD4FSN3D",
@@ -7113,11 +7183,6 @@
   },
   {
    "asin": "B0D6SZKGT4",
-   "titre": "Amazon Amazon Echo Dot Max (newest model), Alexa speaker with room-filling sound and nearly 2x bass, Great for living",
-   "prix_affiche": 84.99
-  },
-  {
-   "asin": "B0D6V1H9PM",
    "titre": "Amazon Amazon Echo Dot Max (newest model), Alexa speaker with room-filling sound and nearly 2x bass, Great for living",
    "prix_affiche": 84.99
   },
@@ -7254,7 +7319,12 @@
   {
    "asin": "B0DGG238GJ",
    "titre": "HOSHANHO HOSHANHO 3 Pcs Knife Set, Ultra Sharp High Carbon Steel Kitchen Knives Set | Japanese Hand Forged Chef Knife S",
-   "prix_affiche": 112.34
+   "prix_affiche": 120.9
+  },
+  {
+   "asin": "B0HFQJHJZ1",
+   "titre": "imarku imarku 10-Inch Serrated Bread Knife for Sourdough and Homemade Bread | Professional Serrated Bread Cutting Kni",
+   "prix_affiche": 24.98
   },
   {
    "asin": "B0HFQJHJZ1",
@@ -7352,11 +7422,6 @@
    "prix_affiche": 94.0
   },
   {
-   "asin": "B0B952MKRQ",
-   "titre": "Amazon Fire TV Cube with 2-Year Protection Plan",
-   "prix_affiche": 139.98
-  },
-  {
    "asin": "B07K35V5CN",
    "titre": "BLACK+DECKER BLACK+DECKER 20V MAX* Cordless Drill, Cordless (BCD702C1)",
    "prix_affiche": 49.98
@@ -7427,6 +7492,11 @@
    "prix_affiche": 159.99
   },
   {
+   "asin": "B088D72F7K",
+   "titre": "Mission Cables Made for Amazon Remote Cover Case, for Fire TV Edition Alexa Voice Remote | Black",
+   "prix_affiche": 8.99
+  },
+  {
    "asin": "B0GLLWC768",
    "titre": "JBL JBL Live 680NC - Wireless On-Ear Noise Cancelling Headphones, Adaptive Noise Cancelling, Bluetooth, Foldable,",
    "prix_affiche": 99.98
@@ -7462,6 +7532,16 @@
    "prix_affiche": 69.0
   },
   {
+   "asin": "0736421971",
+   "titre": "Golden/Disney Beauty and the Beast (Disney Beauty and the Beast)",
+   "prix_affiche": 4.99
+  },
+  {
+   "asin": "0736421866",
+   "titre": "Golden/Disney Snow White and the Seven Dwarfs (Disney Classic)",
+   "prix_affiche": 4.99
+  },
+  {
    "asin": "B0HQX2YX1D",
    "titre": "PSOS PSOS Dehumidifier, 98 OZ Water Tank, Dehumidifier for Home 1000Sq.Ft Quiet Dehumidifiers for Basement, Bedroom",
    "prix_affiche": 99.99
@@ -7495,11 +7575,6 @@
    "asin": "B00001ZWV7",
    "titre": "Mattel Games Mattel Games Magic 8 Ball Classic Novelty Toy for Ages 3+ | Ask a Question & Turn Over for the Answer, Fortune",
    "prix_affiche": 7.0
-  },
-  {
-   "asin": "B00QW2SN1I",
-   "titre": "Honeywell Honeywell H6062A1000 HumidiPro Digital Humidistat/Dehumidistat",
-   "prix_affiche": 89.99
   },
   {
    "asin": "B0DQLZD4N5",
@@ -7717,11 +7792,6 @@
    "prix_affiche": 89.99
   },
   {
-   "asin": "B00PSQ4X2W",
-   "titre": "Greenworks Greenworks 1500 PSI 13 Amp 1.2 GPM Electric Pressure Washer",
-   "prix_affiche": 84.54
-  },
-  {
    "asin": "B0CTWHSSM8",
    "titre": "QUNREDA QUNREDA Remote Control Car for Kids Ages 6+, RC Cars Stunt Car Toy 4WD Double Sided 360° Rotating Remote Contr",
    "prix_affiche": 33.57
@@ -7752,6 +7822,11 @@
    "prix_affiche": 53.13
   },
   {
+   "asin": "B00NVAWTLY",
+   "titre": "Fossil Fossil Men's Nate Quartz Stainless Steel and Leather Chronograph Watch, Color: Black, Dark Brown (Model: JR148",
+   "prix_affiche": 158.15
+  },
+  {
    "asin": "B0DB9Q3D6H",
    "titre": "Hot Wheels Hot Wheels Toy Cars & Tracks, RacerVerse Barbie Spiral Race Playset with Barbie “Malibu” & Barbie “Brooklyn” D",
    "prix_affiche": 28.4
@@ -7780,6 +7855,16 @@
    "asin": "B0CRMWHW47",
    "titre": "Stanley Stanley Quencher H2.0 Tumbler with Handle and Straw 30 oz | Flowstate 3-Position Lid | Cup Holder Compatible f",
    "prix_affiche": 26.0
+  },
+  {
+   "asin": "B0G67DQ238",
+   "titre": "Amazon Echo Dot Max with Evolux Smart Bulb",
+   "prix_affiche": 104.98
+  },
+  {
+   "asin": "B0G67P75H3",
+   "titre": "Amazon Echo Dot Max with Evolux Smart Bulb",
+   "prix_affiche": 104.98
   },
   {
    "asin": "B01MTB55WH",
@@ -7902,6 +7987,11 @@
    "prix_affiche": 13.99
   },
   {
+   "asin": "B08TRMXL8B",
+   "titre": "Harry Potter Harry Potter Makeup Bag for Women, Teenagers, Girls - Velvet Hogwarts Cosmetic Bags Travel Accessories - Gifts",
+   "prix_affiche": 13.99
+  },
+  {
    "asin": "1426317735",
    "titre": "National Geographic Kids National Geographic Kids Dinos Sticker Activity Book: Over 1,000 Stickers!",
    "prix_affiche": 7.99
@@ -7935,6 +8025,11 @@
    "asin": "B0BR9T5MQQ",
    "titre": "AIRTOK AIRTOK Air Purifiers for Bedroom Home, H13 True HEPA Air Filter for Smoke, Dust, Odors, Pollen, Pet Dander 99.",
    "prix_affiche": 68.99
+  },
+  {
+   "asin": "B08CXQP4B1",
+   "titre": "ELNIDO QUEEN ELNIDO QUEEN All-Season Black Down Alternative Quilted Comforter- Corner Duvet Tabs-Machine Washable-Duvet Ins",
+   "prix_affiche": 39.99
   },
   {
    "asin": "B0982ZBNT1",
@@ -8000,11 +8095,6 @@
    "asin": "B00SSBL0NE",
    "titre": "Greenworks Greenworks PRO 80V 2.0 AH Lithium Ion Battery GBA80200",
    "prix_affiche": 109.99
-  },
-  {
-   "asin": "B00YYPQPYC",
-   "titre": "Greenworks Greenworks 80V 12-Inch Electric Cordless Snow Shovel, 20ft Throwing Distance, 6\" Deep Clearing, Snow Removal T",
-   "prix_affiche": 289.99
   },
   {
    "asin": "B00SSBL07U",
@@ -8130,6 +8220,11 @@
    "asin": "B07YKLSMFM",
    "titre": "Bedsure Bedsure Duvet Insert Queen Comforter - Quilted White, 88x88 | Down Alternative Duvet, GentleSoft Bedding Women",
    "prix_affiche": 46.99
+  },
+  {
+   "asin": "B00YYPQPDI",
+   "titre": "Greenworks Greenworks 8 Amp 12-Inch Electric Corded Snow Shovel, 20ft Throwing Distance, 12\" Wide & 6\" Deep Clearing, 300",
+   "prix_affiche": 99.99
   },
   {
    "asin": "B0HFBKF243",
@@ -8260,6 +8355,11 @@
    "asin": "B00SSBKZYY",
    "titre": "Greenworks Greenworks PRO 80V Lithium Ion Single Port Rapid Battery Charger GCH8040",
    "prix_affiche": 59.99
+  },
+  {
+   "asin": "B07WPDPNV5",
+   "titre": "Greenworks Greenworks 40V 20-Inch Brushless Cordless Snow Blower Thrower, 12\" Clearing Depth & Max 20ft Throw Distance, E",
+   "prix_affiche": 299.99
   },
   {
    "asin": "B0F7T8CS6V",
@@ -8507,6 +8607,11 @@
    "prix_affiche": 17.48
   },
   {
+   "asin": "B0D8TPQ61P",
+   "titre": "MIMYTH Cordless Pressure Washer Battery Powered; 1650PSI Brushless Power Washer | Brushless Motor; 3.7 GPM; 3 Power L",
+   "prix_affiche": 53.99
+  },
+  {
    "asin": "0545079624",
    "titre": "Scholastic I Am a Train",
    "prix_affiche": 5.99
@@ -8550,6 +8655,11 @@
    "asin": "B08QX4Y1QG",
    "titre": "Aveeno Aveeno Protect & Hydrate Face Sunscreen Lotion SPF 50 - Broad Spectrum UVA/UVB Protection with Oat Formula - W",
    "prix_affiche": 10.0
+  },
+  {
+   "asin": "B0CG82GX6S",
+   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Charcoal + Evolux Smart B",
+   "prix_affiche": 94.98
   },
   {
    "asin": "B0CSKL9LS6",
@@ -8597,11 +8707,6 @@
    "prix_affiche": 14.91
   },
   {
-   "asin": "1662515138",
-   "titre": "Amazon Publishing The Spy Coast: A Thriller",
-   "prix_affiche": 14.93
-  },
-  {
    "asin": "B0CHZ9W4K3",
    "titre": "PlayStation Marvel's Spider-Man 2 - PS5 Standard Edition",
    "prix_affiche": 39.96
@@ -8627,6 +8732,11 @@
    "prix_affiche": 8.6
   },
   {
+   "asin": "073644243X",
+   "titre": "Golden/Disney Ultimate Princess Boxed Set of 12 Little Golden Books (Disney Princess)",
+   "prix_affiche": 69.93
+  },
+  {
    "asin": "B09XRFCVD2",
    "titre": "Graco Graco 4Ever All-in-One Convertible Car Seat, 4-in-1 Baby to Big Kid Car Seat from 1.8-54 kg (4-120 lb), Protec",
    "prix_affiche": 324.97
@@ -8635,6 +8745,11 @@
    "asin": "B0GF478Q1R",
    "titre": "Graco Graco 4Ever 4-in-1 Car Seat, Hancock",
    "prix_affiche": 324.97
+  },
+  {
+   "asin": "B01M73JZYP",
+   "titre": "Invicta Invicta Men's 'Speedway' Swiss Quartz Stainless Steel and Polyurethane Casual Watch, Color:Orange (Model: 2007",
+   "prix_affiche": 84.71
   },
   {
    "asin": "B0H6MJ575R",
@@ -8737,6 +8852,11 @@
    "prix_affiche": 19.96
   },
   {
+   "asin": "B0H5YLPMFY",
+   "titre": "Sodastream SodaStream Pepsi Wild Cherry Zero Sugar New Pour Bottle Drink Mix (440ml, Pack of 4)",
+   "prix_affiche": 19.96
+  },
+  {
    "asin": "B0BCV3NBKY",
    "titre": "eufy Security eufy Security Smart Lock C210, Keyless Entry Door Lock, Built-in Wi-Fi | 4 AA Batteries Included, Easy Install",
    "prix_affiche": 99.99
@@ -8765,6 +8885,11 @@
    "asin": "B0B9HPSB27",
    "titre": "CRAFTSMAN CRAFTSMAN V20 RP Cordless Circular Saw, 7-1/4 inch, Bare Tool Only (CMCS551B)",
    "prix_affiche": 118.0
+  },
+  {
+   "asin": "B0H5PCFBYB",
+   "titre": "Greenworks Greenworks 24V 12\" Brushless Snow Shovel with Directional Vanes, 4.0Ah Battery & 2A Charger",
+   "prix_affiche": 185.99
   },
   {
    "asin": "B0DNTZN481",
@@ -8942,6 +9067,11 @@
    "prix_affiche": 6.92
   },
   {
+   "asin": "B0BZXT6R57",
+   "titre": "Amazon Amazon Echo Show 5 (newest model) with Adjustable Stand with USB-C Charging Port, Charcoal, with Alexa+ Early",
+   "prix_affiche": 110.98
+  },
+  {
    "asin": "B09QM6GZ4R",
    "titre": "KEZKALS KEZKALS Stocking Stuffers for Men Adults 9-in-1 Multitool Pen Gifts for Men | Christmas Birthday Gifts for Men",
    "prix_affiche": 18.98
@@ -8992,11 +9122,6 @@
    "prix_affiche": 56.98
   },
   {
-   "asin": "1662512600",
-   "titre": "Amazon Publishing Keep Your Friends Close",
-   "prix_affiche": 15.14
-  },
-  {
    "asin": "B0DVLZ8PC5",
    "titre": "Play-Doh Play-Doh Disney Junior Mickey Mouse Clubhouse, Happy Stackable Toy Set, Preschool Toys, Arts & Crafts Gifts fo",
    "prix_affiche": 6.26
@@ -9010,6 +9135,16 @@
    "asin": "B0GGVHS2VJ",
    "titre": "Rubik's Rubik's Cube The Official 3x3 Classic Color-Matching Puzzle Brain Teaser | Redesigned Modern Look, Smoother &",
    "prix_affiche": 6.28
+  },
+  {
+   "asin": "0736437304",
+   "titre": "Golden/Disney Cars 3 Little Golden Book (Disney/Pixar Cars 3)",
+   "prix_affiche": 5.99
+  },
+  {
+   "asin": "0736440186",
+   "titre": "Golden/Disney I Am Anna (Disney Frozen)",
+   "prix_affiche": 5.99
   },
   {
    "asin": "B0FJR5Y3QS",
@@ -9152,6 +9287,11 @@
    "prix_affiche": 76.17
   },
   {
+   "asin": "B0FY5WBWSX",
+   "titre": "Greenworks Greenworks 24V 4.0Ah PowerAll Lithium-Ion 21700 Technology Battery (Genuine Battery/ 150+ Compatible Tools) wi",
+   "prix_affiche": 59.99
+  },
+  {
    "asin": "B0DDRKF78P",
    "titre": "Ring Ring Outdoor Cam Pro, Plug-In (Newest Model) — Retinal 4K with wide-angle video, 10x Enhanced Zoom, and Low-Li",
    "prix_affiche": 179.99
@@ -9192,9 +9332,14 @@
    "prix_affiche": 46.8
   },
   {
-   "asin": "B0DSCJ49Y9",
-   "titre": "Bitzee Wizarding World Harry Potter Bitzee Interactive Digital Pet, Ages 6+ | Collect 20 Digital Characters from the",
-   "prix_affiche": 20.61
+   "asin": "B0CJJYPWNN",
+   "titre": "Pokémon Pokemon Hoodie Boys Teens, Hooded Sweatshirt, Pullover Casual Sports, Anime Gifts (11-12 Years, Black/Yellow B",
+   "prix_affiche": 35.73
+  },
+  {
+   "asin": "B08FCQV435",
+   "titre": "GUND GUND PAW Patrol Marshall 6-Inch Plush Toy, Stuffed Animal for Ages 1+ | Soft Tactile Sensory Details Provide E",
+   "prix_affiche": 11.5
   },
   {
    "asin": "B0CJJYPWNN",
@@ -9210,6 +9355,11 @@
    "asin": "B0DK7QQGSV",
    "titre": "Peppa Pig Peppa Pig Peppa and Evie's Park Fun Playset with 2 Figures and 2 Accessories, Preschool Toys for 3 Year Old Gi",
    "prix_affiche": 7.58
+  },
+  {
+   "asin": "B001EX9Z30",
+   "titre": "Disney WALL-E (Bilingual)",
+   "prix_affiche": 12.71
   },
   {
    "asin": "B0DBJCDV4V",
@@ -9230,6 +9380,11 @@
    "asin": "B00PQKRRXC",
    "titre": "Lavazza Lavazza Classico Ground Coffee Blend, Medium Roast, 340g Bag - Rich Flavour with Notes of Dried Fruit",
    "prix_affiche": 8.97
+  },
+  {
+   "asin": "B09TR18WBK",
+   "titre": "HARRITPURE HARRITPURE 20\" Round Bathroom Mirror, Black Circle Wall Mirror | Brushed Aluminum Alloy Frame Modern Decoratio",
+   "prix_affiche": 44.99
   },
   {
    "asin": "B06W9NKC4H",
@@ -9310,11 +9465,6 @@
    "asin": "B007K1P5UC",
    "titre": "Crayola Crayola 64 Pip-Squeak Skinnies Markers Arts & Crafts (58-8764)",
    "prix_affiche": 10.62
-  },
-  {
-   "asin": "B0BLS3Y632",
-   "titre": "Amazon Amazon Echo Show 8 (3rd gen, 2024 release), with Spatial Audio, Smart Home Hub, Designed for Alexa+, Charcoal",
-   "prix_affiche": 129.99
   },
   {
    "asin": "B0BLS3QJTX",
@@ -9567,11 +9717,6 @@
    "prix_affiche": 229.98
   },
   {
-   "asin": "B07PFFSF42",
-   "titre": "Honeywell Honeywell HRF-A300 1 Year Pre-Filter Kit for Extra Large Room HPA300 Series HEPA Console Air Purifiers",
-   "prix_affiche": 29.25
-  },
-  {
    "asin": "B000CO89T8",
    "titre": "Mr. Coffee Mr. Coffee Mug Warmer for Coffee and Tea, Portable Cup Warmer for Travel, Office Desks, and Home, Black",
    "prix_affiche": 19.82
@@ -9665,11 +9810,6 @@
    "asin": "B0CCVF6VFT",
    "titre": "Nakagishi Nakagishi Boho 6x9 Area Rug Living Room Rugs Machine Washable Grey | Soft, Pet & Kid Friendly, Carpet for Livi",
    "prix_affiche": 59.84
-  },
-  {
-   "asin": "B08YWZW137",
-   "titre": "BEAUTYPEAK BEAUTYPEAK 20\"x30\" Arch Bathroom Mirror, Wall Mounted Mirror, Black Vanity Wall Mirror w/Metal Frame for Bedro",
-   "prix_affiche": 52.79
   },
   {
    "asin": "B0BCVFGN7M",
@@ -9767,6 +9907,11 @@
    "prix_affiche": 199.99
   },
   {
+   "asin": "B0G67C4NZM",
+   "titre": "Amazon Echo Dot Max with Evolux Smart Bulb",
+   "prix_affiche": 104.98
+  },
+  {
    "asin": "B0DRM949PC",
    "titre": "JBL JBL Quantum 100M2 - Black | Memory Foam Ear Cushions, 3.5mm Jack, PC & Console Compatibility, Immersive Gaming",
    "prix_affiche": 39.96
@@ -9780,6 +9925,11 @@
    "asin": "B0FHBVS6GC",
    "titre": "JBL JBL Bar 500MK2-5.1 Channel soundbar System with Dolby Atmos, MultiBeam 3.0 & PureVoice 2.0, 750W with 10\" Sub,",
    "prix_affiche": 599.98
+  },
+  {
+   "asin": "B0GGLVWNWL",
+   "titre": "Amazon Amazon Kids Echo Time (all-new), kid-tuned Alexa, customizable clock face, 1 year of Kids+ included, parental",
+   "prix_affiche": 199.99
   },
   {
    "asin": "B0D1TY3H2J",
@@ -9842,13 +9992,13 @@
    "prix_affiche": 49.99
   },
   {
-   "asin": "B0GJFK9MGZ",
-   "titre": "Cricut Cricut Joy™ 2 + Ultimate Bundle, Blue | Includes Supplies for 75 Projects + Bonus Digital Content - Perfect fo",
+   "asin": "B0GJFGRL3C",
+   "titre": "Cricut Cricut Joy™ 2 + Ultimate Bundle, Coral | Includes Supplies for 75 Projects + Bonus Digital Content - Perfect f",
    "prix_affiche": 199.0
   },
   {
-   "asin": "B0GJFGRL3C",
-   "titre": "Cricut Cricut Joy™ 2 + Ultimate Bundle, Coral | Includes Supplies for 75 Projects + Bonus Digital Content - Perfect f",
+   "asin": "B0GJFK9MGZ",
+   "titre": "Cricut Cricut Joy™ 2 + Ultimate Bundle, Blue | Includes Supplies for 75 Projects + Bonus Digital Content - Perfect fo",
    "prix_affiche": 199.0
   },
   {
@@ -9957,6 +10107,11 @@
    "prix_affiche": 35.95
   },
   {
+   "asin": "B07GTB3H8T",
+   "titre": "Kinetic Sand Kinetic Sand 2lb Pink, Moldable Play Sand Sensory Toys, Ages 3+ | Squish, Mold, Shape & Flow Play Sand, Reseal",
+   "prix_affiche": 9.97
+  },
+  {
    "asin": "B08FCRNDW9",
    "titre": "GUND GUND PAW Patrol Skye 6-Inch Plush Toy, Stuffed Animal for Ages 1+ | Soft Tactile Sensory Details Provide Emoti",
    "prix_affiche": 10.8
@@ -9987,18 +10142,13 @@
    "prix_affiche": 9.97
   },
   {
-   "asin": "B07GTB3H8T",
-   "titre": "Kinetic Sand Kinetic Sand 2lb Pink, Moldable Play Sand Sensory Toys, Ages 3+ | Squish, Mold, Shape & Flow Play Sand, Reseal",
-   "prix_affiche": 9.97
+   "asin": "B01EZRBSE0",
+   "titre": "PRO PLAN Purina Pro Plan Complete Essentials Wet Cat Food, Chicken Entree in Gravy - 156 g Can (24 Pack)",
+   "prix_affiche": 51.27
   },
   {
    "asin": "B0713WHXFK",
    "titre": "PRO PLAN Purina Pro Plan Complete Essentials Wet Cat Food, Chicken & Rice Entree in Gravy - 156 g Can (24 Pack)",
-   "prix_affiche": 51.27
-  },
-  {
-   "asin": "B01EZRBSE0",
-   "titre": "PRO PLAN Purina Pro Plan Complete Essentials Wet Cat Food, Chicken Entree in Gravy - 156 g Can (24 Pack)",
    "prix_affiche": 51.27
   },
   {
@@ -10227,6 +10377,11 @@
    "prix_affiche": 25.95
   },
   {
+   "asin": "B0D4B57TWX",
+   "titre": "Ninja Ninja Air Fryer XL with MaxCrisp, 6.5 Qt/6.2L, 6-in-1, Grey, AF181C | Max crisp, air fry, roast, bake, reheat,",
+   "prix_affiche": 149.99
+  },
+  {
    "asin": "B09RMVXZPC",
    "titre": "Cuisinart Cuisinart 6-Piece Magnetic Measuring Spoons Set, Stainless Steel (CTG-6MSPC)",
    "prix_affiche": 10.98
@@ -10267,19 +10422,9 @@
    "prix_affiche": 14.98
   },
   {
-   "asin": "B0CLSFKCS1",
-   "titre": "Greenworks Greenworks 80V 16\" Brushless Cordless Chainsaw (Great for Tree Felling, Limbing, Pruning, and Firewood), 75+ C",
-   "prix_affiche": 319.99
-  },
-  {
    "asin": "B0BMF7PJ4X",
    "titre": "One Beat 6 Ft Extension Cord, 22.5W/4.5A USB C Power Bar, Cruise Travel Essentials | Flat Plug Power Bar with 3 Outlet",
    "prix_affiche": 18.98
-  },
-  {
-   "asin": "1662536798",
-   "titre": "Amazon Publishing Sight Unseen",
-   "prix_affiche": 16.49
   },
   {
    "asin": "B0DJ19581W",
@@ -10402,14 +10547,14 @@
    "prix_affiche": 14.22
   },
   {
-   "asin": "B01C0JE356",
-   "titre": "Eddie Bauer Eddie Bauer Home | Percale Collection Sheet Set-100% Cotton, Crisp & Cool, Lightweight & Moisture-Wicking Bedd",
-   "prix_affiche": 58.38
-  },
-  {
    "asin": "B013F3XHIU",
    "titre": "Eddie Bauer Eddie Bauer Port Gamble Duvet Cover Set Full/Queen Blue",
    "prix_affiche": 57.32
+  },
+  {
+   "asin": "B01C0JE356",
+   "titre": "Eddie Bauer Eddie Bauer Home | Percale Collection Sheet Set-100% Cotton, Crisp & Cool, Lightweight & Moisture-Wicking Bedd",
+   "prix_affiche": 58.38
   },
   {
    "asin": "B071VGZ283",
@@ -10460,6 +10605,11 @@
    "asin": "B0CC1RHJY1",
    "titre": "DEKOPRO Power Drill Cordless: DEKO PRO Cordless Drill 20V Electric Power Drill Set Tool Drills Cordless Set with Batte",
    "prix_affiche": 47.49
+  },
+  {
+   "asin": "B0BZSD2L1W",
+   "titre": "Aqara Aqara Smart Lock U100, Apple Home Key, Fingerprint Deadbolt, Gray | Keyless Entry Door Lock, Touchscreen Keypa",
+   "prix_affiche": 169.99
   },
   {
    "asin": "B0BNPN272L",
@@ -10547,6 +10697,21 @@
    "prix_affiche": 94.99
   },
   {
+   "asin": "B0FSR4W3TW",
+   "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Graphite and Made for Amazon Wall Mou",
+   "prix_affiche": 124.98
+  },
+  {
+   "asin": "B0FSR8WPZ3",
+   "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Glacier White and Made for Amazon Wal",
+   "prix_affiche": 124.98
+  },
+  {
+   "asin": "B0FSR8BP92",
+   "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Amethyst and Made for Amazon Wall Mou",
+   "prix_affiche": 124.98
+  },
+  {
    "asin": "B0GFY8SZTK",
    "titre": "Amazon Amazon Echo Time (all-new), Customizable smart clock, Smart alarms, Ambient sounds, Smart home hub, Ideal for",
    "prix_affiche": 199.99
@@ -10607,6 +10772,11 @@
    "prix_affiche": 499.99
   },
   {
+   "asin": "B0FRPDXJYC",
+   "titre": "Amazon Amazon Echo Time (all-new), Customizable smart clock, Smart alarms, Ambient sounds, Smart home hub, Ideal for",
+   "prix_affiche": 199.99
+  },
+  {
    "asin": "1612183662",
    "titre": "Amazon Publishing Seed",
    "prix_affiche": 14.81
@@ -10635,6 +10805,11 @@
    "asin": "B0C9JCHJF9",
    "titre": "Melissa & Doug Melissa & Doug Wooden Light-Activated Sound Puzzle 2-Pack for Toddler and Preschool Boys and Girls – Farm Anim",
    "prix_affiche": 26.5
+  },
+  {
+   "asin": "B07L9WCQZ5",
+   "titre": "Crayola Crayola Crayons, Crayon Box with Sharpener, 64 ct",
+   "prix_affiche": 9.19
   },
   {
    "asin": "B0CSKS652G",
@@ -10672,14 +10847,19 @@
    "prix_affiche": 11.97
   },
   {
-   "asin": "B0DMTCL8WW",
-   "titre": "THE NORTH FACE THE NORTH FACE Evolution Simple Dome 1/4 Zip, Pale Gy HTH, Medium | Casual Quarter Zip Pullover Sweater, Soft",
-   "prix_affiche": 58.98
-  },
-  {
    "asin": "B0006ZPKTU",
    "titre": "Invicta INVICTA Men's 0073 Pro Diver Gold/Blue 18K Gold-Plated Stainless Steel Watch",
    "prix_affiche": 88.53
+  },
+  {
+   "asin": "B0GDKG7STD",
+   "titre": "A|X Armani Exchange A|X Armani Exchange Men's Sync Chronograph Black Stainless Steel Watch (Model: AX4294)",
+   "prix_affiche": 226.16
+  },
+  {
+   "asin": "B00SHMFWTM",
+   "titre": "Finish Finish Power Ball Quantum dishwasher detergent pods, Powers through toughest messes the 1st time, For Shine &",
+   "prix_affiche": 18.04
   },
   {
    "asin": "B00NX0WXQI",
@@ -10797,6 +10977,11 @@
    "prix_affiche": 19.45
   },
   {
+   "asin": "B0FMWPNKJR",
+   "titre": "Dr.Althea Dr.Althea 345 Relief Cream Mist, Korean Vegan Skin Care, 100ml | Insant Hydration, Calming Skin Irritation wit",
+   "prix_affiche": 18.9
+  },
+  {
    "asin": "B09NN88V83",
    "titre": "d'alba Piedmont d'alba Piedmont White Truffle Double Serum & Cream (70g)",
    "prix_affiche": 35.14
@@ -10805,11 +10990,6 @@
    "asin": "B0F6X8BZM5",
    "titre": "grace & stella grace & stella Hypochlorous Acid Spray - Gentle Face Spray to Calm Redness & Flare-Ups - Soothing Facial Mist",
    "prix_affiche": 13.95
-  },
-  {
-   "asin": "B0F5RXD6KJ",
-   "titre": "Ninja Ninja Artisan Pizza Oven, Outdoor Electric, Grey, MO201C | Electric heat for outdoor cooking, 5-in-1 functions",
-   "prix_affiche": 279.99
   },
   {
    "asin": "B0CTP56C5R",
@@ -10840,6 +11020,11 @@
    "asin": "B0G1T3H97Y",
    "titre": "Anker Anker Nano USB C Charger Block, 45W Max GaN Charger with Smart Display | 180° Foldable Plug,Smart Recognition,",
    "prix_affiche": 34.99
+  },
+  {
+   "asin": "B0F5RXD6KJ",
+   "titre": "Ninja Ninja Artisan Pizza Oven, Outdoor Electric, Grey, MO201C | Electric heat for outdoor cooking, 5-in-1 functions",
+   "prix_affiche": 279.99
   },
   {
    "asin": "B0D8LXRHQ8",
@@ -10982,6 +11167,11 @@
    "prix_affiche": 44.18
   },
   {
+   "asin": "B0GDRDWR16",
+   "titre": "LEGO LEGO Kpop Demon Hunters Derpy Tiger and Sussie Bird 72537 | Building Toy for Girls & Boys, Ages 9+, Collectibl",
+   "prix_affiche": 69.98
+  },
+  {
    "asin": "B007GE75HY",
    "titre": "MEGA BLOKS MEGA BLOKS First Builders Big Building Bag Toddler Blocks Toy Blue | 80 Colorful Pieces, Creative Open-Ended P",
    "prix_affiche": 13.98
@@ -11045,6 +11235,16 @@
    "asin": "B0BN53TPN8",
    "titre": "Little Tikes Little Tikes Story Dream Machine Dino Story Collection, Dinosaurs, Storytime, Books, Random House, Audio Play",
    "prix_affiche": 17.48
+  },
+  {
+   "asin": "1368119212",
+   "titre": "Hyperion Percy Jackson and the Olympians: The Titan's Curse Deluxe Collector's Edition",
+   "prix_affiche": 32.19
+  },
+  {
+   "asin": "1450868711",
+   "titre": "Disney Disney Classic - Lion King, Finding Nemo, Aladdin and more! - Me Reader Electronic Reader and 8 Sound Book Lib",
+   "prix_affiche": 32.71
   },
   {
    "asin": "B0DQ61MS8K",
@@ -11120,11 +11320,6 @@
    "asin": "B0H8FF6FJX",
    "titre": "YETI YETI Rambler 10 oz Tumbler, Stainless Steel, Vacuum Insulated with MagSlider Lid, Pace Purple",
    "prix_affiche": 21.0
-  },
-  {
-   "asin": "B002G9UDXW",
-   "titre": "Carhartt Carhartt Men's A18 Acrylic Watch Cap, Navy, One Size",
-   "prix_affiche": 20.98
   },
   {
    "asin": "B002PAPT22",
@@ -11232,6 +11427,11 @@
    "prix_affiche": 69.99
   },
   {
+   "asin": "B0GSXXT4HT",
+   "titre": "Alupssuc Set of 2 18 Inch Lighted Frosted Outdoor Christmas Tree with Remote &Timer | 50 Multi-Color Lights, Battery Op",
+   "prix_affiche": 59.99
+  },
+  {
    "asin": "B0DJ8BKK8V",
    "titre": "StorBin StorBin Arcylic 5-Tier Makeup Perfume Organizer, Bathroom Counter Organizer | Smooth 3 Drawers, Clear Body, Go",
    "prix_affiche": 31.98
@@ -11245,6 +11445,11 @@
    "asin": "B0968D6PC1",
    "titre": "STREBITO STREBITO Precision Screwdriver Set 124-Piece Small Screwdriver Set Magnetic Repair Tool Kit for Laptop, iPhone",
    "prix_affiche": 25.99
+  },
+  {
+   "asin": "B09BYXYX4D",
+   "titre": "ORHOMELIFE 1 PCS Portable Magnetic Work Light,Rechargeable for Job Site Lighting | 4 Modes,Long-lasting,360° Rotatable，St",
+   "prix_affiche": 22.99
   },
   {
    "asin": "B09T6929J6",
@@ -11432,6 +11637,36 @@
    "prix_affiche": 20.6
   },
   {
+   "asin": "B072V8MMX7",
+   "titre": "Nintendo Super Mario Odyssey (CAN Version)",
+   "prix_affiche": 59.96
+  },
+  {
+   "asin": "B0812KNJDD",
+   "titre": "Nintendo Animal Crossing: New Horizons (CAN Version)",
+   "prix_affiche": 59.96
+  },
+  {
+   "asin": "B01CPLIC6U",
+   "titre": "NIVEA NIVEA Creme All-Purpose Moisturizing Cream, Face Hand Body, 250mL",
+   "prix_affiche": 7.98
+  },
+  {
+   "asin": "B0G5YSHFLR",
+   "titre": "Arvesa Night Cream for Women Anti Aging - Night Moisturizer for Face with Retinol | Niacinamide Anti-Wrinkle, Firming",
+   "prix_affiche": 13.99
+  },
+  {
+   "asin": "B0CKCXHP5F",
+   "titre": "Ninja Ninja Espresso & Coffee Barista System, Single-Serve Coffee & Nespresso Capsule Compatible, 12-Cup Carafe, Bui",
+   "prix_affiche": 249.98
+  },
+  {
+   "asin": "B0FK5R79L8",
+   "titre": "Squishmallows Squishmallows Original 12in Disney Pixar “Toy Story” Alien - Official Jazwares Plush (Medium-Sized)",
+   "prix_affiche": 20.6
+  },
+  {
    "asin": "B073P6K4KN",
    "titre": "Cuisinart Cuisinart PerfecTemp 14-Cup Programmable Drip Coffee Maker, DCC-3200NASC | PerfecTemp hotter brewing with adju",
    "prix_affiche": 90.99
@@ -11520,6 +11755,11 @@
    "asin": "B0DZ941HFS",
    "titre": "Ring Ring Spotlight Cam Pro, Plug-in (Newest Model) — Retinal 4K with wide-angle video, 10x Enhanced Zoom, and 600",
    "prix_affiche": 249.99
+  },
+  {
+   "asin": "B08BZSZDKJ",
+   "titre": "Blink-182 Blink 182 'Six Arrow Smile' (Black) Kids T-Shirt (7-8 Years)",
+   "prix_affiche": 20.51
   },
   {
    "asin": "B0FVCWM3BN",
@@ -11635,6 +11875,11 @@
    "asin": "B0G3RB8FST",
    "titre": "Bluey Bluey Cruise Ship Playset, Features 5 Play Areas, Water Slide, Rock Wall, Speedboat & Parasail, Includes 15+ A",
    "prix_affiche": 49.99
+  },
+  {
+   "asin": "1368007252",
+   "titre": "Disney Disney Baby: My First Christmas",
+   "prix_affiche": 9.99
   },
   {
    "asin": "B0FJR3M2PQ",
@@ -11897,6 +12142,11 @@
    "prix_affiche": 64.99
   },
   {
+   "asin": "B0FPRNCXKB",
+   "titre": "Rockstar Games Red Dead Redemption (English Only) Nintendo Switch",
+   "prix_affiche": 29.98
+  },
+  {
    "asin": "B0G2G398M2",
    "titre": "DUDGSIS DUDGSIS Portable Bluetooth Speaker Wireless, 20W Loud Sound,15H Playtime | Bluetooth 5.3, IPX7 Waterproof Mini",
    "prix_affiche": 28.98
@@ -11960,11 +12210,6 @@
    "asin": "B0DY7G7C8P",
    "titre": "Tineco Tineco Floor One S9 Artist Steam Wet Dry Vacuum Cleaner, High-Temp Steam Cleaning, 22kPa Suction, 360° SmoothD",
    "prix_affiche": 759.0
-  },
-  {
-   "asin": "B00IJYUZZ4",
-   "titre": "Honeywell Honeywell TH1110DV1009 Pro 1000 Non-Programmable Thermostat, White, Single Unit",
-   "prix_affiche": 66.95
   },
   {
    "asin": "B07HGW8N7R",
@@ -12042,26 +12287,6 @@
    "prix_affiche": 17.51
   },
   {
-   "asin": "1662522444",
-   "titre": "Amazon Publishing By the River's Edge: A True Story of Identity and Serial Murder",
-   "prix_affiche": 17.6
-  },
-  {
-   "asin": "1662534620",
-   "titre": "Amazon Publishing Florescentia",
-   "prix_affiche": 17.51
-  },
-  {
-   "asin": "166253020X",
-   "titre": "Amazon Publishing Call of the Camino: A Novel",
-   "prix_affiche": 17.49
-  },
-  {
-   "asin": "1662533403",
-   "titre": "Amazon Publishing The Shadow Friends: A Thriller",
-   "prix_affiche": 17.41
-  },
-  {
    "asin": "194145027X",
    "titre": "Always: Can True Love Stand The Test Of Time?",
    "prix_affiche": 16.35
@@ -12127,11 +12352,6 @@
    "prix_affiche": 23.0
   },
   {
-   "asin": "B09RZKQJ11",
-   "titre": "Melissa & Doug Melissa & Doug Multi-Sensory Pineapple Soft Stacker Infant ToyStacking Toys for Babies, Pineapple Stacking Toy",
-   "prix_affiche": 23.03
-  },
-  {
    "asin": "B0FCYTX2QH",
    "titre": "Play-Doh Play-Doh Toy Story Space Creations Playset, Arts & Crafts, Disney Toys for Kids 4+",
    "prix_affiche": 19.0
@@ -12147,14 +12367,14 @@
    "prix_affiche": 9.34
   },
   {
-   "asin": "B0BRT95SYS",
-   "titre": "Tech Deck Tech Deck Daewon Mega Bowl X-Connect Park Creator Customizable Ramp Set | Configurable Ramps & Guardrails, Exc",
-   "prix_affiche": 25.19
-  },
-  {
    "asin": "B0DTBPVL3D",
    "titre": "DREAMWORKS GABBY'S DOLLHOUSE Gabby's Dollhouse Meow-Mazing Interactive Cat Ears Headband | Interactive Headband, Lights & Sounds, 3 Modes O",
    "prix_affiche": 20.05
+  },
+  {
+   "asin": "B0BRT95SYS",
+   "titre": "Tech Deck Tech Deck Daewon Mega Bowl X-Connect Park Creator Customizable Ramp Set | Configurable Ramps & Guardrails, Exc",
+   "prix_affiche": 25.19
   },
   {
    "asin": "B0DKVMHR8D",
@@ -12437,6 +12657,11 @@
    "prix_affiche": 79.99
   },
   {
+   "asin": "B0HD2WZCLQ",
+   "titre": "Ninja Ninja SLUSHi Twist Smart Frozen Drink Maker, Dual SlushAssist, FS701CBR | 2 slushi machines in 1, serve separa",
+   "prix_affiche": 399.95
+  },
+  {
    "asin": "B08ZB827CZ",
    "titre": "Breville Breville BES450BSS Bambino Espresso Machine, Brushed Stainless Steel | Make cafe-quality espresso, lattes and",
    "prix_affiche": 329.98
@@ -12540,11 +12765,6 @@
    "asin": "1662511558",
    "titre": "Amazon Publishing In the Likely Event",
    "prix_affiche": 17.61
-  },
-  {
-   "asin": "1662519575",
-   "titre": "Amazon Publishing The Last Party",
-   "prix_affiche": 17.73
   },
   {
    "asin": "B0CHXPPGPP",
@@ -12892,6 +13112,16 @@
    "prix_affiche": 78.2
   },
   {
+   "asin": "0736427945",
+   "titre": "RH/Disney Never Girls #1: In a Blink (Disney: The Never Girls)",
+   "prix_affiche": 6.99
+  },
+  {
+   "asin": "B0B2DN4QKD",
+   "titre": "Disney Disney Stitch Toiletry Bag for Women Teens Cute Travel Accessories Zipped Make Up Bag Cosmetics Storage Gifts",
+   "prix_affiche": 9.49
+  },
+  {
    "asin": "0991660854",
    "titre": "Pentimenti Productions Bev Grant: Photography 1968–1972",
    "prix_affiche": 52.39
@@ -12949,7 +13179,12 @@
   {
    "asin": "B0013UU9WK",
    "titre": "ARM & HAMMER Simply Saline Adult Nasal Mist, Original, Giant Size, 4.5 Oz",
-   "prix_affiche": 14.01
+   "prix_affiche": 13.99
+  },
+  {
+   "asin": "B00VWK0Q38",
+   "titre": "Square Enix Deus Ex Mankind Divided",
+   "prix_affiche": 7.4
   },
   {
    "asin": "B00VWK0Q38",
@@ -13012,11 +13247,6 @@
    "prix_affiche": 139.99
   },
   {
-   "asin": "B0DSZ65G1P",
-   "titre": "EUREKA Eureka Home Lightweight Corded Stick Vacuum Cleaner, 3-in-1 Vacuum, NES312C | Powerful Suction Small Vacuum fo",
-   "prix_affiche": 48.72
-  },
-  {
    "asin": "B0FYM2CDBC",
    "titre": "KNKA KNKA Air Purifiers for Home Bedroom Up to 1,695 Ft² in 1 Hr, APH4000, White | HEPA Sleep Mode Air Cleaner with",
    "prix_affiche": 139.99
@@ -13060,11 +13290,6 @@
    "asin": "B0H9RCD6T1",
    "titre": "NELIVOKE 41PCS Wooden Train Set, STEM Educational Train Set Toys for Kids3 4 5 6 7 8 | Smooth Rounded Edges | Compatibl",
    "prix_affiche": 24.99
-  },
-  {
-   "asin": "B0FMGHCVYD",
-   "titre": "What Do You Meme Ultimate Tic Tac Toe™, Family Board Game by Relatable | Exciting Game for Kids & Family Gatherings, Includes B",
-   "prix_affiche": 18.6
   },
   {
    "asin": "B07F7B493R",
@@ -13187,14 +13412,14 @@
    "prix_affiche": 44.98
   },
   {
-   "asin": "B083Q1S2NV",
-   "titre": "Starbucks STARBUCKS By Nespresso Pike Place Roast Coffee Capsules, 5 Boxes, 265 g",
-   "prix_affiche": 37.35
-  },
-  {
    "asin": "B06XHWQJKN",
    "titre": "Nespresso Nespresso Aeroccino 3 Milk Frother, Hot & Cold Foam, Black | One-touch hot or cold milk froth, hot milk option",
    "prix_affiche": 59.98
+  },
+  {
+   "asin": "B083Q1S2NV",
+   "titre": "Starbucks STARBUCKS By Nespresso Pike Place Roast Coffee Capsules, 5 Boxes, 265 g",
+   "prix_affiche": 37.35
   },
   {
    "asin": "B083PTTL8C",
@@ -13210,6 +13435,11 @@
    "asin": "B09G9J7ST2",
    "titre": "CASEBOT Silicone Case for Alexa Voice Remote (2nd & 3rd Generation) | Fire TV Stick HD/4K Select/4K Plus Max/Fire TV S",
    "prix_affiche": 17.99
+  },
+  {
+   "asin": "B0GMK494ST",
+   "titre": "Amazon Amazon Kids Echo Dot (newest model), kid-tuned Alexa, crisp vocals and rich sound, 1 year of Kids+ included, p",
+   "prix_affiche": 119.99
   },
   {
    "asin": "B0CSKRTSV2",
@@ -13355,11 +13585,6 @@
    "asin": "B086K59Q79",
    "titre": "Greenworks Greenworks 48V (24V x 2) 17\" Cordless (Push) Lawn Mower (200+ Compatible Tools), (2) 4.0Ah Batteries and Dual",
    "prix_affiche": 299.99
-  },
-  {
-   "asin": "B0DC11BZKC",
-   "titre": "Greenworks Greenworks 1900 PSI (SGS Certified) 1.2 GPM 13Amp Portable Compact Electric Pressure Washer, Power Washer for",
-   "prix_affiche": 149.99
   },
   {
    "asin": "B07482QR56",
@@ -13535,6 +13760,11 @@
    "asin": "B0G2TDNKBJ",
    "titre": "Peppa Pig Peppa Pig Ready, Pedal, Go Peppa 8-Inch Peppa Pig Figure and Bicycle Playset, 3+ (English Version)",
    "prix_affiche": 29.95
+  },
+  {
+   "asin": "0736438351",
+   "titre": "Golden/Disney Olaf's Frozen Adventure Little Golden Book (Disney Frozen)",
+   "prix_affiche": 5.99
   },
   {
    "asin": "B0FPDZ863Q",
@@ -13872,6 +14102,11 @@
    "prix_affiche": 15.99
   },
   {
+   "asin": "B0CCM6B313",
+   "titre": "YOLOK YOLOK 6FT Artificial Christmas Tree 928 Branches Snow Flocked Xmas Tree with Red Berries Metal Base Premium Ch",
+   "prix_affiche": 79.99
+  },
+  {
    "asin": "B09F6HKM9F",
    "titre": "SPACELEAD SPACELEAD Slim Storage Cart,3 Tier Bathroom Rolling Utility Cart Storage Organizer Slide Out Cart, Mobile Shel",
    "prix_affiche": 29.99
@@ -13934,6 +14169,11 @@
   {
    "asin": "B084NY14RD",
    "titre": "Mattel Games Mattel Games UNO Mario Kart Card Game, Ages 7+, Players 2-10 | Video Game Inspired Deck with Favorite Characte",
+   "prix_affiche": 8.2
+  },
+  {
+   "asin": "B079KJLDF2",
+   "titre": "Mattel Games Mattel Games UNO Harry Potter Card Game, Ages 7+, Players 2-10 | Movie-Themed Deck With Favorite Characters an",
    "prix_affiche": 8.2
   },
   {
@@ -14142,6 +14382,11 @@
    "prix_affiche": 1299.97
   },
   {
+   "asin": "B007AHLIZC",
+   "titre": "Hamilton Beach Hamilton Beach Flip Belgian Waffle Maker with Non-Stick Dishwasher safe Removable Plates, Browning Control, PF",
+   "prix_affiche": 72.18
+  },
+  {
    "asin": "B0D1KQKZM2",
    "titre": "Cosori Cosori TurboBlaze Air Fryer, 9-in-1, 6 Qt, PFAS-Free Ceramic Coating | 90°-450°F, 5 Fan Speeds, Air Fry, Roast",
    "prix_affiche": 129.93
@@ -14175,6 +14420,11 @@
    "asin": "B0FH31CZSH",
    "titre": "eufy Security Anker eufy Security SoloCam S4, Solar Camera, Triple Lens, 4K, 360° Pan | 4K UHD, Bullet-PTZ Cam, 360° Coverag",
    "prix_affiche": 319.99
+  },
+  {
+   "asin": "B00IJYUZZ4",
+   "titre": "Honeywell Honeywell TH1110DV1009 Pro 1000 Non-Programmable Thermostat, White, Single Unit",
+   "prix_affiche": 70.52
   },
   {
    "asin": "B002HMWGPG",
@@ -14217,13 +14467,13 @@
    "prix_affiche": 189.98
   },
   {
-   "asin": "B07FNDHXK3",
-   "titre": "Brother Brother Original TN223C Standard Yield Cyan Toner Cartridge, Original Toner Replacement cartridges, Toner for",
+   "asin": "B07FNDFRMQ",
+   "titre": "Brother Brother Original TN223Y Standard Yield Yellow Toner Cartridge, Original Toner Replacement cartridges, Toner fo",
    "prix_affiche": 84.98
   },
   {
-   "asin": "B07FNDFRMQ",
-   "titre": "Brother Brother Original TN223Y Standard Yield Yellow Toner Cartridge, Original Toner Replacement cartridges, Toner fo",
+   "asin": "B07FNDHXK3",
+   "titre": "Brother Brother Original TN223C Standard Yield Cyan Toner Cartridge, Original Toner Replacement cartridges, Toner for",
    "prix_affiche": 84.98
   },
   {
@@ -14272,11 +14522,6 @@
    "prix_affiche": 32.86
   },
   {
-   "asin": "B0G2T46W65",
-   "titre": "LEGO LEGO Speed Champions Jaguar Project 7 & Land Rover Defender 77264 | Building Toy for Boys & Girls, Ages 10+, D",
-   "prix_affiche": 64.58
-  },
-  {
    "asin": "B0FXNBSK23",
    "titre": "G.I. Joe G.I. Joe Classified Series #217, Dusty & Coyote Sandstorm, Collectible 6 Inch Action Figure and Pet Set",
    "prix_affiche": 53.45
@@ -14305,6 +14550,11 @@
    "asin": "B0DNJSVGQJ",
    "titre": "Pokémon Pokemon Bath Towel with Hood for Kids Anime Changing Robe Cotton Poncho Towel (Multi, 10-13 Years)",
    "prix_affiche": 26.99
+  },
+  {
+   "asin": "B001KVZ6FW",
+   "titre": "Disney UP",
+   "prix_affiche": 24.95
   },
   {
    "asin": "B0DMWLM1ZK",
@@ -14787,6 +15037,16 @@
    "prix_affiche": 29.99
   },
   {
+   "asin": "B0GK22C1XY",
+   "titre": "Disney Zootopia 2 - Bilingual - BD/DVD Combo [Blu-ray]",
+   "prix_affiche": 22.97
+  },
+  {
+   "asin": "1423113462",
+   "titre": "Hyperion The Heroes of Olympus, Book One: The Lost Hero",
+   "prix_affiche": 13.86
+  },
+  {
    "asin": "B0CSH1H7BM",
    "titre": "Transformers Transformers Collaborative G.I. Joe x Transformers Autobot Kup Triple T 9-inch Action Figure, O-Ring 3.75-inch",
    "prix_affiche": 89.11
@@ -14912,21 +15172,6 @@
    "prix_affiche": 19.98
   },
   {
-   "asin": "B0DQV17P8H",
-   "titre": "PopSockets PopSockets Phone Grip for MagSafe, Magnetic Holder- One More Chapter | With Magnet, Removable, Kindle/iPhone/A",
-   "prix_affiche": 30.0
-  },
-  {
-   "asin": "B086PHS2V8",
-   "titre": "SENSARTE SENSARTE Nonstick Frying Pan Skillet, Swiss Granite Coating Omelette Pan, Healthy Stone Cookware Chef's Pan, P",
-   "prix_affiche": 29.99
-  },
-  {
-   "asin": "B01IUYUXP4",
-   "titre": "Lagostina Lagostina Moderna 12-pc Stainless Steel Cookware Set, Pots and Pan Set | Pots and pans set, induction cookware",
-   "prix_affiche": 199.99
-  },
-  {
    "asin": "B094P1C8YJ",
    "titre": "Asmodee Werewolves (Bilingual French/English Version)- A Game by Asmodee | Ages 10+ - 8 to 18 Players - 30 to 45 Minut",
    "prix_affiche": 10.76
@@ -14987,21 +15232,6 @@
    "prix_affiche": 28.79
   },
   {
-   "asin": "B08DK9PG4Z",
-   "titre": "Melissa & Doug Melissa & Doug Vroom & Zoom Interactive Wooden Dashboard Steering Wheel Pretend Play Driving Toy - FSC Certifi",
-   "prix_affiche": 64.1
-  },
-  {
-   "asin": "B0007L6M9A",
-   "titre": "Melissa & Doug Melissa & Doug Friendship Wooden Stamp Set With Colored Pencils | 16 Pieces, 9 Wooden Friendship Themed Stamps",
-   "prix_affiche": 12.7
-  },
-  {
-   "asin": "B0GYFV6VD8",
-   "titre": "Crayola Crayola 10 Count Washable Project Paint & Paintbrush Crayola Washable Kids Paint Set (10ct) & Paintbrush, Scho",
-   "prix_affiche": 9.4
-  },
-  {
    "asin": "B0FV2LQC1S",
    "titre": "Dr. Zitacne 560 Count Pimple Patches for Face, Hydrocolloid Acne Patches with Tea Tree Oil, Centella & Salicylic Acid, 6 P",
    "prix_affiche": 13.99
@@ -15045,76 +15275,6 @@
    "asin": "B0FQYLF5NV",
    "titre": "Nintendo Hyrule Warriors: Age of Imprisonment (CAN Version) - Physical Edition",
    "prix_affiche": 77.98
-  },
-  {
-   "asin": "1641774010",
-   "titre": "Mattel The Golden Thread: A History of the Western Tradition, Volume II: The Modern and Contemporary West (Volume 2)",
-   "prix_affiche": 133.51
-  },
-  {
-   "asin": "B0GQT48KR8",
-   "titre": "VTech VTech Count On Me Self-Checkout (English Version)",
-   "prix_affiche": 34.93
-  },
-  {
-   "asin": "B0D87Q157S",
-   "titre": "Play-Doh Play-Doh Blooming Flower Garden Toy Playset, Nature Pretend Play, Kids Arts & Crafts Ages 3+",
-   "prix_affiche": 23.53
-  },
-  {
-   "asin": "B0GH3CCDCS",
-   "titre": "PAW PATROL PAW Patrol The Dino Movie Skye Roaring Pup Pals Action Figures | 5-Inch Sound Activated Spinosaurus Toy, Blink",
-   "prix_affiche": 22.6
-  },
-  {
-   "asin": "B0G8J64978",
-   "titre": "Bitzee Bitzee KPop Demon Hunters HUNTR/X Interactive Toy & Digital Pet, Ages 5+ | Collect 13 Characters, Responds to",
-   "prix_affiche": 34.99
-  },
-  {
-   "asin": "B0HHCN5T5N",
-   "titre": "Pokémon Pokémon TCG: Mega Greninja ex League Battle Deck",
-   "prix_affiche": 62.72
-  },
-  {
-   "asin": "B0FK5S5RQN",
-   "titre": "Squishmallows SQDS - Medium Plush (10\" HugMees) (The Cat in The Hat - Thing 2) (CP of 6) (Polybagged)",
-   "prix_affiche": 16.83
-  },
-  {
-   "asin": "B0HC8L1DHS",
-   "titre": "Step2 Step2 Nutcracker Prince Paintable DIY Holiday Statue, 4-Foot Tall, White",
-   "prix_affiche": 69.97
-  },
-  {
-   "asin": "B0BZ6ZJ633",
-   "titre": "Bluey Bluey Bingo Toddler Boys Fleece Pullover Hoodie and Jogger Pants Outfit Set Orange/Gray 2T",
-   "prix_affiche": 39.86
-  },
-  {
-   "asin": "B0G2TGPS7S",
-   "titre": "Marvel Disney Jr. Series Marvel’s Iron Man and his Awesome Friends Ultimate Giant-Sized Armor Iron Jet Toy Set, 3-Inc",
-   "prix_affiche": 39.02
-  },
-  {
-   "asin": "B0CXPRLLZ8",
-   "titre": "SmartGames SmartGames - IQ Gears - 1 Player Logic Game | 120 Challenges Easy to Expert Progressive Play Ages 7 to Adults",
-   "prix_affiche": 17.96
-  },
-  {
-   "asin": "B0CQTLYGNJ",
-   "titre": "BRIO BRIO World – 36096 Dinosaur Battery Train | Toy Train for Kids Aged 3 Years Up",
-   "prix_affiche": 38.99
-  },
-  {
-   "asin": "B0CQTJR6MZ",
-   "titre": "BRIO BRIO World – 36098 Dinosaur Circle Set | Toy Train for Kids Aged 3 Years Up",
-   "prix_affiche": 39.23
-  },
-  {
-   "asin": "B003AVMUTU",
-   "titre": "BRIO BRIO Travel Train",
-   "prix_affiche": 27.31
   },
   {
    "asin": "B098Z6HYGV",
@@ -15235,6 +15395,11 @@
    "asin": "B08RYD6891",
    "titre": "Cetaphil Cetaphil Optimal Hydration Glow Face Cream, Hyaluronic Acid, 48g | 48hr hydration, niacinamide, sensitive & de",
    "prix_affiche": 17.86
+  },
+  {
+   "asin": "B0HKYKN8ZY",
+   "titre": "Mixa Mixa Panthenol Comfort Anti-Itching Cream | For Very Dry and Atopy-Prone Skin, Babies, Children, and Adults, w",
+   "prix_affiche": 14.99
   },
   {
    "asin": "B0HKY1YGC5",
@@ -15492,6 +15657,11 @@
    "prix_affiche": 139.99
   },
   {
+   "asin": "B0DMQ1QMVV",
+   "titre": "Amazon Amazon Echo Studio, Immersive spatial audio and Dolby Atmos, Designed for Alexa+, Graphite",
+   "prix_affiche": 239.99
+  },
+  {
    "asin": "1542000173",
    "titre": "Amazon Publishing Layla",
    "prix_affiche": 17.31
@@ -15649,7 +15819,7 @@
   {
    "asin": "B00EJISE6Q",
    "titre": "Invicta INVICTA Men's 14879 Specialty Chronograph Silver Grey Dial Gunmetal Ion-Plated Stainless Steel Watch",
-   "prix_affiche": 97.31
+   "prix_affiche": 97.3
   },
   {
    "asin": "B07TGFFTLL",
@@ -15660,6 +15830,11 @@
    "asin": "B0BWPC23MC",
    "titre": "Tissot Tissot T-Race, Swiss Quartz Chronograph, 45mm, Blue Dial, Men's Watch",
    "prix_affiche": 636.0
+  },
+  {
+   "asin": "B01MQXJC20",
+   "titre": "Wolverine Wolverine Men's Loader 6\" Soft Toe Wedge Work Boot, Brown, 11 M US",
+   "prix_affiche": 194.87
   },
   {
    "asin": "1938340841",
@@ -15812,6 +15987,11 @@
    "prix_affiche": 3.97
   },
   {
+   "asin": "B07S362RDQ",
+   "titre": "Blue Buffalo Blue Buffalo Life Protection Formula Healthy Weight Adult Dry Dog Food, Chicken & Brown Rice, Supports Immunit",
+   "prix_affiche": 54.38
+  },
+  {
    "asin": "B0FNWFYD13",
    "titre": "AUSCAT AUSCAT Cat Scratching Post, Cardboard Cat Scratchers for Indoor Cats, 69 cm L-Shape Cat Scratching Pad with Tw",
    "prix_affiche": 27.99
@@ -15870,11 +16050,6 @@
    "asin": "B07815PXR6",
    "titre": "Under Armour Under Armour mens Sportstyle Left Chest Short-Sleeve T-Shirt , Steel Light Heather (036)/Black , Large",
    "prix_affiche": 22.5
-  },
-  {
-   "asin": "B0916FRF4M",
-   "titre": "Everlast Everlast mens Everlast Men's Athletic Gym Tshirt Pajama Top, Gray, X-Large US",
-   "prix_affiche": 20.0
   },
   {
    "asin": "B0FKJYNXRY",
