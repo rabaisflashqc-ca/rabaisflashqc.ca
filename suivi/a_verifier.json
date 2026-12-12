@@ -1,10 +1,15 @@
 {
- "genere": "2026-12-12T02:37+00:00",
+ "genere": "2026-12-12T03:40+00:00",
  "produits": [
   {
    "asin": "B0B729HMJY",
    "titre": "Clinique Clinique Smart Clinical Repair Wrinkle Correcting Face Cream With Hyaluronic Acid + Peptides | Anti-Aging + Hy",
    "prix_affiche": 46.8
+  },
+  {
+   "asin": "B0DFWM9K9N",
+   "titre": "Clinique Clinique Smart Clinical Repair Overnight Recovery Cream + Mask",
+   "prix_affiche": 49.8
   },
   {
    "asin": "B0G591P99B",
@@ -72,6 +77,11 @@
    "prix_affiche": 549.99
   },
   {
+   "asin": "B09JZ18GLJ",
+   "titre": "wavytalk Wavytalk Hair Dryer with Diffuser, Blown Away Ionic Blow Dryer | 1875W Fast Drying, 3 Attachments for All Hair",
+   "prix_affiche": 39.98
+  },
+  {
    "asin": "B0B88TZ9XL",
    "titre": "Kate Spade New York kate spade new york Make It Pop Gold Floral Decorative Box | stainless steel with enamel, goldplate finish | 1",
    "prix_affiche": 56.01
@@ -117,6 +127,11 @@
    "prix_affiche": 26.6
   },
   {
+   "asin": "B086BZ2PCV",
+   "titre": "Flexitol Flexitol Scalp Relief Serum for Dry and Itchy Scalp – Best Treatment, Moisturiser (60ml)",
+   "prix_affiche": 10.24
+  },
+  {
    "asin": "B0FJSNWNLW",
    "titre": "grace & stella grace and stella Eye Roller with Cooling Metal Rollerball - Under Eye Cream for Dark Circles - With Caffeine a",
    "prix_affiche": 9.45
@@ -147,24 +162,24 @@
    "prix_affiche": 33.6
   },
   {
-   "asin": "B093FGVX5M",
-   "titre": "Clinique Clinique Moisture Surge 100H Auto-Replenishing Hydrator Oil Free Face Moisturizer With Hyaluronic Acid For All",
-   "prix_affiche": 58.1
-  },
-  {
    "asin": "B094RDG1JH",
    "titre": "Clinique Clinique All About Clean 2-in-1 Cleansing + Exfoliating Jelly, Face Cleanser & Exfoliator With Salicylic Acid",
    "prix_affiche": 30.1
   },
   {
-   "asin": "B005FD707S",
-   "titre": "Clinique Clinique 7 Day Daily Gentle Face Exfoliator Lightweight Scrub Cream With Silica For All Skin Types, 100ml",
-   "prix_affiche": 26.6
+   "asin": "B093FGVX5M",
+   "titre": "Clinique Clinique Moisture Surge 100H Auto-Replenishing Hydrator Oil Free Face Moisturizer With Hyaluronic Acid For All",
+   "prix_affiche": 58.1
   },
   {
    "asin": "B000UJHB4Y",
    "titre": "Clinique Clinique All About Eyes Rich Eye Cream For Dark Circles With Hyaluronic Acid | Hydrating, Brightening + Depuff",
    "prix_affiche": 35.7
+  },
+  {
+   "asin": "B005FD707S",
+   "titre": "Clinique Clinique 7 Day Daily Gentle Face Exfoliator Lightweight Scrub Cream With Silica For All Skin Types, 100ml",
+   "prix_affiche": 26.6
   },
   {
    "asin": "B0016LU1BK",
@@ -177,6 +192,11 @@
    "prix_affiche": 19.6
   },
   {
+   "asin": "B000Q34RLY",
+   "titre": "Clinique Clinique Aromatics Elixir Eau de Parfum Spray | Notes of Bulgarian Rose, Ylang Ylang, Patchouli, Jasmine + Vet",
+   "prix_affiche": 37.8
+  },
+  {
    "asin": "B00BNAQDVG",
    "titre": "Clinique Clinique All About Clean Liquid Facial Soap | Gentle Face Cleanser For Oily Skin | Type 3 & 4 Face Wash | Step",
    "prix_affiche": 26.6
@@ -187,19 +207,14 @@
    "prix_affiche": 38.5
   },
   {
-   "asin": "B000Q34RLY",
-   "titre": "Clinique Clinique Aromatics Elixir Eau de Parfum Spray | Notes of Bulgarian Rose, Ylang Ylang, Patchouli, Jasmine + Vet",
-   "prix_affiche": 37.8
+   "asin": "B000ALBLXE",
+   "titre": "Clinique Clinique Stay-Matte Sheer Pressed Face Powder For Oily Skin, Stay Neutral",
+   "prix_affiche": 36.4
   },
   {
    "asin": "B000WZCA6U",
    "titre": "Clinique Clinique Take The Day Off Makeup Remover For Lids, Lashes and Lips, 125ml",
    "prix_affiche": 24.5
-  },
-  {
-   "asin": "B000ALBLXE",
-   "titre": "Clinique Clinique Stay-Matte Sheer Pressed Face Powder For Oily Skin, Stay Neutral",
-   "prix_affiche": 36.4
   },
   {
    "asin": "B008IBDY74",
@@ -212,19 +227,14 @@
    "prix_affiche": 57.4
   },
   {
-   "asin": "B01DZ7C502",
-   "titre": "grace & stella grace & stella Award Winning Under Eye Mask - Gifts for Her - Birthday Gifts for Women - Gel Eye Patches for D",
-   "prix_affiche": 19.45
-  },
-  {
    "asin": "B0D9PMVR92",
    "titre": "grace & stella grace & stella Under Eye Brightener Roller - Airplane Travel Essentials - Travel Size Toiletries - Retinol & C",
    "prix_affiche": 9.7
   },
   {
-   "asin": "B0BWB1DQ5T",
-   "titre": "grace & stella grace & stella Award Winning Hyaluronic Acid Serum for Face (50ml) Hydrating Hyaluronic Acid - Acide Hyaluroni",
-   "prix_affiche": 13.95
+   "asin": "B01DZ7C502",
+   "titre": "grace & stella grace & stella Award Winning Under Eye Mask - Gifts for Her - Birthday Gifts for Women - Gel Eye Patches for D",
+   "prix_affiche": 19.45
   },
   {
    "asin": "B07FF1NMJG",
@@ -272,9 +282,9 @@
    "prix_affiche": 26.6
   },
   {
-   "asin": "B09KCNRMB7",
-   "titre": "Clinique Clinique High Impact Waterproof Mascara, Black",
-   "prix_affiche": 26.6
+   "asin": "B0DLKL8235",
+   "titre": "The Body Shop The Body Shop Ginger Scalp Serum, Dry and Flaky Scalp Treatment, Vegan, 1.69 fl oz",
+   "prix_affiche": 17.88
   },
   {
    "asin": "B0CLTKGWQX",
@@ -407,16 +417,6 @@
    "prix_affiche": 69.99
   },
   {
-   "asin": "B0777FLXKP",
-   "titre": "FZ FANTASTIC ZONE Mens Winter Hat Warm Beanie Knit Scarf Touchscreen Gloves Set for Men Women | Men's Skullies & Beanies Caps, F",
-   "prix_affiche": 19.99
-  },
-  {
-   "asin": "B0D9N37GTP",
-   "titre": "DREAM PAIRS DREAM PAIRS Women's Winter Snow Boots Comfortable,Tan,8.5 | Non-Slip,Warm Cozy Fur,Insulated,Lace Up,for Outdo",
-   "prix_affiche": 59.99
-  },
-  {
    "asin": "B0HDW41TZ7",
    "titre": "Dyson Limited edition Dyson Airstrait™ straightener in Plum and Copper | Hair Straightener",
    "prix_affiche": 549.99
@@ -447,9 +447,9 @@
    "prix_affiche": 36.0
   },
   {
-   "asin": "B08TPCHYLW",
-   "titre": "Lancôme Lancôme Lash Idôle Lash-Lifting & Volumizing Mascara, Smudge-Proof",
-   "prix_affiche": 33.2
+   "asin": "B0DJCQZS9J",
+   "titre": "Lancôme Lancôme Tonique Confort",
+   "prix_affiche": 65.6
   },
   {
    "asin": "B07NRB4NB6",
@@ -457,9 +457,9 @@
    "prix_affiche": 88.0
   },
   {
-   "asin": "B0DJCQZS9J",
-   "titre": "Lancôme Lancôme Tonique Confort",
-   "prix_affiche": 65.6
+   "asin": "B08TPCHYLW",
+   "titre": "Lancôme Lancôme Lash Idôle Lash-Lifting & Volumizing Mascara, Smudge-Proof",
+   "prix_affiche": 33.2
   },
   {
    "asin": "B08F9ZQ52X",
@@ -467,14 +467,19 @@
    "prix_affiche": 152.0
   },
   {
+   "asin": "B00BNAQ5GO",
+   "titre": "Lancôme Lancôme Crème Mousse Confort Foaming Facial Cleanser - Comforting Cream Cleanser & Makeup Remover - With Roseh",
+   "prix_affiche": 40.0
+  },
+  {
    "asin": "B0968HWQBW",
    "titre": "Lancôme Lancôme Lash Idôle Lash-Lifting & Volumizing Mascara, Smudge-Proof",
    "prix_affiche": 19.2
   },
   {
-   "asin": "B00BNAQ5GO",
-   "titre": "Lancôme Lancôme Crème Mousse Confort Foaming Facial Cleanser - Comforting Cream Cleanser & Makeup Remover - With Roseh",
-   "prix_affiche": 40.0
+   "asin": "B0DM3NBKNH",
+   "titre": "Lancôme Lancôme Génifique Ultimate Dual Recovery Face Serum, Anti-Aging Serum",
+   "prix_affiche": 92.0
   },
   {
    "asin": "B01GR1M1TS",
@@ -497,14 +502,14 @@
    "prix_affiche": 40.0
   },
   {
-   "asin": "B0CTL1YPTJ",
-   "titre": "Lancôme Lancôme Hypnôse Drama Extreme Volumizing Mascara - Up to 17x More Volume - Up to 24HR Wear - Ultra Black",
-   "prix_affiche": 36.0
-  },
-  {
    "asin": "B081CJ98TR",
    "titre": "Lancôme Lancôme Advanced Génifique Face Serum - Radiance-Boosting Hyaluronic Acid Serum Made with Vitamin C to Brighte",
    "prix_affiche": 216.0
+  },
+  {
+   "asin": "B0CTL1YPTJ",
+   "titre": "Lancôme Lancôme Hypnôse Drama Extreme Volumizing Mascara - Up to 17x More Volume - Up to 24HR Wear - Ultra Black",
+   "prix_affiche": 36.0
   },
   {
    "asin": "B01HWSHEOM",
@@ -527,9 +532,9 @@
    "prix_affiche": 57.6
   },
   {
-   "asin": "B000UB23YK",
-   "titre": "Lancôme Lancôme Définicils High Definition Mascara, Black - Full Size",
-   "prix_affiche": 36.0
+   "asin": "B0CVNPTGLV",
+   "titre": "Lancôme Lancôme Hydra Zen Moisturizer - Hydrating & Soothing Face Cream with Hyaluronic Acid (50ml)",
+   "prix_affiche": 57.6
   },
   {
    "asin": "B09NYJFF16",
@@ -537,14 +542,14 @@
    "prix_affiche": 40.0
   },
   {
-   "asin": "B0CVNPTGLV",
-   "titre": "Lancôme Lancôme Hydra Zen Moisturizer - Hydrating & Soothing Face Cream with Hyaluronic Acid (50ml)",
-   "prix_affiche": 57.6
-  },
-  {
    "asin": "B071GC2JHX",
    "titre": "Lancôme Lancôme​ Tonique Douceur Face Toner - Soothing & Refreshing Skin - With Skin-Softening Distilled Flower-Water",
    "prix_affiche": 65.6
+  },
+  {
+   "asin": "B000UB23YK",
+   "titre": "Lancôme Lancôme Définicils High Definition Mascara, Black - Full Size",
+   "prix_affiche": 36.0
   },
   {
    "asin": "B00B67GDGG",
@@ -555,11 +560,6 @@
    "asin": "B00G40FJH4",
    "titre": "Lancôme Lancôme La Base Pro Perfecting & Smoothing Makeup Base - Oil-Free",
    "prix_affiche": 45.6
-  },
-  {
-   "asin": "B002L3MPK2",
-   "titre": "Lancôme Lancôme Tresor Scented Body Lotion - Smoothes, Illuminates & Hydrates Skin - With Rose, Lilac & Apricot Blosso",
-   "prix_affiche": 56.0
   },
   {
    "asin": "B06X9DFBNK",
@@ -622,6 +622,11 @@
    "prix_affiche": 39.99
   },
   {
+   "asin": "B0D46SH7QG",
+   "titre": "Grilliance 27pcs Griddle Accessories Kit for Blackstone, Professional Hibachi Flat Top Grill Tools, Enlarged Spatula Gift",
+   "prix_affiche": 39.99
+  },
+  {
    "asin": "B08PHXQLQ2",
    "titre": "Botanic Hearth Botanic Hearth Rosemary Mint Shampoo & Conditioner Set 16 fl oz Each | With Rosemary, Mint & Biotin | Non-Grea",
    "prix_affiche": 29.99
@@ -655,6 +660,11 @@
    "asin": "B07YST59CJ",
    "titre": "STAUB STAUB La Cocotte 5.25 L Enameled Cast Iron Dutch Oven, White Truffle, Round | Made in France, Self-Basting Lid",
    "prix_affiche": 292.49
+  },
+  {
+   "asin": "B07PJ7FKTK",
+   "titre": "Cake Beauty Cake Beauty Curl Defining Cream, The Curl Friend - Moisturizes and Defines Curls – For Frizz Control & Detangl",
+   "prix_affiche": 11.94
   },
   {
    "asin": "B0FBYK7416",
@@ -800,6 +810,11 @@
    "asin": "B0DCH8LG5V",
    "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Matte Black | By De'Longhi. Stylish compact one-tou",
    "prix_affiche": 94.0
+  },
+  {
+   "asin": "B0B952MKRQ",
+   "titre": "Amazon Fire TV Cube with 2-Year Protection Plan",
+   "prix_affiche": 139.98
   },
   {
    "asin": "B07V6V7C9D",
@@ -1062,6 +1077,11 @@
    "prix_affiche": 74.2
   },
   {
+   "asin": "B0BT8BY881",
+   "titre": "Playmobil Playmobil Tactical Unit - All-Terrain Vehicle",
+   "prix_affiche": 74.2
+  },
+  {
    "asin": "B0CK24N6WR",
    "titre": "Playmobil Playmobil My Figures: Fire Rescue",
    "prix_affiche": 20.2
@@ -1105,11 +1125,6 @@
    "asin": "B0FHBVS6GC",
    "titre": "JBL JBL Bar 500MK2-5.1 Channel soundbar System with Dolby Atmos, MultiBeam 3.0 & PureVoice 2.0, 750W with 10\" Sub,",
    "prix_affiche": 599.98
-  },
-  {
-   "asin": "B0DJ19581W",
-   "titre": "LEGO LEGO Creator 3 in 1 Playful Cat Toy - Building Toy with 3 Building Options, Cat, Dog, or Pigeon - Animal Figur",
-   "prix_affiche": 20.28
   },
   {
    "asin": "B0CTKVBKKV",
@@ -1234,7 +1249,12 @@
   {
    "asin": "B0BCMDJMHZ",
    "titre": "Hot Wheels Hot Wheels Barbie RC Corvette from the Movie, Remote-Control Toy Car | Battery-Operated Full-Function RC Vehic",
-   "prix_affiche": 39.99
+   "prix_affiche": 39.98
+  },
+  {
+   "asin": "B09WX9KT3S",
+   "titre": "Hasbro Guess Who? Board Game Original Guessing Game, Easy to Load Frame, Double-Sided Character Sheet, 2 Player Board",
+   "prix_affiche": 16.78
   },
   {
    "asin": "B00EX5K23S",
@@ -1292,11 +1312,6 @@
    "prix_affiche": 64.99
   },
   {
-   "asin": "B0FPRNCXKB",
-   "titre": "Rockstar Games Red Dead Redemption (English Only) Nintendo Switch",
-   "prix_affiche": 29.98
-  },
-  {
    "asin": "B0FK5R64ZF",
    "titre": "Squishmallows Squishmallows Original 12in Marvel Miles Morales Plush (Medium-Sized)",
    "prix_affiche": 20.9
@@ -1320,6 +1335,11 @@
    "asin": "B0DRW5TL43",
    "titre": "LEGO LEGO Speed Champions Porsche 911 GT3 RS Super Car Toy - Model Kit & Pretend Play Toy for Boys & Girls, Ages 9+",
    "prix_affiche": 25.52
+  },
+  {
+   "asin": "1338603450",
+   "titre": "Klutz LEGO® Gear Bots",
+   "prix_affiche": 25.48
   },
   {
    "asin": "B0FJZ2FVM4",
@@ -1427,6 +1447,11 @@
    "prix_affiche": 13.42
   },
   {
+   "asin": "B088CJ143C",
+   "titre": "Oral-B Oral-B iO Gum & Sensitive Replacement Brush Heads, Electric Toothbrush Heads for Gentle Cleaning & Sensitive G",
+   "prix_affiche": 29.97
+  },
+  {
    "asin": "B0CHBMZXMH",
    "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz/530mL, Passion Fruit, BC151PRC | Cordless travel design, BlastBla",
    "prix_affiche": 44.98
@@ -1472,9 +1497,9 @@
    "prix_affiche": 91.17
   },
   {
-   "asin": "B0FMS8BW3K",
-   "titre": "LEGO LEGO Technic NASA Artemis Space Launch System Rocket 42221 | Building Toys for Boys & Girls, Ages 9+, STEM Lea",
-   "prix_affiche": 60.78
+   "asin": "B0G2T3S9RN",
+   "titre": "LEGO LEGO Creator 3 in 1 Music Decor Piano with Cat 31392 | Building Toys for Girls & Boys, Ages 9+, 3 Building Opt",
+   "prix_affiche": 53.17
   },
   {
    "asin": "B0CJ34NTCT",
@@ -1527,19 +1552,9 @@
    "prix_affiche": 35.0
   },
   {
-   "asin": "B0DRW62VRP",
-   "titre": "LEGO LEGO Friends Plant Café & Flower Shop Pretend Play Building Toy - Playset with 4 Minidolls and Cat Toy for Cre",
-   "prix_affiche": 62.38
-  },
-  {
    "asin": "B0F8Q57C9H",
    "titre": "Banvih Kids Tactical Vest Set for Nerf, Foam Dart Blaster, Stocking Stuffer | 6-Piece Set with 30 Darts, Goggles, Mas",
    "prix_affiche": 28.79
-  },
-  {
-   "asin": "B08DK9PG4Z",
-   "titre": "Melissa & Doug Melissa & Doug Vroom & Zoom Interactive Wooden Dashboard Steering Wheel Pretend Play Driving Toy - FSC Certifi",
-   "prix_affiche": 64.1
   },
   {
    "asin": "B0GYFV6VD8",
@@ -1602,14 +1617,14 @@
    "prix_affiche": 51.99
   },
   {
-   "asin": "B0FMYZ1H2L",
-   "titre": "LEGO LEGO Star Wars Yoda Bust 75438 | Building Sets for Adults, Ages 18+, Collectible Model for Display, Bedroom &",
-   "prix_affiche": 36.39
-  },
-  {
    "asin": "B0GHRQP1B6",
    "titre": "LEGO LEGO Star Wars TIE Advanced Mini-Build Party Favors - Basket Stuffer for Easter - Loot & Goodie Bag Fillers fo",
    "prix_affiche": 4.79
+  },
+  {
+   "asin": "B0FMYZ1H2L",
+   "titre": "LEGO LEGO Star Wars Yoda Bust 75438 | Building Sets for Adults, Ages 18+, Collectible Model for Display, Bedroom &",
+   "prix_affiche": 36.39
   },
   {
    "asin": "B0DRW66D15",
@@ -1625,11 +1640,6 @@
    "asin": "B0GC4XP6S2",
    "titre": "Hot Wheels ​Hot Wheels City Mega Loop Car Wash Playset & Color Shifters Vehicle | Track Set with 1:64 Scale Vehicle that",
    "prix_affiche": 47.85
-  },
-  {
-   "asin": "B0FGFM22K3",
-   "titre": "Barbie Barbie Fashionistas Doll 246 with Black Hair, Leopard Themed Outfit | Wearing Pink Leopard Print Strapless Dre",
-   "prix_affiche": 9.59
   },
   {
    "asin": "B00C3MXOSS",
@@ -1689,7 +1699,7 @@
   {
    "asin": "B0G7LPPZFK",
    "titre": "Playmobil PLAYMOBIL Large Tractor with Potato Harvester",
-   "prix_affiche": 76.65
+   "prix_affiche": 77.13
   },
   {
    "asin": "B0FJZGYY2K",
@@ -1752,6 +1762,11 @@
    "prix_affiche": 29.86
   },
   {
+   "asin": "B0DRW5M6XK",
+   "titre": "LEGO LEGO Botanicals Hibiscus Flower Building Set - Artificial Plant & Flower Building Blocks for Women & Men, Ages",
+   "prix_affiche": 76.49
+  },
+  {
    "asin": "B0CBQRXNVW",
    "titre": "Fisher-Price Fisher-Price Glow and Grow Kick & Play Piano Gym, Blue | Baby Playmat, 10 Linkable Toys, Removable Piano, Musi",
    "prix_affiche": 54.97
@@ -1767,9 +1782,59 @@
    "prix_affiche": 21.99
   },
   {
-   "asin": "B09JZ18GLJ",
-   "titre": "wavytalk Wavytalk Hair Dryer with Diffuser, Blown Away Ionic Blow Dryer | 1875W Fast Drying, 3 Attachments for All Hair",
-   "prix_affiche": 39.98
+   "asin": "B0BWB1DQ5T",
+   "titre": "grace & stella grace & stella Award Winning Hyaluronic Acid Serum for Face (50ml) Hydrating Hyaluronic Acid - Acide Hyaluroni",
+   "prix_affiche": 13.95
+  },
+  {
+   "asin": "B09KCNRMB7",
+   "titre": "Clinique Clinique High Impact Waterproof Mascara, Black",
+   "prix_affiche": 26.6
+  },
+  {
+   "asin": "B0777FLXKP",
+   "titre": "FZ FANTASTIC ZONE Mens Winter Hat Warm Beanie Knit Scarf Touchscreen Gloves Set for Men Women | Men's Skullies & Beanies Caps, F",
+   "prix_affiche": 19.99
+  },
+  {
+   "asin": "B0D9N37GTP",
+   "titre": "DREAM PAIRS DREAM PAIRS Women's Winter Snow Boots Comfortable,Tan,8.5 | Non-Slip,Warm Cozy Fur,Insulated,Lace Up,for Outdo",
+   "prix_affiche": 59.99
+  },
+  {
+   "asin": "B002L3MPK2",
+   "titre": "Lancôme Lancôme Tresor Scented Body Lotion - Smoothes, Illuminates & Hydrates Skin - With Rose, Lilac & Apricot Blosso",
+   "prix_affiche": 56.0
+  },
+  {
+   "asin": "B0DJ19581W",
+   "titre": "LEGO LEGO Creator 3 in 1 Playful Cat Toy - Building Toy with 3 Building Options, Cat, Dog, or Pigeon - Animal Figur",
+   "prix_affiche": 20.28
+  },
+  {
+   "asin": "B0FPRNCXKB",
+   "titre": "Rockstar Games Red Dead Redemption (English Only) Nintendo Switch",
+   "prix_affiche": 29.98
+  },
+  {
+   "asin": "B0FMS8BW3K",
+   "titre": "LEGO LEGO Technic NASA Artemis Space Launch System Rocket 42221 | Building Toys for Boys & Girls, Ages 9+, STEM Lea",
+   "prix_affiche": 60.78
+  },
+  {
+   "asin": "B0DRW62VRP",
+   "titre": "LEGO LEGO Friends Plant Café & Flower Shop Pretend Play Building Toy - Playset with 4 Minidolls and Cat Toy for Cre",
+   "prix_affiche": 62.38
+  },
+  {
+   "asin": "B08DK9PG4Z",
+   "titre": "Melissa & Doug Melissa & Doug Vroom & Zoom Interactive Wooden Dashboard Steering Wheel Pretend Play Driving Toy - FSC Certifi",
+   "prix_affiche": 64.1
+  },
+  {
+   "asin": "B0FGFM22K3",
+   "titre": "Barbie Barbie Fashionistas Doll 246 with Black Hair, Leopard Themed Outfit | Wearing Pink Leopard Print Strapless Dre",
+   "prix_affiche": 9.59
   },
   {
    "asin": "B07TF8DLSB",
@@ -1782,11 +1847,6 @@
    "prix_affiche": 499.98
   },
   {
-   "asin": "B0DLKL8235",
-   "titre": "The Body Shop The Body Shop Ginger Scalp Serum, Dry and Flaky Scalp Treatment, Vegan, 1.69 fl oz",
-   "prix_affiche": 17.88
-  },
-  {
    "asin": "B09FVCJH5H",
    "titre": "FRAMAR FRAMAR Wet Hair Brush for Women, Vented Hair Brush, Curved Detangler, Black | Professional Vent Brush Cuts Dry",
    "prix_affiche": 14.99
@@ -1797,16 +1857,6 @@
    "prix_affiche": 18.99
   },
   {
-   "asin": "B07PJ7FKTK",
-   "titre": "Cake Beauty Cake Beauty Curl Defining Cream, The Curl Friend - Moisturizes and Defines Curls – For Frizz Control & Detangl",
-   "prix_affiche": 11.94
-  },
-  {
-   "asin": "B0B952MKRQ",
-   "titre": "Amazon Fire TV Cube with 2-Year Protection Plan",
-   "prix_affiche": 139.98
-  },
-  {
    "asin": "B0D6JKTRHP",
    "titre": "SEGA Sonic X Shadow Generations - Nintendo Switch",
    "prix_affiche": 36.52
@@ -1815,11 +1865,6 @@
    "asin": "B0F1J12B7J",
    "titre": "Bissell BISSELL PowerClean FurFinder 200W Self-Standing Cordless Vacuum, 4052B | Pet Proven Certified, Tangle-Free Bru",
    "prix_affiche": 179.99
-  },
-  {
-   "asin": "1338603450",
-   "titre": "Klutz LEGO® Gear Bots",
-   "prix_affiche": 25.48
   },
   {
    "asin": "B09D14YFR9",
@@ -1850,11 +1895,6 @@
    "asin": "B0FY9L68CK",
    "titre": "Columbia Columbia Mens Whirlibird V Interchange Jacket, Red Oxide, Shark, Medium",
    "prix_affiche": 217.49
-  },
-  {
-   "asin": "B0DM3NBKNH",
-   "titre": "Lancôme Lancôme Génifique Ultimate Dual Recovery Face Serum, Anti-Aging Serum",
-   "prix_affiche": 92.0
   },
   {
    "asin": "B0DM3MQ1MH",
@@ -1947,11 +1987,6 @@
    "prix_affiche": 17.99
   },
   {
-   "asin": "B088CJ143C",
-   "titre": "Oral-B Oral-B iO Gum & Sensitive Replacement Brush Heads, Electric Toothbrush Heads for Gentle Cleaning & Sensitive G",
-   "prix_affiche": 29.97
-  },
-  {
    "asin": "B0DQY88QNZ",
    "titre": "Hot Wheels Hot Wheels Stunt Track Mid-Air Crash and 1:64 Scale Die-Cast Toy Car | Toy Car Track Set with Motorized Booste",
    "prix_affiche": 52.63
@@ -2002,11 +2037,6 @@
    "prix_affiche": 89.97
   },
   {
-   "asin": "B0DFWM9K9N",
-   "titre": "Clinique Clinique Smart Clinical Repair Overnight Recovery Cream + Mask",
-   "prix_affiche": 73.5
-  },
-  {
    "asin": "B0CLR8C2PV",
    "titre": "Columbia Columbia Men's Glennaker Lake II Rain Jacket, Mountain Blue/Collegiate Navy, Large",
    "prix_affiche": 44.87
@@ -2045,11 +2075,6 @@
    "asin": "B0B29H41JK",
    "titre": "Squishmallows SQUISHMALLOWS - Small Plush - 8\" - Style 6",
    "prix_affiche": 13.18
-  },
-  {
-   "asin": "B09WX9KT3S",
-   "titre": "Hasbro Guess Who? Board Game Original Guessing Game, Easy to Load Frame, Double-Sided Character Sheet, 2 Player Board",
-   "prix_affiche": 16.78
   },
   {
    "asin": "B000E9DPCW",
@@ -2125,11 +2150,6 @@
    "asin": "B07PBXRJ7G",
    "titre": "Melissa & Doug Melissa & Doug Dust Sweep Mop 6-Piece Wooden Cleaning Toy Set | 6 Pcs, Cleaning Pretend Play, Wooden Broom, Mo",
    "prix_affiche": 39.97
-  },
-  {
-   "asin": "B086BZ2PCV",
-   "titre": "Flexitol Flexitol Scalp Relief Serum for Dry and Itchy Scalp – Best Treatment, Moisturiser (60ml)",
-   "prix_affiche": 10.24
   },
   {
    "asin": "B0CYDD9BRT",
@@ -10495,11 +10515,6 @@
    "asin": "B0F34MDJF2",
    "titre": "Under Armour Under Armour Men's Ascend Running Shoes, (001) Black/Black/White, 10.5, US | Lightweight, comfortable and read",
    "prix_affiche": 56.51
-  },
-  {
-   "asin": "B0BT8BY881",
-   "titre": "Playmobil Playmobil Tactical Unit - All-Terrain Vehicle",
-   "prix_affiche": 74.2
   },
   {
    "asin": "B0DPRD96BP",
