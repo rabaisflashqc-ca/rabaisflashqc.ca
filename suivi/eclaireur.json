@@ -1,12 +1,12 @@
 {
- "date": "2026-12-11T23:46-04:00",
+ "date": "2026-12-12T00:36-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-12-05T04:19:10+00:00",
-    "2026-12-05T05:50:11+00:00"
+    "2026-12-05T05:50:11+00:00",
+    "2026-12-05T13:07:15+00:00"
    ],
    [
     "2026-12-11T16:53:25+00:00",
@@ -14,8 +14,8 @@
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   31,
-   31,
+   30,
+   30,
    [
     "2026-12-06T06:25:19+00:00",
     "2026-12-06T06:53:51+00:00"
@@ -39,7 +39,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   27,
+   28,
    [
     "2026-12-03T19:17:03+00:00",
     "2026-12-04T05:22:49+00:00"
@@ -86,7 +86,7 @@
    ]
   ],
   "avant_filtre_date": 142,
-  "apres_filtre_date": 47
+  "apres_filtre_date": 46
  },
  "items": [
   {
@@ -347,7 +347,7 @@
    "price": 31.5,
    "was": 45.0,
    "votes": 10,
-   "posts": 23,
+   "posts": 24,
    "time": "2026-12-11T03:10:07+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-yeti-rambler-20-oz-vacuum-insulated-tumbler-w-magslider-lid-sale-31-50-45-2836329/",
    "asin": "B0GVZ94637",
@@ -486,6 +486,24 @@
    "img": "/img/p/B0G8J62MT6.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-logitech-m330-silent-mouse-17-99-2836396/",
+   "title": "Logitech M330 Silent Mouse $17.99",
+   "price": 17.99,
+   "was": 29.99,
+   "votes": 7,
+   "posts": 9,
+   "time": "2026-12-11T16:53:25+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-logitech-m330-silent-mouse-17-99-2836396/",
+   "asin": "B01JPOLKDW",
+   "pct": 40,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B01JPOLKDW?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B01JPOLKDW.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-monster-jam-all-stars-monster-trucks-1-64-scale-4-pack-15-82-24-83-2836085/",
    "title": "Monster Jam All Stars Monster Trucks, 1:64 Scale, 4-Pack - $15.82 (was $24.83)",
    "price": 15.82,
@@ -520,24 +538,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B084CJJRBW.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-logitech-m330-silent-mouse-17-99-2836396/",
-   "title": "Logitech M330 Silent Mouse $17.99",
-   "price": 17.99,
-   "was": 29.99,
-   "votes": 6,
-   "posts": 8,
-   "time": "2026-12-11T16:53:25+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-logitech-m330-silent-mouse-17-99-2836396/",
-   "asin": "B01JPOLKDW",
-   "pct": 40,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B01JPOLKDW?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B01JPOLKDW.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-graco-4ever-car-seat-299-99-255-completion-discount-2835621/",
@@ -772,24 +772,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B08GLJXYWP.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-2-story-metal-pet-playpen-67-99-2835570/",
-   "title": "2-Story Metal Pet Playpen @ $67.99",
-   "price": 67.99,
-   "was": 97.99,
-   "votes": 1,
-   "posts": 5,
-   "time": "2026-12-05T04:19:10+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-2-story-metal-pet-playpen-67-99-2835570/",
-   "asin": "B07BLYMG6C",
-   "pct": 31,
-   "cat": "animaux",
-   "link": "https://www.amazon.ca/dp/B07BLYMG6C?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B07BLYMG6C.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-lego-speed-champions-f1-academy-race-car-77258-201-pieces-23-72-32-off-2835585/",
