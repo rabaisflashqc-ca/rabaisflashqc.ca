@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12T04:13-04:00",
+ "date": "2026-12-12T06:18-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -102,7 +102,7 @@
    "pct": 40,
    "cat": "enfants",
    "link": "https://www.amazon.ca/dp/B0G2T5PP7W?tag=coupdecoeurqc-20",
-   "deja": true,
+   "deja": false,
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0G2T5PP7W.jpg"
@@ -246,7 +246,7 @@
    "pct": 26,
    "cat": "mode",
    "link": "https://www.amazon.ca/dp/B0GY8XVCYX?tag=coupdecoeurqc-20",
-   "deja": true,
+   "deja": false,
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0GY8XVCYX.jpg"
@@ -606,7 +606,7 @@
    "pct": 41,
    "cat": "maison",
    "link": "https://www.amazon.ca/dp/B0DTBPNNLB?tag=coupdecoeurqc-20",
-   "deja": true,
+   "deja": false,
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0DTBPNNLB.jpg"
@@ -732,7 +732,7 @@
    "pct": 40,
    "cat": "enfants",
    "link": "https://www.amazon.ca/dp/B0G2T5PP7W?tag=coupdecoeurqc-20",
-   "deja": true,
+   "deja": false,
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0G2T5PP7W.jpg"
@@ -768,10 +768,28 @@
    "pct": 32,
    "cat": "enfants",
    "link": "https://www.amazon.ca/dp/B0FMYYFBQ2?tag=coupdecoeurqc-20",
-   "deja": true,
+   "deja": false,
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0FMYYFBQ2.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-sandisk-256gb-phone-drive-android-2-1-usb-c-usb-dual-connector-32-99-2835716/",
+   "title": "SANDISK 256GB Phone Drive for Android, 2-in-1 USB-C & USB-A Dual Connector $32.99",
+   "price": 32.99,
+   "was": 71.45,
+   "votes": 1,
+   "posts": 21,
+   "time": "2026-12-06T22:39:06+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-sandisk-256gb-phone-drive-android-2-1-usb-c-usb-dual-connector-32-99-2835716/",
+   "asin": "B0DFK8CC31",
+   "pct": 54,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0DFK8CC31?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0DFK8CC31.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-coleman-pro-heavy-duty-insulated-gallon-water-jug-54-46-45-2835971/",
@@ -808,24 +826,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0H7WKVWQX.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-sandisk-256gb-phone-drive-android-2-1-usb-c-usb-dual-connector-32-99-2835716/",
-   "title": "SANDISK 256GB Phone Drive for Android, 2-in-1 USB-C & USB-A Dual Connector $32.99",
-   "price": 32.99,
-   "was": 71.45,
-   "votes": 0,
-   "posts": 21,
-   "time": "2026-12-06T22:39:06+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-sandisk-256gb-phone-drive-android-2-1-usb-c-usb-dual-connector-32-99-2835716/",
-   "asin": "B0DFK8CC31",
-   "pct": 54,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0DFK8CC31?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0DFK8CC31.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-acer-eda270u-27-wqhd-2560-x-1440-1500r-curved-widescreen-gaming-display-sale-179-99-249-99-2835750/",
