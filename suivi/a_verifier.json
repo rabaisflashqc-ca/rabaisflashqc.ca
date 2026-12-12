@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-12T00:56+00:00",
+ "genere": "2026-12-12T02:01+00:00",
  "produits": [
   {
    "asin": "B0B729HMJY",
@@ -70,11 +70,6 @@
    "asin": "B00H37P2YW",
    "titre": "Dyson Dyson Outsize Origin Cordless Vacuum",
    "prix_affiche": 549.99
-  },
-  {
-   "asin": "B09JZ18GLJ",
-   "titre": "wavytalk Wavytalk Hair Dryer with Diffuser, Blown Away Ionic Blow Dryer | 1875W Fast Drying, 3 Attachments for All Hair",
-   "prix_affiche": 39.98
   },
   {
    "asin": "B0B88TZ9XL",
@@ -197,6 +192,11 @@
    "prix_affiche": 37.8
   },
   {
+   "asin": "B000WZCA6U",
+   "titre": "Clinique Clinique Take The Day Off Makeup Remover For Lids, Lashes and Lips, 125ml",
+   "prix_affiche": 24.5
+  },
+  {
    "asin": "B000ALBLXE",
    "titre": "Clinique Clinique Stay-Matte Sheer Pressed Face Powder For Oily Skin, Stay Neutral",
    "prix_affiche": 36.4
@@ -205,11 +205,6 @@
    "asin": "B008IBDY74",
    "titre": "Clinique Clinique Clarifying Lotion 1.0, 1, 2, 3 & 4 | Exfoliating Face Toner with Witch Hazel | 5 Formulas for Every S",
    "prix_affiche": 33.6
-  },
-  {
-   "asin": "B000WZCA6U",
-   "titre": "Clinique Clinique Take The Day Off Makeup Remover For Lids, Lashes and Lips, 125ml",
-   "prix_affiche": 24.5
   },
   {
    "asin": "B001IZ0ZFQ",
@@ -235,11 +230,6 @@
    "asin": "B07FF1NMJG",
    "titre": "ChicSilver ChicSilver 925 Sterling Silver Necklace for Women Tiny Small Heart Necklace Endlessness Love Dainty Necklace -",
    "prix_affiche": 41.29
-  },
-  {
-   "asin": "B07TF8DLSB",
-   "titre": "ChicSilver ChicSilver 925 Sterling Silver Ankle Bracelets for Women Men 2.8mm Curb Cuban Chain Anklet Simple Dainty Boho",
-   "prix_affiche": 37.79
   },
   {
    "asin": "B0DT8NM1F8",
@@ -272,11 +262,6 @@
    "prix_affiche": 599.99
   },
   {
-   "asin": "B0G6NBBX1C",
-   "titre": "Dyson Dyson PencilVacᵀᴹ Fluffycones Cordless Vacuum",
-   "prix_affiche": 499.98
-  },
-  {
    "asin": "B0G4XBLLRF",
    "titre": "grace & stella grace and stella Under Eye Patches - Under Eye Mask Gift Set (12 Pairs) - Under-Eye Patches for Puffy Eyes & D",
    "prix_affiche": 19.95
@@ -290,11 +275,6 @@
    "asin": "B09KCNRMB7",
    "titre": "Clinique Clinique High Impact Waterproof Mascara, Black",
    "prix_affiche": 26.6
-  },
-  {
-   "asin": "B0DLKL8235",
-   "titre": "The Body Shop The Body Shop Ginger Scalp Serum, Dry and Flaky Scalp Treatment, Vegan, 1.69 fl oz",
-   "prix_affiche": 17.88
   },
   {
    "asin": "B0CLTKGWQX",
@@ -337,11 +317,6 @@
    "prix_affiche": 17.99
   },
   {
-   "asin": "B09FVCJH5H",
-   "titre": "FRAMAR FRAMAR Wet Hair Brush for Women, Vented Hair Brush, Curved Detangler, Black | Professional Vent Brush Cuts Dry",
-   "prix_affiche": 14.99
-  },
-  {
    "asin": "B0CKWP1Z9J",
    "titre": "Paula's Choice Paula's Choice CLINICAL 1% Retinol Treatment Cream, 30 mL | Retinol Cream with Peptides, Vitamin C, & Licorice",
    "prix_affiche": 70.5
@@ -370,6 +345,11 @@
    "asin": "B0D9N1L35D",
    "titre": "DREAM PAIRS DREAM PAIRS Women's Winter Snow Boots Comfortable,Dark Grey,8 | Non-Slip,Warm Cozy Fur,Insulated,Lace Up,for O",
    "prix_affiche": 56.99
+  },
+  {
+   "asin": "B08FHNPY4M",
+   "titre": "Cosol Silver Cosol Silver Winter Snowflake Jewelry Set for Women, CZ 925 Sterling Pendant Necklace Set, Leverback Earrings",
+   "prix_affiche": 31.04
   },
   {
    "asin": "B0CLRBRZHS",
@@ -432,9 +412,9 @@
    "prix_affiche": 19.99
   },
   {
-   "asin": "B0H7BH1VS9",
-   "titre": "ZKONLY 36 Pack Lip Balm Bulk - 12 Flavors, Enriched with Natural Vitamin E & Shea Butter, Moisturizing Hydrating Soot",
-   "prix_affiche": 18.99
+   "asin": "B0D9N37GTP",
+   "titre": "DREAM PAIRS DREAM PAIRS Women's Winter Snow Boots Comfortable,Tan,8.5 | Non-Slip,Warm Cozy Fur,Insulated,Lace Up,for Outdo",
+   "prix_affiche": 59.99
   },
   {
    "asin": "B0HDW41TZ7",
@@ -507,14 +487,14 @@
    "prix_affiche": 49.6
   },
   {
-   "asin": "B00W5XV7PW",
-   "titre": "Lancôme Lancôme Blush Subtil Blush - Oil-Free Silky Makeup Powder - Long-Wear Face Blush - Aplum",
-   "prix_affiche": 40.0
-  },
-  {
    "asin": "B0CTL1F8LW",
    "titre": "Lancôme Lancôme Lip Idôle Squalane - 12 Butterglow Hydrating Lip Balm - 10 Butterglow",
    "prix_affiche": 36.0
+  },
+  {
+   "asin": "B00W5XV7PW",
+   "titre": "Lancôme Lancôme Blush Subtil Blush - Oil-Free Silky Makeup Powder - Long-Wear Face Blush - Aplum",
+   "prix_affiche": 40.0
   },
   {
    "asin": "B0CTL1YPTJ",
@@ -525,6 +505,11 @@
    "asin": "B081CJ98TR",
    "titre": "Lancôme Lancôme Advanced Génifique Face Serum - Radiance-Boosting Hyaluronic Acid Serum Made with Vitamin C to Brighte",
    "prix_affiche": 216.0
+  },
+  {
+   "asin": "B01HWSHEOM",
+   "titre": "Lancôme Lancôme Advanced Génifique Eye Cream - For Dark Circles & Fine Lines",
+   "prix_affiche": 84.0
   },
   {
    "asin": "B00029RCM8",
@@ -540,11 +525,6 @@
    "asin": "B0BNWBT2G2",
    "titre": "Lancôme Lancôme Teint Idole Ultra Wear Buildable Full Coverage Foundation - Longwearing & Waterproof - Natural Matte F",
    "prix_affiche": 57.6
-  },
-  {
-   "asin": "B01HWSHEOM",
-   "titre": "Lancôme Lancôme Advanced Génifique Eye Cream - For Dark Circles & Fine Lines",
-   "prix_affiche": 84.0
   },
   {
    "asin": "B000UB23YK",
@@ -577,14 +557,14 @@
    "prix_affiche": 45.6
   },
   {
-   "asin": "B06X9DFBNK",
-   "titre": "Lancôme Lancôme​ La Vie Est Belle Scented Body Lotion - Smoothes, Illuminates & Hydrates Skin - With Iris, Patchouli,",
-   "prix_affiche": 57.6
-  },
-  {
    "asin": "B002L3MPK2",
    "titre": "Lancôme Lancôme Tresor Scented Body Lotion - Smoothes, Illuminates & Hydrates Skin - With Rose, Lilac & Apricot Blosso",
    "prix_affiche": 56.0
+  },
+  {
+   "asin": "B06X9DFBNK",
+   "titre": "Lancôme Lancôme​ La Vie Est Belle Scented Body Lotion - Smoothes, Illuminates & Hydrates Skin - With Iris, Patchouli,",
+   "prix_affiche": 57.6
   },
   {
    "asin": "B0DHLR2TJM",
@@ -610,6 +590,11 @@
    "asin": "B0FB9DNJ9T",
    "titre": "grace & stella grace & stella Lip Balm Butter (Vanilla Ice Cream) - 15 ml/0.5 fl oz | Hydrating Lip Gloss for Soft Lips - Wit",
    "prix_affiche": 11.16
+  },
+  {
+   "asin": "B0H2MH13LY",
+   "titre": "ZKONLY Lip Balm Lip Mask Bulk - 24Pcs, 12 Flavors, Enriched with Natural Vitamin E & Shea Butter, Moisturizing Hydrat",
+   "prix_affiche": 15.99
   },
   {
    "asin": "B0G4X71QP8",
@@ -667,9 +652,9 @@
    "prix_affiche": 46.23
   },
   {
-   "asin": "B07PJ7FKTK",
-   "titre": "Cake Beauty Cake Beauty Curl Defining Cream, The Curl Friend - Moisturizes and Defines Curls – For Frizz Control & Detangl",
-   "prix_affiche": 11.94
+   "asin": "B07YST59CJ",
+   "titre": "STAUB STAUB La Cocotte 5.25 L Enameled Cast Iron Dutch Oven, White Truffle, Round | Made in France, Self-Basting Lid",
+   "prix_affiche": 292.49
   },
   {
    "asin": "B0FBYK7416",
@@ -685,6 +670,11 @@
    "asin": "B07PX3XGH2",
    "titre": "ZWILLING ZWILLING Contemporary Steak Cutlery Set 8 Piece, Stainless Steel | High Carbon Stainless Steel, Forged Serrate",
    "prix_affiche": 110.49
+  },
+  {
+   "asin": "B0HQJC45W5",
+   "titre": "Vanzon Vanzon Portable Bluetooth Speaker Wireless, 24W Loud Sound,24H Playtime | IPX7 Waterproof Speaker with Deep Ba",
+   "prix_affiche": 37.99
   },
   {
    "asin": "B0DVTGBCBL",
@@ -812,11 +802,6 @@
    "prix_affiche": 94.0
   },
   {
-   "asin": "B0B952MKRQ",
-   "titre": "Amazon Fire TV Cube with 2-Year Protection Plan",
-   "prix_affiche": 139.98
-  },
-  {
    "asin": "B07V6V7C9D",
    "titre": "Melissa & Doug Melissa & Doug Dominoes Tabletop Game with Wooden Storage Box | 29 Pieces, 28 Colorful Domino Tiles, Wooden St",
    "prix_affiche": 7.49
@@ -840,11 +825,6 @@
    "asin": "B00001ZWV7",
    "titre": "Mattel Games Mattel Games Magic 8 Ball Classic Novelty Toy for Ages 3+ | Ask a Question & Turn Over for the Answer, Fortune",
    "prix_affiche": 7.0
-  },
-  {
-   "asin": "B0D6JKTRHP",
-   "titre": "SEGA Sonic X Shadow Generations - Nintendo Switch",
-   "prix_affiche": 36.52
   },
   {
    "asin": "B0FK5RPCY5",
@@ -920,11 +900,6 @@
    "asin": "B000NV9G88",
    "titre": "Melissa & Doug Melissa & Doug Wooden Cutting Fruit | 17 Piece Set, 16 Sliceable Wooden Fruits, Toy Knife, Storage Box, Preten",
    "prix_affiche": 20.9
-  },
-  {
-   "asin": "B0F1J12B7J",
-   "titre": "Bissell BISSELL PowerClean FurFinder 200W Self-Standing Cordless Vacuum, 4052B | Pet Proven Certified, Tangle-Free Bru",
-   "prix_affiche": 179.99
   },
   {
    "asin": "B0BKTDLLZG",
@@ -1292,6 +1267,11 @@
    "prix_affiche": 18.03
   },
   {
+   "asin": "B0BT8BKJX7",
+   "titre": "Playmobil Playmobil Tactical Unit - Rescue Aircraft",
+   "prix_affiche": 93.7
+  },
+  {
    "asin": "B0CKJ6WGWW",
    "titre": "Hot Wheels Hot Wheels Action Loop Cyclone Challenge Track Set & Toy Car​​​ | Includes 1:64 Scale Toy Car, 18-Inches Tall,",
    "prix_affiche": 38.0
@@ -1310,6 +1290,11 @@
    "asin": "B0FYHZGPHX",
    "titre": "Nintendo Animal Crossing™: New Horizons Nintendo Switch™ 2 Edition (CAN Version)",
    "prix_affiche": 64.99
+  },
+  {
+   "asin": "B0FPRNCXKB",
+   "titre": "Rockstar Games Red Dead Redemption (English Only) Nintendo Switch",
+   "prix_affiche": 29.98
   },
   {
    "asin": "B0FK5R64ZF",
@@ -1335,11 +1320,6 @@
    "asin": "B0DRW5TL43",
    "titre": "LEGO LEGO Speed Champions Porsche 911 GT3 RS Super Car Toy - Model Kit & Pretend Play Toy for Boys & Girls, Ages 9+",
    "prix_affiche": 25.52
-  },
-  {
-   "asin": "1338603450",
-   "titre": "Klutz LEGO® Gear Bots",
-   "prix_affiche": 25.48
   },
   {
    "asin": "B0FJZ2FVM4",
@@ -1380,11 +1360,6 @@
    "asin": "B0FD6697KT",
    "titre": "Turtle Beach Turtle Beach PS5 Victrix Pro BFG Reloaded (BFG 1.5) – White",
    "prix_affiche": 199.99
-  },
-  {
-   "asin": "B09D14YFR9",
-   "titre": "ZUOLACO Dot 4th Generation Table Holder, ZUOLACO Desktop Stand Mount for Dot 4th Gen, Base Bracket with Light Guide, D",
-   "prix_affiche": 22.99
   },
   {
    "asin": "B0B5VBFYXQ",
@@ -1497,6 +1472,11 @@
    "prix_affiche": 91.17
   },
   {
+   "asin": "B0FMS8BW3K",
+   "titre": "LEGO LEGO Technic NASA Artemis Space Launch System Rocket 42221 | Building Toys for Boys & Girls, Ages 9+, STEM Lea",
+   "prix_affiche": 60.78
+  },
+  {
    "asin": "B0CJ34NTCT",
    "titre": "Playmobil Playmobil Battle with the Giant Octopus",
    "prix_affiche": 34.31
@@ -1555,6 +1535,11 @@
    "asin": "B0F8Q57C9H",
    "titre": "Banvih Kids Tactical Vest Set for Nerf, Foam Dart Blaster, Stocking Stuffer | 6-Piece Set with 30 Darts, Goggles, Mas",
    "prix_affiche": 28.79
+  },
+  {
+   "asin": "B08DK9PG4Z",
+   "titre": "Melissa & Doug Melissa & Doug Vroom & Zoom Interactive Wooden Dashboard Steering Wheel Pretend Play Driving Toy - FSC Certifi",
+   "prix_affiche": 64.1
   },
   {
    "asin": "B0GYFV6VD8",
@@ -1617,14 +1602,14 @@
    "prix_affiche": 51.99
   },
   {
-   "asin": "B0GHRQP1B6",
-   "titre": "LEGO LEGO Star Wars TIE Advanced Mini-Build Party Favors - Basket Stuffer for Easter - Loot & Goodie Bag Fillers fo",
-   "prix_affiche": 4.79
-  },
-  {
    "asin": "B0FMYZ1H2L",
    "titre": "LEGO LEGO Star Wars Yoda Bust 75438 | Building Sets for Adults, Ages 18+, Collectible Model for Display, Bedroom &",
    "prix_affiche": 36.39
+  },
+  {
+   "asin": "B0GHRQP1B6",
+   "titre": "LEGO LEGO Star Wars TIE Advanced Mini-Build Party Favors - Basket Stuffer for Easter - Loot & Goodie Bag Fillers fo",
+   "prix_affiche": 4.79
   },
   {
    "asin": "B0DRW66D15",
@@ -1767,11 +1752,6 @@
    "prix_affiche": 29.86
   },
   {
-   "asin": "B0DYG3K2LB",
-   "titre": "Playmobil PLAYMOBIL Police Station",
-   "prix_affiche": 127.5
-  },
-  {
    "asin": "B0CBQRXNVW",
    "titre": "Fisher-Price Fisher-Price Glow and Grow Kick & Play Piano Gym, Blue | Baby Playmat, 10 Linkable Toys, Removable Piano, Musi",
    "prix_affiche": 54.97
@@ -1785,6 +1765,71 @@
    "asin": "B0GR9FLNFB",
    "titre": "Gdaytao Shut The Box Game Wooden, 2-4 Player Close The Box Dice Game with 8 Colorful Dice, Wooden Math Board Games for",
    "prix_affiche": 21.99
+  },
+  {
+   "asin": "B09JZ18GLJ",
+   "titre": "wavytalk Wavytalk Hair Dryer with Diffuser, Blown Away Ionic Blow Dryer | 1875W Fast Drying, 3 Attachments for All Hair",
+   "prix_affiche": 39.98
+  },
+  {
+   "asin": "B07TF8DLSB",
+   "titre": "ChicSilver ChicSilver 925 Sterling Silver Ankle Bracelets for Women Men 2.8mm Curb Cuban Chain Anklet Simple Dainty Boho",
+   "prix_affiche": 37.79
+  },
+  {
+   "asin": "B0G6NBBX1C",
+   "titre": "Dyson Dyson PencilVacᵀᴹ Fluffycones Cordless Vacuum",
+   "prix_affiche": 499.98
+  },
+  {
+   "asin": "B0DLKL8235",
+   "titre": "The Body Shop The Body Shop Ginger Scalp Serum, Dry and Flaky Scalp Treatment, Vegan, 1.69 fl oz",
+   "prix_affiche": 17.88
+  },
+  {
+   "asin": "B09FVCJH5H",
+   "titre": "FRAMAR FRAMAR Wet Hair Brush for Women, Vented Hair Brush, Curved Detangler, Black | Professional Vent Brush Cuts Dry",
+   "prix_affiche": 14.99
+  },
+  {
+   "asin": "B0H7BH1VS9",
+   "titre": "ZKONLY 36 Pack Lip Balm Bulk - 12 Flavors, Enriched with Natural Vitamin E & Shea Butter, Moisturizing Hydrating Soot",
+   "prix_affiche": 18.99
+  },
+  {
+   "asin": "B07PJ7FKTK",
+   "titre": "Cake Beauty Cake Beauty Curl Defining Cream, The Curl Friend - Moisturizes and Defines Curls – For Frizz Control & Detangl",
+   "prix_affiche": 11.94
+  },
+  {
+   "asin": "B0B952MKRQ",
+   "titre": "Amazon Fire TV Cube with 2-Year Protection Plan",
+   "prix_affiche": 139.98
+  },
+  {
+   "asin": "B0D6JKTRHP",
+   "titre": "SEGA Sonic X Shadow Generations - Nintendo Switch",
+   "prix_affiche": 36.52
+  },
+  {
+   "asin": "B0F1J12B7J",
+   "titre": "Bissell BISSELL PowerClean FurFinder 200W Self-Standing Cordless Vacuum, 4052B | Pet Proven Certified, Tangle-Free Bru",
+   "prix_affiche": 179.99
+  },
+  {
+   "asin": "1338603450",
+   "titre": "Klutz LEGO® Gear Bots",
+   "prix_affiche": 25.48
+  },
+  {
+   "asin": "B09D14YFR9",
+   "titre": "ZUOLACO Dot 4th Generation Table Holder, ZUOLACO Desktop Stand Mount for Dot 4th Gen, Base Bracket with Light Guide, D",
+   "prix_affiche": 22.99
+  },
+  {
+   "asin": "B0DYG3K2LB",
+   "titre": "Playmobil PLAYMOBIL Police Station",
+   "prix_affiche": 127.5
   },
   {
    "asin": "B0CVBGLZ5S",
@@ -1817,11 +1862,6 @@
    "prix_affiche": 128.0
   },
   {
-   "asin": "B0H2MH13LY",
-   "titre": "ZKONLY Lip Balm Lip Mask Bulk - 24Pcs, 12 Flavors, Enriched with Natural Vitamin E & Shea Butter, Moisturizing Hydrat",
-   "prix_affiche": 15.99
-  },
-  {
    "asin": "B071JQWDF2",
    "titre": "Lancôme Lancôme Monsieur Big Volumizing Mascara for up to 12x More Volume & 24H Wear - False Lash Effect - Black",
    "prix_affiche": 33.2
@@ -1830,11 +1870,6 @@
    "asin": "B0FFLTC255",
    "titre": "StyleVibe StyleVibe 6-in-1 Air Styler with Hair Dryer and Auto-Wrap Curlers (L/R) | Blow Dryer Brush, Thermal & Straight",
    "prix_affiche": 135.99
-  },
-  {
-   "asin": "B0HQJC45W5",
-   "titre": "Vanzon Vanzon Portable Bluetooth Speaker Wireless, 24W Loud Sound,24H Playtime | IPX7 Waterproof Speaker with Deep Ba",
-   "prix_affiche": 37.99
   },
   {
    "asin": "B0HRY5ZQ1C",
@@ -2100,11 +2135,6 @@
    "asin": "B0CYDD9BRT",
    "titre": "Dyson Dyson Airwrap™ Multi-Styler and Dryer",
    "prix_affiche": 599.99
-  },
-  {
-   "asin": "B0D9N37GTP",
-   "titre": "DREAM PAIRS DREAM PAIRS Women's Winter Snow Boots Comfortable,Tan,8.5 | Non-Slip,Warm Cozy Fur,Insulated,Lace Up,for Outdo",
-   "prix_affiche": 59.99
   },
   {
    "asin": "B072M2SB11",
@@ -12172,11 +12202,6 @@
    "prix_affiche": 11.65
   },
   {
-   "asin": "B0BT8BKJX7",
-   "titre": "Playmobil Playmobil Tactical Unit - Rescue Aircraft",
-   "prix_affiche": 93.7
-  },
-  {
    "asin": "B07PXTB5JJ",
    "titre": "Hasbro Hasbro Trouble Board Game for Kids Ages 5 and Up 2-4 Players, English and French Bilingual Version, A5064CA6",
    "prix_affiche": 14.38
@@ -15010,11 +15035,6 @@
    "asin": "B0GSWJ8Y1W",
    "titre": "Playmobil PLAYMOBIL Large Tractor with Hay Bales",
    "prix_affiche": 54.92
-  },
-  {
-   "asin": "B08DK9PG4Z",
-   "titre": "Melissa & Doug Melissa & Doug Vroom & Zoom Interactive Wooden Dashboard Steering Wheel Pretend Play Driving Toy - FSC Certifi",
-   "prix_affiche": 64.1
   },
   {
    "asin": "B0DD4FTRJV",
