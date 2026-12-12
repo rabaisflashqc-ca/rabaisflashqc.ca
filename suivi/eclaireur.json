@@ -1,21 +1,21 @@
 {
- "date": "2026-12-12T00:36-04:00",
+ "date": "2026-12-12T03:14-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-12-05T05:50:11+00:00",
-    "2026-12-05T13:07:15+00:00"
+    "2026-12-05T13:07:15+00:00",
+    "2026-12-05T22:05:55+00:00"
    ],
    [
-    "2026-12-11T16:53:25+00:00",
+    "2026-12-11T15:26:25+00:00",
     "2026-12-11T17:35:57+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   30,
-   30,
+   26,
+   26,
    [
     "2026-12-06T06:25:19+00:00",
     "2026-12-06T06:53:51+00:00"
@@ -27,66 +27,66 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   14,
+   12,
    [
-    "2026-12-08T21:51:21+00:00",
-    "2026-12-09T03:11:33+00:00"
+    "2026-12-08T15:09:32+00:00",
+    "2026-12-08T18:55:41+00:00"
    ],
    [
-    "2026-12-11T16:53:25+00:00",
+    "2026-12-11T15:26:25+00:00",
     "2026-12-11T17:35:57+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   28,
+   32,
    [
-    "2026-12-03T19:17:03+00:00",
-    "2026-12-04T05:22:49+00:00"
+    "2026-12-03T15:53:36+00:00",
+    "2026-12-03T16:34:37+00:00"
    ],
    [
-    "2026-12-08T18:55:41+00:00",
-    "2026-12-08T19:25:47+00:00"
+    "2026-12-08T13:21:24+00:00",
+    "2026-12-08T14:45:10+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-27T14:59:23+00:00",
-    "2026-11-27T15:33:08+00:00"
+    "2026-11-27T14:16:36+00:00",
+    "2026-11-27T14:26:13+00:00"
    ],
    [
-    "2026-12-03T16:34:37+00:00",
-    "2026-12-03T18:47:48+00:00"
+    "2026-12-03T12:40:22+00:00",
+    "2026-12-03T13:39:30+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-25T03:42:31+00:00",
-    "2026-11-25T04:30:09+00:00"
+    "2026-11-24T16:35:33+00:00",
+    "2026-11-24T16:43:15+00:00"
    ],
    [
-    "2026-11-27T14:26:13+00:00",
-    "2026-11-27T14:28:32+00:00"
+    "2026-11-27T12:48:19+00:00",
+    "2026-11-27T13:03:54+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-22T04:29:21+00:00",
-    "2026-11-22T13:03:40+00:00"
+    "2026-11-21T23:28:26+00:00",
+    "2026-11-22T02:15:52+00:00"
    ],
    [
-    "2026-11-24T16:43:15+00:00",
-    "2026-11-25T03:36:10+00:00"
+    "2026-11-24T16:12:58+00:00",
+    "2026-11-24T16:14:48+00:00"
    ]
   ],
-  "avant_filtre_date": 142,
-  "apres_filtre_date": 46
+  "avant_filtre_date": 141,
+  "apres_filtre_date": 44
  },
  "items": [
   {
@@ -94,7 +94,7 @@
    "title": "LEGO 40820 Up-Scaled Santa Minifigure 761 pieces - $47.99",
    "price": 47.99,
    "was": 79.99,
-   "votes": 40,
+   "votes": 41,
    "posts": 11,
    "time": "2026-12-11T01:23:27+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-lego-40820-up-scaled-santa-minifigure-761-pieces-47-99-2836324/",
@@ -130,8 +130,8 @@
    "title": "Rechargeable LED Drawing Board with Pen - $21.99",
    "price": 21.99,
    "was": 39.99,
-   "votes": 28,
-   "posts": 23,
+   "votes": 27,
+   "posts": 24,
    "time": "2026-12-11T17:35:57+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-rechargeable-led-drawing-board-pen-21-99-2836404/",
    "asin": "B0F4R8FX5J",
@@ -286,24 +286,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0F3BCVPN2.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-coleman-pro-heavy-duty-insulated-1-gallon-3-7l-water-jug-54-46-2835577/",
-   "title": "Coleman Pro Heavy-Duty Insulated 1 Gallon / 3.7L Water Jug [$54.46]",
-   "price": 54.46,
-   "was": null,
-   "votes": 11,
-   "posts": 6,
-   "time": "2026-12-05T05:50:11+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-coleman-pro-heavy-duty-insulated-1-gallon-3-7l-water-jug-54-46-2835577/",
-   "asin": "B0BXB8PLRT",
-   "pct": null,
-   "cat": "epicerie",
-   "link": "https://www.amazon.ca/dp/B0BXB8PLRT?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0BXB8PLRT.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-oral-b-sensitive-gum-care-replacement-brush-heads-3-counts-sale-19-97-29-99-2835749/",
@@ -472,7 +454,7 @@
    "title": "PRIMAL HATCH Jurassic World Interactive Toy Dinosaur & Egg - $38",
    "price": 38.0,
    "was": 82.0,
-   "votes": 7,
+   "votes": 8,
    "posts": 8,
    "time": "2026-12-10T20:13:33+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-primal-hatch-jurassic-world-interactive-toy-dinosaur-egg-38-2836280/",
@@ -484,24 +466,6 @@
    "morts": 3,
    "doute": true,
    "img": "/img/p/B0G8J62MT6.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-logitech-m330-silent-mouse-17-99-2836396/",
-   "title": "Logitech M330 Silent Mouse $17.99",
-   "price": 17.99,
-   "was": 29.99,
-   "votes": 7,
-   "posts": 9,
-   "time": "2026-12-11T16:53:25+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-logitech-m330-silent-mouse-17-99-2836396/",
-   "asin": "B01JPOLKDW",
-   "pct": 40,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B01JPOLKDW?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B01JPOLKDW.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-monster-jam-all-stars-monster-trucks-1-64-scale-4-pack-15-82-24-83-2836085/",
@@ -594,6 +558,24 @@
    "img": "/img/p/B0B38KFWNK.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-anker-soundcore-life-q30-hybrid-anc-headphones-50h-playtime-bluetooth-5-3-sale-67-99-109-99-atl-2836333/",
+   "title": "Anker soundcore Life Q30 Hybrid ANC Headphones, 50H Playtime, Bluetooth 5.3 on sale $67.99($109.99) ATL",
+   "price": 67.99,
+   "was": 109.99,
+   "votes": 4,
+   "posts": 10,
+   "time": "2026-12-11T03:36:02+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-anker-soundcore-life-q30-hybrid-anc-headphones-50h-playtime-bluetooth-5-3-sale-67-99-109-99-atl-2836333/",
+   "asin": "B0BJ5WHQTN",
+   "pct": 38,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0BJ5WHQTN?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0BJ5WHQTN.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-goveelife-wifi-digital-thermometer-hygrometer-31-99-2835808/",
    "title": "GoveeLife WiFi Digital Thermometer/Hygrometer - $31.99",
    "price": 31.99,
@@ -664,24 +646,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0D4YTBSFZ.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-anker-soundcore-life-q30-hybrid-anc-headphones-50h-playtime-bluetooth-5-3-sale-67-99-109-99-atl-2836333/",
-   "title": "Anker soundcore Life Q30 Hybrid ANC Headphones, 50H Playtime, Bluetooth 5.3 on sale $67.99($109.99) ATL",
-   "price": 67.99,
-   "was": 109.99,
-   "votes": 3,
-   "posts": 10,
-   "time": "2026-12-11T03:36:02+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-anker-soundcore-life-q30-hybrid-anc-headphones-50h-playtime-bluetooth-5-3-sale-67-99-109-99-atl-2836333/",
-   "asin": "B0BJ5WHQTN",
-   "pct": 38,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0BJ5WHQTN?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0BJ5WHQTN.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-bissell-little-green-hydrosteam-portable-carpet-cleaner-3618b-sale-179-99-279-97-2835748/",
@@ -756,6 +720,24 @@
    "img": "/img/p/B077YR9FFG.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-lego-up-scaled-santa-minifigure-47-99-40-off-2836374/",
+   "title": "LEGO Up-Scaled Santa Minifigure - $47.99 (40% off)",
+   "price": 47.99,
+   "was": 79.98,
+   "votes": 2,
+   "posts": 2,
+   "time": "2026-12-11T13:56:31+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-lego-up-scaled-santa-minifigure-47-99-40-off-2836374/",
+   "asin": "B0G2T5PP7W",
+   "pct": 40,
+   "cat": "enfants",
+   "link": "https://www.amazon.ca/dp/B0G2T5PP7W?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0G2T5PP7W.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-apples-apples-junior-11-50-ws-20-84-2836388/",
    "title": "Apples to Apples Junior - $11.50 (ws $20.84)",
    "price": 11.5,
@@ -826,24 +808,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0H7WKVWQX.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-lego-up-scaled-santa-minifigure-47-99-40-off-2836374/",
-   "title": "LEGO Up-Scaled Santa Minifigure - $47.99 (40% off)",
-   "price": 47.99,
-   "was": 79.98,
-   "votes": 1,
-   "posts": 2,
-   "time": "2026-12-11T13:56:31+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-lego-up-scaled-santa-minifigure-47-99-40-off-2836374/",
-   "asin": "B0G2T5PP7W",
-   "pct": 40,
-   "cat": "enfants",
-   "link": "https://www.amazon.ca/dp/B0G2T5PP7W?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0G2T5PP7W.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-sandisk-256gb-phone-drive-android-2-1-usb-c-usb-dual-connector-32-99-2835716/",
