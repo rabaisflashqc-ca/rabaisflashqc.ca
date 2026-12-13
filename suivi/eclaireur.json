@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12T22:22-04:00",
+ "date": "2026-12-12T23:23-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -148,7 +148,7 @@
    "title": "SAXX Underwear Cotton 3pk - $39",
    "price": 39.0,
    "was": 53.0,
-   "votes": 19,
+   "votes": 20,
    "posts": 16,
    "time": "2026-12-10T18:08:30+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-saxx-underwear-cotton-3pk-39-2836258/",
@@ -491,7 +491,7 @@
    "price": 59.99,
    "was": 94.26,
    "votes": 6,
-   "posts": 0,
+   "posts": 1,
    "time": "2026-12-12T13:13:01+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-59-99-greenworks-24v-4-0ah-powerall-lithium-ion-21700-battery-2836480/",
    "asin": "B0FY5WBWSX",
@@ -594,6 +594,24 @@
    "img": "/img/p/B0BJ5WHQTN.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-hasbro-twister-game-15-98-2836506/",
+   "title": "Hasbro Twister Game - $15.98",
+   "price": 15.98,
+   "was": 27.99,
+   "votes": 4,
+   "posts": 3,
+   "time": "2026-12-12T18:48:21+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-hasbro-twister-game-15-98-2836506/",
+   "asin": "B07S6CGNCY",
+   "pct": 43,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B07S6CGNCY?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B07S6CGNCY.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-goveelife-wifi-digital-thermometer-hygrometer-31-99-2835808/",
    "title": "GoveeLife WiFi Digital Thermometer/Hygrometer - $31.99",
    "price": 31.99,
@@ -664,24 +682,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0FXB1T7F8.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-hasbro-twister-game-15-98-2836506/",
-   "title": "Hasbro Twister Game - $15.98",
-   "price": 15.98,
-   "was": 27.99,
-   "votes": 3,
-   "posts": 3,
-   "time": "2026-12-12T18:48:21+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-hasbro-twister-game-15-98-2836506/",
-   "asin": "B07S6CGNCY",
-   "pct": 43,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B07S6CGNCY?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B07S6CGNCY.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-bissell-little-green-hydrosteam-portable-carpet-cleaner-3618b-sale-179-99-279-97-2835748/",
