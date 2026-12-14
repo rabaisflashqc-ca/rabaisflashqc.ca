@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14T05:59-04:00",
+ "date": "2026-12-14T06:39-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -14,78 +14,78 @@
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   26,
-   26,
+   27,
+   27,
    [
     "2026-12-07T12:41:34+00:00",
     "2026-12-07T12:58:35+00:00"
    ],
    [
-    "2026-12-14T05:56:26+00:00",
-    "2026-12-14T05:58:25+00:00"
+    "2026-12-14T05:58:25+00:00",
+    "2026-12-14T10:10:51+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
    16,
    [
-    "2026-12-10T09:43:19+00:00",
-    "2026-12-10T12:29:33+00:00"
+    "2026-12-10T12:29:33+00:00",
+    "2026-12-10T14:30:03+00:00"
    ],
    [
-    "2026-12-14T05:56:26+00:00",
-    "2026-12-14T05:58:25+00:00"
+    "2026-12-14T05:58:25+00:00",
+    "2026-12-14T10:10:51+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
    25,
    [
-    "2026-12-04T19:11:34+00:00",
-    "2026-12-04T20:34:40+00:00"
+    "2026-12-04T20:34:40+00:00",
+    "2026-12-05T04:19:10+00:00"
    ],
    [
-    "2026-12-10T02:32:33+00:00",
-    "2026-12-10T03:28:29+00:00"
+    "2026-12-10T03:28:29+00:00",
+    "2026-12-10T09:43:19+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-27T17:30:12+00:00",
-    "2026-11-27T17:41:48+00:00"
+    "2026-11-27T17:41:48+00:00",
+    "2026-11-27T17:48:30+00:00"
    ],
    [
-    "2026-12-04T16:40:07+00:00",
-    "2026-12-04T17:35:46+00:00"
+    "2026-12-04T17:35:46+00:00",
+    "2026-12-04T19:11:34+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-26T01:57:11+00:00",
-    "2026-11-26T02:12:12+00:00"
+    "2026-11-26T02:12:12+00:00",
+    "2026-11-26T03:59:45+00:00"
    ],
    [
-    "2026-11-27T17:22:40+00:00",
-    "2026-11-27T17:26:43+00:00"
+    "2026-11-27T17:26:43+00:00",
+    "2026-11-27T17:30:12+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-23T02:50:25+00:00",
-    "2026-11-23T03:53:10+00:00"
+    "2026-11-23T03:53:10+00:00",
+    "2026-11-23T12:57:40+00:00"
    ],
    [
-    "2026-11-25T22:03:49+00:00",
-    "2026-11-26T01:54:07+00:00"
+    "2026-11-26T01:54:07+00:00",
+    "2026-11-26T01:57:11+00:00"
    ]
   ],
-  "avant_filtre_date": 140,
+  "avant_filtre_date": 139,
   "apres_filtre_date": 47
  },
  "items": [
@@ -774,6 +774,24 @@
    "img": "/img/p/B077YR9FFG.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-sony-wh-1000xm4c-xm4-2nd-gen-wireless-noise-cancelling-headphones-248-atl-2836546/",
+   "title": "Sony WH-1000XM4C (XM4 2nd Gen) Wireless Noise Cancelling Headphones - $ 248 ATL",
+   "price": 248.0,
+   "was": null,
+   "votes": 3,
+   "posts": 6,
+   "time": "2026-12-13T04:41:38+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-sony-wh-1000xm4c-xm4-2nd-gen-wireless-noise-cancelling-headphones-248-atl-2836546/",
+   "asin": "B0HF9V25FZ",
+   "pct": null,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0HF9V25FZ?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0HF9V25FZ.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-miniwell-gravity-water-filter-straw-w-water-reservoir-32-1-45-2835919/",
    "title": "miniwell Gravity Water Filter Straw w/ Water Reservoir $32.1 (-45%)",
    "price": 32.1,
@@ -826,24 +844,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B08GLJXYWP.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-sony-wh-1000xm4c-xm4-2nd-gen-wireless-noise-cancelling-headphones-248-atl-2836546/",
-   "title": "Sony WH-1000XM4C (XM4 2nd Gen) Wireless Noise Cancelling Headphones - $ 248 ATL",
-   "price": 248.0,
-   "was": null,
-   "votes": 2,
-   "posts": 6,
-   "time": "2026-12-13T04:41:38+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-sony-wh-1000xm4c-xm4-2nd-gen-wireless-noise-cancelling-headphones-248-atl-2836546/",
-   "asin": "B0HF9V25FZ",
-   "pct": null,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0HF9V25FZ?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0HF9V25FZ.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-sunlu-pla-filament-1-75mm-white-4kg-4x1-kg-2836612/",
