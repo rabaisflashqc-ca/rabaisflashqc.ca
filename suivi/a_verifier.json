@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-14T01:07+00:00",
+ "genere": "2026-12-14T01:34+00:00",
  "produits": [
   {
    "asin": "B087JG6H25",
@@ -12,11 +12,6 @@
    "prix_affiche": 46.8
   },
   {
-   "asin": "B00AG37H8Y",
-   "titre": "Fossil Fossil Men's Dean Quartz Stainless Steel Chronograph Watch, Color: Gold/Silver (Model: FS4795IE)",
-   "prix_affiche": 157.38
-  },
-  {
    "asin": "B00H2ZDX00",
    "titre": "Fossil Fossil Men's FS4867 Dean Chronograph Stainless Steel Watch - Gold-Tone",
    "prix_affiche": 157.87
@@ -27,14 +22,19 @@
    "prix_affiche": 36.99
   },
   {
+   "asin": "B08LKFTGLJ",
+   "titre": "Clinique Clinique Even Better All-Over Full Coverage Concealer + Eraser For Dark Circles | Hydrating, Brightening + Dep",
+   "prix_affiche": 25.2
+  },
+  {
    "asin": "B0CVB9QK37",
    "titre": "Clinique Clinique Pop Longwear Lipstick | Long Lasting, Satin, Matte + Shine, Love Pop",
    "prix_affiche": 21.6
   },
   {
-   "asin": "B08LKFTGLJ",
-   "titre": "Clinique Clinique Even Better All-Over Full Coverage Concealer + Eraser For Dark Circles | Hydrating, Brightening + Dep",
-   "prix_affiche": 25.2
+   "asin": "B004JVW1SA",
+   "titre": "Clinique Clinique Redness Solutions Instant Relief Mineral Pressed Powder Makeup | Redness Correcting + Appropriate for",
+   "prix_affiche": 30.6
   },
   {
    "asin": "B07YBRLZZS",
@@ -74,6 +74,11 @@
   {
    "asin": "B0C9VHWMNM",
    "titre": "UGG UGG Women's Classic Ultra Mini Platform Fashion Boot, Sand,9 | Casual boots",
+   "prix_affiche": 129.99
+  },
+  {
+   "asin": "B0C9VVP2TL",
+   "titre": "UGG UGG Women's Classic Ultra Mini Platform Fashion Boot, Sand,7",
    "prix_affiche": 129.99
   },
   {
@@ -117,6 +122,11 @@
    "prix_affiche": 30.1
   },
   {
+   "asin": "B000UJHB4Y",
+   "titre": "Clinique Clinique All About Eyes Rich Eye Cream For Dark Circles With Hyaluronic Acid | Hydrating, Brightening + Depuff",
+   "prix_affiche": 35.7
+  },
+  {
    "asin": "B005FD707S",
    "titre": "Clinique Clinique 7 Day Daily Gentle Face Exfoliator Lightweight Scrub Cream With Silica For All Skin Types, 100ml",
    "prix_affiche": 26.6
@@ -127,14 +137,19 @@
    "prix_affiche": 29.4
   },
   {
+   "asin": "B00BNAQDVG",
+   "titre": "Clinique Clinique All About Clean Liquid Facial Soap | Gentle Face Cleanser For Oily Skin | Type 3 & 4 Face Wash | Step",
+   "prix_affiche": 26.6
+  },
+  {
    "asin": "B01ENSF702",
    "titre": "Clinique Clinique Take The Day Off Micellar Cleansing Makeup Remover Wipes For Face and Eyes | For All Skin Types | No",
    "prix_affiche": 19.6
   },
   {
-   "asin": "B00BNAQDVG",
-   "titre": "Clinique Clinique All About Clean Liquid Facial Soap | Gentle Face Cleanser For Oily Skin | Type 3 & 4 Face Wash | Step",
-   "prix_affiche": 26.6
+   "asin": "B000Q34RLY",
+   "titre": "Clinique Clinique Aromatics Elixir Eau de Parfum Spray | Notes of Bulgarian Rose, Ylang Ylang, Patchouli, Jasmine + Vet",
+   "prix_affiche": 37.8
   },
   {
    "asin": "B000ALBLXE",
@@ -152,14 +167,14 @@
    "prix_affiche": 41.3
   },
   {
-   "asin": "B07FF1NMJG",
-   "titre": "ChicSilver ChicSilver 925 Sterling Silver Necklace for Women Tiny Small Heart Necklace Endlessness Love Dainty Necklace -",
-   "prix_affiche": 41.29
-  },
-  {
    "asin": "B07TF8DLSB",
    "titre": "ChicSilver ChicSilver 925 Sterling Silver Ankle Bracelets for Women Men 2.8mm Curb Cuban Chain Anklet Simple Dainty Boho",
    "prix_affiche": 37.79
+  },
+  {
+   "asin": "B07FF1NMJG",
+   "titre": "ChicSilver ChicSilver 925 Sterling Silver Necklace for Women Tiny Small Heart Necklace Endlessness Love Dainty Necklace -",
+   "prix_affiche": 41.29
   },
   {
    "asin": "B0DT8NM1F8",
@@ -167,14 +182,14 @@
    "prix_affiche": 300.99
   },
   {
-   "asin": "B0CLRB4QLM",
-   "titre": "Columbia Columbia Mens Ascender Softshell Jacket, Black, Large",
-   "prix_affiche": 83.99
-  },
-  {
    "asin": "B0765KYGFF",
    "titre": "Samsonite Samsonite Baseboost Spinner Medium Exp., Model Number - 79201-1041, Black",
    "prix_affiche": 159.95
+  },
+  {
+   "asin": "B073R8Z56H",
+   "titre": "U-Taste Measuring Cups, U-Taste Measuring Cups and Spoons Set of 15 in 18/8 Stainless Steel : 7 Measuring Cups and 7 M",
+   "prix_affiche": 46.99
   },
   {
    "asin": "B01M4MCUAF",
@@ -312,19 +327,9 @@
    "prix_affiche": 224.51
   },
   {
-   "asin": "B07K23HV61",
-   "titre": "I'M From [I'm From] Rice Toner, 5.07 fl oz | Milky Toner for Glowing Skin, 77.78% Rice Extract from Korea, Glow Essence",
-   "prix_affiche": 24.99
-  },
-  {
    "asin": "B0F1VQH1NS",
    "titre": "Kate Spade New York kate spade new york Make It Pop 4X6 Frame, Black",
    "prix_affiche": 71.39
-  },
-  {
-   "asin": "B0D1C5NJGN",
-   "titre": "DREAM PAIRS DREAM PAIRS Women's Slippers Genuine Suede,Chestnut,10 | Comfortable Warm Cozy,Slip On,for Fall Winter,Outdoor",
-   "prix_affiche": 49.99
   },
   {
    "asin": "B0DXKCK21X",
@@ -357,14 +362,14 @@
    "prix_affiche": 152.0
   },
   {
-   "asin": "B08F9ZQ52X",
-   "titre": "Lancôme Lancôme Idôle Eau de Parfum - Long Lasting Fragrance with Notes of Bergamont, Jasmine & Vanilla - Fresh & Flor",
-   "prix_affiche": 152.0
-  },
-  {
    "asin": "B0C63BGNXC",
    "titre": "Lancôme Lancôme Rénergie H.P.N. 300-Peptide Face Cream - 50 ml | Hyaluronic Acid, Over 300 Peptides, With Niacinamide,",
    "prix_affiche": 136.0
+  },
+  {
+   "asin": "B08F9ZQ52X",
+   "titre": "Lancôme Lancôme Idôle Eau de Parfum - Long Lasting Fragrance with Notes of Bergamont, Jasmine & Vanilla - Fresh & Flor",
+   "prix_affiche": 152.0
   },
   {
    "asin": "B08TPCHYLW",
@@ -372,14 +377,14 @@
    "prix_affiche": 33.2
   },
   {
-   "asin": "B07NRB4NB6",
-   "titre": "Lancôme Lancôme La Vie Est Belle Eau de Parfum - Perfume for Women",
-   "prix_affiche": 88.0
-  },
-  {
    "asin": "B018ZXEO50",
    "titre": "Lancôme Lancôme Cils Booster XL Mascara Primer, Formulated for Lash Conditioning",
    "prix_affiche": 36.0
+  },
+  {
+   "asin": "B07NRB4NB6",
+   "titre": "Lancôme Lancôme La Vie Est Belle Eau de Parfum - Perfume for Women",
+   "prix_affiche": 88.0
   },
   {
    "asin": "B0968HWQBW",
@@ -407,13 +412,13 @@
    "prix_affiche": 84.0
   },
   {
-   "asin": "B01GR1M1TS",
-   "titre": "Lancôme Lancôme Bi-Facil Double Action Eye Makeup Remover with Bi-Phase Formula - Effortlessly Removes Waterproof Make",
-   "prix_affiche": 40.0
+   "asin": "B0CTL1F8LW",
+   "titre": "Lancôme Lancôme Lip Idôle Squalane - 12 Butterglow Hydrating Lip Balm - 10 Butterglow",
+   "prix_affiche": 36.0
   },
   {
-   "asin": "B00W5XV7PW",
-   "titre": "Lancôme Lancôme Blush Subtil Blush - Oil-Free Silky Makeup Powder - Long-Wear Face Blush - Aplum",
+   "asin": "B01GR1M1TS",
+   "titre": "Lancôme Lancôme Bi-Facil Double Action Eye Makeup Remover with Bi-Phase Formula - Effortlessly Removes Waterproof Make",
    "prix_affiche": 40.0
   },
   {
@@ -422,9 +427,9 @@
    "prix_affiche": 216.0
   },
   {
-   "asin": "B0CTL1F8LW",
-   "titre": "Lancôme Lancôme Lip Idôle Squalane - 12 Butterglow Hydrating Lip Balm - 10 Butterglow",
-   "prix_affiche": 36.0
+   "asin": "B00W5XV7PW",
+   "titre": "Lancôme Lancôme Blush Subtil Blush - Oil-Free Silky Makeup Powder - Long-Wear Face Blush - Aplum",
+   "prix_affiche": 40.0
   },
   {
    "asin": "B005IQ2F4A",
@@ -452,19 +457,14 @@
    "prix_affiche": 57.6
   },
   {
-   "asin": "B000UB23YK",
-   "titre": "Lancôme Lancôme Définicils High Definition Mascara, Black - Full Size",
-   "prix_affiche": 36.0
-  },
-  {
    "asin": "B09NW9CP9H",
    "titre": "Lancôme Lancôme Rénergie H.C.F. Triple Serum, Plumping, Reduce Wrinkles, Dark Spots | Helps reduce wrinkles and dark s",
    "prix_affiche": 144.0
   },
   {
-   "asin": "B0FG9XNDGZ",
-   "titre": "Lancôme Génifique Lotion Ultimate Serum-in-essence - With Hyaluronic Acid - All Skin Types (150 ml)",
-   "prix_affiche": 104.0
+   "asin": "B000UB23YK",
+   "titre": "Lancôme Lancôme Définicils High Definition Mascara, Black - Full Size",
+   "prix_affiche": 36.0
   },
   {
    "asin": "B071GC2JHX",
@@ -472,24 +472,29 @@
    "prix_affiche": 65.6
   },
   {
+   "asin": "B00G40FJH4",
+   "titre": "Lancôme Lancôme La Base Pro Perfecting & Smoothing Makeup Base - Oil-Free",
+   "prix_affiche": 45.6
+  },
+  {
    "asin": "B09NYJFF16",
    "titre": "Lancôme Lancôme Teint Idole Ultra Wear All Over Full Coverage Concealer - Natural Matte Finish & Lightweight Under Eye",
    "prix_affiche": 40.0
   },
   {
-   "asin": "B0GQJX6NJD",
-   "titre": "Lancôme Lancôme La Vie est Belle L'Elixir Very Cherry Eau de Parfum – Woody Cherry Long-Lasting Fragrance",
-   "prix_affiche": 128.0
-  },
-  {
-   "asin": "B016JVI942",
-   "titre": "Lancôme Lancôme Dual Finish Powder Foundation - Buildable Sheer to Full Coverage Foundation - Natural Matte Finish - 3",
-   "prix_affiche": 53.6
+   "asin": "B06X9DFBNK",
+   "titre": "Lancôme Lancôme​ La Vie Est Belle Scented Body Lotion - Smoothes, Illuminates & Hydrates Skin - With Iris, Patchouli,",
+   "prix_affiche": 57.6
   },
   {
    "asin": "B00B67GDGG",
    "titre": "Lancôme Lancôme Advanced Génifique Light Pearl Eye Serum - Hydrating Under Eye - Help Reduce Puffiness and Wrinkles Ov",
    "prix_affiche": 84.0
+  },
+  {
+   "asin": "B016JVI942",
+   "titre": "Lancôme Lancôme Dual Finish Powder Foundation - Buildable Sheer to Full Coverage Foundation - Natural Matte Finish - 3",
+   "prix_affiche": 53.6
   },
   {
    "asin": "B0DTQ8FGQX",
@@ -510,16 +515,6 @@
    "asin": "B0DHLR2TJM",
    "titre": "DAE DAE Hair Cactus Fruit 3-In-1 Styling Cream & Taming Wand - Tame Flyaways, Smooth Frizz, Style Edges (0.6 oz.)",
    "prix_affiche": 24.0
-  },
-  {
-   "asin": "B0DNFVP6Z2",
-   "titre": "Botanic Hearth Botanic Hearth Rosemary Shampoo with Biotin & Mint 16 fl oz | Sulfate Free Shampoo | Deep Cleansing Formula fo",
-   "prix_affiche": 19.99
-  },
-  {
-   "asin": "B084BL4LW1",
-   "titre": "Vital Proteins Vital Proteins Bovine Collagen Powder- Hydrolyzed Collagen - 10g per serving - Unflavored (20ct Stick Pack)",
-   "prix_affiche": 34.87
   },
   {
    "asin": "B0D91JXFQF",
@@ -575,11 +570,6 @@
    "asin": "B07YST59CJ",
    "titre": "STAUB STAUB La Cocotte 5.25 L Enameled Cast Iron Dutch Oven, White Truffle, Round | Made in France, Self-Basting Lid",
    "prix_affiche": 292.49
-  },
-  {
-   "asin": "B0FBYK7416",
-   "titre": "Vital Proteins Vital PROTEINS Beauty Collagen Peptides Powder, Strawberry Lemon, 201g | 10g per serving, With Hylauronic Acid",
-   "prix_affiche": 27.18
   },
   {
    "asin": "B00B05G6H0",
@@ -687,6 +677,11 @@
    "prix_affiche": 5.5
   },
   {
+   "asin": "B0G43S5B1Q",
+   "titre": "Barbie Barbie Dream Besties Weekend Getaway Malibu Doll and Accessores | Fashion Doll with Removable Fashions & 7 Tra",
+   "prix_affiche": 15.1
+  },
+  {
    "asin": "B0H96FFSY6",
    "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine White Gold | By De'Longhi. Stylish compact one-touc",
    "prix_affiche": 94.49
@@ -707,19 +702,19 @@
    "prix_affiche": 84.99
   },
   {
-   "asin": "B0GV1MZ2S5",
-   "titre": "JBL JBL Tune 780NC - Wireless Over-Ear Adaptive Noise Cancelling Headphones with Powerful Hi-Res JBL Pure Bass Sou",
-   "prix_affiche": 99.98
-  },
-  {
    "asin": "B0DW994GH9",
    "titre": "JBL JBL Vibe Flex 2 - True Wireless Earbuds - Black",
    "prix_affiche": 49.98
   },
   {
-   "asin": "B08FCQ2YS3",
-   "titre": "GUND GUND PAW Patrol Rocky 6-Inch Plush Toy, Stuffed Animal for Ages 1+ | Soft Inspire Tactile Sensory Details Prov",
-   "prix_affiche": 8.01
+   "asin": "B0GV1MZ2S5",
+   "titre": "JBL JBL Tune 780NC - Wireless Over-Ear Adaptive Noise Cancelling Headphones with Powerful Hi-Res JBL Pure Bass Sou",
+   "prix_affiche": 99.98
+  },
+  {
+   "asin": "B0G3Q82PQF",
+   "titre": "Mattel Brick Shop Mattel Brick Shop Hot Wheels Lamborghini Miura P400 SV Building Toy Kit | 1523 Pieces, Realistic Details, Cust",
+   "prix_affiche": 99.99
   },
   {
    "asin": "B0DCH8LG5V",
@@ -750,6 +745,11 @@
    "asin": "B09B2SBHQK",
    "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Designed for Alexa+, Char",
    "prix_affiche": 74.99
+  },
+  {
+   "asin": "B0G31552GK",
+   "titre": "JBL JBL Endurance Pace - Open-Ear Comfort with Memory Wire Neckband, IP68 Water and dust Proof, JBL OpenSound Tech",
+   "prix_affiche": 69.98
   },
   {
    "asin": "B0C7XDKZPD",
@@ -787,11 +787,6 @@
    "prix_affiche": 15.98
   },
   {
-   "asin": "B0GL4CR5T4",
-   "titre": "PS5 MLB The Show 26 - Nintendo Switch",
-   "prix_affiche": 29.99
-  },
-  {
    "asin": "B01H8UHB8S",
    "titre": "Ninja Ninja BL481C Nutri-Ninja Auto-iQ Technology Blender, 1000W (Canadian Version)",
    "prix_affiche": 79.97
@@ -802,12 +797,12 @@
    "prix_affiche": 26.0
   },
   {
-   "asin": "B0G67C4NZM",
+   "asin": "B0G67DQ238",
    "titre": "Amazon Echo Dot Max with Evolux Smart Bulb",
    "prix_affiche": 104.98
   },
   {
-   "asin": "B0G67DQ238",
+   "asin": "B0G67C4NZM",
    "titre": "Amazon Echo Dot Max with Evolux Smart Bulb",
    "prix_affiche": 104.98
   },
@@ -867,14 +862,14 @@
    "prix_affiche": 38.99
   },
   {
+   "asin": "B0CNFLZ56L",
+   "titre": "Melissa & Doug Melissa & Doug Wooden Chocolate Factory Pretend Play Set, Play Food Candy Maker for Boys and Girls - FSC Certi",
+   "prix_affiche": 41.2
+  },
+  {
    "asin": "B0DC96PPZK",
    "titre": "Amazon Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewing area and spatial audio, Desi",
    "prix_affiche": 214.99
-  },
-  {
-   "asin": "B0FY424WW5",
-   "titre": "JBL JBL Endurance Run 3 Wired - in-Ear Headphones Designed for Sport, IP65 dustproof and Water-Resistant, JBL Pure",
-   "prix_affiche": 17.98
   },
   {
    "asin": "B0BKTDLLZG",
@@ -952,19 +947,24 @@
    "prix_affiche": 25.19
   },
   {
-   "asin": "B00146G706",
-   "titre": "Melissa & Doug Melissa & Doug Bear Family Dress-Up 45-Piece Wooden Puzzle Set | Bear Family Wooden Puzzle, 45 Mix & Match Out",
-   "prix_affiche": 20.2
-  },
-  {
    "asin": "B07QFC4VRH",
    "titre": "Melissa & Doug Melissa & Doug 11-Piece Brew and Serve Wooden Coffee Maker Set - Play Kitchen AccessoriesPretend Play Kitchen",
    "prix_affiche": 19.9
   },
   {
+   "asin": "B00146G706",
+   "titre": "Melissa & Doug Melissa & Doug Bear Family Dress-Up 45-Piece Wooden Puzzle Set | Bear Family Wooden Puzzle, 45 Mix & Match Out",
+   "prix_affiche": 20.2
+  },
+  {
    "asin": "B009WLPEJA",
    "titre": "Melissa & Doug Melissa & Doug Design-Your-Own Bracelets Jewelry Making Craft Kit | DIY Jewelry, 4 Reversible Bracelets, 100+",
    "prix_affiche": 6.92
+  },
+  {
+   "asin": "B09QM6GZ4R",
+   "titre": "KEZKALS KEZKALS Stocking Stuffers for Men Adults 9-in-1 Multitool Pen Gifts for Men | Christmas Birthday Gifts for Men",
+   "prix_affiche": 18.98
   },
   {
    "asin": "B0DYG1K75F",
@@ -1052,6 +1052,11 @@
    "prix_affiche": 13.0
   },
   {
+   "asin": "B009Q3YX8W",
+   "titre": "Melissa & Doug Melissa & Doug Slice & Bake Christmas Wooden Cookie Play Set | 28 Pieces, 12 Wooden Cookies, 12 Toppings, Cook",
+   "prix_affiche": 23.9
+  },
+  {
    "asin": "B09491FT41",
    "titre": "Anker Anker 20W USB C Charger 2-Pack, Foldable Fast Charger Block | Fast charging for iPhone 16/15 and More Series,",
    "prix_affiche": 22.98
@@ -1092,6 +1097,11 @@
    "prix_affiche": 14.8
   },
   {
+   "asin": "B0BRYJXB27",
+   "titre": "Crayola 2pk Bundle of 12ct Ultra Clean Fine Line Markers",
+   "prix_affiche": 7.69
+  },
+  {
    "asin": "B0843XSMMM",
    "titre": "CeraVe CeraVe Foaming Face Wash with Niacinamide & Hyaluronic Acid, 473mL | Gentle Face Wash for Normal to Oily Skin,",
    "prix_affiche": 14.75
@@ -1107,14 +1117,14 @@
    "prix_affiche": 19.98
   },
   {
-   "asin": "B0DRM949PC",
-   "titre": "JBL JBL Quantum 100M2 - Black | Memory Foam Ear Cushions, 3.5mm Jack, PC & Console Compatibility, Immersive Gaming",
-   "prix_affiche": 39.96
-  },
-  {
    "asin": "B0FHBVS6GC",
    "titre": "JBL JBL Bar 500MK2-5.1 Channel soundbar System with Dolby Atmos, MultiBeam 3.0 & PureVoice 2.0, 750W with 10\" Sub,",
    "prix_affiche": 599.98
+  },
+  {
+   "asin": "B0DRM949PC",
+   "titre": "JBL JBL Quantum 100M2 - Black | Memory Foam Ear Cushions, 3.5mm Jack, PC & Console Compatibility, Immersive Gaming",
+   "prix_affiche": 39.96
   },
   {
    "asin": "B0CSKL9LS6",
@@ -1182,11 +1192,6 @@
    "prix_affiche": 20.39
   },
   {
-   "asin": "B08C7ZW4BM",
-   "titre": "Refresh Sports Toy Rocket Launcher for Kids: Outdoor Toys Slingshot - Best Gifts for Boys - Fun Gifts for 8 9 10 11 12 13 14",
-   "prix_affiche": 24.97
-  },
-  {
    "asin": "B000090W81",
    "titre": "Melissa & Doug Melissa & Doug Birthday Party Cake Wooden Pretend Play Food Set | 34 Pieces, Sliceable Toy Food, 6 Cake Slices",
    "prix_affiche": 20.1
@@ -1205,11 +1210,6 @@
    "asin": "B0FKGJYFC8",
    "titre": "Dr.Althea Dr.Althea 345 Relief Cream, 50ml (Ver.2 - Pack of 1) | PDRN, Hyaluronic Acid for Instant Hydration, Blemish, P",
    "prix_affiche": 25.9
-  },
-  {
-   "asin": "B000UJHB4Y",
-   "titre": "Clinique Clinique All About Eyes Rich Eye Cream For Dark Circles With Hyaluronic Acid | Hydrating, Brightening + Depuff",
-   "prix_affiche": 35.7
   },
   {
    "asin": "B0CTP56C5R",
@@ -1255,11 +1255,6 @@
    "asin": "B0BCMDJMHZ",
    "titre": "Hot Wheels Hot Wheels Barbie RC Corvette from the Movie, Remote-Control Toy Car | Battery-Operated Full-Function RC Vehic",
    "prix_affiche": 39.98
-  },
-  {
-   "asin": "B09JDMZ8X4",
-   "titre": "Hasbro Gaming Bop It! Extreme Electronic Game for 1 or More Players, Fun Party Game for Kids Ages 8+, 4 Modes Including One-",
-   "prix_affiche": 27.73
   },
   {
    "asin": "B0GH9LFT3B",
@@ -1317,24 +1312,9 @@
    "prix_affiche": 25.19
   },
   {
-   "asin": "B0DSCJ2D77",
-   "titre": "Ms. Rachel Ms. Rachel Rainbow Color Sorter, Electronic Learning Toy, Lights & Sounds | Color Sorter With Lights And Sound",
-   "prix_affiche": 14.27
-  },
-  {
-   "asin": "B00EJAEUBC",
-   "titre": "Spin Master Melissa & Doug Scissor Skills Activity Book With Pair of Child-Safe Scissors (20 Pages)",
-   "prix_affiche": 8.9
-  },
-  {
    "asin": "B0H98P8PLR",
    "titre": "CLDURHGE 50 Pack Silicone Thumb Grip Caps for PS5 Controller Accessories, Colorful Joystick Covers for PS4 PS3 PS2 Xbox",
    "prix_affiche": 9.33
-  },
-  {
-   "asin": "B0FYHZGPHX",
-   "titre": "Nintendo Animal Crossing™: New Horizons Nintendo Switch™ 2 Edition (CAN Version)",
-   "prix_affiche": 64.99
   },
   {
    "asin": "B0FK5R64ZF",
@@ -1360,6 +1340,11 @@
    "asin": "B0DRW5TL43",
    "titre": "LEGO LEGO Speed Champions Porsche 911 GT3 RS Super Car Toy - Model Kit & Pretend Play Toy for Boys & Girls, Ages 9+",
    "prix_affiche": 25.52
+  },
+  {
+   "asin": "B0BT8BKJX7",
+   "titre": "Playmobil Playmobil Tactical Unit - Rescue Aircraft",
+   "prix_affiche": 94.99
   },
   {
    "asin": "B0FJZ2FVM4",
@@ -1397,11 +1382,6 @@
    "prix_affiche": 32.11
   },
   {
-   "asin": "B0D1XYX246",
-   "titre": "Playmobil PLAYMOBIL My Life: Maternity Ward",
-   "prix_affiche": 44.19
-  },
-  {
    "asin": "B01N25KELS",
    "titre": "Battat Battat Pop-Up Pals, Cause-and-Effect Pop-Up Animal Toy, Toddler, 4 Pals | 4 animal pals with turn, press, flip",
    "prix_affiche": 14.88
@@ -1415,11 +1395,6 @@
    "asin": "B0FD6697KT",
    "titre": "Turtle Beach Turtle Beach PS5 Victrix Pro BFG Reloaded (BFG 1.5) – White",
    "prix_affiche": 199.99
-  },
-  {
-   "asin": "B0B585RRWX",
-   "titre": "Pinowu [2 Pack] Universal Remote Cover (Glowing in The Dark) Compatible with Fire TV Stick 4K / Alexa Voice Remote 3r",
-   "prix_affiche": 13.99
   },
   {
    "asin": "B09D14YFR9",
@@ -1517,14 +1492,14 @@
    "prix_affiche": 17.99
   },
   {
-   "asin": "B09Z387FKD",
-   "titre": "Amazon Echo Show 5 (3rd Gen) Adjustable Stand with USB-C Charging Port | Cloud Blue",
-   "prix_affiche": 26.99
-  },
-  {
    "asin": "B0GMK494ST",
    "titre": "Amazon Amazon Kids Echo Dot (newest model), kid-tuned Alexa, crisp vocals and rich sound, 1 year of Kids+ included, p",
    "prix_affiche": 119.99
+  },
+  {
+   "asin": "B09Z387FKD",
+   "titre": "Amazon Echo Show 5 (3rd Gen) Adjustable Stand with USB-C Charging Port | Cloud Blue",
+   "prix_affiche": 26.99
   },
   {
    "asin": "B0DR3T2NPL",
@@ -1552,6 +1527,11 @@
    "prix_affiche": 60.78
   },
   {
+   "asin": "B0G2T3S9RN",
+   "titre": "LEGO LEGO Creator 3 in 1 Music Decor Piano with Cat 31392 | Building Toys for Girls & Boys, Ages 9+, 3 Building Opt",
+   "prix_affiche": 53.17
+  },
+  {
    "asin": "B0DYG6SQ2R",
    "titre": "Playmobil PLAYMOBIL Police Station Extension",
    "prix_affiche": 68.68
@@ -1570,11 +1550,6 @@
    "asin": "B088B4SN1C",
    "titre": "Hasbro Nerf Elite 2.0 50-Dart Refill Pack - 50 Official Nerf Elite 2.0 Foam Darts - Compatible with All Nerf Blasters",
    "prix_affiche": 12.97
-  },
-  {
-   "asin": "B0DK7YL4YD",
-   "titre": "Nerf Nerf Pyrostrike Megabow, 42-Inch Bow Fires Arrows Up to 105 Feet, 2 Arrows with Soft Tips, Kids Outdoor Toys &",
-   "prix_affiche": 67.36
   },
   {
    "asin": "B0G3BC4NXD",
@@ -1600,11 +1575,6 @@
    "asin": "B0D9KW8XH9",
    "titre": "Melissa & Doug Melissa & Doug Sticker WOW! Disney Mickey Mouse Stamper Toy | 300 Surprise Stickers, Mickey Mouse Toy Stamper,",
    "prix_affiche": 11.2
-  },
-  {
-   "asin": "B0FMS9FNVR",
-   "titre": "LEGO LEGO Botanicals Flowering Cactus 11509 | Building Toys for Girls & Boys, Ages 9+, Artificial Cactus Craft Kit,",
-   "prix_affiche": 35.0
   },
   {
    "asin": "B0F8Q57C9H",
@@ -1670,11 +1640,6 @@
    "asin": "B0GHRQP1B6",
    "titre": "LEGO LEGO Star Wars TIE Advanced Mini-Build Party Favors - Basket Stuffer for Easter - Loot & Goodie Bag Fillers fo",
    "prix_affiche": 4.79
-  },
-  {
-   "asin": "B0G2T1ZFNK",
-   "titre": "LEGO LEGO Jurassic World Velociraptor, Stegosaurus & Pteranodon Rescue 77981 | Building Toy for Boys & Girls, Ages",
-   "prix_affiche": 55.99
   },
   {
    "asin": "B0DQVSZD36",
@@ -1767,6 +1732,11 @@
    "prix_affiche": 69.04
   },
   {
+   "asin": "B00J67F81E",
+   "titre": "Ravensburger Ravensburger Escape: The Witches Kitchen 759 Piece Jigsaw Puzzle for Adults - 19958 - an Escape Room Experienc",
+   "prix_affiche": 24.32
+  },
+  {
    "asin": "B0DJ18ZWYQ",
    "titre": "LEGO LEGO Botanicals Lucky Bamboo Building Set - Artificial Plant for Indoor Home Décor, Adults Ages 18+ - Gift for",
    "prix_affiche": 32.99
@@ -1807,6 +1777,11 @@
    "prix_affiche": 12.38
   },
   {
+   "asin": "B09D44JH4S",
+   "titre": "Hasbro Gaming Hasbro Scrabble Board Game, Classic Word Game for Kids Ages 8 and Up, Fun Family Game for 2-4 Players, The Cla",
+   "prix_affiche": 24.98
+  },
+  {
    "asin": "B07PGGDJSG",
    "titre": "Logitech G Logitech G923 TRUEFORCE Racing Wheel & Pedals for Xbox X|S,/Xbox One & PC | TRUEFORCE up to 1000Hz force feedb",
    "prix_affiche": 349.99
@@ -1820,6 +1795,11 @@
    "asin": "B0D7PTHTGW",
    "titre": "Hot Wheels Hot Wheels Barbie RC Toy Car, Remote-Control Pink Convertible | Fits 2 Fashion Dolls & Trunk Opens for Storage",
    "prix_affiche": 31.0
+  },
+  {
+   "asin": "B0CV2KSL3V",
+   "titre": "LEGO LEGO Botanicals Chrysanthemum Building Set for Adults Ages 18+ - Artificial Flower for Dinner Table Centerpiec",
+   "prix_affiche": 33.99
   },
   {
    "asin": "B0DRW5M6XK",
@@ -1852,24 +1832,119 @@
    "prix_affiche": 34.13
   },
   {
-   "asin": "B004JVW1SA",
-   "titre": "Clinique Clinique Redness Solutions Instant Relief Mineral Pressed Powder Makeup | Redness Correcting + Appropriate for",
-   "prix_affiche": 30.6
+   "asin": "B00AG37H8Y",
+   "titre": "Fossil Fossil Men's Dean Quartz Stainless Steel Chronograph Watch, Color: Gold/Silver (Model: FS4795IE)",
+   "prix_affiche": 157.38
+  },
+  {
+   "asin": "B0CLRB4QLM",
+   "titre": "Columbia Columbia Mens Ascender Softshell Jacket, Black, Large",
+   "prix_affiche": 83.99
+  },
+  {
+   "asin": "B07K23HV61",
+   "titre": "I'M From [I'm From] Rice Toner, 5.07 fl oz | Milky Toner for Glowing Skin, 77.78% Rice Extract from Korea, Glow Essence",
+   "prix_affiche": 24.99
+  },
+  {
+   "asin": "B0D1C5NJGN",
+   "titre": "DREAM PAIRS DREAM PAIRS Women's Slippers Genuine Suede,Chestnut,10 | Comfortable Warm Cozy,Slip On,for Fall Winter,Outdoor",
+   "prix_affiche": 49.99
+  },
+  {
+   "asin": "B0FG9XNDGZ",
+   "titre": "Lancôme Génifique Lotion Ultimate Serum-in-essence - With Hyaluronic Acid - All Skin Types (150 ml)",
+   "prix_affiche": 104.0
+  },
+  {
+   "asin": "B0GQJX6NJD",
+   "titre": "Lancôme Lancôme La Vie est Belle L'Elixir Very Cherry Eau de Parfum – Woody Cherry Long-Lasting Fragrance",
+   "prix_affiche": 128.0
+  },
+  {
+   "asin": "B0DNFVP6Z2",
+   "titre": "Botanic Hearth Botanic Hearth Rosemary Shampoo with Biotin & Mint 16 fl oz | Sulfate Free Shampoo | Deep Cleansing Formula fo",
+   "prix_affiche": 19.99
+  },
+  {
+   "asin": "B084BL4LW1",
+   "titre": "Vital Proteins Vital Proteins Bovine Collagen Powder- Hydrolyzed Collagen - 10g per serving - Unflavored (20ct Stick Pack)",
+   "prix_affiche": 34.87
+  },
+  {
+   "asin": "B0FBYK7416",
+   "titre": "Vital Proteins Vital PROTEINS Beauty Collagen Peptides Powder, Strawberry Lemon, 201g | 10g per serving, With Hylauronic Acid",
+   "prix_affiche": 27.18
+  },
+  {
+   "asin": "B08FCQ2YS3",
+   "titre": "GUND GUND PAW Patrol Rocky 6-Inch Plush Toy, Stuffed Animal for Ages 1+ | Soft Inspire Tactile Sensory Details Prov",
+   "prix_affiche": 8.01
+  },
+  {
+   "asin": "B0GL4CR5T4",
+   "titre": "PS5 MLB The Show 26 - Nintendo Switch",
+   "prix_affiche": 29.99
+  },
+  {
+   "asin": "B0FY424WW5",
+   "titre": "JBL JBL Endurance Run 3 Wired - in-Ear Headphones Designed for Sport, IP65 dustproof and Water-Resistant, JBL Pure",
+   "prix_affiche": 17.98
+  },
+  {
+   "asin": "B08C7ZW4BM",
+   "titre": "Refresh Sports Toy Rocket Launcher for Kids: Outdoor Toys Slingshot - Best Gifts for Boys - Fun Gifts for 8 9 10 11 12 13 14",
+   "prix_affiche": 24.97
+  },
+  {
+   "asin": "B09JDMZ8X4",
+   "titre": "Hasbro Gaming Bop It! Extreme Electronic Game for 1 or More Players, Fun Party Game for Kids Ages 8+, 4 Modes Including One-",
+   "prix_affiche": 27.73
+  },
+  {
+   "asin": "B0DSCJ2D77",
+   "titre": "Ms. Rachel Ms. Rachel Rainbow Color Sorter, Electronic Learning Toy, Lights & Sounds | Color Sorter With Lights And Sound",
+   "prix_affiche": 14.27
+  },
+  {
+   "asin": "B00EJAEUBC",
+   "titre": "Spin Master Melissa & Doug Scissor Skills Activity Book With Pair of Child-Safe Scissors (20 Pages)",
+   "prix_affiche": 8.9
+  },
+  {
+   "asin": "B0FYHZGPHX",
+   "titre": "Nintendo Animal Crossing™: New Horizons Nintendo Switch™ 2 Edition (CAN Version)",
+   "prix_affiche": 64.99
+  },
+  {
+   "asin": "B0D1XYX246",
+   "titre": "Playmobil PLAYMOBIL My Life: Maternity Ward",
+   "prix_affiche": 44.19
+  },
+  {
+   "asin": "B0B585RRWX",
+   "titre": "Pinowu [2 Pack] Universal Remote Cover (Glowing in The Dark) Compatible with Fire TV Stick 4K / Alexa Voice Remote 3r",
+   "prix_affiche": 13.99
+  },
+  {
+   "asin": "B0DK7YL4YD",
+   "titre": "Nerf Nerf Pyrostrike Megabow, 42-Inch Bow Fires Arrows Up to 105 Feet, 2 Arrows with Soft Tips, Kids Outdoor Toys &",
+   "prix_affiche": 67.36
+  },
+  {
+   "asin": "B0FMS9FNVR",
+   "titre": "LEGO LEGO Botanicals Flowering Cactus 11509 | Building Toys for Girls & Boys, Ages 9+, Artificial Cactus Craft Kit,",
+   "prix_affiche": 35.0
+  },
+  {
+   "asin": "B0G2T1ZFNK",
+   "titre": "LEGO LEGO Jurassic World Velociraptor, Stegosaurus & Pteranodon Rescue 77981 | Building Toy for Boys & Girls, Ages",
+   "prix_affiche": 55.99
   },
   {
    "asin": "B09JZ18GLJ",
    "titre": "wavytalk Wavytalk Hair Dryer with Diffuser, Blown Away Ionic Blow Dryer | 1875W Fast Drying, 3 Attachments for All Hair",
    "prix_affiche": 39.98
-  },
-  {
-   "asin": "B0C9VVP2TL",
-   "titre": "UGG UGG Women's Classic Ultra Mini Platform Fashion Boot, Sand,7",
-   "prix_affiche": 129.99
-  },
-  {
-   "asin": "B000Q34RLY",
-   "titre": "Clinique Clinique Aromatics Elixir Eau de Parfum Spray | Notes of Bulgarian Rose, Ylang Ylang, Patchouli, Jasmine + Vet",
-   "prix_affiche": 37.8
   },
   {
    "asin": "B0DLKL8235",
@@ -1882,19 +1957,9 @@
    "prix_affiche": 14.99
   },
   {
-   "asin": "B06X9DFBNK",
-   "titre": "Lancôme Lancôme​ La Vie Est Belle Scented Body Lotion - Smoothes, Illuminates & Hydrates Skin - With Iris, Patchouli,",
-   "prix_affiche": 57.6
-  },
-  {
    "asin": "B0CYNPG1CR",
    "titre": "DAE dae Signature Duo Set (Shampooo + Conditioner)",
    "prix_affiche": 68.8
-  },
-  {
-   "asin": "B0G43S5B1Q",
-   "titre": "Barbie Barbie Dream Besties Weekend Getaway Malibu Doll and Accessores | Fashion Doll with Removable Fashions & 7 Tra",
-   "prix_affiche": 15.1
   },
   {
    "asin": "B0D6SZKGT4",
@@ -1905,11 +1970,6 @@
    "asin": "B0GMTNSFR3",
    "titre": "JBL JBL Tune 730BT - JBL Pure Bass Sound, JBL App, 2 beamforming mics, Up to 76 Hours of Battery Life, Multi-Point",
    "prix_affiche": 69.98
-  },
-  {
-   "asin": "B09QM6GZ4R",
-   "titre": "KEZKALS KEZKALS Stocking Stuffers for Men Adults 9-in-1 Multitool Pen Gifts for Men | Christmas Birthday Gifts for Men",
-   "prix_affiche": 18.98
   },
   {
    "asin": "B0BHSXFTGH",
@@ -1935,11 +1995,6 @@
    "asin": "B0D79RK435",
    "titre": "Crayola Crayola POPS 3D Minecraft Activity Set",
    "prix_affiche": 12.3
-  },
-  {
-   "asin": "B09D44JH4S",
-   "titre": "Hasbro Gaming Hasbro Scrabble Board Game, Classic Word Game for Kids Ages 8 and Up, Fun Family Game for 2-4 Players, The Cla",
-   "prix_affiche": 24.98
   },
   {
    "asin": "B07QD7ZDGW",
@@ -1990,11 +2045,6 @@
    "asin": "B0CFZN4LK9",
    "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz. Vessel, Personal Blender for Shakes & Smoothies, BPA Free, Leakp",
    "prix_affiche": 44.98
-  },
-  {
-   "asin": "B0G2T3S9RN",
-   "titre": "LEGO LEGO Creator 3 in 1 Music Decor Piano with Cat 31392 | Building Toys for Girls & Boys, Ages 9+, 3 Building Opt",
-   "prix_affiche": 53.17
   },
   {
    "asin": "B0FMS7PPHV",
@@ -2072,11 +2122,6 @@
    "prix_affiche": 45.99
   },
   {
-   "asin": "B00G40FJH4",
-   "titre": "Lancôme Lancôme La Base Pro Perfecting & Smoothing Makeup Base - Oil-Free",
-   "prix_affiche": 45.6
-  },
-  {
    "asin": "B0DM3MQ1MH",
    "titre": "Lancôme Lancôme Génifique Ultimate Serum",
    "prix_affiche": 128.0
@@ -2102,11 +2147,6 @@
    "prix_affiche": 119.98
   },
   {
-   "asin": "B0G3Q82PQF",
-   "titre": "Mattel Brick Shop Mattel Brick Shop Hot Wheels Lamborghini Miura P400 SV Building Toy Kit | 1523 Pieces, Realistic Details, Cust",
-   "prix_affiche": 99.99
-  },
-  {
    "asin": "B0G43WLVWF",
    "titre": "Barbie Barbie in the Nutcracker Daisy Ballerina Doll | Wearing a Pink Dress, Hat, with Articulated Ankles, and Candy",
    "prix_affiche": 13.0
@@ -2120,11 +2160,6 @@
    "asin": "B0GQ4ZCNRN",
    "titre": "Keurig Keurig K-Mini Go Single Serve K-Cup Pod Coffee Maker, Navy",
    "prix_affiche": 69.99
-  },
-  {
-   "asin": "B009Q3YX8W",
-   "titre": "Melissa & Doug Melissa & Doug Slice & Bake Christmas Wooden Cookie Play Set | 28 Pieces, 12 Wooden Cookies, 12 Toppings, Cook",
-   "prix_affiche": 23.9
   },
   {
    "asin": "B0FKTTRJ5S",
@@ -8852,11 +8887,6 @@
    "prix_affiche": 15.99
   },
   {
-   "asin": "B0G31552GK",
-   "titre": "JBL JBL Endurance Pace - Open-Ear Comfort with Memory Wire Neckband, IP68 Water and dust Proof, JBL OpenSound Tech",
-   "prix_affiche": 69.98
-  },
-  {
    "asin": "B07VVK39F7",
    "titre": "Levoit LEVOIT Air Purifier for Home Allergies Pets Hair in Bedroom, H13 True HEPA Filter, Covers Up to 1095 Sq.Foot,",
    "prix_affiche": 129.87
@@ -9500,11 +9530,6 @@
    "asin": "B0G4R6XP25",
    "titre": "Sinbana Double Shoulder Armpit Bag, Leather Hidden Underarm Strap Holster Wallet Adjustable Anti Pickpocket Accessory",
    "prix_affiche": 13.65
-  },
-  {
-   "asin": "B0CNFLZ56L",
-   "titre": "Melissa & Doug Melissa & Doug Wooden Chocolate Factory Pretend Play Set, Play Food Candy Maker for Boys and Girls - FSC Certi",
-   "prix_affiche": 41.2
   },
   {
    "asin": "B08FDPW8KR",
@@ -10970,11 +10995,6 @@
    "asin": "B07M923D3C",
    "titre": "Hasbro Gaming Hasbro Gaming Bop It! Electronic Game for Kids Ages 8 & Up",
    "prix_affiche": 15.75
-  },
-  {
-   "asin": "B0BRYJXB27",
-   "titre": "Crayola 2pk Bundle of 12ct Ultra Clean Fine Line Markers",
-   "prix_affiche": 7.69
   },
   {
    "asin": "B0GHBKG64Q",
@@ -13095,11 +13115,6 @@
    "asin": "B0D1XZCLKW",
    "titre": "Playmobil PLAYMOBIL Living House",
    "prix_affiche": 152.65
-  },
-  {
-   "asin": "B0BT8BKJX7",
-   "titre": "Playmobil Playmobil Tactical Unit - Rescue Aircraft",
-   "prix_affiche": 94.39
   },
   {
    "asin": "B0D19HPGY5",
