@@ -1,5 +1,5 @@
 {
- "date": "2026-12-13T22:14-04:00",
+ "date": "2026-12-13T22:42-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -14,78 +14,78 @@
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   24,
-   24,
+   25,
+   25,
    [
     "2026-12-07T05:45:35+00:00",
     "2026-12-07T05:59:53+00:00"
    ],
    [
-    "2026-12-11T10:19:17+00:00",
-    "2026-12-13T04:13:20+00:00"
+    "2026-12-13T04:13:20+00:00",
+    "2026-12-14T02:18:35+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   12,
+   13,
    [
-    "2026-12-09T14:55:33+00:00",
-    "2026-12-09T18:25:27+00:00"
+    "2026-12-09T18:25:27+00:00",
+    "2026-12-09T19:01:39+00:00"
    ],
    [
-    "2026-12-13T14:55:10+00:00",
-    "2026-12-13T16:45:29+00:00"
+    "2026-12-13T16:45:29+00:00",
+    "2026-12-14T02:18:35+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   28,
+   27,
    [
-    "2026-12-04T15:09:21+00:00",
-    "2026-12-04T16:07:30+00:00"
+    "2026-12-04T16:07:30+00:00",
+    "2026-12-04T16:21:25+00:00"
    ],
    [
-    "2026-12-09T14:24:43+00:00",
-    "2026-12-09T14:27:33+00:00"
+    "2026-12-09T14:27:33+00:00",
+    "2026-12-09T14:55:33+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-27T16:41:47+00:00",
-    "2026-11-27T16:49:46+00:00"
+    "2026-11-27T16:49:46+00:00",
+    "2026-11-27T17:02:04+00:00"
    ],
    [
-    "2026-12-04T12:23:40+00:00",
-    "2026-12-04T13:39:13+00:00"
+    "2026-12-04T13:39:13+00:00",
+    "2026-12-04T15:09:21+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-25T12:41:28+00:00",
-    "2026-11-25T16:42:05+00:00"
+    "2026-11-25T16:42:05+00:00",
+    "2026-11-25T18:49:25+00:00"
    ],
    [
-    "2026-11-27T16:14:52+00:00",
-    "2026-11-27T16:29:18+00:00"
+    "2026-11-27T16:29:18+00:00",
+    "2026-11-27T16:41:47+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-22T18:58:34+00:00",
-    "2026-11-22T19:21:42+00:00"
+    "2026-11-22T19:21:42+00:00",
+    "2026-11-22T22:04:19+00:00"
    ],
    [
-    "2026-11-25T06:16:29+00:00",
-    "2026-11-25T09:17:22+00:00"
+    "2026-11-25T09:17:22+00:00",
+    "2026-11-25T12:41:28+00:00"
    ]
   ],
-  "avant_filtre_date": 143,
+  "avant_filtre_date": 142,
   "apres_filtre_date": 48
  },
  "items": [
@@ -162,29 +162,11 @@
    "img": "/img/p/B0F4R8FX5J.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-saxx-underwear-cotton-3pk-39-2836258/",
-   "title": "SAXX Underwear Cotton 3pk - $39",
-   "price": 39.0,
-   "was": 53.0,
-   "votes": 20,
-   "posts": 23,
-   "time": "2026-12-10T18:08:30+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-saxx-underwear-cotton-3pk-39-2836258/",
-   "asin": "B0GY8XVCYX",
-   "pct": 26,
-   "cat": "mode",
-   "link": "https://www.amazon.ca/dp/B0GY8XVCYX?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 1,
-   "doute": true,
-   "img": "/img/p/B0GY8XVCYX.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-150-greenworks-pro-80v-4-0ah-2836565/",
    "title": "$150 Greenworks PRO 80V 4.0Ah",
    "price": 150.0,
    "was": 259.99,
-   "votes": 19,
+   "votes": 22,
    "posts": 14,
    "time": "2026-12-13T14:47:43+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-150-greenworks-pro-80v-4-0ah-2836565/",
@@ -196,6 +178,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B00SSBL07U.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-saxx-underwear-cotton-3pk-39-2836258/",
+   "title": "SAXX Underwear Cotton 3pk - $39",
+   "price": 39.0,
+   "was": 53.0,
+   "votes": 21,
+   "posts": 25,
+   "time": "2026-12-10T18:08:30+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-saxx-underwear-cotton-3pk-39-2836258/",
+   "asin": "B0GY8XVCYX",
+   "pct": 26,
+   "cat": "mode",
+   "link": "https://www.amazon.ca/dp/B0GY8XVCYX?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 1,
+   "doute": true,
+   "img": "/img/p/B0GY8XVCYX.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-animal-crossing-new-horizons-switch-2-edition-2836222/",
@@ -324,6 +324,24 @@
    "img": "/img/p/B0F3BCVPN2.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-12-pack-glitter-outline-markers-ci-7-49-50-off-2836570/",
+   "title": "12-Pack Glitter Outline Markers – $7.49 (50% Off)",
+   "price": 7.49,
+   "was": 14.98,
+   "votes": 12,
+   "posts": 5,
+   "time": "2026-12-13T16:45:29+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-12-pack-glitter-outline-markers-ci-7-49-50-off-2836570/",
+   "asin": "B0DDBPJ5ZS",
+   "pct": 50,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0DDBPJ5ZS?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0DDBPJ5ZS.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-yeti-rambler-20-oz-vacuum-insulated-tumbler-w-magslider-lid-sale-31-50-45-2836329/",
    "title": "YETI Rambler 20 oz Vacuum Insulated Tumbler w/MagSlider Lid on sale $31.50($45)",
    "price": 31.5,
@@ -340,24 +358,6 @@
    "morts": 2,
    "doute": true,
    "img": "/img/p/B0GVZ94637.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-12-pack-glitter-outline-markers-ci-7-49-50-off-2836570/",
-   "title": "12-Pack Glitter Outline Markers – $7.49 (50% Off)",
-   "price": 7.49,
-   "was": 14.98,
-   "votes": 11,
-   "posts": 5,
-   "time": "2026-12-13T16:45:29+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-12-pack-glitter-outline-markers-ci-7-49-50-off-2836570/",
-   "asin": "B0DDBPJ5ZS",
-   "pct": 50,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0DDBPJ5ZS?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0DDBPJ5ZS.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-oral-b-sensitive-gum-care-replacement-brush-heads-3-counts-sale-19-97-29-99-2835749/",
