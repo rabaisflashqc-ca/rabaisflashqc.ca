@@ -1746,6 +1746,11 @@ def main():
     urls += seo_pages.generer(sys.modules[__name__])  # pages SEO /rabais/... (8 déc. 2026)
     index_recherche()
     (OUT / "CNAME").write_text("rabaisflashqc.ca\n")
+    # Google Search Console (14 déc. 2026)
+    GSC='<meta name="google-site-verification" content="Zr9a0JlGeJHjL7RyW-iRbA0cXL2i96ycVZ6awRhuvtU" />'
+    _ix=(OUT / "index.html").read_text()
+    if "google-site-verification" not in _ix: (OUT / "index.html").write_text(_ix.replace("<head>","<head>"+GSC,1))
+    (OUT / "googlec3d90deb8e6accdd.html").write_text("google-site-verification: googlec3d90deb8e6accdd.html")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n")
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
         "".join(f"<url><loc>{DOMAIN}/{u + '/' if u else ''}</loc><lastmod>{NOW.date()}</lastmod></url>" for u in urls) + "</urlset>\n")
