@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15T03:59-04:00",
+ "date": "2026-12-15T07:41-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -9,16 +9,16 @@
     "2026-12-08T14:45:10+00:00"
    ],
    [
-    "2026-12-14T18:31:59+00:00",
-    "2026-12-15T03:15:59+00:00"
+    "2026-12-15T08:12:39+00:00",
+    "2026-12-15T08:44:30+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   24,
-   24,
+   26,
+   26,
    [
     "2026-12-08T13:21:24+00:00",
-    "2026-12-08T21:51:21+00:00"
+    "2026-12-08T19:25:47+00:00"
    ],
    [
     "2026-12-15T04:32:46+00:00",
@@ -27,66 +27,66 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   14,
+   13,
    [
-    "2026-12-10T19:43:28+00:00",
-    "2026-12-10T20:10:14+00:00"
+    "2026-12-10T20:13:33+00:00",
+    "2026-12-10T20:23:40+00:00"
    ],
    [
-    "2026-12-15T04:32:46+00:00",
-    "2026-12-15T04:40:34+00:00"
+    "2026-12-15T08:12:39+00:00",
+    "2026-12-15T08:44:30+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   25,
+   24,
    [
-    "2026-12-05T13:07:15+00:00",
-    "2026-12-05T22:05:55+00:00"
+    "2026-12-06T06:25:19+00:00",
+    "2026-12-06T06:53:51+00:00"
    ],
    [
-    "2026-12-10T18:08:30+00:00",
-    "2026-12-10T18:19:16+00:00"
+    "2026-12-10T19:43:28+00:00",
+    "2026-12-10T20:10:14+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-27T17:48:30+00:00",
-    "2026-11-27T18:30:09+00:00"
+    "2026-11-27T19:55:57+00:00",
+    "2026-11-27T20:06:14+00:00"
    ],
    [
-    "2026-12-05T04:19:10+00:00",
-    "2026-12-05T05:50:11+00:00"
+    "2026-12-05T13:07:15+00:00",
+    "2026-12-05T22:05:55+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-26T03:59:45+00:00",
-    "2026-11-26T13:08:20+00:00"
+    "2026-11-26T13:25:50+00:00",
+    "2026-11-26T14:18:42+00:00"
    ],
    [
-    "2026-11-27T17:30:12+00:00",
-    "2026-11-27T17:41:48+00:00"
+    "2026-11-27T17:48:30+00:00",
+    "2026-11-27T18:30:09+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-23T03:53:10+00:00",
-    "2026-11-23T12:57:40+00:00"
+    "2026-11-23T14:24:27+00:00",
+    "2026-11-23T15:58:21+00:00"
    ],
    [
-    "2026-11-26T01:57:11+00:00",
-    "2026-11-26T02:12:12+00:00"
+    "2026-11-26T03:59:45+00:00",
+    "2026-11-26T13:08:20+00:00"
    ]
   ],
-  "avant_filtre_date": 142,
-  "apres_filtre_date": 49
+  "avant_filtre_date": 144,
+  "apres_filtre_date": 51
  },
  "items": [
   {
@@ -94,7 +94,7 @@
    "title": "15-20% Various Gift Cards at Amazon",
    "price": null,
    "was": null,
-   "votes": 122,
+   "votes": 123,
    "posts": 55,
    "time": "2026-12-14T14:33:26+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-15-20-various-gift-cards-amazon-2836672/",
@@ -228,7 +228,7 @@
    "pct": 28,
    "cat": "enfants",
    "link": "https://www.amazon.ca/dp/B0FYHZGPHX?tag=coupdecoeurqc-20",
-   "deja": false,
+   "deja": true,
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0FYHZGPHX.jpg"
@@ -480,7 +480,7 @@
    "pct": 40,
    "cat": "enfants",
    "link": "https://www.amazon.ca/dp/B0CYM2Y154?tag=coupdecoeurqc-20",
-   "deja": true,
+   "deja": false,
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0CYM2Y154.jpg"
@@ -520,6 +520,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B08T3RQYC9.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-alienware-34-gaming-monitor-aw3426dwm-2836766/",
+   "title": "Alienware 34 Gaming Monitor AW3426DWM",
+   "price": 279.99,
+   "was": 549.99,
+   "votes": 8,
+   "posts": 1,
+   "time": "2026-12-15T08:12:39+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-alienware-34-gaming-monitor-aw3426dwm-2836766/",
+   "asin": "B0HF1QZ9F8",
+   "pct": 49,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0HF1QZ9F8?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0HF1QZ9F8.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-monster-jam-all-stars-monster-trucks-1-64-scale-4-pack-15-82-24-83-2836085/",
@@ -756,6 +774,24 @@
    "img": "/img/p/B0FQJKWM88.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-tapo-2k-pan-tilt-indoor-pet-camera-no-subscription-c210-29-99-2836768/",
+   "title": "Tapo 2K Pan/Tilt Indoor Pet Camera, No Subscription, C210 - $29.99",
+   "price": 29.99,
+   "was": 49.99,
+   "votes": 3,
+   "posts": 0,
+   "time": "2026-12-15T08:44:30+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-tapo-2k-pan-tilt-indoor-pet-camera-no-subscription-c210-29-99-2836768/",
+   "asin": "B09Y8TLP25",
+   "pct": 40,
+   "cat": "animaux",
+   "link": "https://www.amazon.ca/dp/B09Y8TLP25?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B09Y8TLP25.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-miniwell-gravity-water-filter-straw-w-water-reservoir-32-1-45-2835919/",
    "title": "miniwell Gravity Water Filter Straw w/ Water Reservoir $32.1 (-45%)",
    "price": 32.1,
@@ -864,6 +900,24 @@
    "img": "/img/p/B0H7WKVWQX.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-tapo-4k-outdoor-pan-tilt-wireless-security-camera-solar-c660-kit-sale-124-99-229-99-2836749/",
+   "title": "Tapo 4K Outdoor Pan/Tilt Wireless Security Camera, Solar, C660 KIT on sale $124.99($229.99)",
+   "price": 124.99,
+   "was": 229.99,
+   "votes": 1,
+   "posts": 2,
+   "time": "2026-12-15T04:32:46+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-tapo-4k-outdoor-pan-tilt-wireless-security-camera-solar-c660-kit-sale-124-99-229-99-2836749/",
+   "asin": "B0F5LPQZPT",
+   "pct": 46,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0F5LPQZPT?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0F5LPQZPT.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-bose-soundlink-flex-2nd-gen-portable-bluetooth-speaker-ci-149-40-off-2836133/",
    "title": "Bose SoundLink Flex (2nd Gen) Portable Bluetooth Speaker – $149 ($40 Off)",
    "price": 149.0,
@@ -934,24 +988,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B084T42ZQS.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-tapo-4k-outdoor-pan-tilt-wireless-security-camera-solar-c660-kit-sale-124-99-229-99-2836749/",
-   "title": "Tapo 4K Outdoor Pan/Tilt Wireless Security Camera, Solar, C660 KIT on sale $124.99($229.99)",
-   "price": 124.99,
-   "was": 229.99,
-   "votes": 0,
-   "posts": 2,
-   "time": "2026-12-15T04:32:46+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-tapo-4k-outdoor-pan-tilt-wireless-security-camera-solar-c660-kit-sale-124-99-229-99-2836749/",
-   "asin": "B0F5LPQZPT",
-   "pct": 46,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0F5LPQZPT?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0F5LPQZPT.jpg"
   }
  ]
 }
