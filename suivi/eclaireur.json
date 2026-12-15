@@ -1,76 +1,76 @@
 {
- "date": "2026-12-14T06:39-04:00",
+ "date": "2026-12-15T02:51-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-12-07T16:41:13+00:00",
-    "2026-12-07T20:41:19+00:00"
+    "2026-12-08T12:46:17+00:00",
+    "2026-12-08T14:45:10+00:00"
    ],
    [
-    "2026-12-14T02:52:01+00:00",
-    "2026-12-14T03:52:18+00:00"
+    "2026-12-14T18:31:59+00:00",
+    "2026-12-15T03:15:59+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   27,
-   27,
+   24,
+   24,
    [
-    "2026-12-07T12:41:34+00:00",
-    "2026-12-07T12:58:35+00:00"
+    "2026-12-08T13:21:24+00:00",
+    "2026-12-08T21:51:21+00:00"
    ],
    [
-    "2026-12-14T05:58:25+00:00",
-    "2026-12-14T10:10:51+00:00"
+    "2026-12-15T04:32:46+00:00",
+    "2026-12-15T04:40:34+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   16,
+   14,
    [
-    "2026-12-10T12:29:33+00:00",
-    "2026-12-10T14:30:03+00:00"
+    "2026-12-10T19:43:28+00:00",
+    "2026-12-10T20:10:14+00:00"
    ],
    [
-    "2026-12-14T05:58:25+00:00",
-    "2026-12-14T10:10:51+00:00"
+    "2026-12-15T04:32:46+00:00",
+    "2026-12-15T04:40:34+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
    25,
    [
-    "2026-12-04T20:34:40+00:00",
-    "2026-12-05T04:19:10+00:00"
+    "2026-12-05T13:07:15+00:00",
+    "2026-12-05T22:05:55+00:00"
    ],
    [
-    "2026-12-10T03:28:29+00:00",
-    "2026-12-10T09:43:19+00:00"
+    "2026-12-10T18:08:30+00:00",
+    "2026-12-10T18:19:16+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-27T17:41:48+00:00",
-    "2026-11-27T17:48:30+00:00"
+    "2026-11-27T17:48:30+00:00",
+    "2026-11-27T18:30:09+00:00"
    ],
    [
-    "2026-12-04T17:35:46+00:00",
-    "2026-12-04T19:11:34+00:00"
+    "2026-12-05T04:19:10+00:00",
+    "2026-12-05T05:50:11+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-26T02:12:12+00:00",
-    "2026-11-26T03:59:45+00:00"
+    "2026-11-26T03:59:45+00:00",
+    "2026-11-26T13:08:20+00:00"
    ],
    [
-    "2026-11-27T17:26:43+00:00",
-    "2026-11-27T17:30:12+00:00"
+    "2026-11-27T17:30:12+00:00",
+    "2026-11-27T17:41:48+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
@@ -81,14 +81,32 @@
     "2026-11-23T12:57:40+00:00"
    ],
    [
-    "2026-11-26T01:54:07+00:00",
-    "2026-11-26T01:57:11+00:00"
+    "2026-11-26T01:57:11+00:00",
+    "2026-11-26T02:12:12+00:00"
    ]
   ],
-  "avant_filtre_date": 139,
-  "apres_filtre_date": 47
+  "avant_filtre_date": 142,
+  "apres_filtre_date": 49
  },
  "items": [
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-15-20-various-gift-cards-amazon-2836672/",
+   "title": "15-20% Various Gift Cards at Amazon",
+   "price": null,
+   "was": null,
+   "votes": 122,
+   "posts": 55,
+   "time": "2026-12-14T14:33:26+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-15-20-various-gift-cards-amazon-2836672/",
+   "asin": "B0FPVK7W7N",
+   "pct": null,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0FPVK7W7N?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": null
+  },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-lego-40820-up-scaled-santa-minifigure-761-pieces-47-99-2836324/",
    "title": "LEGO 40820 Up-Scaled Santa Minifigure 761 pieces - $47.99",
@@ -113,7 +131,7 @@
    "price": 8.99,
    "was": 14.99,
    "votes": 35,
-   "posts": 16,
+   "posts": 19,
    "time": "2026-12-13T14:55:10+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-touch-screen-winter-gloves-m-l-xl-8-99-2836566/",
    "asin": "B0CDG1XFKG",
@@ -121,7 +139,7 @@
    "cat": "maison",
    "link": "https://www.amazon.ca/dp/B0CDG1XFKG?tag=coupdecoeurqc-20",
    "deja": false,
-   "morts": 3,
+   "morts": 2,
    "doute": true,
    "img": "/img/p/B0CDG1XFKG.jpg"
   },
@@ -148,8 +166,8 @@
    "title": "Rechargeable LED Drawing Board with Pen - $21.99",
    "price": 21.99,
    "was": 39.99,
-   "votes": 29,
-   "posts": 27,
+   "votes": 30,
+   "posts": 30,
    "time": "2026-12-11T17:35:57+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-rechargeable-led-drawing-board-pen-21-99-2836404/",
    "asin": "B0F4R8FX5J",
@@ -166,8 +184,8 @@
    "title": "$150 Greenworks PRO 80V 4.0Ah",
    "price": 150.0,
    "was": 259.99,
-   "votes": 24,
-   "posts": 17,
+   "votes": 26,
+   "posts": 18,
    "time": "2026-12-13T14:47:43+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-150-greenworks-pro-80v-4-0ah-2836565/",
    "asin": "B00SSBL07U",
@@ -184,8 +202,8 @@
    "title": "SAXX Underwear Cotton 3pk - $39",
    "price": 39.0,
    "was": 53.0,
-   "votes": 22,
-   "posts": 25,
+   "votes": 24,
+   "posts": 24,
    "time": "2026-12-10T18:08:30+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-saxx-underwear-cotton-3pk-39-2836258/",
    "asin": "B0GY8XVCYX",
@@ -234,6 +252,24 @@
    "img": "/img/p/B0FJ8PVSGK.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-paw-patrol-chase-6-inch-plush-toy-8-50-off-2836552/",
+   "title": "PAW Patrol Chase 6-Inch Plush Toy 8$ (50% off)",
+   "price": 8.1,
+   "was": 16.0,
+   "votes": 16,
+   "posts": 1,
+   "time": "2026-12-13T11:07:18+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-paw-patrol-chase-6-inch-plush-toy-8-50-off-2836552/",
+   "asin": "B08FCS4LMT",
+   "pct": 49,
+   "cat": "enfants",
+   "link": "https://www.amazon.ca/dp/B08FCS4LMT?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B08FCS4LMT.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-12-pack-glitter-outline-markers-ci-7-49-50-off-2836570/",
    "title": "12-Pack Glitter Outline Markers – $7.49 (50% Off)",
    "price": 7.49,
@@ -257,7 +293,7 @@
    "price": 44.99,
    "was": 65.2,
    "votes": 15,
-   "posts": 14,
+   "posts": 16,
    "time": "2026-12-09T03:11:33+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-stainless-steel-cat-litter-box-ci-44-99-31-off-2836034/",
    "asin": "B0FM88XVKP",
@@ -288,58 +324,22 @@
    "img": "/img/p/B0D6ZWRZSP.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-transformers-toys-studio-series-deluxe-class-transformers-one-bumblebee-b-127-4-5-inch-18-99-35-99-2835936/",
-   "title": "Transformers Toys Studio Series Deluxe Class Transformers One Bumblebee (B-127), 4.5-inch - $18.99 (was $35.99)",
-   "price": 18.99,
-   "was": 35.99,
-   "votes": 14,
-   "posts": 4,
-   "time": "2026-12-08T15:09:32+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-transformers-toys-studio-series-deluxe-class-transformers-one-bumblebee-b-127-4-5-inch-18-99-35-99-2835936/",
-   "asin": "B094DPVDQJ",
-   "pct": 47,
-   "cat": "enfants",
-   "link": "https://www.amazon.ca/dp/B094DPVDQJ?tag=coupdecoeurqc-20",
+   "url": "https://forums.redflagdeals.com/amazon-ca-thermomaven-g1-wireless-meat-thermometer-39-99-2836261/",
+   "title": "ThermoMaven G1 Wireless Meat Thermometer - $39.99",
+   "price": 39.99,
+   "was": 79.99,
+   "votes": 12,
+   "posts": 20,
+   "time": "2026-12-10T18:19:16+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-thermomaven-g1-wireless-meat-thermometer-39-99-2836261/",
+   "asin": "B0DG5GKJKB",
+   "pct": 50,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0DG5GKJKB?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B094DPVDQJ.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-paw-patrol-chase-6-inch-plush-toy-8-50-off-2836552/",
-   "title": "PAW Patrol Chase 6-Inch Plush Toy 8$ (50% off)",
-   "price": 8.1,
-   "was": 16.0,
-   "votes": 14,
-   "posts": 0,
-   "time": "2026-12-13T11:07:18+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-paw-patrol-chase-6-inch-plush-toy-8-50-off-2836552/",
-   "asin": "B08FCS4LMT",
-   "pct": 49,
-   "cat": "enfants",
-   "link": "https://www.amazon.ca/dp/B08FCS4LMT?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B08FCS4LMT.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-iniu-usb-usb-c-cable-3-pack-33-off-9-99-2835853/",
-   "title": "INIU USB A to USB C Cable, 3-Pack 33%off, $9.99",
-   "price": 9.99,
-   "was": 14.91,
-   "votes": 13,
-   "posts": 10,
-   "time": "2026-12-07T23:08:27+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-iniu-usb-usb-c-cable-3-pack-33-off-9-99-2835853/",
-   "asin": "B082Z1YYRK",
-   "pct": 33,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B082Z1YYRK?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 1,
-   "doute": true,
-   "img": "/img/p/B082Z1YYRK.jpg"
+   "img": "/img/p/B0DG5GKJKB.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-blink-mini-2-plug-smart-security-camera-hd-night-view-color-sale-14-99-54-99-atl-2836346/",
@@ -358,6 +358,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0F3BCVPN2.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-dreame-pocket-hair-dryer-69-99-w-promo-code-no-tax-2836690/",
+   "title": "DREAME Pocket Hair Dryer [$69.99] w/ promo code + no tax",
+   "price": 69.99,
+   "was": 99.99,
+   "votes": 11,
+   "posts": 9,
+   "time": "2026-12-14T18:31:59+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-dreame-pocket-hair-dryer-69-99-w-promo-code-no-tax-2836690/",
+   "asin": "B0GHGBVP5B",
+   "pct": 30,
+   "cat": "beaute",
+   "link": "https://www.amazon.ca/dp/B0GHGBVP5B?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0GHGBVP5B.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-ring-floodlight-cam-wired-plus-109-99-spotlight-cam-plus-97-99-2835969/",
@@ -396,24 +414,6 @@
    "img": "/img/p/B0GVZ94637.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-elegoo-petg-hf-4kg-3d-print-filament-41-30-2836617/",
-   "title": "Elegoo PETG HF 4KG 3D PRINT FILAMENT $41.30",
-   "price": 41.3,
-   "was": 48.59,
-   "votes": 10,
-   "posts": 7,
-   "time": "2026-12-14T03:52:18+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-elegoo-petg-hf-4kg-3d-print-filament-41-30-2836617/",
-   "asin": "B0HBQNG9H5",
-   "pct": 15,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0HBQNG9H5?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0HBQNG9H5.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-peppas-big-family-house-playset-25-95-43-94-2836081/",
    "title": "Peppa's Big Family House Playset - $25.95 (was $43.94)",
    "price": 25.95,
@@ -448,24 +448,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0FT995SPF.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-thermomaven-g1-wireless-meat-thermometer-39-99-2836261/",
-   "title": "ThermoMaven G1 Wireless Meat Thermometer - $39.99",
-   "price": 39.99,
-   "was": 79.99,
-   "votes": 9,
-   "posts": 11,
-   "time": "2026-12-10T18:19:16+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-thermomaven-g1-wireless-meat-thermometer-39-99-2836261/",
-   "asin": "B0DG5GKJKB",
-   "pct": 50,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0DG5GKJKB?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0DG5GKJKB.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-primal-hatch-jurassic-world-interactive-toy-dinosaur-egg-38-2836280/",
@@ -522,24 +504,6 @@
    "img": "/img/p/B0FY5WBWSX.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-j-k-adams-maple-french-rolling-pin-15-1-41-2835843/",
-   "title": "J.K. Adams Maple French Rolling Pin $15.1 (-41%)",
-   "price": 15.1,
-   "was": 25.69,
-   "votes": 8,
-   "posts": 3,
-   "time": "2026-12-07T20:41:19+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-j-k-adams-maple-french-rolling-pin-15-1-41-2835843/",
-   "asin": "B00DSOAAL4",
-   "pct": 41,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B00DSOAAL4?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 1,
-   "doute": true,
-   "img": "/img/p/B00DSOAAL4.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-listerine-smart-rinse-bubble-gum-kids-mouthwash-5-10-2836092/",
    "title": "Listerine Smart Rinse Bubble Gum, Kids Mouthwash - $5.10",
    "price": 5.1,
@@ -594,6 +558,24 @@
    "img": "/img/p/B0HG3JBNBN.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-hasbro-twister-game-15-98-2836506/",
+   "title": "Hasbro Twister Game - $15.98",
+   "price": 15.98,
+   "was": 27.99,
+   "votes": 6,
+   "posts": 3,
+   "time": "2026-12-12T18:48:21+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-hasbro-twister-game-15-98-2836506/",
+   "asin": "B07S6CGNCY",
+   "pct": 43,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B07S6CGNCY?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B07S6CGNCY.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-viofo-a229-pro-4k-2k-hdr-dash-cam-front-rear-dual-starvis-2-sensors-359-99-2836172/",
    "title": "VIOFO A229 Pro 4K+2K HDR Dash Cam Front and Rear, Dual STARVIS 2 Sensors $359.99",
    "price": 359.99,
@@ -628,24 +610,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0B38KFWNK.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-hasbro-twister-game-15-98-2836506/",
-   "title": "Hasbro Twister Game - $15.98",
-   "price": 15.98,
-   "was": 27.99,
-   "votes": 5,
-   "posts": 3,
-   "time": "2026-12-12T18:48:21+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-hasbro-twister-game-15-98-2836506/",
-   "asin": "B07S6CGNCY",
-   "pct": 43,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B07S6CGNCY?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B07S6CGNCY.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-adult-exercise-trampoline-59-99-2836244/",
@@ -702,24 +666,6 @@
    "img": "/img/p/B0BJ5WHQTN.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-goveelife-wifi-digital-thermometer-hygrometer-31-99-2835808/",
-   "title": "GoveeLife WiFi Digital Thermometer/Hygrometer - $31.99",
-   "price": 31.99,
-   "was": 45.99,
-   "votes": 3,
-   "posts": 16,
-   "time": "2026-12-07T16:41:13+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-goveelife-wifi-digital-thermometer-hygrometer-31-99-2835808/",
-   "asin": "B08746Z6X3",
-   "pct": 30,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B08746Z6X3?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B08746Z6X3.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-gund-sesame-street-13-abby-cadabby-plush-led-wand-22-61-38-27-2836084/",
    "title": "GUND Sesame Street 13\" Abby Cadabby Plush with LED Wand - $22.61 (was $38.27)",
    "price": 22.61,
@@ -756,24 +702,6 @@
    "img": "/img/p/B0FXB1T7F8.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-chefman-panini-press-grill-gourmet-sandwich-maker-non-stick-coated-plates-sale-41-98-69-99-2836347/",
-   "title": "Chefman Panini Press Grill and Gourmet Sandwich Maker, Non-Stick Coated Plates, on sale $41.98($69.99)",
-   "price": 41.98,
-   "was": 69.99,
-   "votes": 3,
-   "posts": 3,
-   "time": "2026-12-11T06:09:48+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-chefman-panini-press-grill-gourmet-sandwich-maker-non-stick-coated-plates-sale-41-98-69-99-2836347/",
-   "asin": "B077YR9FFG",
-   "pct": 40,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B077YR9FFG?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B077YR9FFG.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-sony-wh-1000xm4c-xm4-2nd-gen-wireless-noise-cancelling-headphones-248-atl-2836546/",
    "title": "Sony WH-1000XM4C (XM4 2nd Gen) Wireless Noise Cancelling Headphones - $ 248 ATL",
    "price": 248.0,
@@ -792,6 +720,42 @@
    "img": "/img/p/B0HF9V25FZ.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-sunlu-pla-filament-1-75mm-white-4kg-4x1-kg-2836612/",
+   "title": "SUNLU PLA Filament 1.75mm White 4KG (4x1 KG)",
+   "price": 51.43,
+   "was": 58.99,
+   "votes": 3,
+   "posts": 4,
+   "time": "2026-12-14T02:52:01+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-sunlu-pla-filament-1-75mm-white-4kg-4x1-kg-2836612/",
+   "asin": "B0FDGG6R9G",
+   "pct": 13,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0FDGG6R9G?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FDGG6R9G.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-rapoo-vt2-wireless-gaming-mouse-ci-35-99-40-off-2836664/",
+   "title": "RAPOO VT2 Wireless Gaming Mouse – $35.99 (40% off)",
+   "price": 35.99,
+   "was": 59.98,
+   "votes": 3,
+   "posts": 3,
+   "time": "2026-12-14T13:08:59+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-rapoo-vt2-wireless-gaming-mouse-ci-35-99-40-off-2836664/",
+   "asin": "B0FQJKWM88",
+   "pct": 40,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0FQJKWM88?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FQJKWM88.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-miniwell-gravity-water-filter-straw-w-water-reservoir-32-1-45-2835919/",
    "title": "miniwell Gravity Water Filter Straw w/ Water Reservoir $32.1 (-45%)",
    "price": 32.1,
@@ -808,6 +772,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07C3TR6JK.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-chefman-panini-press-grill-gourmet-sandwich-maker-non-stick-coated-plates-sale-41-98-69-99-2836347/",
+   "title": "Chefman Panini Press Grill and Gourmet Sandwich Maker, Non-Stick Coated Plates, on sale $41.98($69.99)",
+   "price": 41.98,
+   "was": 69.99,
+   "votes": 2,
+   "posts": 7,
+   "time": "2026-12-11T06:09:48+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-chefman-panini-press-grill-gourmet-sandwich-maker-non-stick-coated-plates-sale-41-98-69-99-2836347/",
+   "asin": "B077YR9FFG",
+   "pct": 40,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B077YR9FFG?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B077YR9FFG.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-lego-up-scaled-santa-minifigure-47-99-40-off-2836374/",
@@ -844,24 +826,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B08GLJXYWP.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-sunlu-pla-filament-1-75mm-white-4kg-4x1-kg-2836612/",
-   "title": "SUNLU PLA Filament 1.75mm White 4KG (4x1 KG)",
-   "price": 51.43,
-   "was": 58.99,
-   "votes": 2,
-   "posts": 3,
-   "time": "2026-12-14T02:52:01+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-sunlu-pla-filament-1-75mm-white-4kg-4x1-kg-2836612/",
-   "asin": "B0FDGG6R9G",
-   "pct": 13,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0FDGG6R9G?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FDGG6R9G.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-coleman-pro-heavy-duty-insulated-gallon-water-jug-54-46-45-2835971/",
@@ -916,6 +880,78 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0D6WB7BV6.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-ugreen-nexode-pro-160w-gan-charger-71-99-2836660/",
+   "title": "UGREEN Nexode Pro 160W GaN Charger - $71.99",
+   "price": 71.99,
+   "was": 89.99,
+   "votes": 0,
+   "posts": 2,
+   "time": "2026-12-14T12:39:34+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-ugreen-nexode-pro-160w-gan-charger-71-99-2836660/",
+   "asin": "B0FYFDD1WW",
+   "pct": 20,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0FYFDD1WW?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FYFDD1WW.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-stomp-3-portable-bluetooth-speaker-55-99-2836673/",
+   "title": "Stomp 3 Portable Bluetooth Speaker - $55.99",
+   "price": 55.99,
+   "was": 69.99,
+   "votes": 0,
+   "posts": 1,
+   "time": "2026-12-14T14:45:50+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-stomp-3-portable-bluetooth-speaker-55-99-2836673/",
+   "asin": "B0H82T2N1V",
+   "pct": 20,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0H82T2N1V?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0H82T2N1V.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-swissgear-cecil-laptop-backpack-fits-up-16-inch-laptop-daypack-travel-work-charcoal-18-inch-50-44-00-2836743/",
+   "title": "SWISSGEAR Cecil Laptop Backpack Fits up to 16-Inch Laptop, Daypack for Travel and Work, Charcoal, 18-Inch -50% $44.00",
+   "price": 44.0,
+   "was": 88.0,
+   "votes": 0,
+   "posts": 2,
+   "time": "2026-12-15T03:27:21+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-swissgear-cecil-laptop-backpack-fits-up-16-inch-laptop-daypack-travel-work-charcoal-18-inch-50-44-00-2836743/",
+   "asin": "B084T42ZQS",
+   "pct": 50,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B084T42ZQS?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B084T42ZQS.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-tapo-4k-outdoor-pan-tilt-wireless-security-camera-solar-c660-kit-sale-124-99-229-99-2836749/",
+   "title": "Tapo 4K Outdoor Pan/Tilt Wireless Security Camera, Solar, C660 KIT on sale $124.99($229.99)",
+   "price": 124.99,
+   "was": 229.99,
+   "votes": 0,
+   "posts": 2,
+   "time": "2026-12-15T04:32:46+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-tapo-4k-outdoor-pan-tilt-wireless-security-camera-solar-c660-kit-sale-124-99-229-99-2836749/",
+   "asin": "B0F5LPQZPT",
+   "pct": 46,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0F5LPQZPT?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0F5LPQZPT.jpg"
   }
  ]
 }
