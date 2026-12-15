@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15T12:01-04:00",
+ "date": "2026-12-15T12:42-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -9,13 +9,13 @@
     "2026-12-08T19:25:47+00:00"
    ],
    [
-    "2026-12-15T08:12:39+00:00",
+    "2026-12-15T04:32:46+00:00",
     "2026-12-15T08:44:30+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   26,
-   26,
+   25,
+   25,
    [
     "2026-12-08T21:51:21+00:00",
     "2026-12-09T19:01:39+00:00"
@@ -27,10 +27,10 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   12,
+   13,
    [
-    "2026-12-10T22:52:43+00:00",
-    "2026-12-11T01:08:14+00:00"
+    "2026-12-10T22:32:37+00:00",
+    "2026-12-10T22:52:43+00:00"
    ],
    [
     "2026-12-15T14:19:44+00:00",
@@ -41,52 +41,52 @@
    44,
    24,
    [
-    "2026-12-06T07:22:53+00:00",
-    "2026-12-06T07:45:19+00:00"
+    "2026-12-06T07:02:08+00:00",
+    "2026-12-06T07:22:53+00:00"
    ],
    [
-    "2026-12-10T20:23:40+00:00",
-    "2026-12-10T22:32:37+00:00"
+    "2026-12-10T20:13:33+00:00",
+    "2026-12-10T20:23:40+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-27T20:30:28+00:00",
-    "2026-11-28T00:01:29+00:00"
+    "2026-11-27T20:22:55+00:00",
+    "2026-11-27T20:30:28+00:00"
    ],
    [
-    "2026-12-06T06:53:51+00:00",
-    "2026-12-06T07:02:08+00:00"
+    "2026-12-06T06:25:19+00:00",
+    "2026-12-06T06:53:51+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-26T16:34:34+00:00",
-    "2026-11-26T17:15:20+00:00"
+    "2026-11-26T15:54:15+00:00",
+    "2026-11-26T16:34:34+00:00"
    ],
    [
-    "2026-11-27T20:06:14+00:00",
-    "2026-11-27T20:22:55+00:00"
+    "2026-11-27T19:55:57+00:00",
+    "2026-11-27T20:06:14+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-23T16:29:00+00:00",
-    "2026-11-23T16:38:42+00:00"
+    "2026-11-23T16:23:56+00:00",
+    "2026-11-23T16:29:00+00:00"
    ],
    [
-    "2026-11-26T14:18:42+00:00",
-    "2026-11-26T15:54:15+00:00"
+    "2026-11-26T13:25:50+00:00",
+    "2026-11-26T14:18:42+00:00"
    ]
   ],
-  "avant_filtre_date": 146,
-  "apres_filtre_date": 52
+  "avant_filtre_date": 145,
+  "apres_filtre_date": 51
  },
  "items": [
   {
@@ -94,7 +94,7 @@
    "title": "15-20% Various Gift Cards at Amazon",
    "price": null,
    "was": null,
-   "votes": 126,
+   "votes": 127,
    "posts": 55,
    "time": "2026-12-14T14:33:26+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-15-20-various-gift-cards-amazon-2836672/",
@@ -131,7 +131,7 @@
    "price": 8.99,
    "was": 14.99,
    "votes": 35,
-   "posts": 19,
+   "posts": 20,
    "time": "2026-12-13T14:55:10+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-touch-screen-winter-gloves-m-l-xl-8-99-2836566/",
    "asin": "B0CDG1XFKG",
@@ -184,7 +184,7 @@
    "title": "$150 Greenworks PRO 80V 4.0Ah",
    "price": 150.0,
    "was": 259.99,
-   "votes": 27,
+   "votes": 28,
    "posts": 19,
    "time": "2026-12-13T14:47:43+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-150-greenworks-pro-80v-4-0ah-2836565/",
@@ -311,7 +311,7 @@
    "price": 39.99,
    "was": 79.99,
    "votes": 12,
-   "posts": 21,
+   "posts": 22,
    "time": "2026-12-10T18:19:16+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-thermomaven-g1-wireless-meat-thermometer-39-99-2836261/",
    "asin": "B0DG5GKJKB",
@@ -347,7 +347,7 @@
    "price": 69.99,
    "was": 99.99,
    "votes": 11,
-   "posts": 9,
+   "posts": 10,
    "time": "2026-12-14T18:31:59+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-dreame-pocket-hair-dryer-69-99-w-promo-code-no-tax-2836690/",
    "asin": "B0GHGBVP5B",
@@ -358,24 +358,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0GHGBVP5B.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-alienware-34-gaming-monitor-aw3426dwm-2836766/",
-   "title": "Alienware 34 Gaming Monitor AW3426DWM",
-   "price": 279.99,
-   "was": 549.99,
-   "votes": 11,
-   "posts": 11,
-   "time": "2026-12-15T08:12:39+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-alienware-34-gaming-monitor-aw3426dwm-2836766/",
-   "asin": "B0HF1QZ9F8",
-   "pct": 49,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0HF1QZ9F8?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 1,
-   "doute": true,
-   "img": "/img/p/B0HF1QZ9F8.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-ring-floodlight-cam-wired-plus-109-99-spotlight-cam-plus-97-99-2835969/",
@@ -540,6 +522,24 @@
    "img": "/img/p/B0FKTTRJ5S.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-tapo-2k-pan-tilt-indoor-pet-camera-no-subscription-c210-29-99-2836768/",
+   "title": "Tapo 2K Pan/Tilt Indoor Pet Camera, No Subscription, C210 - $29.99",
+   "price": 29.99,
+   "was": 49.99,
+   "votes": 7,
+   "posts": 0,
+   "time": "2026-12-15T08:44:30+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-tapo-2k-pan-tilt-indoor-pet-camera-no-subscription-c210-29-99-2836768/",
+   "asin": "B09Y8TLP25",
+   "pct": 40,
+   "cat": "animaux",
+   "link": "https://www.amazon.ca/dp/B09Y8TLP25?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B09Y8TLP25.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-poku-mon-tcg-mega-evolution-delta-reign-three-booster-blister-pack-19-95-back-stock-2836307/",
    "title": "Pokémon TCG: Mega Evolution Delta Reign Three-Booster Blister Pack - $19.95 (back in stock!)",
    "price": 19.95,
@@ -574,24 +574,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07S6CGNCY.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-tapo-2k-pan-tilt-indoor-pet-camera-no-subscription-c210-29-99-2836768/",
-   "title": "Tapo 2K Pan/Tilt Indoor Pet Camera, No Subscription, C210 - $29.99",
-   "price": 29.99,
-   "was": 49.99,
-   "votes": 6,
-   "posts": 0,
-   "time": "2026-12-15T08:44:30+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-tapo-2k-pan-tilt-indoor-pet-camera-no-subscription-c210-29-99-2836768/",
-   "asin": "B09Y8TLP25",
-   "pct": 40,
-   "cat": "animaux",
-   "link": "https://www.amazon.ca/dp/B09Y8TLP25?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B09Y8TLP25.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-viofo-a229-pro-4k-2k-hdr-dash-cam-front-rear-dual-starvis-2-sensors-359-99-2836172/",
@@ -743,7 +725,7 @@
    "price": 248.0,
    "was": null,
    "votes": 3,
-   "posts": 7,
+   "posts": 8,
    "time": "2026-12-13T04:41:38+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-sony-wh-1000xm4c-xm4-2nd-gen-wireless-noise-cancelling-headphones-248-atl-2836546/",
    "asin": "B0HF9V25FZ",
@@ -1013,7 +995,7 @@
    "price": 18.98,
    "was": 25.65,
    "votes": 0,
-   "posts": 0,
+   "posts": 1,
    "time": "2026-12-15T15:25:36+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-ace2ace-reusable-pet-hair-remover-roller-ci-18-98-26-off-2836788/",
    "asin": "B0C3G9LFYS",
