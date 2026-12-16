@@ -109,7 +109,7 @@ def generer(b):
         sujets.append((slug, kind, nom, P, A, {"q": q, "intro": intro, "conseil": conseil}))
     for slug, nom, title, h1, intro, cats in SAISONS:
         P = tri([x for x in scan if not cats or x.get("cat") in cats])[:60]
-        sujets.append((slug, "saison", nom, P, [], {"title": title.format(an=an), "h1": h1, "intro": intro}))
+        sujets.append((slug, "saison", nom, P, [], {"title": title.format(an=an), "h1": h1.format(an=an), "intro": intro}))
 
     def lien(s): return f"/rabais/{s}/"
     total = {s[0]: len(s[3]) + len(s[4]) for s in sujets}

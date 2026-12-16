@@ -665,21 +665,17 @@ def season_banner(t=None):
     if m in (10, 11):
         a = ("/idees-cadeaux/", "NOËL APPROCHE", "Nos guides cadeaux par personne et par budget", "🎁")
     elif m == 12 and d <= 23:
-        a = ("/idees-cadeaux/", "CADEAUX DE DERNIÈRE MINUTE", "Des idées livrées vite avec Prime", "🎁")
+        a = ("/idees-cadeaux/", "CADEAUX DE DERNIÈRE MINUTE", "Vérifie la date de livraison sur Amazon", "🎁")
     else:
         return ""
     return f'<a class="seas" href="{a[0]}"><div><strong>{a[1]}</strong><span>{a[2]}</span></div><em aria-hidden="true">{a[3]}</em></a>'
 
 def xmas_strip():
-    """Bandeau Noël (28 nov.-24 déc.) : fin des rabais Cyber lundi + date limite APPROXIMATIVE pour recevoir à temps (Prime ~2 jours, standard ~5 à 7 jours en période de pointe)."""
+    """Rappel de livraison sans date limite fixe."""
     t = datetime.date.today()
     if not ((t.month == 11 and t.day >= 28) or (t.month == 12 and t.day <= 24)): return ""
-    if t <= datetime.date(2026, 11, 30):
-        h = "🎄 DERNIERS RABAIS POUR LES CADEAUX DE NOËL, JUSQU'À CE LUNDI"
-        sub = "Cyber lundi finit le 30 nov. Commande Prime avant le 17 déc. ou standard avant le 12 déc. pour recevoir à temps (estimation)"
-    else:
-        h = "🎄 COMMANDE À TEMPS POUR NOËL"
-        sub = "Prime : commande avant le 17 déc. · Standard : avant le 12 déc. · Dates approximatives, vérifie la livraison sur Amazon"
+    h = "🎄 CADEAUX DE NOËL"
+    sub = "Vérifie la date de livraison à ton adresse sur Amazon avant de commander."
     art = ('<svg class="xs-art" viewBox="0 0 120 40" width="120" height="40" aria-hidden="true"><polygon points="14,6 4,24 24,24" fill="#1b7a3a"/><polygon points="14,14 2,34 26,34" fill="#15692f"/><rect x="12" y="34" width="4" height="5" fill="#6b3d1a"/><circle cx="14" cy="5" r="2.5" fill="#FFC300"/>'
            '<path d="M44 30h30c4 0 6-3 6-6" fill="none" stroke="#FFC300" stroke-width="3" stroke-linecap="round"/><rect x="50" y="18" width="20" height="10" rx="3" fill="#C1121F"/><path d="M44 36h40" stroke="#FFC300" stroke-width="2.5" stroke-linecap="round"/>'
            '<rect x="92" y="22" width="14" height="14" fill="#C1121F"/><rect x="98" y="22" width="2.5" height="14" fill="#FFC300"/><rect x="92" y="28" width="14" height="2.5" fill="#FFC300"/><rect x="104" y="12" width="12" height="12" fill="#1b7a3a"/><rect x="109" y="12" width="2.5" height="12" fill="#fff"/></svg>')
@@ -1094,8 +1090,26 @@ except OSError:
     pass
 
 def tile_block(key, emoji, title, why, more_url):
-    ps = TILEP.get(key, [])[:3]
-    if len(ps) < 2:
+    if key.startswith("budget|"):
+        # Les tranches sont inclusives en bas et exclusives en haut.
+        ps = []
+        for group, products in TILEP.items():
+            if not group.startswith("budget|"):
+                continue
+            for product in products:
+                amount = "".join(product[1].split()).removesuffix("$").replace(",", ".")
+                try:
+                    price = float(amount)
+                except ValueError:
+                    continue
+                if not 0 < price < float("inf"):
+                    continue
+                tier = sum(price >= limit for limit in (25, 50, 100))
+                if key == f"budget|{tier}":
+                    ps.append(product)
+    else:
+        ps = TILEP.get(key, [])[:3]
+    if not ps or (len(ps) < 2 and not key.startswith("budget|")):
         return ""
     cards = "".join(
         f'<a class="tp" href="https://www.amazon.ca/dp/{a}?tag={TAG}" target="_blank" rel="sponsored nofollow noopener">'
