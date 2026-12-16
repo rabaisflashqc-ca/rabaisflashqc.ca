@@ -1,11 +1,6 @@
 {
- "genere": "2026-12-16T11:53+00:00",
+ "genere": "2026-12-16T13:41+00:00",
  "produits": [
-  {
-   "asin": "B0CR5D8SF5",
-   "titre": "OLEVS OLEVS Watches for Men Black Stainless Steel Waterproof Watch Men Big Dail Classic Luxury Men's Wrist Watches w",
-   "prix_affiche": 52.2
-  },
   {
    "asin": "B087JG6H25",
    "titre": "GOLDEN HOUR GOLDEN HOUR Men's Watches with Black Stainless Steel and Metal Casual Waterproof Chronograph Quartz Watch, Aut",
@@ -107,6 +102,11 @@
    "prix_affiche": 549.99
   },
   {
+   "asin": "B0CLR8QXKW",
+   "titre": "Columbia Columbia Men's Glennaker Lake II Rain Jacket, Black/City Grey, Large",
+   "prix_affiche": 59.84
+  },
+  {
    "asin": "B08BXBCNMQ",
    "titre": "Samsonite Samsonite Omni 2 Spinner Large, Model Number - 138454-7722, Arctic Silver",
    "prix_affiche": 178.83
@@ -139,7 +139,7 @@
   {
    "asin": "B00H2ZDX00",
    "titre": "Fossil Fossil Men's FS4867 Dean Chronograph Stainless Steel Watch - Gold-Tone",
-   "prix_affiche": 185.13
+   "prix_affiche": 185.19
   },
   {
    "asin": "B0CLQYBTWD",
@@ -277,6 +277,11 @@
    "prix_affiche": 123.74
   },
   {
+   "asin": "B0G3KW35Z1",
+   "titre": "UGG UGG W COZY, DUSTY ORCHID, 08",
+   "prix_affiche": 112.49
+  },
+  {
    "asin": "B0CLRBFWV2",
    "titre": "Columbia Columbia Men's Ascender II Hooded Softshell Jacket, Black, Large",
    "prix_affiche": 97.49
@@ -292,11 +297,6 @@
    "prix_affiche": 599.99
   },
   {
-   "asin": "B0CYDD9BRT",
-   "titre": "Dyson Dyson Airwrap™ Multi-Styler and Dryer",
-   "prix_affiche": 599.99
-  },
-  {
    "asin": "B0C6SDNF6C",
    "titre": "Our Place Our Place Perfect Pot - 6 L. Nonstick Ceramic Sauce Pan with Lid | Versatile Cookware for Stovetop and Oven |",
    "prix_affiche": 149.0
@@ -307,9 +307,9 @@
    "prix_affiche": 79.68
   },
   {
-   "asin": "B09MTYV3KZ",
-   "titre": "Kate Spade New York kate spade new york Charmed Life Apple Ring Dish | 3.25 x 3.5 inch, porcelain | jewelry tray, trinket dish for",
-   "prix_affiche": 25.51
+   "asin": "B0B88T3GBH",
+   "titre": "Kate Spade New York Kate Spade New York Make It Pop Floral Box, 0.85 LB, Green/Navy",
+   "prix_affiche": 58.75
   },
   {
    "asin": "B0CLW8T26T",
@@ -335,6 +335,11 @@
    "asin": "B0DFWJNR6P",
    "titre": "Clinique Clinique Smart Clinical Repair Lifting Face + Neck Cream with Peptides + Hyaluronic Acid | Anti-Aging + Hydrat",
    "prix_affiche": 64.2
+  },
+  {
+   "asin": "B08SXRSYSL",
+   "titre": "LAURA GELLER NEW YORK LAURA GELLER Spackle Makeup Primer - Hydrate - Super-Size 2 Fl Oz",
+   "prix_affiche": 25.99
   },
   {
    "asin": "B0FTKZ9CJT",
@@ -377,14 +382,14 @@
    "prix_affiche": 24.0
   },
   {
-   "asin": "B0DNFVP6Z2",
-   "titre": "Botanic Hearth Botanic Hearth Rosemary Shampoo with Biotin & Mint 16 fl oz | Sulfate Free Shampoo | Deep Cleansing Formula fo",
-   "prix_affiche": 19.99
-  },
-  {
    "asin": "B0BNLWJ6QJ",
    "titre": "Kitsch Kitsch Satin Heatless Curler Set, No Heat Damage Styling - Charcoal | Heatless Curls Overnight w/34\" Hair Wave",
    "prix_affiche": 17.59
+  },
+  {
+   "asin": "B0DNFVP6Z2",
+   "titre": "Botanic Hearth Botanic Hearth Rosemary Shampoo with Biotin & Mint 16 fl oz | Sulfate Free Shampoo | Deep Cleansing Formula fo",
+   "prix_affiche": 19.99
   },
   {
    "asin": "B00DZP5SJK",
@@ -417,6 +422,16 @@
    "prix_affiche": 14.0
   },
   {
+   "asin": "B0CCSS9J87",
+   "titre": "Kitsch Kitsch Satin Heatless Curler Set, No Heat Damage Styling - Micro Dot | Heatless Curls Overnight w/34\" Hair Wav",
+   "prix_affiche": 17.59
+  },
+  {
+   "asin": "B0D91JXFQF",
+   "titre": "JW PEI JW PEI Women's Harlee Shoulder Bag - Claret",
+   "prix_affiche": 101.6
+  },
+  {
    "asin": "B0DNWC2PXY",
    "titre": "Sorel Sorel Women's Whitney III Mid Waterproof | Snow Boots",
    "prix_affiche": 127.98
@@ -427,9 +442,19 @@
    "prix_affiche": 127.98
   },
   {
+   "asin": "B0CMVQZR9S",
+   "titre": "Sorel Sorel Women's Out N About IV Classic Waterproof",
+   "prix_affiche": 119.98
+  },
+  {
    "asin": "B0F9MJ2ZLS",
    "titre": "Sorel Sorel Womens Out N About Iii | Casual Boots",
    "prix_affiche": 119.98
+  },
+  {
+   "asin": "B0DNP3M1RP",
+   "titre": "Sorel Sorel Women's ONA Ave Alpine Waterproof Boot | Snow Boots",
+   "prix_affiche": 151.98
   },
   {
    "asin": "B08PHXQLQ2",
@@ -492,14 +517,14 @@
    "prix_affiche": 169.99
   },
   {
-   "asin": "B0CBSQ4WK5",
-   "titre": "STAUB Staub Ceramique 6 Piece Ceramic Bowl Set in Macaron Colours, Mixed Colours | 400 ml, Stackable, Dishwasher and",
-   "prix_affiche": 84.99
-  },
-  {
    "asin": "B07PX3XGH2",
    "titre": "ZWILLING ZWILLING Contemporary Steak Cutlery Set 8 Piece, Stainless Steel | High Carbon Stainless Steel, Forged Serrate",
    "prix_affiche": 110.49
+  },
+  {
+   "asin": "B0CBSQ4WK5",
+   "titre": "STAUB Staub Ceramique 6 Piece Ceramic Bowl Set in Macaron Colours, Mixed Colours | 400 ml, Stackable, Dishwasher and",
+   "prix_affiche": 84.99
   },
   {
    "asin": "B01EZAA0PU",
@@ -587,14 +612,14 @@
    "prix_affiche": 42.98
   },
   {
-   "asin": "B0G3Q82PQF",
-   "titre": "Mattel Brick Shop Mattel Brick Shop Hot Wheels Lamborghini Miura P400 SV Building Toy Kit | 1523 Pieces, Realistic Details, Cust",
-   "prix_affiche": 98.99
-  },
-  {
    "asin": "B0F9Z1LYLZ",
    "titre": "Hot Wheels Hot Wheels Premium McLaren MasterCard Formula 1 Team Race Car | Lando Norris Collectible Toy Car with Real Rid",
    "prix_affiche": 5.5
+  },
+  {
+   "asin": "B0G3Q82PQF",
+   "titre": "Mattel Brick Shop Mattel Brick Shop Hot Wheels Lamborghini Miura P400 SV Building Toy Kit | 1523 Pieces, Realistic Details, Cust",
+   "prix_affiche": 98.99
   },
   {
    "asin": "B0G1VCTYFR",
@@ -687,11 +712,6 @@
    "prix_affiche": 16.1
   },
   {
-   "asin": "B099FCRPQR",
-   "titre": "Melissa & Doug Melissa & Doug Let’s Explore Fishing Play Set – 21 Pieces",
-   "prix_affiche": 28.77
-  },
-  {
    "asin": "B0FK5RPCY5",
    "titre": "Squishmallows SQDI - Medium Plush (12\" Squishmallows) (Disney Pixar - Zurg) (CP of 6 - SIOC)",
    "prix_affiche": 16.1
@@ -752,13 +772,13 @@
    "prix_affiche": 26.17
   },
   {
-   "asin": "B0FQQTN6L7",
-   "titre": "Keurig Keurig K-Mini Go Single Serve K-Cup Pod Coffee Maker, 1.24 L removable reservoir, Gray",
+   "asin": "B0GQ574FMD",
+   "titre": "Keurig Keurig K-Mini Go Single Serve K-Cup Pod Coffee Maker, Warmstone",
    "prix_affiche": 69.99
   },
   {
-   "asin": "B0GQ574FMD",
-   "titre": "Keurig Keurig K-Mini Go Single Serve K-Cup Pod Coffee Maker, Warmstone",
+   "asin": "B0FQQTN6L7",
+   "titre": "Keurig Keurig K-Mini Go Single Serve K-Cup Pod Coffee Maker, 1.24 L removable reservoir, Gray",
    "prix_affiche": 69.99
   },
   {
@@ -800,6 +820,11 @@
    "asin": "B0BXPFSMPL",
    "titre": "Nespresso Nespresso Vertuo Creatista Pod Coffee & Espresso Machine Stainless Steel | By Breville. Hot & iced coffee and",
    "prix_affiche": 599.0
+  },
+  {
+   "asin": "B0DDVP2KB4",
+   "titre": "Nespresso Nespresso Gran Lattissima Pod Coffee & Espresso Machine Black | By De'Longhi. Hot coffee and milk recipes, fro",
+   "prix_affiche": 449.0
   },
   {
    "asin": "B0DC96PPZK",
@@ -857,12 +882,12 @@
    "prix_affiche": 49.98
   },
   {
-   "asin": "B0GP89H2V2",
+   "asin": "B0GHYJ7BS9",
    "titre": "JBL JBL Go 5 - Ultra-Portable Waterproof & Drop-Proof Speaker with JBL Legendary Sound & Ambient Edge Lighting, Ai",
    "prix_affiche": 49.98
   },
   {
-   "asin": "B0GHYJ7BS9",
+   "asin": "B0GHY1H2JS",
    "titre": "JBL JBL Go 5 - Ultra-Portable Waterproof & Drop-Proof Speaker with JBL Legendary Sound & Ambient Edge Lighting, Ai",
    "prix_affiche": 49.98
   },
@@ -887,11 +912,6 @@
    "prix_affiche": 20.2
   },
   {
-   "asin": "B00DEF8Y06",
-   "titre": "Melissa & Doug Melissa & Doug Puffy Sticker Play Set – Princess, 67 Reusable Stickers with 2 Fold-Out Scenes, Restickable Fas",
-   "prix_affiche": 6.92
-  },
-  {
    "asin": "B004PBN9BC",
    "titre": "Melissa & Doug Melissa & Doug Reusable Sticker Pad: Habitats - 150+ Reusable StickersKids Animal Activities, Restickable Anim",
    "prix_affiche": 7.9
@@ -899,6 +919,11 @@
   {
    "asin": "B009WLPEJA",
    "titre": "Melissa & Doug Melissa & Doug Design-Your-Own Bracelets Jewelry Making Craft Kit | DIY Jewelry, 4 Reversible Bracelets, 100+",
+   "prix_affiche": 6.92
+  },
+  {
+   "asin": "B00DEF8Y06",
+   "titre": "Melissa & Doug Melissa & Doug Puffy Sticker Play Set – Princess, 67 Reusable Stickers with 2 Fold-Out Scenes, Restickable Fas",
    "prix_affiche": 6.92
   },
   {
@@ -1177,6 +1202,11 @@
    "prix_affiche": 69.98
   },
   {
+   "asin": "B09JCLNMNK",
+   "titre": "Refresh Sports Stocking Stuffer Gifts for Boys & Girls - EVA Foam Airplane Toy Gliders | Stocking Stuffers for Kids All Ages",
+   "prix_affiche": 12.97
+  },
+  {
    "asin": "B0FMS7W6RC",
    "titre": "LEGO LEGO Marvel Mech Battle: Spider-Man vs. Doc Ock 76338 | Building Toys for Boys & Girls, Ages 6+, Super Hero Me",
    "prix_affiche": 28.48
@@ -1422,6 +1452,11 @@
    "prix_affiche": 26.97
   },
   {
+   "asin": "B08KJJFFY8",
+   "titre": "Exquisite Gaming Call of Duty: Monkey Bomb Cable Guy Original Controller and Phone Holder",
+   "prix_affiche": 29.96
+  },
+  {
    "asin": "B0BL21YSZJ",
    "titre": "CeraVe CeraVe Foaming Face Wash with Niacinamide & Hyaluronic Acid, 237mL | Gentle Face Wash for Men & Women with Hya",
    "prix_affiche": 13.42
@@ -1455,6 +1490,11 @@
    "asin": "B0C2WYC529",
    "titre": "Starbucks Starbucks by Nespresso Blonde Espresso Roast Nespresso Coffee Capsules, Original Line Compatible, 10 Nespresso",
    "prix_affiche": 7.47
+  },
+  {
+   "asin": "B08QZKHL2S",
+   "titre": "Starbucks STARBUCKS By Nespresso Single Origin Colombia, 5 Boxes, 285 g",
+   "prix_affiche": 37.35
   },
   {
    "asin": "B07V3946XL",
@@ -1567,11 +1607,6 @@
    "prix_affiche": 29.99
   },
   {
-   "asin": "B0G1VH82W7",
-   "titre": "Hot Wheels ​Hot Wheels Monster Trucks All-Terrain Great Bite RC | Remote-Control Toy, Drives on Land & in Water, Stunt Wh",
-   "prix_affiche": 56.7
-  },
-  {
    "asin": "B0CB6KT7JH",
    "titre": "Hot Wheels Hot Wheels Barbie RC SUV, Remote-Control Pink Vehicle | Fits 2 Fashion Dolls & Accessories, Includes Stickers",
    "prix_affiche": 19.99
@@ -1657,6 +1692,11 @@
    "prix_affiche": 12.8
   },
   {
+   "asin": "B0DQY5SCP9",
+   "titre": "Barbie Barbie Dream Pool Playset and Themed Accessories | Pool with 6 Play Areas Including Slide and Bubbling Hot Tub",
+   "prix_affiche": 70.39
+  },
+  {
    "asin": "B00C3MXOSS",
    "titre": "Ravensburger Ravensburger 09264 Disney Frozen Winter Adventures Puzzle Box (3 x 49-Piece)",
    "prix_affiche": 14.4
@@ -1690,6 +1730,11 @@
    "asin": "B0H6C5PWZN",
    "titre": "Nerf Nerf Rebel Ops Doom Cannon Blaster, 60 Nerf Darts & 5 Supershells",
    "prix_affiche": 39.99
+  },
+  {
+   "asin": "B08MQNZTML",
+   "titre": "Crayola Crayola Canada Washable Paint Sticks,6CT, Holiday Toys, Gift for Boys and Girls, Kids, Stocking, Arts and Craf",
+   "prix_affiche": 6.15
   },
   {
    "asin": "B0BRYJ615C",
@@ -1772,11 +1817,6 @@
    "prix_affiche": 18.7
   },
   {
-   "asin": "B09BW4HTM9",
-   "titre": "Barbie Barbie DreamCamper Playset with 30\" Slide and 60+ Camping Accessories | Including 30-Inch Slide, 7 Play Areas",
-   "prix_affiche": 125.0
-  },
-  {
    "asin": "B0CBNR2ML6",
    "titre": "Mattel Games Mattel Games UNO Show ‘Em No Mercy Card Game, Ages 7+, 2-6 Players | Includes Extra Cards, Special Rules & Tou",
    "prix_affiche": 12.38
@@ -1785,6 +1825,11 @@
    "asin": "B09D44JH4S",
    "titre": "Hasbro Gaming Hasbro Scrabble Board Game, Classic Word Game for Kids Ages 8 and Up, Fun Family Game for 2-4 Players, The Cla",
    "prix_affiche": 24.98
+  },
+  {
+   "asin": "B07PGGDJSG",
+   "titre": "Logitech G Logitech G G923 Racing Wheel and Pedals (Xbox, PC) | TRUEFORCE up to 1000 Hz Force Feedback, Responsive Pedal,",
+   "prix_affiche": 349.99
   },
   {
    "asin": "B0DRW6C2RF",
@@ -1835,6 +1880,41 @@
    "asin": "B076G76DWY",
    "titre": "Crayola Crayola My First Crayola Palm-Grip Crayons Arts & Crafts (Bilingual) 3 Count (Pack of 1)",
    "prix_affiche": 7.48
+  },
+  {
+   "asin": "B0CR5D8SF5",
+   "titre": "OLEVS OLEVS Watches for Men Black Stainless Steel Waterproof Watch Men Big Dail Classic Luxury Men's Wrist Watches w",
+   "prix_affiche": 52.2
+  },
+  {
+   "asin": "B0CYDD9BRT",
+   "titre": "Dyson Dyson Airwrap™ Multi-Styler and Dryer",
+   "prix_affiche": 599.99
+  },
+  {
+   "asin": "B09MTYV3KZ",
+   "titre": "Kate Spade New York kate spade new york Charmed Life Apple Ring Dish | 3.25 x 3.5 inch, porcelain | jewelry tray, trinket dish for",
+   "prix_affiche": 25.51
+  },
+  {
+   "asin": "B099FCRPQR",
+   "titre": "Melissa & Doug Melissa & Doug Let’s Explore Fishing Play Set – 21 Pieces",
+   "prix_affiche": 28.77
+  },
+  {
+   "asin": "B0GP89H2V2",
+   "titre": "JBL JBL Go 5 - Ultra-Portable Waterproof & Drop-Proof Speaker with JBL Legendary Sound & Ambient Edge Lighting, Ai",
+   "prix_affiche": 49.98
+  },
+  {
+   "asin": "B0G1VH82W7",
+   "titre": "Hot Wheels ​Hot Wheels Monster Trucks All-Terrain Great Bite RC | Remote-Control Toy, Drives on Land & in Water, Stunt Wh",
+   "prix_affiche": 56.7
+  },
+  {
+   "asin": "B09BW4HTM9",
+   "titre": "Barbie Barbie DreamCamper Playset with 30\" Slide and 60+ Camping Accessories | Including 30-Inch Slide, 7 Play Areas",
+   "prix_affiche": 125.0
   },
   {
    "asin": "B0HS9VR2GX",
@@ -3517,11 +3597,6 @@
    "prix_affiche": 19.99
   },
   {
-   "asin": "B0G3KW35Z1",
-   "titre": "UGG UGG W COZY, DUSTY ORCHID, 08",
-   "prix_affiche": 112.49
-  },
-  {
    "asin": "B0G3KVT7JR",
    "titre": "UGG UGG W DISQUETTE, WARM LILAC, 07",
    "prix_affiche": 112.49
@@ -4482,11 +4557,6 @@
    "prix_affiche": 28.99
   },
   {
-   "asin": "B08SXRSYSL",
-   "titre": "LAURA GELLER NEW YORK LAURA GELLER Spackle Makeup Primer - Hydrate - Super-Size 2 Fl Oz",
-   "prix_affiche": 25.99
-  },
-  {
    "asin": "B0BZTJB1JS",
    "titre": "Dove Dove Advanced Care Deep Moisture Nourishing Hand Wash, 355 ml (Pack Of 4) | For Soft, Smooth Skin",
    "prix_affiche": 14.94
@@ -4665,11 +4735,6 @@
    "asin": "B0G4X71QP8",
    "titre": "grace & stella grace & stella New Brightening Under Eye Patches for Dark Circles (6 Pairs)",
    "prix_affiche": 11.16
-  },
-  {
-   "asin": "B0DNP3M1RP",
-   "titre": "Sorel Sorel Women's ONA Ave Alpine Waterproof Boot | Snow Boots",
-   "prix_affiche": 151.98
   },
   {
    "asin": "B0CNQB637K",
@@ -12802,11 +12867,6 @@
    "prix_affiche": 13.99
   },
   {
-   "asin": "B09JCLNMNK",
-   "titre": "Refresh Sports Stocking Stuffer Gifts for Boys & Girls - EVA Foam Airplane Toy Gliders | Stocking Stuffers for Kids All Ages",
-   "prix_affiche": 12.97
-  },
-  {
    "asin": "B00OXLY49A",
    "titre": "Retevis Retevis RT628 Walkie Talkies for Kids, Gifts for 4-12 Years Old Boys Girls | 2 Way Radio 22CH VOX, Birthday Gi",
    "prix_affiche": 25.89
@@ -15030,11 +15090,6 @@
    "asin": "B0GY924Y9R",
    "titre": "SAXX Underwear Co. SAXX Underwear Co. Men's Core Cotton Brief Fly 3-Pack, White, Large",
    "prix_affiche": 39.34
-  },
-  {
-   "asin": "B08QZKHL2S",
-   "titre": "Starbucks STARBUCKS By Nespresso Single Origin Colombia, 5 Boxes, 285 g",
-   "prix_affiche": 37.35
   },
   {
    "asin": "B0C2WYCGZJ",
