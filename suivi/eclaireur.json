@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16T03:43-04:00",
+ "date": "2026-12-16T05:49-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -27,7 +27,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   19,
+   20,
    [
     "2026-12-11T17:35:57+00:00",
     "2026-12-12T13:13:01+00:00"
@@ -85,8 +85,8 @@
     "2026-11-27T00:00:22+00:00"
    ]
   ],
-  "avant_filtre_date": 141,
-  "apres_filtre_date": 52
+  "avant_filtre_date": 140,
+  "apres_filtre_date": 51
  },
  "items": [
   {
@@ -94,7 +94,7 @@
    "title": "15-20% Various Gift Cards at Amazon",
    "price": null,
    "was": null,
-   "votes": 130,
+   "votes": 131,
    "posts": 56,
    "time": "2026-12-14T14:33:26+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-15-20-various-gift-cards-amazon-2836672/",
@@ -228,7 +228,7 @@
    "pct": 28,
    "cat": "enfants",
    "link": "https://www.amazon.ca/dp/B0FYHZGPHX?tag=coupdecoeurqc-20",
-   "deja": true,
+   "deja": false,
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0FYHZGPHX.jpg"
@@ -684,6 +684,24 @@
    "img": "/img/p/B0BJ5WHQTN.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-diono-radian-3r-3-1-convertible-car-seat-175-98-amazon-bestbuy-2836877/",
+   "title": "Diono Radian 3R, 3-in-1 Convertible Car Seat. $175.98 Amazon and Bestbuy",
+   "price": 175.98,
+   "was": null,
+   "votes": 4,
+   "posts": 3,
+   "time": "2026-12-16T04:09:10+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-diono-radian-3r-3-1-convertible-car-seat-175-98-amazon-bestbuy-2836877/",
+   "asin": "B083F5P7VP",
+   "pct": null,
+   "cat": "plein-air",
+   "link": "https://www.amazon.ca/dp/B083F5P7VP?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B083F5P7VP.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-gund-sesame-street-13-abby-cadabby-plush-led-wand-22-61-38-27-2836084/",
    "title": "GUND Sesame Street 13\" Abby Cadabby Plush with LED Wand - $22.61 (was $38.27)",
    "price": 22.61,
@@ -696,7 +714,7 @@
    "pct": 41,
    "cat": "maison",
    "link": "https://www.amazon.ca/dp/B0DTBPNNLB?tag=coupdecoeurqc-20",
-   "deja": false,
+   "deja": true,
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0DTBPNNLB.jpg"
@@ -772,24 +790,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0FLF945MD.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-diono-radian-3r-3-1-convertible-car-seat-175-98-amazon-bestbuy-2836877/",
-   "title": "Diono Radian 3R, 3-in-1 Convertible Car Seat. $175.98 Amazon and Bestbuy",
-   "price": 175.98,
-   "was": null,
-   "votes": 3,
-   "posts": 3,
-   "time": "2026-12-16T04:09:10+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-diono-radian-3r-3-1-convertible-car-seat-175-98-amazon-bestbuy-2836877/",
-   "asin": "B083F5P7VP",
-   "pct": null,
-   "cat": "plein-air",
-   "link": "https://www.amazon.ca/dp/B083F5P7VP?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B083F5P7VP.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-chefman-panini-press-grill-gourmet-sandwich-maker-non-stick-coated-plates-sale-41-98-69-99-2836347/",
@@ -959,7 +959,7 @@
    "price": 645.99,
    "was": 679.99,
    "votes": 0,
-   "posts": 16,
+   "posts": 17,
    "time": "2026-12-15T18:00:49+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-eco-worthy-12v-bluetooth-lifepo4-battery-645-99-2836816/",
    "asin": "B0HL8D6FMT",
@@ -1006,24 +1006,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07SCGY2H6.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-ninja-air-fryer-xl-maxcrisp-6-5-qt-6-2l-6-1-sale-149-99-219-99-2836906/",
-   "title": "Ninja Air Fryer XL with MaxCrisp, 6.5 Qt/6.2L, 6-in-1, on sale $149.99($219.99)",
-   "price": 149.99,
-   "was": 219.99,
-   "votes": 0,
-   "posts": 0,
-   "time": "2026-12-16T07:37:11+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-ninja-air-fryer-xl-maxcrisp-6-5-qt-6-2l-6-1-sale-149-99-219-99-2836906/",
-   "asin": "B0D4B57TWX",
-   "pct": 32,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0D4B57TWX?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0D4B57TWX.jpg"
   }
  ]
 }
