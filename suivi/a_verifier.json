@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-16T20:28+00:00",
+ "genere": "2026-12-16T21:22+00:00",
  "produits": [
   {
    "asin": "B087JG6H25",
@@ -50,6 +50,11 @@
    "asin": "B07CG7JCT8",
    "titre": "nooni NOONI Korean Lip Oil - Appleberry - Plumping Lip Gloss | 24HR Hydration, Moisturizing Formula, Natural Plumpin",
    "prix_affiche": 13.0
+  },
+  {
+   "asin": "B0CMS6ZN3Z",
+   "titre": "Sorel SOREL Women's Explorer lll Joan Waterproof Boot, Utility Green/Chalk, 7",
+   "prix_affiche": 94.27
   },
   {
    "asin": "B0CLRBRZHS",
@@ -177,11 +182,6 @@
    "prix_affiche": 300.99
   },
   {
-   "asin": "B0CLRB4QLM",
-   "titre": "Columbia Columbia Mens Ascender Softshell Jacket, Black, Large",
-   "prix_affiche": 83.99
-  },
-  {
    "asin": "B0765KYGFF",
    "titre": "Samsonite Samsonite Baseboost Spinner Medium Exp., Model Number - 79201-1041, Black",
    "prix_affiche": 159.95
@@ -262,8 +262,8 @@
    "prix_affiche": 123.74
   },
   {
-   "asin": "B0G3KW35Z1",
-   "titre": "UGG UGG W COZY, DUSTY ORCHID, 08",
+   "asin": "B0G3KVT7JR",
+   "titre": "UGG UGG W DISQUETTE, WARM LILAC, 07",
    "prix_affiche": 112.49
   },
   {
@@ -482,11 +482,6 @@
    "prix_affiche": 76.49
   },
   {
-   "asin": "B07PX3XGH2",
-   "titre": "ZWILLING ZWILLING Contemporary Steak Cutlery Set 8 Piece, Stainless Steel | High Carbon Stainless Steel, Forged Serrate",
-   "prix_affiche": 110.49
-  },
-  {
    "asin": "B0CBSQ4WK5",
    "titre": "STAUB Staub Ceramique 6 Piece Ceramic Bowl Set in Macaron Colours, Mixed Colours | 400 ml, Stackable, Dishwasher and",
    "prix_affiche": 84.99
@@ -495,6 +490,11 @@
    "asin": "B00B05G6H0",
    "titre": "STAUB STAUB Pans 10-Inch Cast Iron Frying Pan - All Cooktops, Pouring Spout, Cherry, 1004415",
    "prix_affiche": 169.99
+  },
+  {
+   "asin": "B07PX3XGH2",
+   "titre": "ZWILLING ZWILLING Contemporary Steak Cutlery Set 8 Piece, Stainless Steel | High Carbon Stainless Steel, Forged Serrate",
+   "prix_affiche": 110.49
   },
   {
    "asin": "B01EZAA0PU",
@@ -612,6 +612,11 @@
    "prix_affiche": 159.0
   },
   {
+   "asin": "B0CJZW65R3",
+   "titre": "Stanley Stanley Quencher H2.0 Tumbler with Handle and Straw 40 oz | Flowstate 3-Position Lid | Cup Holder Compatible f",
+   "prix_affiche": 29.5
+  },
+  {
    "asin": "B0D6SX8VLQ",
    "titre": "Amazon Amazon Echo Dot Max (newest model), Alexa speaker with room-filling sound and nearly 2x bass, Great for living",
    "prix_affiche": 84.99
@@ -697,11 +702,6 @@
    "prix_affiche": 57.0
   },
   {
-   "asin": "B0DB6HRZ7C",
-   "titre": "Barbie Barbie Doll with Clothes and Accessories, Blond Hair and 3 Party-Themed Mix-and-Match Outfits Including Dresse",
-   "prix_affiche": 15.0
-  },
-  {
    "asin": "B07S6CGNCY",
    "titre": "Hasbro Hasbro Twister Game, Party Game, Classic Board Game for 2 or More Players, Indoor and Outdoor Game for Kids 6",
    "prix_affiche": 15.98
@@ -735,11 +735,6 @@
    "asin": "B0G67P75H3",
    "titre": "Amazon Echo Dot Max with Evolux Smart Bulb",
    "prix_affiche": 104.98
-  },
-  {
-   "asin": "B01MTB55WH",
-   "titre": "Anker Anker soundcore 2 Bluetooth Speaker, 24H Playtime, Bluetooth 6 | IPX7 Waterproof, 12W Stereo Sound, BassUp, 66",
-   "prix_affiche": 39.99
   },
   {
    "asin": "B08NLKHQ3Q",
@@ -780,6 +775,11 @@
    "asin": "B0CMGKRZMS",
    "titre": "Barbie Barbie Dream Besties Teresa Doll and Accessories | Fashion Doll Wearing Removable Fashions and Video-Game Them",
    "prix_affiche": 18.0
+  },
+  {
+   "asin": "B0FX65C59X",
+   "titre": "Barbie Barbie Marilyn Monroe Signature Collectible Doll | Wearing Pink Dress Including Oversized Bow, Doll Sculpted t",
+   "prix_affiche": 74.95
   },
   {
    "asin": "B000NV9G88",
@@ -1032,11 +1032,6 @@
    "prix_affiche": 14.8
   },
   {
-   "asin": "B0BRYJXB27",
-   "titre": "Crayola 2pk Bundle of 12ct Ultra Clean Fine Line Markers",
-   "prix_affiche": 7.69
-  },
-  {
    "asin": "B0843XSMMM",
    "titre": "CeraVe CeraVe Foaming Face Wash with Niacinamide & Hyaluronic Acid, 473mL | Gentle Face Wash for Normal to Oily Skin,",
    "prix_affiche": 14.75
@@ -1220,11 +1215,6 @@
    "asin": "B0812KNJDD",
    "titre": "Nintendo Animal Crossing: New Horizons (CAN Version)",
    "prix_affiche": 59.96
-  },
-  {
-   "asin": "B0CKCXHP5F",
-   "titre": "Ninja Ninja Espresso & Coffee Barista System, Single-Serve Coffee & Nespresso Capsule Compatible, 12-Cup Carafe, Bui",
-   "prix_affiche": 249.93
   },
   {
    "asin": "B0FK5R79L8",
@@ -1417,11 +1407,6 @@
    "prix_affiche": 13.42
   },
   {
-   "asin": "B0CHBMZXMH",
-   "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz/530mL, Passion Fruit, BC151PRC | Cordless travel design, BlastBla",
-   "prix_affiche": 44.98
-  },
-  {
    "asin": "B083Q1S2NV",
    "titre": "Starbucks STARBUCKS By Nespresso Pike Place Roast Coffee Capsules, 5 Boxes, 265 g",
    "prix_affiche": 37.35
@@ -1607,19 +1592,14 @@
    "prix_affiche": 19.98
   },
   {
-   "asin": "B0DRW654CT",
-   "titre": "LEGO LEGO Creator 3 in 1 Haunted Mansion Building Toy for Kids - Halloween Building Blocks & Learning Toy for Girls",
-   "prix_affiche": 79.98
-  },
-  {
    "asin": "B0DRW8G3WK",
    "titre": "LEGO LEGO Botanicals Mini Bonsai Trees 10373 | Building Sets for Adults, Ages 18+, Gift for Christmas, Artificial B",
    "prix_affiche": 63.99
   },
   {
-   "asin": "B0DJ18HW8R",
-   "titre": "LEGO LEGO City F1 Driver with McLaren Race Car Toy - Model Car Building Toy Kit for Kids, Boys and Girls, Ages 6+ -",
-   "prix_affiche": 13.58
+   "asin": "B0DRW654CT",
+   "titre": "LEGO LEGO Creator 3 in 1 Haunted Mansion Building Toy for Kids - Halloween Building Blocks & Learning Toy for Girls",
+   "prix_affiche": 79.98
   },
   {
    "asin": "B0G7M28VB3",
@@ -1677,19 +1657,24 @@
    "prix_affiche": 39.99
   },
   {
+   "asin": "B0FDFDQSK5",
+   "titre": "Nerf Nerf Marvel Doctor Doom Blaster with Scope, Barrel, Dart Storage Stock, & 12 Nerf Elite Darts, Gifts for Kids",
+   "prix_affiche": 31.99
+  },
+  {
    "asin": "B0BRYJ615C",
    "titre": "Crayola 2pk Bundle of 10ct Ultra Clean Broad Line Markers",
    "prix_affiche": 9.49
   },
   {
-   "asin": "B08MQNZTML",
-   "titre": "Crayola Crayola Canada Washable Paint Sticks,6CT, Holiday Toys, Gift for Boys and Girls, Kids, Stocking, Arts and Craf",
-   "prix_affiche": 6.15
-  },
-  {
    "asin": "B0D79RK435",
    "titre": "Crayola Crayola POPS 3D Minecraft Activity Set",
    "prix_affiche": 12.3
+  },
+  {
+   "asin": "B08MQNZTML",
+   "titre": "Crayola Crayola Canada Washable Paint Sticks,6CT, Holiday Toys, Gift for Boys and Girls, Kids, Stocking, Arts and Craf",
+   "prix_affiche": 6.15
   },
   {
    "asin": "B0CT9F8DMG",
@@ -1752,6 +1737,11 @@
    "prix_affiche": 22.99
   },
   {
+   "asin": "B0FMS7VGJ1",
+   "titre": "LEGO LEGO Star Wars BB-8 Astromech Droid 75452 | Building Toys for Boys & Girls, Ages 10+, Collectible Display Set,",
+   "prix_affiche": 99.99
+  },
+  {
    "asin": "B0G43R2F1C",
    "titre": "Hot Wheels ​Hot Wheels City Ultimate T-Rex Garage & 2 Die-Cast Toy Cars | Track Set Includes 2 1:64 Scale Vehicles with D",
    "prix_affiche": 149.99
@@ -1775,6 +1765,11 @@
    "asin": "B07PGGDJSG",
    "titre": "Logitech G Logitech G G923 Racing Wheel and Pedals (Xbox, PC) | TRUEFORCE up to 1000 Hz Force Feedback, Responsive Pedal,",
    "prix_affiche": 349.99
+  },
+  {
+   "asin": "B0DRW6C2RF",
+   "titre": "LEGO LEGO Botanicals Happy Plants Building Toy for Kids, Girls, and Boys 9+ - Playroom Decor for Desk or Shelf - Gi",
+   "prix_affiche": 20.99
   },
   {
    "asin": "B0D7PTHTGW",
@@ -1807,9 +1802,59 @@
    "prix_affiche": 25.49
   },
   {
+   "asin": "B0CGFF2G5V",
+   "titre": "Melissa & Doug Melissa & Doug Sticker Wow!™ 24-Page Activity Pad and Sticker Stamper, 300 Stickers, Arts and Crafts Fidget To",
+   "prix_affiche": 14.43
+  },
+  {
    "asin": "B06XVPP4P5",
    "titre": "Crayola Crayola Scented Mini Inspiration Art Case, Scents, Markers, Colouring Book, Gift for Boys and Girls, Kids, Age",
    "prix_affiche": 23.62
+  },
+  {
+   "asin": "B076G76DWY",
+   "titre": "Crayola Crayola My First Crayola Palm-Grip Crayons Arts & Crafts (Bilingual) 3 Count (Pack of 1)",
+   "prix_affiche": 7.48
+  },
+  {
+   "asin": "B0CLRB4QLM",
+   "titre": "Columbia Columbia Mens Ascender Softshell Jacket, Black, Large",
+   "prix_affiche": 83.99
+  },
+  {
+   "asin": "B0G3KW35Z1",
+   "titre": "UGG UGG W COZY, DUSTY ORCHID, 08",
+   "prix_affiche": 112.49
+  },
+  {
+   "asin": "B0DB6HRZ7C",
+   "titre": "Barbie Barbie Doll with Clothes and Accessories, Blond Hair and 3 Party-Themed Mix-and-Match Outfits Including Dresse",
+   "prix_affiche": 15.0
+  },
+  {
+   "asin": "B01MTB55WH",
+   "titre": "Anker Anker soundcore 2 Bluetooth Speaker, 24H Playtime, Bluetooth 6 | IPX7 Waterproof, 12W Stereo Sound, BassUp, 66",
+   "prix_affiche": 39.99
+  },
+  {
+   "asin": "B0BRYJXB27",
+   "titre": "Crayola 2pk Bundle of 12ct Ultra Clean Fine Line Markers",
+   "prix_affiche": 7.69
+  },
+  {
+   "asin": "B0CKCXHP5F",
+   "titre": "Ninja Ninja Espresso & Coffee Barista System, Single-Serve Coffee & Nespresso Capsule Compatible, 12-Cup Carafe, Bui",
+   "prix_affiche": 249.93
+  },
+  {
+   "asin": "B0CHBMZXMH",
+   "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz/530mL, Passion Fruit, BC151PRC | Cordless travel design, BlastBla",
+   "prix_affiche": 44.98
+  },
+  {
+   "asin": "B0DJ18HW8R",
+   "titre": "LEGO LEGO City F1 Driver with McLaren Race Car Toy - Model Car Building Toy Kit for Kids, Boys and Girls, Ages 6+ -",
+   "prix_affiche": 13.58
   },
   {
    "asin": "B0G3KB4X9W",
@@ -1890,11 +1935,6 @@
    "asin": "B0G1VCTYFR",
    "titre": "Hot Wheels Hot Wheels Monster Trucks Mutant Chaos Wreckin' Wolf RC Vehicle | Battery-Powered Remote Control Toy Vehicle i",
    "prix_affiche": 29.0
-  },
-  {
-   "asin": "B0CJZW65R3",
-   "titre": "Stanley Stanley Quencher H2.0 Tumbler with Handle and Straw 40 oz | Flowstate 3-Position Lid | Cup Holder Compatible f",
-   "prix_affiche": 29.5
   },
   {
    "asin": "B08GLJXYWP",
@@ -2017,11 +2057,6 @@
    "prix_affiche": 24.98
   },
   {
-   "asin": "B0DRW6C2RF",
-   "titre": "LEGO LEGO Botanicals Happy Plants Building Toy for Kids, Girls, and Boys 9+ - Playroom Decor for Desk or Shelf - Gi",
-   "prix_affiche": 20.99
-  },
-  {
    "asin": "B0DL6DHLDM",
    "titre": "Hot Wheels Hot Wheels Monster Trucks Sharks vs. Dinos Dragon Destruction Playset | Includes 1:64 Scale Great Bite and Rag",
    "prix_affiche": 50.95
@@ -2030,11 +2065,6 @@
    "asin": "B0G2T44SK9",
    "titre": "LEGO LEGO Botanicals Cosmos Flowers 11514 | Building Toys for Girls & Boys, Ages 9+, Decor for Bedroom & Desk, Arti",
    "prix_affiche": 16.99
-  },
-  {
-   "asin": "B076G76DWY",
-   "titre": "Crayola Crayola My First Crayola Palm-Grip Crayons Arts & Crafts (Bilingual) 3 Count (Pack of 1)",
-   "prix_affiche": 7.48
   },
   {
    "asin": "B0CR5D8SF5",
@@ -3715,11 +3745,6 @@
    "asin": "B0DJ2TKGQP",
    "titre": "ZWD ZWD Women's Portable Foldable Ballet Flats Shoes Roll Up Slippers for Travel Wedding (Rose Gold,Medium)",
    "prix_affiche": 19.99
-  },
-  {
-   "asin": "B0G3KVT7JR",
-   "titre": "UGG UGG W DISQUETTE, WARM LILAC, 07",
-   "prix_affiche": 112.49
   },
   {
    "asin": "B08YNR42SX",
@@ -9850,11 +9875,6 @@
    "asin": "B0G4R6XP25",
    "titre": "Sinbana Double Shoulder Armpit Bag, Leather Hidden Underarm Strap Holster Wallet Adjustable Anti Pickpocket Accessory",
    "prix_affiche": 13.65
-  },
-  {
-   "asin": "B0FX65C59X",
-   "titre": "Barbie Barbie Marilyn Monroe Signature Collectible Doll | Wearing Pink Dress Including Oversized Bow, Doll Sculpted t",
-   "prix_affiche": 74.95
   },
   {
    "asin": "B0G3X9VS6Q",
