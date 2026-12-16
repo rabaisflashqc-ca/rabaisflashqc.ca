@@ -1181,6 +1181,55 @@ _JUNK = re.compile(r"skin|sticker|decal|vinyl|étui|etui|\bcase\b|coque|protecto
 _JOUETS = re.compile(r"LEGO|Hot Wheels|Barbie|Pok[ée]mon|Pat.?Patrouille|PAW Patrol|Playmobil|Nerf|Squishmallow|Fisher.?Price|VTech|Melissa ?& ?Doug|Magna.?Tiles|Funko|Bitzee|HEX ?Bots|Jouet|\bToys?\b|Monopoly|Jeu de soci|Board Game|Puzzle|Poupée|Peluche|Minecraft|Super Mario|Crayola|Play-?Doh|L\.O\.L|Gabby|Bluey|Spidey|Transformers|Tonka|Little Tikes|Step2|Radio Flyer|Bruder|Schleich|Ravensburger|3Doodler|Monster High|Thomas & Friends|Kpop Demon", re.I)
 _PAS_JOUET = re.compile(r"Dress|Costume|Boots|Sandals|Pyjama|Pajama|T-?Shirt|Sweat|Hoodie|Socks|Bas |Robe|pour homme|pour femme|Dog Toy|pour chien|Essentials Disney|Storage|Rug|Tapis|Curtain|Rideau", re.I)
 
+def _noel_strip(picks, pool, toys, now, n):
+    """Essai de sept jours, à chaque régénération du site (heure du Québec)."""
+    start = datetime.datetime(2026, 12, 16, 14, 20, tzinfo=ZoneInfo("America/Toronto"))
+    if not start <= now < start + datetime.timedelta(days=7) or n < 10:
+        return picks
+
+    def eligible(x):
+        if not x.get("asin") or x["asin"] in inactive:
+            return False
+        try:
+            return not x.get("until") or datetime.datetime.fromisoformat(
+                x["until"].replace("Z", "+00:00")) > now
+        except (ValueError, TypeError, AttributeError):
+            return False
+
+    inactive = {d.get("asin") for d in data["deals"] if d.get("live") is False}
+    ranked = sorted((x for x in pool if eligible(x) and x["price"] <= 800),
+                    key=lambda x: (x["pct"], gain(x)), reverse=True)
+    child = [x for x in ranked if x["cat"] == "enfants" and x["price"] < 50 and _JOUETS.search(x["title"])]
+    slots = [
+        [x for x in ranked if x["price"] < 25],
+        [x for x in ranked if _GRANDES.search(x["title"])],
+        child or [x for x in toys if x["price"] < 50],
+        [x for x in ranked if x["cat"] == "beaute" and re.search(r"perfume|parfum|cream|crème|butter|makeup|lip|mascara|shampoo|hair|beauty", x["title"], re.I)],
+        sorted(ranked, key=gain, reverse=True),
+        [x for x in ranked if x["cat"] == "tech" and re.search(
+            r"cable|charger|chargeur|adapter|adaptateur|earbuds|headphones|mouse|keyboard|hub\b|power bank",
+            x["title"], re.I)],
+        [x for x in ranked if x["price"] < 50 and x["cat"] in ("jouets", "beaute", "tech", "gaming")],
+        [x for x in ranked if x["cat"] == "maison" and re.search(r"coffee|caf[eé]|cooker|fryer|blender|cookware|kettle|mixeur|toaster", x["title"], re.I)],
+        toys,
+        [x for x in ranked if x["price"] >= 150 and _GRANDES.search(x["title"])],
+    ]
+    result, seen, brands = [], set(), set()
+    for i, candidates in enumerate(slots + [list(picks) + ranked]):
+        for x in candidates:
+            brand = _marque_top(x)
+            if not eligible(x) or x["asin"] in seen or brand in brands:
+                continue
+            seen.add(x["asin"])
+            brands.add(brand)
+            voie = {"jouets": "j", "beaute": "e"}.get(x["cat"], "c")
+            result.append({**x, "_voie": voie})
+            if len(result) == n:
+                return result
+            if i < len(slots):
+                break
+    return result
+
 def fresh_strip(n=30):
     """Bannière de l'accueil (demande d'Alex, 8 déc.) : d'abord les produits à forte commission des deals API du jour, puis beauté, puis jouets.
     Une marque par carte. Si l'API n'a rien de frais, on retombe sur l'ancienne bannière (Keepa)."""
@@ -1205,7 +1254,7 @@ def fresh_strip(n=30):
             if k >= q: break
             if b in brands: continue
             brands.add(b); x["_voie"] = voie; picks.append(x); k += 1
-    return picks
+    return _noel_strip(picks, L, jou, now, n)
 
 def fresh_strip_old(n=30):
     """Bande défilante de l'accueil. Demande d'Alex (29 nov.) : petits prix et grandes marques à plus de 150 $.
