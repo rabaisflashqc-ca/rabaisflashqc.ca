@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16T00:53-04:00",
+ "date": "2026-12-16T01:17-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -9,44 +9,44 @@
     "2026-12-09T14:24:43+00:00"
    ],
    [
-    "2026-12-15T13:18:59+00:00",
-    "2026-12-15T22:21:22+00:00"
+    "2026-12-15T22:21:22+00:00",
+    "2026-12-16T04:09:10+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   35,
-   35,
+   36,
+   36,
    [
     "2026-12-09T19:01:39+00:00",
     "2026-12-10T09:43:19+00:00"
    ],
    [
-    "2026-12-16T04:43:14+00:00",
-    "2026-12-16T04:44:48+00:00"
+    "2026-12-16T04:44:48+00:00",
+    "2026-12-16T05:07:41+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
    17,
    [
-    "2026-12-11T10:19:17+00:00",
-    "2026-12-11T13:56:31+00:00"
+    "2026-12-11T13:56:31+00:00",
+    "2026-12-11T15:26:25+00:00"
    ],
    [
-    "2026-12-16T04:43:14+00:00",
-    "2026-12-16T04:44:48+00:00"
+    "2026-12-16T04:44:48+00:00",
+    "2026-12-16T05:07:41+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
    19,
    [
-    "2026-12-08T03:40:49+00:00",
-    "2026-12-08T04:33:32+00:00"
+    "2026-12-08T04:33:32+00:00",
+    "2026-12-08T12:46:17+00:00"
    ],
    [
-    "2026-12-11T06:09:48+00:00",
-    "2026-12-11T06:57:53+00:00"
+    "2026-12-11T06:57:53+00:00",
+    "2026-12-11T10:19:17+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
@@ -57,8 +57,8 @@
     "2026-12-02T05:48:45+00:00"
    ],
    [
-    "2026-12-07T23:08:27+00:00",
-    "2026-12-08T03:35:55+00:00"
+    "2026-12-08T03:35:55+00:00",
+    "2026-12-08T03:40:49+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
@@ -85,7 +85,7 @@
     "2026-11-26T23:28:52+00:00"
    ]
   ],
-  "avant_filtre_date": 143,
+  "avant_filtre_date": 142,
   "apres_filtre_date": 52
  },
  "items": [
@@ -563,7 +563,7 @@
    "price": 124.99,
    "was": 229.99,
    "votes": 6,
-   "posts": 9,
+   "posts": 10,
    "time": "2026-12-15T04:32:46+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-tapo-4k-outdoor-pan-tilt-wireless-security-camera-solar-c660-kit-sale-124-99-229-99-2836749/",
    "asin": "B0F5LPQZPT",
@@ -846,6 +846,24 @@
    "img": "/img/p/B0FM4MXMK8.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-diono-radian-3r-3-1-convertible-car-seat-175-98-amazon-bestbuy-2836877/",
+   "title": "Diono Radian 3R, 3-in-1 Convertible Car Seat. $175.98 Amazon and Bestbuy",
+   "price": 175.98,
+   "was": null,
+   "votes": 2,
+   "posts": 1,
+   "time": "2026-12-16T04:09:10+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-diono-radian-3r-3-1-convertible-car-seat-175-98-amazon-bestbuy-2836877/",
+   "asin": "B083F5P7VP",
+   "pct": null,
+   "cat": "plein-air",
+   "link": "https://www.amazon.ca/dp/B083F5P7VP?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B083F5P7VP.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-8000a-peak-car-jump-starter-24000mah-59-99-2836273/",
    "title": "8000A Peak Car Jump Starter 24000mAh - $59.99",
    "price": 59.99,
@@ -880,24 +898,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0FYFDD1WW.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-diono-radian-3r-3-1-convertible-car-seat-175-98-amazon-bestbuy-2836877/",
-   "title": "Diono Radian 3R, 3-in-1 Convertible Car Seat. $175.98 Amazon and Bestbuy",
-   "price": 175.98,
-   "was": null,
-   "votes": 1,
-   "posts": 0,
-   "time": "2026-12-16T04:09:10+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-diono-radian-3r-3-1-convertible-car-seat-175-98-amazon-bestbuy-2836877/",
-   "asin": "B083F5P7VP",
-   "pct": null,
-   "cat": "plein-air",
-   "link": "https://www.amazon.ca/dp/B083F5P7VP?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B083F5P7VP.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-bose-soundlink-flex-2nd-gen-portable-bluetooth-speaker-ci-149-40-off-2836133/",
@@ -1008,22 +1008,22 @@
    "img": "/img/p/B07F3QF4KX.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-eco-worthy-cubix100-48v-200ah-lifepo4-lithium-battery-2836880/",
-   "title": "ECO-WORTHY Cubix100 48V 200Ah LiFePO4 Lithium Battery",
-   "price": 2199.9,
-   "was": 2599.9,
+   "url": "https://forums.redflagdeals.com/amazon-ca-eco-worthy-12v-100ah-lifepo4-battery-269-99-2836886/",
+   "title": "ECO-WORTHY 12V 100Ah LiFePO4 Battery: $269.99",
+   "price": 269.99,
+   "was": 319.99,
    "votes": 0,
    "posts": 0,
-   "time": "2026-12-16T04:43:14+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-eco-worthy-cubix100-48v-200ah-lifepo4-lithium-battery-2836880/",
-   "asin": "B0HKS5P2GM",
-   "pct": 15,
+   "time": "2026-12-16T05:07:41+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-eco-worthy-12v-100ah-lifepo4-battery-269-99-2836886/",
+   "asin": "B0HTJN5WVZ",
+   "pct": 16,
    "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0HKS5P2GM?tag=coupdecoeurqc-20",
+   "link": "https://www.amazon.ca/dp/B0HTJN5WVZ?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B0HKS5P2GM.jpg"
+   "img": "/img/p/B0HTJN5WVZ.jpg"
   }
  ]
 }
