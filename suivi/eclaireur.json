@@ -1,12 +1,12 @@
 {
- "date": "2026-12-16T18:21-04:00",
+ "date": "2026-12-16T19:02-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-12-09T22:26:19+00:00",
-    "2026-12-10T02:32:33+00:00"
+    "2026-12-10T02:32:33+00:00",
+    "2026-12-10T03:28:29+00:00"
    ],
    [
     "2026-12-16T07:31:08+00:00",
@@ -14,8 +14,8 @@
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   35,
-   35,
+   34,
+   34,
    [
     "2026-12-10T09:43:19+00:00",
     "2026-12-10T12:29:33+00:00"
@@ -39,7 +39,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   20,
+   21,
    [
     "2026-12-08T19:25:47+00:00",
     "2026-12-08T21:51:21+00:00"
@@ -86,7 +86,7 @@
    ]
   ],
   "avant_filtre_date": 142,
-  "apres_filtre_date": 46
+  "apres_filtre_date": 45
  },
  "items": [
   {
@@ -142,24 +142,6 @@
    "morts": 2,
    "doute": true,
    "img": "/img/p/B0CDG1XFKG.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-jenga-original-wood-block-game-stacking-tower-9-41-2836156/",
-   "title": "Jenga Original Wood Block Game | Stacking Tower | ($9.41)",
-   "price": 9.41,
-   "was": 22.99,
-   "votes": 33,
-   "posts": 16,
-   "time": "2026-12-09T22:26:19+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-jenga-original-wood-block-game-stacking-tower-9-41-2836156/",
-   "asin": "B0D87PKYYK",
-   "pct": 59,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0D87PKYYK?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0D87PKYYK.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-rechargeable-led-drawing-board-pen-21-99-2836404/",
@@ -342,6 +324,24 @@
    "img": "/img/p/B0GHGBVP5B.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-tapo-2k-pan-tilt-indoor-pet-camera-no-subscription-c210-29-99-2836768/",
+   "title": "Tapo 2K Pan/Tilt Indoor Pet Camera, No Subscription, C210 - $29.99",
+   "price": 29.99,
+   "was": 49.99,
+   "votes": 11,
+   "posts": 3,
+   "time": "2026-12-15T08:44:30+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-tapo-2k-pan-tilt-indoor-pet-camera-no-subscription-c210-29-99-2836768/",
+   "asin": "B09Y8TLP25",
+   "pct": 40,
+   "cat": "animaux",
+   "link": "https://www.amazon.ca/dp/B09Y8TLP25?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B09Y8TLP25.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-yeti-rambler-20-oz-vacuum-insulated-tumbler-w-magslider-lid-sale-31-50-45-2836329/",
    "title": "YETI Rambler 20 oz Vacuum Insulated Tumbler w/MagSlider Lid on sale $31.50($45)",
    "price": 31.5,
@@ -358,24 +358,6 @@
    "morts": 2,
    "doute": true,
    "img": "/img/p/B0GVZ94637.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-tapo-2k-pan-tilt-indoor-pet-camera-no-subscription-c210-29-99-2836768/",
-   "title": "Tapo 2K Pan/Tilt Indoor Pet Camera, No Subscription, C210 - $29.99",
-   "price": 29.99,
-   "was": 49.99,
-   "votes": 10,
-   "posts": 3,
-   "time": "2026-12-15T08:44:30+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-tapo-2k-pan-tilt-indoor-pet-camera-no-subscription-c210-29-99-2836768/",
-   "asin": "B09Y8TLP25",
-   "pct": 40,
-   "cat": "animaux",
-   "link": "https://www.amazon.ca/dp/B09Y8TLP25?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B09Y8TLP25.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-samsung-p9-microsd-express-card-512gb-159-99-2836183/",
