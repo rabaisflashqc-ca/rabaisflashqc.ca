@@ -1,12 +1,12 @@
 {
- "date": "2026-12-17T16:36-04:00",
+ "date": "2026-12-17T19:03-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-12-10T22:52:43+00:00",
-    "2026-12-11T01:23:27+00:00"
+    "2026-12-11T01:23:27+00:00",
+    "2026-12-11T03:10:07+00:00"
    ],
    [
     "2026-12-17T15:35:23+00:00",
@@ -14,11 +14,11 @@
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   36,
-   36,
+   34,
+   34,
    [
-    "2026-12-10T22:32:37+00:00",
-    "2026-12-11T03:23:35+00:00"
+    "2026-12-11T03:23:35+00:00",
+    "2026-12-11T03:56:44+00:00"
    ],
    [
     "2026-12-17T17:19:33+00:00",
@@ -39,7 +39,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   19,
+   20,
    [
     "2026-12-10T17:56:37+00:00",
     "2026-12-10T18:03:50+00:00"
@@ -86,7 +86,7 @@
    ]
   ],
   "avant_filtre_date": 137,
-  "apres_filtre_date": 43
+  "apres_filtre_date": 42
  },
  "items": [
   {
@@ -144,6 +144,24 @@
    "img": "/img/p/B0CDG1XFKG.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-kinder-milk-chocolate-bars-21-g-pack-x-36-14-29-45-off-s-s-2836972/",
+   "title": "KINDER Milk Chocolate Bars - 21 g Pack x 36 -$14.29 (45% off S&S)",
+   "price": 14.29,
+   "was": 25.98,
+   "votes": 32,
+   "posts": 34,
+   "time": "2026-12-16T21:45:26+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-kinder-milk-chocolate-bars-21-g-pack-x-36-14-29-45-off-s-s-2836972/",
+   "asin": "B08CSBD8Z8",
+   "pct": 45,
+   "cat": "epicerie",
+   "link": "https://www.amazon.ca/dp/B08CSBD8Z8?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 3,
+   "doute": true,
+   "img": "/img/p/B08CSBD8Z8.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-rechargeable-led-drawing-board-pen-21-99-2836404/",
    "title": "Rechargeable LED Drawing Board with Pen - $21.99",
    "price": 21.99,
@@ -180,30 +198,12 @@
    "img": "/img/p/B00SSBL07U.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-kinder-milk-chocolate-bars-21-g-pack-x-36-14-29-45-off-s-s-2836972/",
-   "title": "KINDER Milk Chocolate Bars - 21 g Pack x 36 -$14.29 (45% off S&S)",
-   "price": 14.29,
-   "was": 25.98,
-   "votes": 30,
-   "posts": 32,
-   "time": "2026-12-16T21:45:26+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-kinder-milk-chocolate-bars-21-g-pack-x-36-14-29-45-off-s-s-2836972/",
-   "asin": "B08CSBD8Z8",
-   "pct": 45,
-   "cat": "epicerie",
-   "link": "https://www.amazon.ca/dp/B08CSBD8Z8?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 3,
-   "doute": true,
-   "img": "/img/p/B08CSBD8Z8.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-one4all-ultimate-gift-card-10-off-ikea-red-lobster-air-canada-skip-sportchek-etc-2836926/",
    "title": "One4All Ultimate Gift Card - 10% off (IKEA, Red Lobster, Air Canada, SKIP, SportChek, etc.)",
    "price": 90.0,
    "was": 100.0,
    "votes": 22,
-   "posts": 24,
+   "posts": 25,
    "time": "2026-12-16T14:33:28+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-one4all-ultimate-gift-card-10-off-ikea-red-lobster-air-canada-skip-sportchek-etc-2836926/",
    "asin": "B0H94LZ81W",
@@ -220,8 +220,8 @@
    "title": "CMF BY NOTHING Watch 3 Pro for $79.99",
    "price": 79.99,
    "was": 109.99,
-   "votes": 18,
-   "posts": 10,
+   "votes": 19,
+   "posts": 11,
    "time": "2026-12-16T23:36:34+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-cmf-nothing-watch-3-pro-79-99-2836983/",
    "asin": "B0F66TFJY3",
@@ -274,7 +274,7 @@
    "title": "Lego: Wicked Emerald City & Kiamo Ko Castle 860 pieces at 43% off - $57.00",
    "price": 57.0,
    "was": 99.99,
-   "votes": 14,
+   "votes": 15,
    "posts": 1,
    "time": "2026-12-17T03:07:19+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-lego-wicked-emerald-city-kiamo-ko-castle-860-pieces-43-off-57-00-2837007/",
@@ -401,7 +401,7 @@
    "price": 4.0,
    "was": null,
    "votes": 8,
-   "posts": 7,
+   "posts": 8,
    "time": "2026-12-17T15:35:23+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-flying-krypto-hovering-superdog-4-2837063/",
    "asin": "B0DBLWQ6W7",
@@ -414,22 +414,22 @@
    "img": "/img/p/B0DBLWQ6W7.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-poku-mon-tcg-mega-evolution-delta-reign-three-booster-blister-pack-19-95-back-stock-2836307/",
-   "title": "Pokémon TCG: Mega Evolution Delta Reign Three-Booster Blister Pack - $19.95 (back in stock!)",
-   "price": 19.95,
-   "was": 25.99,
-   "votes": 6,
-   "posts": 6,
-   "time": "2026-12-10T22:52:43+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-poku-mon-tcg-mega-evolution-delta-reign-three-booster-blister-pack-19-95-back-stock-2836307/",
-   "asin": "B0HG3JBNBN",
-   "pct": 23,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0HG3JBNBN?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 2,
-   "doute": true,
-   "img": "/img/p/B0HG3JBNBN.jpg"
+   "url": "https://forums.redflagdeals.com/amazon-ca-philips-sonicare-4100-rechargeable-electric-toothbrush-1-brush-head-sale-49-95-84-99-2837036/",
+   "title": "Philips Sonicare 4100 Rechargeable Electric Toothbrush, 1 Brush Head, on sale $49.95($84.99)",
+   "price": 49.95,
+   "was": 84.99,
+   "votes": 7,
+   "posts": 14,
+   "time": "2026-12-17T08:54:12+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-philips-sonicare-4100-rechargeable-electric-toothbrush-1-brush-head-sale-49-95-84-99-2837036/",
+   "asin": "B09LD8PTNJ",
+   "pct": 41,
+   "cat": "beaute",
+   "link": "https://www.amazon.ca/dp/B09LD8PTNJ?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B09LD8PTNJ.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-hasbro-twister-game-15-98-2836506/",
@@ -448,24 +448,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07S6CGNCY.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-philips-sonicare-4100-rechargeable-electric-toothbrush-1-brush-head-sale-49-95-84-99-2837036/",
-   "title": "Philips Sonicare 4100 Rechargeable Electric Toothbrush, 1 Brush Head, on sale $49.95($84.99)",
-   "price": 49.95,
-   "was": 84.99,
-   "votes": 6,
-   "posts": 14,
-   "time": "2026-12-17T08:54:12+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-philips-sonicare-4100-rechargeable-electric-toothbrush-1-brush-head-sale-49-95-84-99-2837036/",
-   "asin": "B09LD8PTNJ",
-   "pct": 41,
-   "cat": "beaute",
-   "link": "https://www.amazon.ca/dp/B09LD8PTNJ?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B09LD8PTNJ.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-delonghi-magnifica-evo-espresso-coffee-machine-milk-frother-sale-549-97-849-49-atl-2836337/",
@@ -522,6 +504,24 @@
    "img": "/img/p/B0HF1QZ9F8.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-asus-vivobook-laptop-17-3-c-fhd-intel-core-5-120u-16gb-ram-512gb-ssd-sale-899-1049-99-2837037/",
+   "title": "ASUS Vivobook Laptop, 17.3” FHD , Intel Core 5 120U, 16GB RAM, 512GB SSD on sale $899($1049.99)",
+   "price": 899.0,
+   "was": 1049.9,
+   "votes": 5,
+   "posts": 2,
+   "time": "2026-12-17T09:10:37+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-asus-vivobook-laptop-17-3-c-fhd-intel-core-5-120u-16gb-ram-512gb-ssd-sale-899-1049-99-2837037/",
+   "asin": "B0FK61ZYTK",
+   "pct": 14,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0FK61ZYTK?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FK61ZYTK.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-anker-soundcore-life-q30-hybrid-anc-headphones-50h-playtime-bluetooth-5-3-sale-67-99-109-99-atl-2836333/",
    "title": "Anker soundcore Life Q30 Hybrid ANC Headphones, 50H Playtime, Bluetooth 5.3 on sale $67.99($109.99) ATL",
    "price": 67.99,
@@ -538,24 +538,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0BJ5WHQTN.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-asus-vivobook-laptop-17-3-c-fhd-intel-core-5-120u-16gb-ram-512gb-ssd-sale-899-1049-99-2837037/",
-   "title": "ASUS Vivobook Laptop, 17.3” FHD , Intel Core 5 120U, 16GB RAM, 512GB SSD on sale $899($1049.99)",
-   "price": 899.0,
-   "was": 1049.9,
-   "votes": 4,
-   "posts": 2,
-   "time": "2026-12-17T09:10:37+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-asus-vivobook-laptop-17-3-c-fhd-intel-core-5-120u-16gb-ram-512gb-ssd-sale-899-1049-99-2837037/",
-   "asin": "B0FK61ZYTK",
-   "pct": 14,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0FK61ZYTK?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FK61ZYTK.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-sunlu-pla-filament-1-75mm-white-4kg-4x1-kg-2836612/",
@@ -635,7 +617,7 @@
    "price": 9.33,
    "was": 21.99,
    "votes": 3,
-   "posts": 9,
+   "posts": 11,
    "time": "2026-12-17T18:31:17+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-laerabar-peanut-butter-chocolate-chip-16-pack-16-12-45-off-s-s-2837099/",
    "asin": "B007ZDMXPK",
@@ -720,6 +702,24 @@
    "img": "/img/p/B07SCGY2H6.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-naturehike-4-person-instant-camping-tent-139-0-42-2837048/",
+   "title": "Naturehike 4 Person Instant Camping Tent $139.0 (-42%)",
+   "price": 139.0,
+   "was": 239.0,
+   "votes": 2,
+   "posts": 0,
+   "time": "2026-12-17T12:53:50+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-naturehike-4-person-instant-camping-tent-139-0-42-2837048/",
+   "asin": "B0DLN1TK1F",
+   "pct": 42,
+   "cat": "plein-air",
+   "link": "https://www.amazon.ca/dp/B0DLN1TK1F?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0DLN1TK1F.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-ugreen-nexode-pro-160w-gan-charger-71-99-2836660/",
    "title": "UGREEN Nexode Pro 160W GaN Charger - $71.99",
    "price": 71.99,
@@ -790,24 +790,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0851FS48T.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-naturehike-4-person-instant-camping-tent-139-0-42-2837048/",
-   "title": "Naturehike 4 Person Instant Camping Tent $139.0 (-42%)",
-   "price": 139.0,
-   "was": 239.0,
-   "votes": 1,
-   "posts": 0,
-   "time": "2026-12-17T12:53:50+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-naturehike-4-person-instant-camping-tent-139-0-42-2837048/",
-   "asin": "B0DLN1TK1F",
-   "pct": 42,
-   "cat": "plein-air",
-   "link": "https://www.amazon.ca/dp/B0DLN1TK1F?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0DLN1TK1F.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-stomp-3-portable-bluetooth-speaker-55-99-2836673/",
