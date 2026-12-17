@@ -1,12 +1,12 @@
 {
- "date": "2026-12-16T22:19-04:00",
+ "date": "2026-12-16T23:11-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-12-10T02:32:33+00:00",
-    "2026-12-10T03:28:29+00:00"
+    "2026-12-10T03:28:29+00:00",
+    "2026-12-10T14:30:03+00:00"
    ],
    [
     "2026-12-16T21:45:26+00:00",
@@ -21,71 +21,71 @@
     "2026-12-10T12:29:33+00:00"
    ],
    [
-    "2026-12-16T15:30:39+00:00",
-    "2026-12-16T23:39:20+00:00"
+    "2026-12-16T23:39:20+00:00",
+    "2026-12-17T03:07:19+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
    21,
    [
-    "2026-12-13T11:07:18+00:00",
-    "2026-12-13T14:47:43+00:00"
+    "2026-12-13T14:47:43+00:00",
+    "2026-12-13T14:55:10+00:00"
    ],
    [
-    "2026-12-16T23:36:34+00:00",
-    "2026-12-16T23:39:20+00:00"
+    "2026-12-16T23:39:20+00:00",
+    "2026-12-17T03:07:19+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
    20,
    [
-    "2026-12-08T21:51:21+00:00",
-    "2026-12-09T03:11:33+00:00"
+    "2026-12-09T03:11:33+00:00",
+    "2026-12-09T14:15:44+00:00"
    ],
    [
-    "2026-12-13T04:13:20+00:00",
-    "2026-12-13T04:41:38+00:00"
+    "2026-12-13T04:41:38+00:00",
+    "2026-12-13T11:07:18+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-03T12:15:41+00:00",
-    "2026-12-03T13:39:30+00:00"
+    "2026-12-03T13:39:30+00:00",
+    "2026-12-03T15:53:36+00:00"
    ],
    [
-    "2026-12-08T18:55:41+00:00",
-    "2026-12-08T19:25:47+00:00"
+    "2026-12-08T19:25:47+00:00",
+    "2026-12-08T21:51:21+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-25T16:42:05+00:00",
-    "2026-11-25T18:49:25+00:00"
+    "2026-11-25T18:49:25+00:00",
+    "2026-11-25T22:03:49+00:00"
    ],
    [
-    "2026-12-02T15:29:09+00:00",
-    "2026-12-02T16:56:37+00:00"
+    "2026-12-02T16:56:37+00:00",
+    "2026-12-03T12:15:41+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-20T13:07:01+00:00",
-    "2026-11-20T14:02:31+00:00"
+    "2026-11-20T14:02:31+00:00",
+    "2026-11-20T14:06:30+00:00"
    ],
    [
-    "2026-11-25T05:18:00+00:00",
-    "2026-11-25T12:41:28+00:00"
+    "2026-11-25T12:41:28+00:00",
+    "2026-11-25T16:42:05+00:00"
    ]
   ],
-  "avant_filtre_date": 142,
+  "avant_filtre_date": 143,
   "apres_filtre_date": 47
  },
  "items": [
@@ -360,6 +360,24 @@
    "img": "/img/p/B0GVZ94637.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-kinder-milk-chocolate-bars-21-g-pack-x-36-14-29-45-off-s-s-2836972/",
+   "title": "KINDER Milk Chocolate Bars - 21 g Pack x 36 -$14.29 (45% off S&S)",
+   "price": 14.29,
+   "was": 25.98,
+   "votes": 10,
+   "posts": 19,
+   "time": "2026-12-16T21:45:26+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-kinder-milk-chocolate-bars-21-g-pack-x-36-14-29-45-off-s-s-2836972/",
+   "asin": "B08CSBD8Z8",
+   "pct": 45,
+   "cat": "epicerie",
+   "link": "https://www.amazon.ca/dp/B08CSBD8Z8?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 3,
+   "doute": true,
+   "img": "/img/p/B08CSBD8Z8.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-samsung-p9-microsd-express-card-512gb-159-99-2836183/",
    "title": "Samsung P9 microSD Express Card 512GB ($159.99)",
    "price": 159.99,
@@ -468,22 +486,22 @@
    "img": "/img/p/B0F5LPQZPT.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-kinder-milk-chocolate-bars-21-g-pack-x-36-14-29-45-off-s-s-2836972/",
-   "title": "KINDER Milk Chocolate Bars - 21 g Pack x 36 -$14.29 (45% off S&S)",
-   "price": 14.29,
-   "was": 25.98,
-   "votes": 7,
-   "posts": 15,
-   "time": "2026-12-16T21:45:26+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-kinder-milk-chocolate-bars-21-g-pack-x-36-14-29-45-off-s-s-2836972/",
-   "asin": "B08CSBD8Z8",
-   "pct": 45,
-   "cat": "epicerie",
-   "link": "https://www.amazon.ca/dp/B08CSBD8Z8?tag=coupdecoeurqc-20",
+   "url": "https://forums.redflagdeals.com/amazon-ca-cmf-nothing-watch-3-pro-79-99-2836983/",
+   "title": "CMF BY NOTHING Watch 3 Pro for $79.99",
+   "price": 79.99,
+   "was": 109.99,
+   "votes": 8,
+   "posts": 3,
+   "time": "2026-12-16T23:36:34+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-cmf-nothing-watch-3-pro-79-99-2836983/",
+   "asin": "B0F66TFJY3",
+   "pct": 27,
+   "cat": "mode",
+   "link": "https://www.amazon.ca/dp/B0F66TFJY3?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 1,
    "doute": true,
-   "img": "/img/p/B08CSBD8Z8.jpg"
+   "img": "/img/p/B0F66TFJY3.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-poku-mon-tcg-mega-evolution-delta-reign-three-booster-blister-pack-19-95-back-stock-2836307/",
@@ -520,42 +538,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07S6CGNCY.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-cmf-nothing-watch-3-pro-79-99-2836983/",
-   "title": "CMF BY NOTHING Watch 3 Pro for $79.99",
-   "price": 79.99,
-   "was": 109.99,
-   "votes": 6,
-   "posts": 2,
-   "time": "2026-12-16T23:36:34+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-cmf-nothing-watch-3-pro-79-99-2836983/",
-   "asin": "B0F66TFJY3",
-   "pct": 27,
-   "cat": "mode",
-   "link": "https://www.amazon.ca/dp/B0F66TFJY3?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 1,
-   "doute": true,
-   "img": "/img/p/B0F66TFJY3.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-viofo-a229-pro-4k-2k-hdr-dash-cam-front-rear-dual-starvis-2-sensors-359-99-2836172/",
-   "title": "VIOFO A229 Pro 4K+2K HDR Dash Cam Front and Rear, Dual STARVIS 2 Sensors $359.99",
-   "price": 359.99,
-   "was": 449.99,
-   "votes": 5,
-   "posts": 13,
-   "time": "2026-12-10T02:32:33+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-viofo-a229-pro-4k-2k-hdr-dash-cam-front-rear-dual-starvis-2-sensors-359-99-2836172/",
-   "asin": "B084CJJRBW",
-   "pct": 20,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B084CJJRBW?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B084CJJRBW.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-delonghi-magnifica-evo-espresso-coffee-machine-milk-frother-sale-549-97-849-49-atl-2836337/",
@@ -797,7 +779,7 @@
    "price": 159.98,
    "was": 259.99,
    "votes": 2,
-   "posts": 7,
+   "posts": 8,
    "time": "2026-12-16T07:31:08+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-ninja-foodi-digital-air-fry-oven-8-1-stainless-sale-159-98-259-99-2836904/",
    "asin": "B07SCGY2H6",
@@ -934,6 +916,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B00SOU6LR4.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-lego-wicked-emerald-city-kiamo-ko-castle-57-00-2837007/",
+   "title": "Lego: Wicked Emerald City & Kiamo Ko Castle - $57.00",
+   "price": 57.0,
+   "was": 99.99,
+   "votes": 0,
+   "posts": 0,
+   "time": "2026-12-17T03:07:19+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-lego-wicked-emerald-city-kiamo-ko-castle-57-00-2837007/",
+   "asin": "B0DRW6GDXN",
+   "pct": 43,
+   "cat": "enfants",
+   "link": "https://www.amazon.ca/dp/B0DRW6GDXN?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0DRW6GDXN.jpg"
   }
  ]
 }
