@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16T21:02-04:00",
+ "date": "2026-12-16T22:19-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -14,8 +14,8 @@
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   37,
-   37,
+   36,
+   36,
    [
     "2026-12-10T09:43:19+00:00",
     "2026-12-10T12:29:33+00:00"
@@ -27,10 +27,10 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   22,
+   21,
    [
-    "2026-12-13T14:47:43+00:00",
-    "2026-12-13T14:55:10+00:00"
+    "2026-12-13T11:07:18+00:00",
+    "2026-12-13T14:47:43+00:00"
    ],
    [
     "2026-12-16T23:36:34+00:00",
@@ -39,50 +39,50 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   19,
+   20,
    [
-    "2026-12-09T14:15:44+00:00",
-    "2026-12-09T14:24:43+00:00"
+    "2026-12-08T21:51:21+00:00",
+    "2026-12-09T03:11:33+00:00"
    ],
    [
-    "2026-12-13T04:41:38+00:00",
-    "2026-12-13T11:07:18+00:00"
+    "2026-12-13T04:13:20+00:00",
+    "2026-12-13T04:41:38+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-03T15:53:36+00:00",
-    "2026-12-03T16:34:37+00:00"
+    "2026-12-03T12:15:41+00:00",
+    "2026-12-03T13:39:30+00:00"
    ],
    [
-    "2026-12-08T21:51:21+00:00",
-    "2026-12-09T03:11:33+00:00"
+    "2026-12-08T18:55:41+00:00",
+    "2026-12-08T19:25:47+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-25T22:03:49+00:00",
-    "2026-11-26T01:57:11+00:00"
+    "2026-11-25T16:42:05+00:00",
+    "2026-11-25T18:49:25+00:00"
    ],
    [
-    "2026-12-03T12:15:41+00:00",
-    "2026-12-03T13:39:30+00:00"
+    "2026-12-02T15:29:09+00:00",
+    "2026-12-02T16:56:37+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-20T14:06:30+00:00",
-    "2026-11-20T14:09:31+00:00"
+    "2026-11-20T13:07:01+00:00",
+    "2026-11-20T14:02:31+00:00"
    ],
    [
-    "2026-11-25T16:42:05+00:00",
-    "2026-11-25T18:49:25+00:00"
+    "2026-11-25T05:18:00+00:00",
+    "2026-11-25T12:41:28+00:00"
    ]
   ],
   "avant_filtre_date": 142,
@@ -94,7 +94,7 @@
    "title": "15-20% Various Gift Cards at Amazon",
    "price": null,
    "was": null,
-   "votes": 135,
+   "votes": 136,
    "posts": 57,
    "time": "2026-12-14T14:33:26+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-15-20-various-gift-cards-amazon-2836672/",
@@ -256,8 +256,8 @@
    "title": "One4All Ultimate Gift Card - 10% off (IKEA, Red Lobster, Air Canada, SKIP, SportChek, etc.)",
    "price": 90.0,
    "was": 100.0,
-   "votes": 15,
-   "posts": 12,
+   "votes": 16,
+   "posts": 14,
    "time": "2026-12-16T14:33:28+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-one4all-ultimate-gift-card-10-off-ikea-red-lobster-air-canada-skip-sportchek-etc-2836926/",
    "asin": "B0H94LZ81W",
@@ -306,6 +306,24 @@
    "img": "/img/p/B0F3BCVPN2.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-tapo-2k-pan-tilt-indoor-pet-camera-no-subscription-c210-29-99-2836768/",
+   "title": "Tapo 2K Pan/Tilt Indoor Pet Camera, No Subscription, C210 - $29.99",
+   "price": 29.99,
+   "was": 49.99,
+   "votes": 12,
+   "posts": 3,
+   "time": "2026-12-15T08:44:30+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-tapo-2k-pan-tilt-indoor-pet-camera-no-subscription-c210-29-99-2836768/",
+   "asin": "B09Y8TLP25",
+   "pct": 40,
+   "cat": "animaux",
+   "link": "https://www.amazon.ca/dp/B09Y8TLP25?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B09Y8TLP25.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-dreame-pocket-hair-dryer-69-99-w-promo-code-no-tax-2836690/",
    "title": "DREAME Pocket Hair Dryer [$69.99] w/ promo code + no tax",
    "price": 69.99,
@@ -322,24 +340,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0GHGBVP5B.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-tapo-2k-pan-tilt-indoor-pet-camera-no-subscription-c210-29-99-2836768/",
-   "title": "Tapo 2K Pan/Tilt Indoor Pet Camera, No Subscription, C210 - $29.99",
-   "price": 29.99,
-   "was": 49.99,
-   "votes": 11,
-   "posts": 3,
-   "time": "2026-12-15T08:44:30+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-tapo-2k-pan-tilt-indoor-pet-camera-no-subscription-c210-29-99-2836768/",
-   "asin": "B09Y8TLP25",
-   "pct": 40,
-   "cat": "animaux",
-   "link": "https://www.amazon.ca/dp/B09Y8TLP25?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B09Y8TLP25.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-yeti-rambler-20-oz-vacuum-insulated-tumbler-w-magslider-lid-sale-31-50-45-2836329/",
@@ -468,6 +468,24 @@
    "img": "/img/p/B0F5LPQZPT.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-kinder-milk-chocolate-bars-21-g-pack-x-36-14-29-45-off-s-s-2836972/",
+   "title": "KINDER Milk Chocolate Bars - 21 g Pack x 36 -$14.29 (45% off S&S)",
+   "price": 14.29,
+   "was": 25.98,
+   "votes": 7,
+   "posts": 15,
+   "time": "2026-12-16T21:45:26+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-kinder-milk-chocolate-bars-21-g-pack-x-36-14-29-45-off-s-s-2836972/",
+   "asin": "B08CSBD8Z8",
+   "pct": 45,
+   "cat": "epicerie",
+   "link": "https://www.amazon.ca/dp/B08CSBD8Z8?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 1,
+   "doute": true,
+   "img": "/img/p/B08CSBD8Z8.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-poku-mon-tcg-mega-evolution-delta-reign-three-booster-blister-pack-19-95-back-stock-2836307/",
    "title": "Pokémon TCG: Mega Evolution Delta Reign Three-Booster Blister Pack - $19.95 (back in stock!)",
    "price": 19.95,
@@ -502,6 +520,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07S6CGNCY.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-cmf-nothing-watch-3-pro-79-99-2836983/",
+   "title": "CMF BY NOTHING Watch 3 Pro for $79.99",
+   "price": 79.99,
+   "was": 109.99,
+   "votes": 6,
+   "posts": 2,
+   "time": "2026-12-16T23:36:34+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-cmf-nothing-watch-3-pro-79-99-2836983/",
+   "asin": "B0F66TFJY3",
+   "pct": 27,
+   "cat": "mode",
+   "link": "https://www.amazon.ca/dp/B0F66TFJY3?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 1,
+   "doute": true,
+   "img": "/img/p/B0F66TFJY3.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-viofo-a229-pro-4k-2k-hdr-dash-cam-front-rear-dual-starvis-2-sensors-359-99-2836172/",
@@ -610,42 +646,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0BJ5WHQTN.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-kinder-milk-chocolate-bars-21-g-pack-x-36-14-29-45-off-s-s-2836972/",
-   "title": "KINDER Milk Chocolate Bars - 21 g Pack x 36 -$14.29 (45% off S&S)",
-   "price": 14.29,
-   "was": 25.98,
-   "votes": 4,
-   "posts": 10,
-   "time": "2026-12-16T21:45:26+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-kinder-milk-chocolate-bars-21-g-pack-x-36-14-29-45-off-s-s-2836972/",
-   "asin": "B08CSBD8Z8",
-   "pct": 45,
-   "cat": "epicerie",
-   "link": "https://www.amazon.ca/dp/B08CSBD8Z8?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B08CSBD8Z8.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-cmf-nothing-watch-3-pro-79-99-2836983/",
-   "title": "CMF BY NOTHING Watch 3 Pro for $79.99",
-   "price": 79.99,
-   "was": 109.99,
-   "votes": 4,
-   "posts": 1,
-   "time": "2026-12-16T23:36:34+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-cmf-nothing-watch-3-pro-79-99-2836983/",
-   "asin": "B0F66TFJY3",
-   "pct": 27,
-   "cat": "mode",
-   "link": "https://www.amazon.ca/dp/B0F66TFJY3?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 1,
-   "doute": true,
-   "img": "/img/p/B0F66TFJY3.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-6000a-peak-jump-starter-26800mah-75-39-2836282/",
@@ -846,6 +846,24 @@
    "img": "/img/p/B0FYFDD1WW.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-pixel-panda-winter-gloves-3m-insulate-17-81-2836834/",
+   "title": "Pixel Panda Winter Gloves (3M Insulate) - $17.81",
+   "price": 17.81,
+   "was": 29.99,
+   "votes": 1,
+   "posts": 17,
+   "time": "2026-12-15T20:31:29+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-pixel-panda-winter-gloves-3m-insulate-17-81-2836834/",
+   "asin": "B0FJDS4V86",
+   "pct": 41,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0FJDS4V86?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FJDS4V86.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-intex-26355eh-rectangular-above-ground-pool-set-689-98-40-off-2836837/",
    "title": "INTEX 26355EH Rectangular Above Ground Pool Set - $689.98 (40% off)",
    "price": 689.98,
@@ -898,24 +916,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0HL8D6FMT.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-pixel-panda-winter-gloves-3m-insulate-17-81-2836834/",
-   "title": "Pixel Panda Winter Gloves (3M Insulate) - $17.81",
-   "price": 17.81,
-   "was": 29.99,
-   "votes": 0,
-   "posts": 16,
-   "time": "2026-12-15T20:31:29+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-pixel-panda-winter-gloves-3m-insulate-17-81-2836834/",
-   "asin": "B0FJDS4V86",
-   "pct": 41,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0FJDS4V86?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FJDS4V86.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-dewalt-20v-max-xr-oscillating-multi-tool-kit-dcs356d1-151-30-15-off-2836914/",
