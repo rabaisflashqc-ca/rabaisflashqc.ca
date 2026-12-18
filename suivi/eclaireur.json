@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18T16:30-04:00",
+ "date": "2026-12-18T19:04-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -9,13 +9,13 @@
     "2026-12-12T18:48:21+00:00"
    ],
    [
-    "2026-12-18T18:07:08+00:00",
-    "2026-12-18T20:12:05+00:00"
+    "2026-12-18T20:12:05+00:00",
+    "2026-12-18T21:11:35+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   26,
-   26,
+   27,
+   27,
    [
     "2026-12-13T04:13:20+00:00",
     "2026-12-14T13:12:58+00:00"
@@ -29,64 +29,64 @@
    44,
    27,
    [
-    "2026-12-15T20:31:29+00:00",
-    "2026-12-15T20:45:14+00:00"
+    "2026-12-15T20:45:14+00:00",
+    "2026-12-15T20:48:21+00:00"
    ],
    [
-    "2026-12-18T19:32:57+00:00",
-    "2026-12-18T20:12:05+00:00"
+    "2026-12-18T20:12:05+00:00",
+    "2026-12-18T21:11:35+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   28,
+   27,
    [
-    "2026-12-10T20:23:40+00:00",
-    "2026-12-10T22:32:37+00:00"
+    "2026-12-10T22:32:37+00:00",
+    "2026-12-10T22:52:43+00:00"
    ],
    [
-    "2026-12-15T18:00:49+00:00",
-    "2026-12-15T20:10:04+00:00"
+    "2026-12-15T20:10:04+00:00",
+    "2026-12-15T20:31:29+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-05T13:07:15+00:00",
-    "2026-12-05T22:05:55+00:00"
+    "2026-12-05T22:05:55+00:00",
+    "2026-12-06T06:25:19+00:00"
    ],
    [
-    "2026-12-10T20:10:14+00:00",
-    "2026-12-10T20:13:33+00:00"
+    "2026-12-10T20:13:33+00:00",
+    "2026-12-10T20:23:40+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-27T14:28:32+00:00",
-    "2026-11-27T14:59:23+00:00"
+    "2026-11-27T14:59:23+00:00",
+    "2026-11-27T15:33:08+00:00"
    ],
    [
-    "2026-12-05T04:19:10+00:00",
-    "2026-12-05T05:50:11+00:00"
+    "2026-12-05T05:50:11+00:00",
+    "2026-12-05T13:07:15+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-21T15:48:19+00:00",
-    "2026-11-21T17:59:36+00:00"
+    "2026-11-21T17:59:36+00:00",
+    "2026-11-21T18:22:42+00:00"
    ],
    [
-    "2026-11-27T14:16:36+00:00",
-    "2026-11-27T14:26:13+00:00"
+    "2026-11-27T14:26:13+00:00",
+    "2026-11-27T14:28:32+00:00"
    ]
   ],
   "avant_filtre_date": 132,
-  "apres_filtre_date": 33
+  "apres_filtre_date": 34
  },
  "items": [
   {
@@ -203,7 +203,7 @@
    "price": 57.0,
    "was": 99.99,
    "votes": 16,
-   "posts": 1,
+   "posts": 2,
    "time": "2026-12-17T03:07:19+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-lego-wicked-emerald-city-kiamo-ko-castle-860-pieces-43-off-57-00-2837007/",
    "asin": "B0DRW6GDXN",
@@ -311,7 +311,7 @@
    "price": 124.99,
    "was": 229.99,
    "votes": 8,
-   "posts": 10,
+   "posts": 11,
    "time": "2026-12-15T04:32:46+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-tapo-4k-outdoor-pan-tilt-wireless-security-camera-solar-c660-kit-sale-124-99-229-99-2836749/",
    "asin": "B0F5LPQZPT",
@@ -581,7 +581,7 @@
    "price": 22.0,
    "was": 30.0,
    "votes": 1,
-   "posts": 2,
+   "posts": 3,
    "time": "2026-12-18T13:21:04+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-redragon-m656-wireless-optical-gaming-mouse-4000-dpi-22-2837197/",
    "asin": "B09VPBF8NY",
@@ -592,6 +592,42 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B09VPBF8NY.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-bestbuy-ca-amazon-ca-ecobee-smart-thermostat-179-enhanced-247-premium-2837244/",
+   "title": "BestBuy.ca / Amazon.ca: ecobee Smart Thermostat - $179 Enhanced, $247 Premium",
+   "price": 178.98,
+   "was": 249.99,
+   "votes": 1,
+   "posts": 1,
+   "time": "2026-12-18T20:12:05+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-bestbuy-ca-amazon-ca-ecobee-smart-thermostat-179-enhanced-247-premium-2837244/",
+   "asin": "B0DV9VDC55",
+   "pct": 28,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0DV9VDC55?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0DV9VDC55.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-miele-type-fjm-dust-bag-4-bags-2-filters-2837249/",
+   "title": "Miele Type FJM,Dust Bag, 4 Bags and 2 Filters",
+   "price": 14.99,
+   "was": 19.99,
+   "votes": 1,
+   "posts": 0,
+   "time": "2026-12-18T21:11:35+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-miele-type-fjm-dust-bag-4-bags-2-filters-2837249/",
+   "asin": "B00UTFZB82",
+   "pct": 25,
+   "cat": "mode",
+   "link": "https://www.amazon.ca/dp/B00UTFZB82?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B00UTFZB82.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-stomp-3-portable-bluetooth-speaker-55-99-2836673/",
@@ -664,24 +700,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B01MG8I044.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-bestbuy-ca-amazon-ca-ecobee-smart-thermostat-179-enhanced-247-premium-2837244/",
-   "title": "BestBuy.ca / Amazon.ca: ecobee Smart Thermostat - $179 Enhanced, $247 Premium",
-   "price": 178.98,
-   "was": 249.99,
-   "votes": 0,
-   "posts": 0,
-   "time": "2026-12-18T20:12:05+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-bestbuy-ca-amazon-ca-ecobee-smart-thermostat-179-enhanced-247-premium-2837244/",
-   "asin": "B0DV9VDC55",
-   "pct": 28,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0DV9VDC55?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0DV9VDC55.jpg"
   }
  ]
 }
