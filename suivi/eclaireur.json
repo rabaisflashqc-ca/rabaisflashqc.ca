@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18T15:15-04:00",
+ "date": "2026-12-18T16:30-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -10,43 +10,43 @@
    ],
    [
     "2026-12-18T18:07:08+00:00",
-    "2026-12-18T19:04:22+00:00"
+    "2026-12-18T20:12:05+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   25,
-   25,
+   26,
+   26,
    [
     "2026-12-13T04:13:20+00:00",
     "2026-12-14T13:12:58+00:00"
    ],
    [
-    "2026-12-18T13:17:47+00:00",
-    "2026-12-18T14:41:07+00:00"
+    "2026-12-18T19:04:22+00:00",
+    "2026-12-18T19:32:57+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   26,
+   27,
    [
-    "2026-12-15T18:00:49+00:00",
-    "2026-12-15T20:10:04+00:00"
+    "2026-12-15T20:31:29+00:00",
+    "2026-12-15T20:45:14+00:00"
    ],
    [
-    "2026-12-18T18:07:08+00:00",
-    "2026-12-18T19:04:22+00:00"
+    "2026-12-18T19:32:57+00:00",
+    "2026-12-18T20:12:05+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   29,
+   28,
    [
-    "2026-12-10T20:13:33+00:00",
-    "2026-12-10T20:23:40+00:00"
+    "2026-12-10T20:23:40+00:00",
+    "2026-12-10T22:32:37+00:00"
    ],
    [
-    "2026-12-15T14:19:44+00:00",
-    "2026-12-15T15:25:36+00:00"
+    "2026-12-15T18:00:49+00:00",
+    "2026-12-15T20:10:04+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
@@ -57,16 +57,16 @@
     "2026-12-05T22:05:55+00:00"
    ],
    [
-    "2026-12-10T19:43:28+00:00",
-    "2026-12-10T20:10:14+00:00"
+    "2026-12-10T20:10:14+00:00",
+    "2026-12-10T20:13:33+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-27T14:59:23+00:00",
-    "2026-11-27T15:33:08+00:00"
+    "2026-11-27T14:28:32+00:00",
+    "2026-11-27T14:59:23+00:00"
    ],
    [
     "2026-12-05T04:19:10+00:00",
@@ -77,15 +77,15 @@
    44,
    44,
    [
-    "2026-11-21T17:59:36+00:00",
-    "2026-11-21T18:22:42+00:00"
+    "2026-11-21T15:48:19+00:00",
+    "2026-11-21T17:59:36+00:00"
    ],
    [
-    "2026-11-27T14:26:13+00:00",
-    "2026-11-27T14:28:32+00:00"
+    "2026-11-27T14:16:36+00:00",
+    "2026-11-27T14:26:13+00:00"
    ]
   ],
-  "avant_filtre_date": 133,
+  "avant_filtre_date": 132,
   "apres_filtre_date": 33
  },
  "items": [
@@ -346,7 +346,7 @@
    "title": "ASUS Vivobook Laptop, 17.3” FHD , Intel Core 5 120U, 16GB RAM, 512GB SSD on sale $899($1049.99)",
    "price": 899.0,
    "was": 1049.9,
-   "votes": 7,
+   "votes": 8,
    "posts": 6,
    "time": "2026-12-17T09:10:37+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-asus-vivobook-laptop-17-3-c-fhd-intel-core-5-120u-16gb-ram-512gb-ssd-sale-899-1049-99-2837037/",
@@ -664,6 +664,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B01MG8I044.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-bestbuy-ca-amazon-ca-ecobee-smart-thermostat-179-enhanced-247-premium-2837244/",
+   "title": "BestBuy.ca / Amazon.ca: ecobee Smart Thermostat - $179 Enhanced, $247 Premium",
+   "price": 178.98,
+   "was": 249.99,
+   "votes": 0,
+   "posts": 0,
+   "time": "2026-12-18T20:12:05+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-bestbuy-ca-amazon-ca-ecobee-smart-thermostat-179-enhanced-247-premium-2837244/",
+   "asin": "B0DV9VDC55",
+   "pct": 28,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0DV9VDC55?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0DV9VDC55.jpg"
   }
  ]
 }
