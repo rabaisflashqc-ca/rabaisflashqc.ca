@@ -870,6 +870,24 @@ def order(items):
                                         "".join(chr(255 - ord(c)) for c in d.get("added", "0000-00-00")),
                                         -_attrait(d), d["r"])))
 
+def garmin_block(n=6):
+    """Mise en avant Garmin sous le chercheur (demande d'Alex du 18 déc.). Seulement des offres Garmin vérifiées et affichables, aucune donnée inventée."""
+    L = [x for x in DEALS if (x.get("brand") or "").lower() == "garmin" and x.get("live") and (x.get("amzPct") or x.get("pct")) and x.get("price")]
+    seen, out = set(), []
+    def _nom(x):
+        p = [t.strip() for t in x["name"].split("|")[0].split(",")]
+        return p[0] if len(p[0]) >= 30 or len(p) < 2 else p[0] + ", " + p[1]
+    for x in sorted(L, key=lambda x: (-(x.get("amzPct") or x.get("pct") or 0), x["price"])):
+        k = (x["price"], x.get("amzPct") or x.get("pct"))  # mêmes prix et rabais = variantes (couleurs, tailles) : une seule carte
+        if k in seen: continue
+        seen.add(k); out.append({**x, "name": _nom(x)})
+    if len(out) < 2: return ""
+    out = out[:n]
+    more = f'<p class="more"><a href="{e(search("Garmin"))}" target="_blank" rel="sponsored nofollow noopener">Voir tous les Garmin sur Amazon.ca →</a></p>'
+    return ('<section class="topbox" id="garmin" aria-label="Garmin en rabais"><h2>⌚ Garmin en rabais</h2>'
+            '<p class="topsub">Montres de course, de plein air et caméra de bord : les offres Garmin du moment, avec le prix vérifié sur chaque carte.</p>'
+            f'<ul class="deals">{"".join(deal_html(x) for x in out)}</ul>{more}</section>')
+
 def hero_accueil():
     """Haut de l'accueil (demande d'Alex du 16 nov. : « ça vaut le clic », émotion, urgence, temps limité, économies, plaisir).
     Les chiffres sont réels, recalculés à chaque build à partir des deals vérifiés affichables. Aucune heure, aucun faux compte à rebours.
@@ -893,6 +911,7 @@ def hero_accueil():
           'if(t())setInterval(t,1000)})();</script>')
     bas = ('<p class="sig">On <b>repère, on vérifie le prix et on trie</b> les rabais d\'Amazon.ca pour le Québec. Tape ce que tu veux : on te montre ceux qui valent le clic.</p>'
            + cd + re.sub(r'<div class="rq-ch"><span>En un clic :</span>.*?</div>\n', '', RECHERCHE, count=1, flags=re.S).replace("RQV", NOW.strftime("%Y%m%d%H%M")).replace('<span id="rq-mk"></span>', '<span id="rq-mk"><button type="button" data-q="Apple">Apple</button><button type="button" data-q="Samsung">Samsung</button><button type="button" data-q="LEGO">LEGO</button><button type="button" data-q="Dyson">Dyson</button><button type="button" data-q="Ninja">Ninja</button><button type="button" data-q="Shark">Shark</button><button type="button" data-q="Adidas">Adidas</button><button type="button" data-q="Levi\'s">Levi\'s</button><button type="button" data-q="Columbia">Columbia</button><button type="button" data-q="Garmin">Garmin</button><button type="button" data-q="Keurig">Keurig</button><button type="button" data-q="Philips">Philips</button></span>') +
+           garmin_block() +
            f'<div class="hst"><div><b>{format(n,",").replace(",","&nbsp;")}</b><span>deals vérifiés</span></div><div><b class="g">30 % et +</b><span>de rabais vérifié</span></div><div><b>{NOW.day} {MOIS[NOW.month-1]}</b><span>dernière mise à jour</span></div></div>'
 )
     return kick, bas, strip
