@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17T21:29-04:00",
+ "date": "2026-12-17T22:06-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -347,7 +347,7 @@
    "price": 4.0,
    "was": null,
    "votes": 10,
-   "posts": 9,
+   "posts": 10,
    "time": "2026-12-17T15:35:23+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-flying-krypto-hovering-superdog-4-2837063/",
    "asin": "B0DBLWQ6W7",
@@ -412,6 +412,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B09LD8PTNJ.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-laerabar-peanut-butter-chocolate-chip-16-pack-16-12-45-off-s-s-2837099/",
+   "title": "LÄRABAR Peanut Butter Chocolate Chip - 16 Pack - $16.12 (45% off S&S)",
+   "price": 9.33,
+   "was": 21.99,
+   "votes": 7,
+   "posts": 11,
+   "time": "2026-12-17T18:31:17+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-laerabar-peanut-butter-chocolate-chip-16-pack-16-12-45-off-s-s-2837099/",
+   "asin": "B007ZDMXPK",
+   "pct": 58,
+   "cat": "epicerie",
+   "link": "https://www.amazon.ca/dp/B007ZDMXPK?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B007ZDMXPK.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-hasbro-twister-game-15-98-2836506/",
@@ -520,24 +538,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0BJ5WHQTN.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-laerabar-peanut-butter-chocolate-chip-16-pack-16-12-45-off-s-s-2837099/",
-   "title": "LÄRABAR Peanut Butter Chocolate Chip - 16 Pack - $16.12 (45% off S&S)",
-   "price": 9.33,
-   "was": 21.99,
-   "votes": 4,
-   "posts": 11,
-   "time": "2026-12-17T18:31:17+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-laerabar-peanut-butter-chocolate-chip-16-pack-16-12-45-off-s-s-2837099/",
-   "asin": "B007ZDMXPK",
-   "pct": 58,
-   "cat": "epicerie",
-   "link": "https://www.amazon.ca/dp/B007ZDMXPK?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B007ZDMXPK.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-sunlu-pla-filament-1-75mm-white-4kg-4x1-kg-2836612/",
