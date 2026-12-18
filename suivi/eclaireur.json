@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18T11:51-04:00",
+ "date": "2026-12-18T12:58-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -9,13 +9,13 @@
     "2026-12-12T13:13:01+00:00"
    ],
    [
-    "2026-12-18T12:33:12+00:00",
-    "2026-12-18T13:21:04+00:00"
+    "2026-12-18T13:21:04+00:00",
+    "2026-12-18T16:37:48+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   24,
-   24,
+   25,
+   25,
    [
     "2026-12-13T04:13:20+00:00",
     "2026-12-14T13:12:58+00:00"
@@ -27,66 +27,66 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   27,
+   26,
    [
-    "2026-12-15T14:19:44+00:00",
-    "2026-12-15T15:25:36+00:00"
+    "2026-12-15T15:25:36+00:00",
+    "2026-12-15T18:00:49+00:00"
    ],
    [
-    "2026-12-18T13:21:04+00:00",
-    "2026-12-18T14:41:07+00:00"
+    "2026-12-18T14:41:07+00:00",
+    "2026-12-18T16:37:48+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
    28,
    [
-    "2026-12-10T19:43:28+00:00",
-    "2026-12-10T20:10:14+00:00"
+    "2026-12-10T20:10:14+00:00",
+    "2026-12-10T20:13:33+00:00"
    ],
    [
-    "2026-12-15T13:18:59+00:00",
-    "2026-12-15T13:33:47+00:00"
+    "2026-12-15T13:33:47+00:00",
+    "2026-12-15T14:19:44+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-05T04:19:10+00:00",
-    "2026-12-05T05:50:11+00:00"
+    "2026-12-05T05:50:11+00:00",
+    "2026-12-05T13:07:15+00:00"
    ],
    [
-    "2026-12-10T18:08:30+00:00",
-    "2026-12-10T18:19:16+00:00"
+    "2026-12-10T18:19:16+00:00",
+    "2026-12-10T19:43:28+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-27T14:26:13+00:00",
-    "2026-11-27T14:28:32+00:00"
+    "2026-11-27T14:28:32+00:00",
+    "2026-11-27T14:59:23+00:00"
    ],
    [
-    "2026-12-04T17:35:46+00:00",
-    "2026-12-04T19:11:34+00:00"
+    "2026-12-04T19:11:34+00:00",
+    "2026-12-05T04:19:10+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-21T14:51:42+00:00",
-    "2026-11-21T15:48:19+00:00"
+    "2026-11-21T15:48:19+00:00",
+    "2026-11-21T17:59:36+00:00"
    ],
    [
-    "2026-11-27T00:02:25+00:00",
-    "2026-11-27T14:16:36+00:00"
+    "2026-11-27T14:16:36+00:00",
+    "2026-11-27T14:26:13+00:00"
    ]
   ],
   "avant_filtre_date": 134,
-  "apres_filtre_date": 33
+  "apres_filtre_date": 34
  },
  "items": [
   {
@@ -180,6 +180,24 @@
    "img": "/img/p/B0F66TFJY3.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-niimbot-d110-label-maker-machine-tape-11-99-20-99-2837191/",
+   "title": "NIIMBOT D110 Label Maker Machine with Tape - $11.99 (was $20.99)",
+   "price": 11.99,
+   "was": 20.99,
+   "votes": 19,
+   "posts": 16,
+   "time": "2026-12-18T12:33:12+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-niimbot-d110-label-maker-machine-tape-11-99-20-99-2837191/",
+   "asin": "B0CZ6WCHGF",
+   "pct": 43,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0CZ6WCHGF?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0CZ6WCHGF.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-paw-patrol-chase-6-inch-plush-toy-8-50-off-2836552/",
    "title": "PAW Patrol Chase 6-Inch Plush Toy 8$ (50% off)",
    "price": 8.1,
@@ -252,6 +270,24 @@
    "img": "/img/p/B0DBLWQ6W7.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-laerabar-peanut-butter-chocolate-chip-16-pack-16-12-45-off-s-s-2837099/",
+   "title": "LÄRABAR Peanut Butter Chocolate Chip - 16 Pack - $16.12 (45% off S&S)",
+   "price": 9.33,
+   "was": 21.99,
+   "votes": 14,
+   "posts": 19,
+   "time": "2026-12-17T18:31:17+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-laerabar-peanut-butter-chocolate-chip-16-pack-16-12-45-off-s-s-2837099/",
+   "asin": "B007ZDMXPK",
+   "pct": 58,
+   "cat": "epicerie",
+   "link": "https://www.amazon.ca/dp/B007ZDMXPK?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B007ZDMXPK.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-tapo-2k-pan-tilt-indoor-pet-camera-no-subscription-c210-29-99-2836768/",
    "title": "Tapo 2K Pan/Tilt Indoor Pet Camera, No Subscription, C210 - $29.99",
    "price": 29.99,
@@ -268,42 +304,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B09Y8TLP25.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-laerabar-peanut-butter-chocolate-chip-16-pack-16-12-45-off-s-s-2837099/",
-   "title": "LÄRABAR Peanut Butter Chocolate Chip - 16 Pack - $16.12 (45% off S&S)",
-   "price": 9.33,
-   "was": 21.99,
-   "votes": 13,
-   "posts": 19,
-   "time": "2026-12-17T18:31:17+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-laerabar-peanut-butter-chocolate-chip-16-pack-16-12-45-off-s-s-2837099/",
-   "asin": "B007ZDMXPK",
-   "pct": 58,
-   "cat": "epicerie",
-   "link": "https://www.amazon.ca/dp/B007ZDMXPK?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B007ZDMXPK.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-niimbot-d110-label-maker-machine-tape-11-99-20-99-2837191/",
-   "title": "NIIMBOT D110 Label Maker Machine with Tape - $11.99 (was $20.99)",
-   "price": 11.99,
-   "was": 20.99,
-   "votes": 12,
-   "posts": 13,
-   "time": "2026-12-18T12:33:12+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-niimbot-d110-label-maker-machine-tape-11-99-20-99-2837191/",
-   "asin": "B0CZ6WCHGF",
-   "pct": 43,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0CZ6WCHGF?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0CZ6WCHGF.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-dreame-pocket-hair-dryer-69-99-w-promo-code-no-tax-2836690/",
@@ -671,7 +671,7 @@
    "price": 22.0,
    "was": 30.0,
    "votes": 0,
-   "posts": 1,
+   "posts": 2,
    "time": "2026-12-18T13:21:04+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-redragon-m656-wireless-optical-gaming-mouse-4000-dpi-22-2837197/",
    "asin": "B09VPBF8NY",
@@ -682,6 +682,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B09VPBF8NY.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-timothys-breakfast-blend-k-cup-pods-48-pack-22-12-41-off-2837214/",
+   "title": "Timothy's Breakfast Blend K-Cup Pods (48 pack) -$22.12 (41% off)",
+   "price": 22.12,
+   "was": 37.49,
+   "votes": 0,
+   "posts": 0,
+   "time": "2026-12-18T16:37:48+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-timothys-breakfast-blend-k-cup-pods-48-pack-22-12-41-off-2837214/",
+   "asin": "B01MG8I044",
+   "pct": 41,
+   "cat": "epicerie",
+   "link": "https://www.amazon.ca/dp/B01MG8I044?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B01MG8I044.jpg"
   }
  ]
 }
