@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-17T23:45+00:00",
+ "genere": "2026-12-18T00:58+00:00",
  "produits": [
   {
    "asin": "B0B729HMJY",
@@ -107,11 +107,6 @@
    "prix_affiche": 179.64
   },
   {
-   "asin": "B08DV4CDQ8",
-   "titre": "ROMANTICIST ROMANTICIST 25pcs Extra Thick BBQ Grill Accessories, Christmas Grilling Gifts Set for Men Dad, Heavy Duty Gril",
-   "prix_affiche": 39.99
-  },
-  {
    "asin": "B0CVBGLZ5S",
    "titre": "grace & stella grace & stella Under Eye Brightener Balm Stick - Travel Essentials - Caffeine Eye Cream for Dark Circles, Puff",
    "prix_affiche": 9.45
@@ -127,14 +122,29 @@
    "prix_affiche": 168.0
   },
   {
+   "asin": "B09S4PVZ81",
+   "titre": "Kitsch Kitsch Satin Heatless Curler Set, No Heat Damage Styling - Sunset Tie Dye | Heatless Curls Overnight w/34\" Hai",
+   "prix_affiche": 15.19
+  },
+  {
    "asin": "B0G3KXVMYN",
    "titre": "UGG UGG W TAZZ II, PORTOBELLO, 06",
    "prix_affiche": 119.98
   },
   {
+   "asin": "B0CLTD8X8D",
+   "titre": "Our Place Our Place Large Always Pan, 12.5\" Ceramic Nonstick Pan | Patented 10-in-1 ceramic frying pan with lid & spatul",
+   "prix_affiche": 149.0
+  },
+  {
    "asin": "B0FKGJYFC8",
    "titre": "Dr.Althea Dr.Althea 345 Relief Cream, 50ml (Ver.2 - Pack of 1) | PDRN, Hyaluronic Acid for Instant Hydration, Blemish, P",
    "prix_affiche": 25.9
+  },
+  {
+   "asin": "B0BWB1DQ5T",
+   "titre": "grace & stella grace & stella Award Winning Hyaluronic Acid Serum for Face (50ml) Hydrating Hyaluronic Acid - Acide Hyaluroni",
+   "prix_affiche": 13.95
   },
   {
    "asin": "B000GHNLN0",
@@ -150,11 +160,6 @@
    "asin": "B0D9PMVR92",
    "titre": "grace & stella grace & stella Under Eye Brightener Roller - Airplane Travel Essentials - Travel Size Toiletries - Retinol & C",
    "prix_affiche": 9.7
-  },
-  {
-   "asin": "B0BWB1DQ5T",
-   "titre": "grace & stella grace & stella Award Winning Hyaluronic Acid Serum for Face (50ml) Hydrating Hyaluronic Acid - Acide Hyaluroni",
-   "prix_affiche": 13.95
   },
   {
    "asin": "B0DP5KK9DZ",
@@ -242,14 +247,14 @@
    "prix_affiche": 85.79
   },
   {
-   "asin": "B0G3KVT7JR",
-   "titre": "UGG UGG W DISQUETTE, WARM LILAC, 07",
-   "prix_affiche": 112.49
-  },
-  {
    "asin": "B0G3M4CYR8",
    "titre": "UGG UGG W ULTRA MINI BAILEY BOW, BLACK, 08",
    "prix_affiche": 146.24
+  },
+  {
+   "asin": "B0G3KVT7JR",
+   "titre": "UGG UGG W DISQUETTE, WARM LILAC, 07",
+   "prix_affiche": 112.49
   },
   {
    "asin": "B0CLRBFWV2",
@@ -267,14 +272,14 @@
    "prix_affiche": 599.99
   },
   {
-   "asin": "B0HDVVDGZW",
-   "titre": "Dyson Limited edition Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Plum and Copper",
-   "prix_affiche": 599.99
-  },
-  {
    "asin": "B0HDVZK5KP",
    "titre": "Dyson Dyson Special Edition Supersonic Nural Hair Dryer Plum Copper | Dyson Supersonic Nural™ hair dryer in Plum and",
    "prix_affiche": 449.99
+  },
+  {
+   "asin": "B0HDVVDGZW",
+   "titre": "Dyson Limited edition Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Plum and Copper",
+   "prix_affiche": 599.99
   },
   {
    "asin": "B09XP7CRPJ",
@@ -342,14 +347,14 @@
    "prix_affiche": 17.59
   },
   {
-   "asin": "B0DWY24SK4",
-   "titre": "Kitsch Kitsch Wrapped Microfiber Hair Towel Wrap for Women, Cherry, XL Plush | Ultra Absorbent Microfiber Bath Towel",
-   "prix_affiche": 28.79
-  },
-  {
    "asin": "B0CDF7GJ4Y",
    "titre": "Kitsch Kitsch Wrapped Microfiber Hair Towel Wrap for Women, Terracotta, XL Plush | Ultra Absorbent Microfiber Bath To",
    "prix_affiche": 27.19
+  },
+  {
+   "asin": "B0DWY24SK4",
+   "titre": "Kitsch Kitsch Wrapped Microfiber Hair Towel Wrap for Women, Cherry, XL Plush | Ultra Absorbent Microfiber Bath Towel",
+   "prix_affiche": 28.79
   },
   {
    "asin": "B00DZP5SJK",
@@ -360,11 +365,6 @@
    "asin": "B0DKVVK2DQ",
    "titre": "grace & stella grace & stella Retinol & Caffeine Eye Cream Stick - Under Eye Cream for Dark Circles, Anti-Aging, Puffiness, W",
    "prix_affiche": 11.16
-  },
-  {
-   "asin": "B084BL4LW1",
-   "titre": "Vital Proteins Vital Proteins Bovine Collagen Powder- Hydrolyzed Collagen - 10g per serving - Unflavored (20ct Stick Pack)",
-   "prix_affiche": 34.87
   },
   {
    "asin": "B09RQ9GLDJ",
@@ -390,6 +390,11 @@
    "asin": "B0BHNLQYWH",
    "titre": "FOXLOVER FOXLOVER Leather Purses for Women Vintage Embroidery Top-Handle Handbag Crossbody Womens Handbag Anti Theft La",
    "prix_affiche": 86.39
+  },
+  {
+   "asin": "B0DPJGXSQR",
+   "titre": "UGG W TASMAN II",
+   "prix_affiche": 120.0
   },
   {
    "asin": "B0DNWB97F9",
@@ -492,11 +497,6 @@
    "prix_affiche": 169.99
   },
   {
-   "asin": "B0010VIEEM",
-   "titre": "STAUB STAUB La Cocotte 5.25 L Enameled Cast Iron Dutch Oven, Black, Round | Made in France, Self-Basting Lid for Jui",
-   "prix_affiche": 297.49
-  },
-  {
    "asin": "B09RX446DQ",
    "titre": "Amazon Amazon Echo Dot Kids (5th gen), Designed for kids, with parental controls, Designed for Alexa+, Owl",
    "prix_affiche": 44.99
@@ -577,6 +577,11 @@
    "prix_affiche": 98.99
   },
   {
+   "asin": "B0G1VCTYFR",
+   "titre": "Hot Wheels Hot Wheels Monster Trucks Mutant Chaos Wreckin' Wolf RC Vehicle | Battery-Powered Remote Control Toy Vehicle i",
+   "prix_affiche": 29.0
+  },
+  {
    "asin": "B0CJVN6QZJ",
    "titre": "Ninja Ninja Thirsti 24oz Travel Bottle for Sparkling Drinks, Fizzier Longer, Leak Proof, 24 Hours Cold, Dishwasher S",
    "prix_affiche": 29.99
@@ -632,11 +637,6 @@
    "prix_affiche": 74.99
   },
   {
-   "asin": "B08GLJXYWP",
-   "titre": "Mattel Games Mattel Games Apples to Apples Junior Game, for Ages 9 and Up, 4-8 Players | Funny Comparison Card Play Designe",
-   "prix_affiche": 11.5
-  },
-  {
    "asin": "B0C7XDKZPD",
    "titre": "Amazon Amazon Echo Show 15, Full HD 15.6” kitchen hub for home organization, with built-in Fire TV and Alexa, Designe",
    "prix_affiche": 274.99
@@ -690,6 +690,11 @@
    "asin": "B0DRW6GDXN",
    "titre": "LEGO LEGO Wicked Emerald City & Kiamo Ko Castle Building Toy - Elphaba & Glinda Toy Figures, 2 Buildable Playsets,",
    "prix_affiche": 57.0
+  },
+  {
+   "asin": "B0FJT3FCX6",
+   "titre": "Barbie Barbie Careers Teacher Doll and Themed Playset | Teacher Fashion Doll and Small Doll, Classroom Board and Acce",
+   "prix_affiche": 14.2
   },
   {
    "asin": "B07S6CGNCY",
@@ -767,6 +772,11 @@
    "prix_affiche": 74.95
   },
   {
+   "asin": "B0G3X9VS6Q",
+   "titre": "Barbie Barbie Whitney Houston Signature Collectible Doll | Wearing Purple Tank Dress, Doll Sculpted to Likeness With",
+   "prix_affiche": 53.95
+  },
+  {
    "asin": "B000NV9G88",
    "titre": "Melissa & Doug Melissa & Doug Wooden Cutting Fruit | 17 Piece Set, 16 Sliceable Wooden Fruits, Toy Knife, Storage Box, Preten",
    "prix_affiche": 20.9
@@ -815,6 +825,11 @@
    "asin": "B0FMS727XH",
    "titre": "LEGO LEGO Looney Tunes Sweetheart Tweety Bird 40824 | Building Sets for Girls & Boys, Ages 12+, Building Model for",
    "prix_affiche": 27.68
+  },
+  {
+   "asin": "B0G4S9FFKH",
+   "titre": "Hot Wheels ​Hot Wheels Silver Series Pantone Multipack | Set of 6 1:64 Scale Die-Cast Toy Cars & Van, Featuring Classic C",
+   "prix_affiche": 15.0
   },
   {
    "asin": "B00006JZCG",
@@ -879,11 +894,6 @@
   {
    "asin": "B009WLPEJA",
    "titre": "Melissa & Doug Melissa & Doug Design-Your-Own Bracelets Jewelry Making Craft Kit | DIY Jewelry, 4 Reversible Bracelets, 100+",
-   "prix_affiche": 6.92
-  },
-  {
-   "asin": "B00DEF8Y06",
-   "titre": "Melissa & Doug Melissa & Doug Puffy Sticker Play Set – Princess, 67 Reusable Stickers with 2 Fold-Out Scenes, Restickable Fas",
    "prix_affiche": 6.92
   },
   {
@@ -1077,6 +1087,11 @@
    "prix_affiche": 59.99
   },
   {
+   "asin": "B0DRC7PPFZ",
+   "titre": "Anker Anker Zolo MagSafe-Compatible Wireless Charger, 15W Max Qi2-Certified | Magnetic Charging Pad for iPhone 17 /",
+   "prix_affiche": 19.99
+  },
+  {
    "asin": "B0CSKL9LS6",
    "titre": "Squishmallows Squishmallows Original 8-Inch Jack Skellington - Nightmare Before Christmas - Official Jazwares Plush - Collec",
    "prix_affiche": 17.99
@@ -1232,6 +1247,11 @@
    "prix_affiche": 39.98
   },
   {
+   "asin": "B096XK167B",
+   "titre": "LUKAT Shooting Game Toy for Kids Age 6-12, Toy Foam Blasters Gun Boys and Girls | Popper Air Toy Guns with Moving Sh",
+   "prix_affiche": 39.99
+  },
+  {
    "asin": "B00EX5K23S",
    "titre": "Melissa & Doug Melissa & Doug K's Kids Musical Farmyard Cube Educational Baby ToyMelissa & Doug K's Kids Musical Farmyard Cub",
    "prix_affiche": 20.4
@@ -1267,6 +1287,11 @@
    "prix_affiche": 8.9
   },
   {
+   "asin": "B08XTKZ5N3",
+   "titre": "Melissa & Doug Melissa & Doug PAW Patrol Restickable Sticker Pad 3-Pack, Travel Toy | 3 Flip-Flap Pads With Reusable Stickers",
+   "prix_affiche": 21.7
+  },
+  {
    "asin": "B0H98P8PLR",
    "titre": "CLDURHGE 50 Pack Silicone Thumb Grip Caps for PS5 Controller Accessories, Colorful Joystick Covers for PS4 PS3 PS2 Xbox",
    "prix_affiche": 9.33
@@ -1295,11 +1320,6 @@
    "asin": "B0DRW5TL43",
    "titre": "LEGO LEGO Speed Champions Porsche 911 GT3 RS Super Car Toy - Model Kit & Pretend Play Toy for Boys & Girls, Ages 9+",
    "prix_affiche": 25.52
-  },
-  {
-   "asin": "B0B627RVH6",
-   "titre": "Barbie Barbie Doll, Kids Toys, Brunette Doll with Pet Puppy | Barbie Sets, Workout Theme with Accessories, Self-Care",
-   "prix_affiche": 16.5
   },
   {
    "asin": "B0FJZ2FVM4",
@@ -1452,6 +1472,11 @@
    "prix_affiche": 44.99
   },
   {
+   "asin": "B088CJ143C",
+   "titre": "Oral-B Oral-B iO Gum & Sensitive Replacement Brush Heads, Electric Toothbrush Heads for Gentle Cleaning & Sensitive G",
+   "prix_affiche": 29.97
+  },
+  {
    "asin": "B0CHBMZXMH",
    "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz/530mL, Passion Fruit, BC151PRC | Cordless travel design, BlastBla",
    "prix_affiche": 44.98
@@ -1507,14 +1532,14 @@
    "prix_affiche": 53.17
   },
   {
-   "asin": "B0DJ1BLDC4",
-   "titre": "LEGO LEGO Disney Lilo and Stitch Beach House Toy - Building Playset for Kids, Girls and Boys, Ages 9+ - Includes 5",
-   "prix_affiche": 91.17
-  },
-  {
    "asin": "B0G2T39CMJ",
    "titre": "LEGO LEGO Speed Champions BMW M3 (E30) 77263 | Building Toy for Boys & Girls, Ages 9+, Detailed Toy Car for Kids, P",
    "prix_affiche": 32.86
+  },
+  {
+   "asin": "B0DJ1BLDC4",
+   "titre": "LEGO LEGO Disney Lilo and Stitch Beach House Toy - Building Playset for Kids, Girls and Boys, Ages 9+ - Includes 5",
+   "prix_affiche": 91.17
   },
   {
    "asin": "B07XC3JGK6",
@@ -1577,14 +1602,14 @@
    "prix_affiche": 13.99
   },
   {
+   "asin": "B079FJQ3YR",
+   "titre": "Cetaphil Cetaphil Gentle Makeup Remover Face Wipes, Removes Waterproof Makeup, 25 ct | Hypoallergenic, paraben-free, fr",
+   "prix_affiche": 8.97
+  },
+  {
    "asin": "B00N75PA7S",
    "titre": "Yupik Yupik Raw Whole Cashews, 1 kg, Gluten-Free, Kosher, Vegan, Crunchy Nuts, Unsalted, Unroasted, Oil-Free, Source",
    "prix_affiche": 19.99
-  },
-  {
-   "asin": "B0D7PV8N3X",
-   "titre": "Barbie ​Barbie Fashionistas Ken Doll #236 with Black Hair | Wearing Blue and Green Ombre Tank with Jean Shorts and Si",
-   "prix_affiche": 12.6
   },
   {
    "asin": "B08RYD6891",
@@ -1677,11 +1702,6 @@
    "prix_affiche": 20.71
   },
   {
-   "asin": "B079FHH8K9",
-   "titre": "Cetaphil Cetaphil Daily Hydrating Lotion 24hr Hydration (88ml) - Derm Recommended | 24hr moisture, fragrance-free, para",
-   "prix_affiche": 13.47
-  },
-  {
    "asin": "B0D94TJMRT",
    "titre": "grace & stella grace & stella Retinol & Caffeine Under Eye Cream Anti Aging - Hydrating Cream with Niacinamide & Peptides - R",
    "prix_affiche": 11.16
@@ -1722,14 +1742,14 @@
    "prix_affiche": 74.99
   },
   {
-   "asin": "B0G43R2F1C",
-   "titre": "Hot Wheels ​Hot Wheels City Ultimate T-Rex Garage & 2 Die-Cast Toy Cars | Track Set Includes 2 1:64 Scale Vehicles with D",
-   "prix_affiche": 149.99
-  },
-  {
    "asin": "B09CFP2PHS",
    "titre": "Hot Wheels Hot Wheels City Dragon Launch Transporter & 1:64 Scale Car | Toy Car Transporter Can Attach To Track & Launche",
    "prix_affiche": 18.7
+  },
+  {
+   "asin": "B0G43R2F1C",
+   "titre": "Hot Wheels ​Hot Wheels City Ultimate T-Rex Garage & 2 Die-Cast Toy Cars | Track Set Includes 2 1:64 Scale Vehicles with D",
+   "prix_affiche": 149.99
   },
   {
    "asin": "B08GX3YB5V",
@@ -1777,11 +1797,6 @@
    "prix_affiche": 24.7
   },
   {
-   "asin": "B08J4H1VYP",
-   "titre": "Hot Wheels Hot Wheels Shark Chomp Transporter & Includes 1:64 Vehicle​​​ | Hauler Picks Up Toy Cars & Trucks in Its Jaws",
-   "prix_affiche": 21.06
-  },
-  {
    "asin": "B0CBQRXNVW",
    "titre": "Fisher-Price Fisher-Price Glow and Grow Kick & Play Piano Gym, Blue | Baby Playmat, 10 Linkable Toys, Removable Piano, Musi",
    "prix_affiche": 54.97
@@ -1815,6 +1830,51 @@
    "asin": "B06XVPP4P5",
    "titre": "Crayola Crayola Scented Mini Inspiration Art Case, Scents, Markers, Colouring Book, Gift for Boys and Girls, Kids, Age",
    "prix_affiche": 23.62
+  },
+  {
+   "asin": "B08DV4CDQ8",
+   "titre": "ROMANTICIST ROMANTICIST 25pcs Extra Thick BBQ Grill Accessories, Christmas Grilling Gifts Set for Men Dad, Heavy Duty Gril",
+   "prix_affiche": 39.99
+  },
+  {
+   "asin": "B084BL4LW1",
+   "titre": "Vital Proteins Vital Proteins Bovine Collagen Powder- Hydrolyzed Collagen - 10g per serving - Unflavored (20ct Stick Pack)",
+   "prix_affiche": 34.87
+  },
+  {
+   "asin": "B0010VIEEM",
+   "titre": "STAUB STAUB La Cocotte 5.25 L Enameled Cast Iron Dutch Oven, Black, Round | Made in France, Self-Basting Lid for Jui",
+   "prix_affiche": 297.49
+  },
+  {
+   "asin": "B08GLJXYWP",
+   "titre": "Mattel Games Mattel Games Apples to Apples Junior Game, for Ages 9 and Up, 4-8 Players | Funny Comparison Card Play Designe",
+   "prix_affiche": 11.5
+  },
+  {
+   "asin": "B00DEF8Y06",
+   "titre": "Melissa & Doug Melissa & Doug Puffy Sticker Play Set – Princess, 67 Reusable Stickers with 2 Fold-Out Scenes, Restickable Fas",
+   "prix_affiche": 6.92
+  },
+  {
+   "asin": "B0B627RVH6",
+   "titre": "Barbie Barbie Doll, Kids Toys, Brunette Doll with Pet Puppy | Barbie Sets, Workout Theme with Accessories, Self-Care",
+   "prix_affiche": 16.5
+  },
+  {
+   "asin": "B0D7PV8N3X",
+   "titre": "Barbie ​Barbie Fashionistas Ken Doll #236 with Black Hair | Wearing Blue and Green Ombre Tank with Jean Shorts and Si",
+   "prix_affiche": 12.6
+  },
+  {
+   "asin": "B079FHH8K9",
+   "titre": "Cetaphil Cetaphil Daily Hydrating Lotion 24hr Hydration (88ml) - Derm Recommended | 24hr moisture, fragrance-free, para",
+   "prix_affiche": 13.47
+  },
+  {
+   "asin": "B08J4H1VYP",
+   "titre": "Hot Wheels Hot Wheels Shark Chomp Transporter & Includes 1:64 Vehicle​​​ | Hauler Picks Up Toy Cars & Trucks in Its Jaws",
+   "prix_affiche": 21.06
   },
   {
    "asin": "B076G76DWY",
@@ -1887,11 +1947,6 @@
    "prix_affiche": 39.99
   },
   {
-   "asin": "B0G3X9VS6Q",
-   "titre": "Barbie Barbie Whitney Houston Signature Collectible Doll | Wearing Purple Tank Dress, Doll Sculpted to Likeness With",
-   "prix_affiche": 53.95
-  },
-  {
    "asin": "B0GGDQ2ZF8",
    "titre": "Ninja Ninja ® HyperHeat™ 9-in-1 Pressure Cooker, 6.5qt/6.2L, Blue Macaron, PC201C | HyperHeat technology cooks up to",
    "prix_affiche": 149.99
@@ -1955,11 +2010,6 @@
    "asin": "B0GH9LFT3B",
    "titre": "Nerf Nerf Rebel Ops Ammohawk Blaster, 2 Attachments & 20 Nerf Darts",
    "prix_affiche": 11.99
-  },
-  {
-   "asin": "B096XK167B",
-   "titre": "LUKAT Shooting Game Toy for Kids Age 6-12, Toy Foam Blasters Gun Boys and Girls | Popper Air Toy Guns with Moving Sh",
-   "prix_affiche": 39.99
   },
   {
    "asin": "B0CKCXHP5F",
@@ -2190,11 +2240,6 @@
    "asin": "B0DPJHVFR5",
    "titre": "UGG W TAZZ II",
    "prix_affiche": 119.98
-  },
-  {
-   "asin": "B0G1VCTYFR",
-   "titre": "Hot Wheels Hot Wheels Monster Trucks Mutant Chaos Wreckin' Wolf RC Vehicle | Battery-Powered Remote Control Toy Vehicle i",
-   "prix_affiche": 29.0
   },
   {
    "asin": "B0CJZW65R3",
@@ -3152,11 +3197,6 @@
    "prix_affiche": 16.43
   },
   {
-   "asin": "B09S4PVZ81",
-   "titre": "Kitsch Kitsch Satin Heatless Curler Set, No Heat Damage Styling - Sunset Tie Dye | Heatless Curls Overnight w/34\" Hai",
-   "prix_affiche": 15.19
-  },
-  {
    "asin": "B0FF3YQ9SX",
    "titre": "RIROW RIROW Womens Tops Long Sleeve Shirt Fuzzy Hoodies Sweater, Mixed Blue, L | Ladies, Henley, Drawstring, Pullove",
    "prix_affiche": 37.99
@@ -4045,11 +4085,6 @@
    "asin": "B0CMVN2KTP",
    "titre": "Braun Braun IPL, Skin i-Expert IPL 7, Laser Hair Removal for Women & Men, Smart At-Home Laser with Venus Razor + 3 H",
    "prix_affiche": 487.49
-  },
-  {
-   "asin": "B088CJ143C",
-   "titre": "Oral-B Oral-B iO Gum & Sensitive Replacement Brush Heads, Electric Toothbrush Heads for Gentle Cleaning & Sensitive G",
-   "prix_affiche": 29.97
   },
   {
    "asin": "B0DG9FMCWM",
@@ -10842,11 +10877,6 @@
    "prix_affiche": 12.7
   },
   {
-   "asin": "B0DRC7PPFZ",
-   "titre": "Anker Anker Zolo MagSafe-Compatible Wireless Charger, 15W Max Qi2-Certified | Magnetic Charging Pad for iPhone 17 /",
-   "prix_affiche": 19.99
-  },
-  {
    "asin": "B09NRG4GK3",
    "titre": "Anker Anker 633 Magnetic Power Bank with Stand, 10,000mAh Portable Charger | Foldable Wireless Charger with 20W USB-",
    "prix_affiche": 59.98
@@ -12720,11 +12750,6 @@
    "asin": "B00Y8YOEOM",
    "titre": "Melissa & Doug Melissa & Doug Puffy Sticker Play Set – On the Farm, 52 Reusable Stickers with 2 Fold-Out Scenes, Restickable",
    "prix_affiche": 7.91
-  },
-  {
-   "asin": "B08XTKZ5N3",
-   "titre": "Melissa & Doug Melissa & Doug PAW Patrol Restickable Sticker Pad 3-Pack, Travel Toy | 3 Flip-Flap Pads With Reusable Stickers",
-   "prix_affiche": 21.7
   },
   {
    "asin": "B07KBQJV5H",
@@ -15710,11 +15735,6 @@
    "asin": "B0CRKQ8B3P",
    "titre": "RockDove RockDove Men's Closed-Back Memory Foam Slipper, 10, Black | Soft Faux Suede Upper, Plush Lining, Durable Rubbe",
    "prix_affiche": 28.3
-  },
-  {
-   "asin": "B079FJQ3YR",
-   "titre": "Cetaphil Cetaphil Gentle Makeup Remover Face Wipes, Removes Waterproof Makeup, 25 ct | Hypoallergenic, paraben-free, fr",
-   "prix_affiche": 8.97
   },
   {
    "asin": "B004RF7QJW",
