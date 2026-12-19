@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19T15:49-04:00",
+ "date": "2026-12-19T18:31-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -9,13 +9,13 @@
     "2026-12-13T11:07:18+00:00"
    ],
    [
-    "2026-12-19T04:18:30+00:00",
-    "2026-12-19T13:50:20+00:00"
+    "2026-12-19T21:21:39+00:00",
+    "2026-12-19T21:49:15+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   33,
-   33,
+   35,
+   35,
    [
     "2026-12-13T04:13:20+00:00",
     "2026-12-14T12:39:34+00:00"
@@ -27,66 +27,66 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   23,
+   22,
    [
-    "2026-12-16T05:07:41+00:00",
-    "2026-12-16T07:31:08+00:00"
+    "2026-12-16T07:37:11+00:00",
+    "2026-12-16T12:12:23+00:00"
    ],
    [
-    "2026-12-19T08:37:12+00:00",
-    "2026-12-19T13:50:20+00:00"
+    "2026-12-19T21:21:39+00:00",
+    "2026-12-19T21:49:15+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   27,
+   26,
    [
-    "2026-12-11T04:22:09+00:00",
-    "2026-12-11T04:27:46+00:00"
+    "2026-12-11T06:00:25+00:00",
+    "2026-12-11T06:09:48+00:00"
    ],
    [
-    "2026-12-16T02:54:58+00:00",
-    "2026-12-16T04:43:14+00:00"
+    "2026-12-16T05:07:41+00:00",
+    "2026-12-16T07:31:08+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-07T05:23:44+00:00",
-    "2026-12-07T05:32:05+00:00"
+    "2026-12-07T05:45:35+00:00",
+    "2026-12-07T05:59:53+00:00"
    ],
    [
-    "2026-12-11T03:56:44+00:00",
-    "2026-12-11T04:13:32+00:00"
+    "2026-12-11T04:22:09+00:00",
+    "2026-12-11T04:27:46+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-27T20:06:14+00:00",
-    "2026-11-27T20:22:55+00:00"
+    "2026-11-28T00:01:29+00:00",
+    "2026-11-28T16:46:31+00:00"
    ],
    [
-    "2026-12-06T08:00:26+00:00",
-    "2026-12-06T19:53:38+00:00"
+    "2026-12-07T05:23:44+00:00",
+    "2026-12-07T05:32:05+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-22T13:03:40+00:00",
-    "2026-11-22T13:40:05+00:00"
+    "2026-11-22T18:58:34+00:00",
+    "2026-11-22T22:04:19+00:00"
    ],
    [
-    "2026-11-27T17:22:40+00:00",
-    "2026-11-27T18:30:09+00:00"
+    "2026-11-27T20:06:14+00:00",
+    "2026-11-27T20:22:55+00:00"
    ]
   ],
   "avant_filtre_date": 133,
-  "apres_filtre_date": 38
+  "apres_filtre_date": 40
  },
  "items": [
   {
@@ -185,7 +185,7 @@
    "price": 79.99,
    "was": 109.99,
    "votes": 21,
-   "posts": 12,
+   "posts": 17,
    "time": "2026-12-16T23:36:34+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-cmf-nothing-watch-3-pro-79-99-2836983/",
    "asin": "B0F66TFJY3",
@@ -196,6 +196,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0F66TFJY3.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-bulova-lunar-pilot-chronograph-365-2837298/",
+   "title": "Bulova Lunar Pilot Chronograph $365",
+   "price": 365.0,
+   "was": 795.0,
+   "votes": 18,
+   "posts": 13,
+   "time": "2026-12-19T04:18:30+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-bulova-lunar-pilot-chronograph-365-2837298/",
+   "asin": "B07PGX73WQ",
+   "pct": 54,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B07PGX73WQ?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B07PGX73WQ.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-paw-patrol-chase-6-inch-plush-toy-8-50-off-2836552/",
@@ -250,24 +268,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0DRW6GDXN.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-bulova-lunar-pilot-chronograph-365-2837298/",
-   "title": "Bulova Lunar Pilot Chronograph $365",
-   "price": 365.0,
-   "was": 795.0,
-   "votes": 16,
-   "posts": 12,
-   "time": "2026-12-19T04:18:30+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-bulova-lunar-pilot-chronograph-365-2837298/",
-   "asin": "B07PGX73WQ",
-   "pct": 54,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B07PGX73WQ?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B07PGX73WQ.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-laerabar-peanut-butter-chocolate-chip-16-pack-16-12-45-off-s-s-2837099/",
@@ -360,6 +360,24 @@
    "img": "/img/p/B0FMS5FSL1.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-jbl-endurance-run-3-wired-17-98-2837268/",
+   "title": "JBL Endurance Run 3 Wired - $17.98",
+   "price": 17.98,
+   "was": 29.98,
+   "votes": 9,
+   "posts": 8,
+   "time": "2026-12-18T23:56:42+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-jbl-endurance-run-3-wired-17-98-2837268/",
+   "asin": "B0FY424WW5",
+   "pct": 40,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0FY424WW5?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FY424WW5.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-tapo-4k-outdoor-pan-tilt-wireless-security-camera-solar-c660-kit-sale-124-99-229-99-2836749/",
    "title": "Tapo 4K Outdoor Pan/Tilt Wireless Security Camera, Solar, C660 KIT on sale $124.99($229.99)",
    "price": 124.99,
@@ -376,6 +394,24 @@
    "morts": 2,
    "doute": true,
    "img": "/img/p/B0F5LPQZPT.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-alienware-aw3426dwm-34-gaming-monitor-279-99-va-panel-240hz-2836852/",
+   "title": "Alienware AW3426DWM 34 Gaming Monitor 279.99$ VA Panel, 240Hz",
+   "price": 279.99,
+   "was": 549.99,
+   "votes": 8,
+   "posts": 7,
+   "time": "2026-12-15T23:18:05+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-alienware-aw3426dwm-34-gaming-monitor-279-99-va-panel-240hz-2836852/",
+   "asin": "B0HF1QZ9F8",
+   "pct": 49,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0HF1QZ9F8?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 2,
+   "doute": true,
+   "img": "/img/p/B0HF1QZ9F8.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-philips-sonicare-4100-rechargeable-electric-toothbrush-1-brush-head-sale-49-95-84-99-2837036/",
@@ -432,42 +468,6 @@
    "img": "/img/p/B00UTFZB82.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-jbl-endurance-run-3-wired-17-98-2837268/",
-   "title": "JBL Endurance Run 3 Wired - $17.98",
-   "price": 17.98,
-   "was": 29.98,
-   "votes": 8,
-   "posts": 8,
-   "time": "2026-12-18T23:56:42+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-jbl-endurance-run-3-wired-17-98-2837268/",
-   "asin": "B0FY424WW5",
-   "pct": 40,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0FY424WW5?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FY424WW5.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-alienware-aw3426dwm-34-gaming-monitor-279-99-va-panel-240hz-2836852/",
-   "title": "Alienware AW3426DWM 34 Gaming Monitor 279.99$ VA Panel, 240Hz",
-   "price": 279.99,
-   "was": 549.99,
-   "votes": 6,
-   "posts": 5,
-   "time": "2026-12-15T23:18:05+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-alienware-aw3426dwm-34-gaming-monitor-279-99-va-panel-240hz-2836852/",
-   "asin": "B0HF1QZ9F8",
-   "pct": 49,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0HF1QZ9F8?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 3,
-   "doute": true,
-   "img": "/img/p/B0HF1QZ9F8.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-sony-wh-1000xm4c-xm4-2nd-gen-wireless-noise-cancelling-headphones-248-atl-2836546/",
    "title": "Sony WH-1000XM4C (XM4 2nd Gen) Wireless Noise Cancelling Headphones - $ 248 ATL",
    "price": 248.0,
@@ -484,6 +484,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0HF9V25FZ.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-lego-looney-tunes-sweetheart-tweety-bird-40824-412-pieces-27-68-2837365/",
+   "title": "LEGO Looney Tunes Sweetheart Tweety Bird 40824, 412 pieces, $27.68",
+   "price": 27.68,
+   "was": null,
+   "votes": 4,
+   "posts": 1,
+   "time": "2026-12-19T21:21:39+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-lego-looney-tunes-sweetheart-tweety-bird-40824-412-pieces-27-68-2837365/",
+   "asin": "B0FMS727XH",
+   "pct": null,
+   "cat": "enfants",
+   "link": "https://www.amazon.ca/dp/B0FMS727XH?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FMS727XH.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-sunlu-pla-filament-1-75mm-white-4kg-4x1-kg-2836612/",
@@ -594,6 +612,42 @@
    "img": "/img/p/B09VPBF8NY.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-bestbuy-ca-amazon-ca-ecobee-smart-thermostat-179-enhanced-247-premium-2837244/",
+   "title": "BestBuy.ca / Amazon.ca: ecobee Smart Thermostat - $179 Enhanced, $247 Premium",
+   "price": 178.98,
+   "was": 249.99,
+   "votes": 3,
+   "posts": 3,
+   "time": "2026-12-18T20:12:05+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-bestbuy-ca-amazon-ca-ecobee-smart-thermostat-179-enhanced-247-premium-2837244/",
+   "asin": "B0DV9VDC55",
+   "pct": 28,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0DV9VDC55?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0DV9VDC55.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-yumi-organics-apple-cinnamon-overnight-oats-30-days-breakfast-15-17-2837369/",
+   "title": "Yumi Organics - Apple Cinnamon Overnight Oats (30 Days of Breakfast) - $15.17",
+   "price": 15.17,
+   "was": 54.99,
+   "votes": 3,
+   "posts": 1,
+   "time": "2026-12-19T21:49:15+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-yumi-organics-apple-cinnamon-overnight-oats-30-days-breakfast-15-17-2837369/",
+   "asin": "B0BPFRP372",
+   "pct": 72,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0BPFRP372?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0BPFRP372.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-ninja-foodi-digital-air-fry-oven-8-1-stainless-sale-159-98-259-99-2836904/",
    "title": "Ninja® Foodi Digital Air Fry Oven, 8-in-1, Stainless on sale $159.98($259.99)",
    "price": 159.98,
@@ -610,24 +664,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07SCGY2H6.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-bestbuy-ca-amazon-ca-ecobee-smart-thermostat-179-enhanced-247-premium-2837244/",
-   "title": "BestBuy.ca / Amazon.ca: ecobee Smart Thermostat - $179 Enhanced, $247 Premium",
-   "price": 178.98,
-   "was": 249.99,
-   "votes": 2,
-   "posts": 3,
-   "time": "2026-12-18T20:12:05+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-bestbuy-ca-amazon-ca-ecobee-smart-thermostat-179-enhanced-247-premium-2837244/",
-   "asin": "B0DV9VDC55",
-   "pct": 28,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0DV9VDC55?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0DV9VDC55.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-intex-26355eh-rectangular-above-ground-pool-set-689-98-40-off-2836837/",
