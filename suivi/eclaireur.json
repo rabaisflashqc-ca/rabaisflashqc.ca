@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18T19:04-04:00",
+ "date": "2026-12-18T21:14-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -9,13 +9,13 @@
     "2026-12-12T18:48:21+00:00"
    ],
    [
-    "2026-12-18T20:12:05+00:00",
-    "2026-12-18T21:11:35+00:00"
+    "2026-12-18T21:11:35+00:00",
+    "2026-12-18T23:56:42+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   27,
-   27,
+   28,
+   28,
    [
     "2026-12-13T04:13:20+00:00",
     "2026-12-14T13:12:58+00:00"
@@ -27,66 +27,66 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   27,
+   26,
    [
-    "2026-12-15T20:45:14+00:00",
-    "2026-12-15T20:48:21+00:00"
+    "2026-12-15T20:48:21+00:00",
+    "2026-12-15T21:27:16+00:00"
    ],
    [
-    "2026-12-18T20:12:05+00:00",
-    "2026-12-18T21:11:35+00:00"
+    "2026-12-18T21:11:35+00:00",
+    "2026-12-18T23:56:42+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
    27,
    [
-    "2026-12-10T22:32:37+00:00",
-    "2026-12-10T22:52:43+00:00"
+    "2026-12-10T22:52:43+00:00",
+    "2026-12-11T01:23:27+00:00"
    ],
    [
-    "2026-12-15T20:10:04+00:00",
-    "2026-12-15T20:31:29+00:00"
+    "2026-12-15T20:31:29+00:00",
+    "2026-12-15T20:45:14+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-05T22:05:55+00:00",
-    "2026-12-06T06:25:19+00:00"
+    "2026-12-06T06:25:19+00:00",
+    "2026-12-06T06:53:51+00:00"
    ],
    [
-    "2026-12-10T20:13:33+00:00",
-    "2026-12-10T20:23:40+00:00"
+    "2026-12-10T20:23:40+00:00",
+    "2026-12-10T22:32:37+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-27T14:59:23+00:00",
-    "2026-11-27T15:33:08+00:00"
+    "2026-11-27T15:33:08+00:00",
+    "2026-11-27T16:06:36+00:00"
    ],
    [
-    "2026-12-05T05:50:11+00:00",
-    "2026-12-05T13:07:15+00:00"
+    "2026-12-05T13:07:15+00:00",
+    "2026-12-05T22:05:55+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-21T17:59:36+00:00",
-    "2026-11-21T18:22:42+00:00"
+    "2026-11-21T18:22:42+00:00",
+    "2026-11-21T18:54:48+00:00"
    ],
    [
-    "2026-11-27T14:26:13+00:00",
-    "2026-11-27T14:28:32+00:00"
+    "2026-11-27T14:28:32+00:00",
+    "2026-11-27T14:59:23+00:00"
    ]
   ],
   "avant_filtre_date": 132,
-  "apres_filtre_date": 34
+  "apres_filtre_date": 35
  },
  "items": [
   {
@@ -239,7 +239,7 @@
    "price": 4.0,
    "was": null,
    "votes": 14,
-   "posts": 15,
+   "posts": 16,
    "time": "2026-12-17T15:35:23+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-flying-krypto-hovering-superdog-4-2837063/",
    "asin": "B0DBLWQ6W7",
@@ -247,8 +247,8 @@
    "cat": "maison",
    "link": "https://www.amazon.ca/dp/B0DBLWQ6W7?tag=coupdecoeurqc-20",
    "deja": false,
-   "morts": 0,
-   "doute": false,
+   "morts": 1,
+   "doute": true,
    "img": "/img/p/B0DBLWQ6W7.jpg"
   },
   {
@@ -412,6 +412,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0HF9V25FZ.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-miele-type-fjm-dust-bag-4-bags-2-filters-2837249/",
+   "title": "Miele Type FJM,Dust Bag, 4 Bags and 2 Filters",
+   "price": 14.99,
+   "was": 19.99,
+   "votes": 4,
+   "posts": 0,
+   "time": "2026-12-18T21:11:35+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-miele-type-fjm-dust-bag-4-bags-2-filters-2837249/",
+   "asin": "B00UTFZB82",
+   "pct": 25,
+   "cat": "mode",
+   "link": "https://www.amazon.ca/dp/B00UTFZB82?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B00UTFZB82.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-sunlu-pla-filament-1-75mm-white-4kg-4x1-kg-2836612/",
@@ -612,22 +630,22 @@
    "img": "/img/p/B0DV9VDC55.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-miele-type-fjm-dust-bag-4-bags-2-filters-2837249/",
-   "title": "Miele Type FJM,Dust Bag, 4 Bags and 2 Filters",
-   "price": 14.99,
-   "was": 19.99,
+   "url": "https://forums.redflagdeals.com/amazon-ca-jbl-endurance-run-3-wired-17-98-2837268/",
+   "title": "JBL Endurance Run 3 Wired - $17.98",
+   "price": 17.98,
+   "was": 29.98,
    "votes": 1,
    "posts": 0,
-   "time": "2026-12-18T21:11:35+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-miele-type-fjm-dust-bag-4-bags-2-filters-2837249/",
-   "asin": "B00UTFZB82",
-   "pct": 25,
-   "cat": "mode",
-   "link": "https://www.amazon.ca/dp/B00UTFZB82?tag=coupdecoeurqc-20",
-   "deja": false,
+   "time": "2026-12-18T23:56:42+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-jbl-endurance-run-3-wired-17-98-2837268/",
+   "asin": "B0FY424WW5",
+   "pct": 40,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0FY424WW5?tag=coupdecoeurqc-20",
+   "deja": true,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B00UTFZB82.jpg"
+   "img": "/img/p/B0FY424WW5.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-stomp-3-portable-bluetooth-speaker-55-99-2836673/",
