@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-19T15:04+00:00",
+ "genere": "2026-12-19T15:22+00:00",
  "produits": [
   {
    "asin": "B0B729HMJY",
@@ -67,11 +67,6 @@
    "prix_affiche": 78.91
   },
   {
-   "asin": "B0CBNKWMVW",
-   "titre": "Calvin Klein Calvin Klein Reyna Novelty Satchel, Caramel Combo, One Size, Core Cherub White, One Size",
-   "prix_affiche": 113.82
-  },
-  {
    "asin": "B0D9S3XNNK",
    "titre": "bebealy bebealy Genuine Suede Mini Snow Boots for women, Fuzzy Lined Ankle Boots | Warm Winter Boots with Cushioned, L",
    "prix_affiche": 42.83
@@ -94,6 +89,11 @@
   {
    "asin": "B0GLSK2LRC",
    "titre": "Conair Conair InfinitiPRO 1 1/4\" Curl Secret Auto Curling Iron, Dual Voltage, Blue | 3 curl directions, Medium to Lon",
+   "prix_affiche": 62.99
+  },
+  {
+   "asin": "B0GLSXY2JL",
+   "titre": "Conair Conair CD1032C Curl Secret 1 ¼ inch Barrel Auto Hair Curler in Navy - 3 curl directions - Medium to Long Hair",
    "prix_affiche": 62.99
   },
   {
@@ -427,11 +427,6 @@
    "prix_affiche": 17.59
   },
   {
-   "asin": "B0D91JXFQF",
-   "titre": "JW PEI JW PEI Women's Harlee Shoulder Bag - Claret",
-   "prix_affiche": 101.6
-  },
-  {
    "asin": "B0DNWB97F9",
    "titre": "Sorel Sorel Women's Whitney III Mid Waterproof",
    "prix_affiche": 127.98
@@ -607,11 +602,6 @@
    "prix_affiche": 42.98
   },
   {
-   "asin": "B0F9Z1LYLZ",
-   "titre": "Hot Wheels Hot Wheels Premium McLaren MasterCard Formula 1 Team Race Car | Lando Norris Collectible Toy Car with Real Rid",
-   "prix_affiche": 5.5
-  },
-  {
    "asin": "B0G3Q82PQF",
    "titre": "Mattel Brick Shop Mattel Brick Shop Hot Wheels Lamborghini Miura P400 SV Building Toy Kit | 1523 Pieces, Realistic Details, Cust",
    "prix_affiche": 98.99
@@ -627,11 +617,6 @@
    "prix_affiche": 19.99
   },
   {
-   "asin": "B0H96FFSY6",
-   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine White Gold | By De'Longhi. Stylish compact one-touc",
-   "prix_affiche": 94.49
-  },
-  {
    "asin": "B0D712DKKD",
    "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Black & Gold | By Breville. Stylish compact one-tou",
    "prix_affiche": 93.99
@@ -640,6 +625,11 @@
    "asin": "B08KYF47JC",
    "titre": "Nespresso Nespresso Vertuo Next Pod Coffee & Espresso Machine Matte Black | By Breville. Centrifusion technology, full r",
    "prix_affiche": 113.98
+  },
+  {
+   "asin": "B0H96FFSY6",
+   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine White Gold | By De'Longhi. Stylish compact one-touc",
+   "prix_affiche": 94.49
   },
   {
    "asin": "B0D6SX8VLQ",
@@ -655,6 +645,11 @@
    "asin": "B07QFC4VRH",
    "titre": "Melissa & Doug Melissa & Doug 11-Piece Brew and Serve Wooden Coffee Maker Set - Play Kitchen AccessoriesPretend Play Kitchen",
    "prix_affiche": 19.9
+  },
+  {
+   "asin": "B0FSCRKNY3",
+   "titre": "Ninja Ninja® Ceramic Pro 12-Piece Cookware Set, Stone, CW39012AST | Titanium-Infused Ceramic Coating Delivers Long-L",
+   "prix_affiche": 149.99
   },
   {
    "asin": "B08GL19TRT",
@@ -827,9 +822,19 @@
    "prix_affiche": 43.16
   },
   {
+   "asin": "B0CJRRRFZ8",
+   "titre": "Nespresso Nespresso Creatista Pro Pod Coffee & Espresso Maker Brushed Stainless Steel | By Breville. Auto-frothing steam",
+   "prix_affiche": 599.0
+  },
+  {
    "asin": "B0DC96PPZK",
    "titre": "Amazon Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewing area and spatial audio, Desi",
    "prix_affiche": 214.99
+  },
+  {
+   "asin": "B091BGMKYS",
+   "titre": "UGREEN UGREEN Nexode 65W USB C Charger Block, 3 Port GaN Foldable Fast Charging | PD PPS Wall Charger Power Adapter C",
+   "prix_affiche": 29.99
   },
   {
    "asin": "B0BKTDLLZG",
@@ -937,11 +942,6 @@
    "prix_affiche": 24.94
   },
   {
-   "asin": "B0GJ6R749L",
-   "titre": "Ninja Ninja® UltraCrush Professional Blender, 1000W, 72oz/2.1L XL pitcher, BP201C | Ice crushing power, Total Crushi",
-   "prix_affiche": 89.99
-  },
-  {
    "asin": "B0HD92WV1L",
    "titre": "Shark Shark® PowerDetect Speed™ Cordless Vacuum, 60-Minute Runtime, IA1241C | PowerDetect Intelligence senses dirt &",
    "prix_affiche": 349.99
@@ -1037,6 +1037,11 @@
    "prix_affiche": 229.99
   },
   {
+   "asin": "B09491FT41",
+   "titre": "Anker Anker 20W USB C Charger 2-Pack, Foldable Fast Charger Block | Fast charging for iPhone 16/15 and More Series,",
+   "prix_affiche": 22.98
+  },
+  {
    "asin": "B0CSKNX4VL",
    "titre": "Squishmallows Squishmallows 8\" Clarice Christmas Plush - Officially Licensed Kellytoy - Rudolph The Red Nosed Reindeer - Col",
    "prix_affiche": 22.95
@@ -1055,6 +1060,11 @@
    "asin": "B0DRW69H11",
    "titre": "LEGO LEGO Creator 3 in 1 Wild Animals: Majestic Rhino with Birds 31171 | Building Toy for Boys & Girls, Ages 9+, Gi",
    "prix_affiche": 53.95
+  },
+  {
+   "asin": "B0DRW8L7HY",
+   "titre": "LEGO LEGO Bluey: Bluey’s Family House - Toddler Toy for 4 Year Old Boys and Girls - House Playset Includes Bluey an",
+   "prix_affiche": 59.97
   },
   {
    "asin": "B0DPJ7MG3L",
@@ -1117,6 +1127,21 @@
    "prix_affiche": 46.99
   },
   {
+   "asin": "B0DCBB2YTR",
+   "titre": "Anker Anker Laptop Power Bank, 25,000mAh, 3-Port Battery Pack, 165W Total Output | 100W Max per Port, Built-In Retra",
+   "prix_affiche": 119.99
+  },
+  {
+   "asin": "B0CZ6LXL8R",
+   "titre": "Anker Anker Prime 100W 3-Port GaN USB C Foldable Laptop Charger | Fast 100W charger with 2 USB-C and 1 USB-A, up to",
+   "prix_affiche": 59.99
+  },
+  {
+   "asin": "B0DRC7PPFZ",
+   "titre": "Anker Anker Zolo MagSafe-Compatible Wireless Charger, 15W Max Qi2-Certified | Magnetic Charging Pad for iPhone 17/16",
+   "prix_affiche": 19.99
+  },
+  {
    "asin": "B0CSKL9LS6",
    "titre": "Squishmallows Squishmallows Original 8-Inch Jack Skellington - Nightmare Before Christmas - Official Jazwares Plush - Collec",
    "prix_affiche": 17.99
@@ -1167,19 +1192,9 @@
    "prix_affiche": 39.99
   },
   {
-   "asin": "B0G2T5PP7W",
-   "titre": "LEGO LEGO Up-Scaled Santa Minifigure 40820 | Christmas Craft for Kids & Adults, Building Toy, Boys & Girls, Ages 10",
-   "prix_affiche": 54.99
-  },
-  {
    "asin": "B0DK7Y2RT1",
    "titre": "Nerf Nerf Minecraft Sword Dart Blaster, Pull Back Priming, Foam Edge, 8 Nerf N1 Darts, Ages 8+",
    "prix_affiche": 15.67
-  },
-  {
-   "asin": "B000090W81",
-   "titre": "Melissa & Doug Melissa & Doug Birthday Party Cake Wooden Pretend Play Food Set | 34 Pieces, Sliceable Toy Food, 6 Cake Slices",
-   "prix_affiche": 20.1
   },
   {
    "asin": "B0BQ4GX864",
@@ -1190,6 +1205,11 @@
    "asin": "B0FRPDXJYC",
    "titre": "Amazon Amazon Echo Time (all-new), Customizable smart clock, Smart alarms, Ambient sounds, Smart home hub, Ideal for",
    "prix_affiche": 199.99
+  },
+  {
+   "asin": "B07DFWKBF7",
+   "titre": "Anker Anker 2-Pack Dual Port 12W USB A Charger Block with Foldable Plug, Charging Box Brick, Cube for iPhone 16 15 1",
+   "prix_affiche": 19.98
   },
   {
    "asin": "B0G2T39CMJ",
@@ -1210,6 +1230,11 @@
    "asin": "B08C7ZW4BM",
    "titre": "Refresh Sports Toy Rocket Launcher for Kids: Outdoor Toys Slingshot - Best Gifts for Boys - Fun Gifts for 8 9 10 11 12 13 14",
    "prix_affiche": 24.97
+  },
+  {
+   "asin": "B000090W81",
+   "titre": "Melissa & Doug Melissa & Doug Birthday Party Cake Wooden Pretend Play Food Set | 34 Pieces, Sliceable Toy Food, 6 Cake Slices",
+   "prix_affiche": 20.1
   },
   {
    "asin": "B071DTR1RV",
@@ -1257,6 +1282,16 @@
    "prix_affiche": 34.99
   },
   {
+   "asin": "B0G1T3H97Y",
+   "titre": "Anker Anker Nano USB C Charger Block, 45W Max GaN Charger with Smart Display | 180° Foldable Plug,Smart Recognition,",
+   "prix_affiche": 34.99
+  },
+  {
+   "asin": "B0DPH7421K",
+   "titre": "Anker Anker Nano Retractable USB C Charger Block, Compact 35W Phone Charger | 2-Port Charger with Durable Built-in A",
+   "prix_affiche": 34.99
+  },
+  {
    "asin": "B00NAUDGR6",
    "titre": "Yupik Yupik Organic Dark Chocolate Wafers, 70% Cacao, 1 kg, Vegan, Gluten-Free, GMO-Free, Kosher, Dairy-Free, Rich D",
    "prix_affiche": 31.3
@@ -1295,6 +1330,11 @@
    "asin": "B0CGY3FHDR",
    "titre": "LEGO LEGO Creator 3 in 1 Retro Camera Toy, Transforms from Toy Camera to Retro Video Camera to Retro TV Set, Photog",
    "prix_affiche": 18.03
+  },
+  {
+   "asin": "B0CKJ6WGWW",
+   "titre": "Hot Wheels Hot Wheels Action Loop Cyclone Challenge Track Set & Toy Car​​​ | Includes 1:64 Scale Toy Car, 18-Inches Tall,",
+   "prix_affiche": 38.0
   },
   {
    "asin": "B08HFVTF4M",
@@ -1540,11 +1580,6 @@
    "asin": "B0C2WYC529",
    "titre": "Starbucks Starbucks by Nespresso Blonde Espresso Roast Nespresso Coffee Capsules, Original Line Compatible, 10 Nespresso",
    "prix_affiche": 7.47
-  },
-  {
-   "asin": "B08QZKHL2S",
-   "titre": "Starbucks STARBUCKS By Nespresso Single Origin Colombia, 5 Boxes, 285 g",
-   "prix_affiche": 37.35
   },
   {
    "asin": "B0GMK494ST",
@@ -1807,11 +1842,6 @@
    "prix_affiche": 18.7
   },
   {
-   "asin": "B08W1KC3K6",
-   "titre": "Mattel Mattel Disney and Pixar Cars Mini Racers 10-Pack | Collectible Set with 10 Fan-Favorite Character Vehicle Toys",
-   "prix_affiche": 33.28
-  },
-  {
    "asin": "B0FK1976WK",
    "titre": "Barbie ​Barbie Signature Graduation Wishes Fashion Doll with Burgundy Robe | Wearing a Tassel Cap, Collectible Toy in",
    "prix_affiche": 41.37
@@ -1847,6 +1877,11 @@
    "prix_affiche": 20.97
   },
   {
+   "asin": "B0G2T44SK9",
+   "titre": "LEGO LEGO Botanicals Cosmos Flowers 11514 | Building Toys for Girls & Boys, Ages 9+, Decor for Bedroom & Desk, Arti",
+   "prix_affiche": 16.99
+  },
+  {
    "asin": "B0DYGC6HVV",
    "titre": "Playmobil PLAYMOBIL Diamond Robbery",
    "prix_affiche": 24.7
@@ -1870,6 +1905,41 @@
    "asin": "B076G76DWY",
    "titre": "Crayola Crayola My First Crayola Palm-Grip Crayons Arts & Crafts (Bilingual) 3 Count (Pack of 1)",
    "prix_affiche": 7.48
+  },
+  {
+   "asin": "B0CBNKWMVW",
+   "titre": "Calvin Klein Calvin Klein Reyna Novelty Satchel, Caramel Combo, One Size, Core Cherub White, One Size",
+   "prix_affiche": 113.82
+  },
+  {
+   "asin": "B0D91JXFQF",
+   "titre": "JW PEI JW PEI Women's Harlee Shoulder Bag - Claret",
+   "prix_affiche": 101.6
+  },
+  {
+   "asin": "B0F9Z1LYLZ",
+   "titre": "Hot Wheels Hot Wheels Premium McLaren MasterCard Formula 1 Team Race Car | Lando Norris Collectible Toy Car with Real Rid",
+   "prix_affiche": 5.5
+  },
+  {
+   "asin": "B0GJ6R749L",
+   "titre": "Ninja Ninja® UltraCrush Professional Blender, 1000W, 72oz/2.1L XL pitcher, BP201C | Ice crushing power, Total Crushi",
+   "prix_affiche": 89.99
+  },
+  {
+   "asin": "B0G2T5PP7W",
+   "titre": "LEGO LEGO Up-Scaled Santa Minifigure 40820 | Christmas Craft for Kids & Adults, Building Toy, Boys & Girls, Ages 10",
+   "prix_affiche": 54.99
+  },
+  {
+   "asin": "B08QZKHL2S",
+   "titre": "Starbucks STARBUCKS By Nespresso Single Origin Colombia, 5 Boxes, 285 g",
+   "prix_affiche": 37.35
+  },
+  {
+   "asin": "B08W1KC3K6",
+   "titre": "Mattel Mattel Disney and Pixar Cars Mini Racers 10-Pack | Collectible Set with 10 Fan-Favorite Character Vehicle Toys",
+   "prix_affiche": 33.28
   },
   {
    "asin": "5604547301",
@@ -10712,11 +10782,6 @@
    "prix_affiche": 24.99
   },
   {
-   "asin": "B0DRW8L7HY",
-   "titre": "LEGO LEGO Bluey: Bluey’s Family House - Toddler Toy for 4 Year Old Boys and Girls - House Playset Includes Bluey an",
-   "prix_affiche": 59.97
-  },
-  {
    "asin": "B0CK2CL5G5",
    "titre": "Playmobil Playmobil Tractor with Trailer and Water Tank",
    "prix_affiche": 47.2
@@ -10835,11 +10900,6 @@
    "asin": "B0CQXG17RL",
    "titre": "Soundcore Anker soundcore P40i True Wireless ANC Earbuds, 60H Playtime, Bluetooth 5.3 | Adaptive ANC, IPX5, Heavy Bass,",
    "prix_affiche": 59.98
-  },
-  {
-   "asin": "B0DCBB2YTR",
-   "titre": "Anker Anker Laptop Power Bank, 25,000mAh, 3-Port Battery Pack, 165W Total Output | 100W Max per Port, Built-In Retra",
-   "prix_affiche": 119.99
   },
   {
    "asin": "B0CBPNWCVS",
@@ -11795,11 +11855,6 @@
    "asin": "B0D3J836NM",
    "titre": "Beats Beats Solo Buds True Wireless Earbuds, 18H Battery - Arctic Purple | Magnetic Earbuds & Case, Compatible with",
    "prix_affiche": 69.95
-  },
-  {
-   "asin": "B0G1T3H97Y",
-   "titre": "Anker Anker Nano USB C Charger Block, 45W Max GaN Charger with Smart Display | 180° Foldable Plug,Smart Recognition,",
-   "prix_affiche": 34.99
   },
   {
    "asin": "B0D9N7RY1D",
