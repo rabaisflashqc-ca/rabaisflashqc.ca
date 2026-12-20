@@ -1,24 +1,24 @@
 {
- "date": "2026-12-19T21:49-04:00",
+ "date": "2026-12-20T11:19-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-12-13T04:41:38+00:00",
-    "2026-12-13T11:07:18+00:00"
+    "2026-12-13T16:45:29+00:00",
+    "2026-12-14T02:52:01+00:00"
    ],
    [
-    "2026-12-19T21:21:39+00:00",
-    "2026-12-19T21:49:15+00:00"
+    "2026-12-20T03:57:03+00:00",
+    "2026-12-20T11:18:12+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   35,
-   35,
+   30,
+   30,
    [
-    "2026-12-13T04:13:20+00:00",
-    "2026-12-14T12:39:34+00:00"
+    "2026-12-14T13:12:58+00:00",
+    "2026-12-14T17:25:06+00:00"
    ],
    [
     "2026-12-19T07:07:50+00:00",
@@ -33,16 +33,16 @@
     "2026-12-16T12:12:23+00:00"
    ],
    [
-    "2026-12-19T21:21:39+00:00",
-    "2026-12-19T21:49:15+00:00"
+    "2026-12-20T03:57:03+00:00",
+    "2026-12-20T11:18:12+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   26,
+   30,
    [
-    "2026-12-11T06:00:25+00:00",
-    "2026-12-11T06:09:48+00:00"
+    "2026-12-11T04:27:46+00:00",
+    "2026-12-11T06:00:25+00:00"
    ],
    [
     "2026-12-16T05:07:41+00:00",
@@ -53,113 +53,59 @@
    44,
    44,
    [
-    "2026-12-07T05:45:35+00:00",
-    "2026-12-07T05:59:53+00:00"
+    "2026-12-07T05:23:44+00:00",
+    "2026-12-07T05:32:05+00:00"
    ],
    [
-    "2026-12-11T04:22:09+00:00",
-    "2026-12-11T04:27:46+00:00"
+    "2026-12-11T04:13:32+00:00",
+    "2026-12-11T04:22:09+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-28T00:01:29+00:00",
-    "2026-11-28T16:46:31+00:00"
+    "2026-11-27T20:06:14+00:00",
+    "2026-11-27T20:22:55+00:00"
    ],
    [
-    "2026-12-07T05:23:44+00:00",
-    "2026-12-07T05:32:05+00:00"
+    "2026-12-06T08:00:26+00:00",
+    "2026-12-06T19:53:38+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-22T18:58:34+00:00",
-    "2026-11-22T22:04:19+00:00"
+    "2026-11-22T13:03:40+00:00",
+    "2026-11-22T13:40:05+00:00"
    ],
    [
-    "2026-11-27T20:06:14+00:00",
-    "2026-11-27T20:22:55+00:00"
+    "2026-11-27T17:22:40+00:00",
+    "2026-11-27T18:30:09+00:00"
    ]
   ],
-  "avant_filtre_date": 133,
-  "apres_filtre_date": 40
+  "avant_filtre_date": 135,
+  "apres_filtre_date": 36
  },
  "items": [
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-touch-screen-winter-gloves-m-l-xl-8-99-2836566/",
-   "title": "Touch Screen Winter Gloves (M/L/XL) - $8.99",
-   "price": 8.99,
-   "was": 14.99,
-   "votes": 35,
-   "posts": 25,
-   "time": "2026-12-13T14:55:10+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-touch-screen-winter-gloves-m-l-xl-8-99-2836566/",
-   "asin": "B0CDG1XFKG",
-   "pct": 40,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0CDG1XFKG?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 2,
-   "doute": true,
-   "img": "/img/p/B0CDG1XFKG.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-150-greenworks-pro-80v-4-0ah-2836565/",
-   "title": "$150 Greenworks PRO 80V 4.0Ah",
-   "price": 150.0,
-   "was": 259.99,
-   "votes": 31,
-   "posts": 20,
-   "time": "2026-12-13T14:47:43+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-150-greenworks-pro-80v-4-0ah-2836565/",
-   "asin": "B00SSBL07U",
-   "pct": 42,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B00SSBL07U?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B00SSBL07U.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-kinder-milk-chocolate-bars-21-g-pack-x-36-14-29-45-off-s-s-2836972/",
-   "title": "KINDER Milk Chocolate Bars - 21 g Pack x 36 -$14.29 (45% off S&S)",
-   "price": 14.29,
-   "was": 25.98,
-   "votes": 31,
-   "posts": 36,
-   "time": "2026-12-16T21:45:26+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-kinder-milk-chocolate-bars-21-g-pack-x-36-14-29-45-off-s-s-2836972/",
-   "asin": "B08CSBD8Z8",
-   "pct": 45,
-   "cat": "epicerie",
-   "link": "https://www.amazon.ca/dp/B08CSBD8Z8?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 3,
-   "doute": true,
-   "img": "/img/p/B08CSBD8Z8.jpg"
-  },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-atl-kasa-matter-smart-plug-kp125mp2-energy-monitoring-15a-2-pack-25-99-2837289/",
    "title": "ATL? Kasa Matter Smart Plug KP125MP2, Energy Monitoring, 15A, 2-Pack - $25.99",
    "price": 25.99,
    "was": 39.99,
-   "votes": 24,
-   "posts": 18,
+   "votes": 28,
+   "posts": 19,
    "time": "2026-12-19T02:23:48+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-atl-kasa-matter-smart-plug-kp125mp2-energy-monitoring-15a-2-pack-25-99-2837289/",
-   "asin": "B0BYGRLRS1",
+   "asin": "B07RCNB2L3",
    "pct": 35,
    "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0BYGRLRS1?tag=coupdecoeurqc-20",
+   "link": "https://www.amazon.ca/dp/B07RCNB2L3?tag=coupdecoeurqc-20",
    "deja": true,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B0BYGRLRS1.jpg"
+   "img": "/img/p/B07RCNB2L3.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-little-trees-air-fresheners-24-pack-up-57-off-hot-2837287/",
@@ -202,8 +148,8 @@
    "title": "Bulova Lunar Pilot Chronograph $365",
    "price": 365.0,
    "was": 795.0,
-   "votes": 18,
-   "posts": 13,
+   "votes": 20,
+   "posts": 16,
    "time": "2026-12-19T04:18:30+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-bulova-lunar-pilot-chronograph-365-2837298/",
    "asin": "B07PGX73WQ",
@@ -214,24 +160,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07PGX73WQ.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-paw-patrol-chase-6-inch-plush-toy-8-50-off-2836552/",
-   "title": "PAW Patrol Chase 6-Inch Plush Toy 8$ (50% off)",
-   "price": 8.1,
-   "was": 16.0,
-   "votes": 16,
-   "posts": 1,
-   "time": "2026-12-13T11:07:18+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-paw-patrol-chase-6-inch-plush-toy-8-50-off-2836552/",
-   "asin": "B08FCS4LMT",
-   "pct": 49,
-   "cat": "enfants",
-   "link": "https://www.amazon.ca/dp/B08FCS4LMT?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B08FCS4LMT.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-12-pack-glitter-outline-markers-ci-7-49-50-off-2836570/",
@@ -346,7 +274,7 @@
    "title": "LEGO Technic Monster Jam Sparkle Smash - $22.49 (50% off)",
    "price": 22.49,
    "was": 44.98,
-   "votes": 11,
+   "votes": 10,
    "posts": 2,
    "time": "2026-12-19T13:50:20+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-lego-technic-monster-jam-sparkle-smash-22-49-50-off-2837320/",
@@ -354,28 +282,10 @@
    "pct": 50,
    "cat": "enfants",
    "link": "https://www.amazon.ca/dp/B0FMS5FSL1?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FMS5FSL1.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-jbl-endurance-run-3-wired-17-98-2837268/",
-   "title": "JBL Endurance Run 3 Wired - $17.98",
-   "price": 17.98,
-   "was": 29.98,
-   "votes": 9,
-   "posts": 8,
-   "time": "2026-12-18T23:56:42+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-jbl-endurance-run-3-wired-17-98-2837268/",
-   "asin": "B0FY424WW5",
-   "pct": 40,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0FY424WW5?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B0FY424WW5.jpg"
+   "img": "/img/p/B0FMS5FSL1.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-tapo-4k-outdoor-pan-tilt-wireless-security-camera-solar-c660-kit-sale-124-99-229-99-2836749/",
@@ -390,7 +300,7 @@
    "pct": 46,
    "cat": "tech",
    "link": "https://www.amazon.ca/dp/B0F5LPQZPT?tag=coupdecoeurqc-20",
-   "deja": true,
+   "deja": false,
    "morts": 2,
    "doute": true,
    "img": "/img/p/B0F5LPQZPT.jpg"
@@ -468,29 +378,11 @@
    "img": "/img/p/B00UTFZB82.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-sony-wh-1000xm4c-xm4-2nd-gen-wireless-noise-cancelling-headphones-248-atl-2836546/",
-   "title": "Sony WH-1000XM4C (XM4 2nd Gen) Wireless Noise Cancelling Headphones - $ 248 ATL",
-   "price": 248.0,
-   "was": null,
-   "votes": 5,
-   "posts": 8,
-   "time": "2026-12-13T04:41:38+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-sony-wh-1000xm4c-xm4-2nd-gen-wireless-noise-cancelling-headphones-248-atl-2836546/",
-   "asin": "B0HF9V25FZ",
-   "pct": null,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0HF9V25FZ?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0HF9V25FZ.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-lego-looney-tunes-sweetheart-tweety-bird-40824-412-pieces-27-68-2837365/",
    "title": "LEGO Looney Tunes Sweetheart Tweety Bird 40824, 412 pieces, $27.68",
    "price": 27.68,
    "was": null,
-   "votes": 5,
+   "votes": 8,
    "posts": 1,
    "time": "2026-12-19T21:21:39+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-lego-looney-tunes-sweetheart-tweety-bird-40824-412-pieces-27-68-2837365/",
@@ -502,24 +394,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0FMS727XH.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-yumi-organics-apple-cinnamon-overnight-oats-30-days-breakfast-15-17-2837369/",
-   "title": "Yumi Organics - Apple Cinnamon Overnight Oats (30 Days of Breakfast) - $15.17",
-   "price": 15.17,
-   "was": 54.99,
-   "votes": 4,
-   "posts": 5,
-   "time": "2026-12-19T21:49:15+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-yumi-organics-apple-cinnamon-overnight-oats-30-days-breakfast-15-17-2837369/",
-   "asin": "B0BPFRP372",
-   "pct": 72,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0BPFRP372?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0BPFRP372.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-sunlu-pla-filament-1-75mm-white-4kg-4x1-kg-2836612/",
@@ -797,7 +671,7 @@
    "price": 18.99,
    "was": 32.99,
    "votes": 0,
-   "posts": 8,
+   "posts": 9,
    "time": "2026-12-18T13:03:06+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-fandliss-rechargeable-hand-warmers-4000mah-2-pack-18-99-42-2837195/",
    "asin": "B0H5BWRN5K",
@@ -808,6 +682,42 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0H5BWRN5K.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-yumi-organics-apple-cinnamon-overnight-oats-30-days-breakfast-15-17-2837369/",
+   "title": "Yumi Organics - Apple Cinnamon Overnight Oats (30 Days of Breakfast) - $15.17",
+   "price": 15.17,
+   "was": 54.99,
+   "votes": 0,
+   "posts": 5,
+   "time": "2026-12-19T21:49:15+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-yumi-organics-apple-cinnamon-overnight-oats-30-days-breakfast-15-17-2837369/",
+   "asin": "B0BPFRP372",
+   "pct": 72,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0BPFRP372?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0BPFRP372.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-google-pixel-11-256gb-sale-850-1-249-atl-2837395/",
+   "title": "Google Pixel 11 256GB on sale $850($1,249) ATL",
+   "price": 850.0,
+   "was": 1249.0,
+   "votes": 0,
+   "posts": 12,
+   "time": "2026-12-20T03:57:03+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-google-pixel-11-256gb-sale-850-1-249-atl-2837395/",
+   "asin": "B0HC3DRVVS",
+   "pct": 32,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0HC3DRVVS?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": null
   }
  ]
 }
