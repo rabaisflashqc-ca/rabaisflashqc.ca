@@ -1,5 +1,5 @@
 {
- "date": "2026-12-20T11:52-04:00",
+ "date": "2026-12-20T12:22-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -149,7 +149,7 @@
    "price": 365.0,
    "was": 795.0,
    "votes": 20,
-   "posts": 16,
+   "posts": 17,
    "time": "2026-12-19T04:18:30+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-bulova-lunar-pilot-chronograph-365-2837298/",
    "asin": "B07PGX73WQ",
@@ -270,12 +270,30 @@
    "img": "/img/p/B0GHGBVP5B.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-philips-sonicare-4100-rechargeable-electric-toothbrush-1-brush-head-sale-49-95-84-99-2837036/",
+   "title": "Philips Sonicare 4100 Rechargeable Electric Toothbrush, 1 Brush Head, on sale $49.95($84.99)",
+   "price": 49.95,
+   "was": 84.99,
+   "votes": 9,
+   "posts": 18,
+   "time": "2026-12-17T08:54:12+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-philips-sonicare-4100-rechargeable-electric-toothbrush-1-brush-head-sale-49-95-84-99-2837036/",
+   "asin": "B09LD8PTNJ",
+   "pct": 41,
+   "cat": "beaute",
+   "link": "https://www.amazon.ca/dp/B09LD8PTNJ?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B09LD8PTNJ.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-lego-technic-monster-jam-sparkle-smash-22-49-50-off-2837320/",
    "title": "LEGO Technic Monster Jam Sparkle Smash - $22.49 (50% off)",
    "price": 22.49,
    "was": 44.98,
-   "votes": 10,
-   "posts": 2,
+   "votes": 9,
+   "posts": 4,
    "time": "2026-12-19T13:50:20+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-lego-technic-monster-jam-sparkle-smash-22-49-50-off-2837320/",
    "asin": "B0FMS5FSL1",
@@ -283,8 +301,8 @@
    "cat": "enfants",
    "link": "https://www.amazon.ca/dp/B0FMS5FSL1?tag=coupdecoeurqc-20",
    "deja": false,
-   "morts": 0,
-   "doute": false,
+   "morts": 2,
+   "doute": true,
    "img": "/img/p/B0FMS5FSL1.jpg"
   },
   {
@@ -322,24 +340,6 @@
    "morts": 2,
    "doute": true,
    "img": "/img/p/B0HF1QZ9F8.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-philips-sonicare-4100-rechargeable-electric-toothbrush-1-brush-head-sale-49-95-84-99-2837036/",
-   "title": "Philips Sonicare 4100 Rechargeable Electric Toothbrush, 1 Brush Head, on sale $49.95($84.99)",
-   "price": 49.95,
-   "was": 84.99,
-   "votes": 8,
-   "posts": 18,
-   "time": "2026-12-17T08:54:12+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-philips-sonicare-4100-rechargeable-electric-toothbrush-1-brush-head-sale-49-95-84-99-2837036/",
-   "asin": "B09LD8PTNJ",
-   "pct": 41,
-   "cat": "beaute",
-   "link": "https://www.amazon.ca/dp/B09LD8PTNJ?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B09LD8PTNJ.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-asus-vivobook-laptop-17-3-c-fhd-intel-core-5-120u-16gb-ram-512gb-ssd-sale-899-1049-99-2837037/",
