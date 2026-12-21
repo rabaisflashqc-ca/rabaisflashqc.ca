@@ -16,31 +16,62 @@ def selection(products, card, clearance_url):
 <div class="pickhead"><h2>Nos meilleures aubaines</h2><a href="/recherche/">Tous les rabais →</a></div>
 <div id="quick" hidden role="group" aria-label="Filtrer notre sélection">
 <button data-key="all" aria-pressed="true">Tous</button><button data-key="25">Moins de 25 $</button><button data-key="50">Moins de 50 $</button><button data-key="half">50 % et plus</button></div>
-<ul class="deals" id="picks">{items}</ul>
-<button id="nextpick" hidden></button>
-<p class="partner"><a href="{clearance_url}" target="_blank" rel="sponsored nofollow noopener">Chercher « Liquidation de stocks » sur Amazon.ca ↗</a></p>
+<ul class="deals" id="picks" aria-label="Aubaines en vedette">{items}</ul>
+<div id="carousel-controls" role="group" aria-label="Défilement des aubaines" hidden>
+<button id="prevpick" aria-controls="picks" aria-label="Aubaine précédente">←</button>
+<button id="playpick" aria-controls="picks">Pause</button>
+<button id="nextpick" aria-controls="picks" aria-label="Aubaine suivante">→</button></div>
+<p class="partner"><a href="{clearance_url}" target="_blank" rel="sponsored nofollow noopener">Chercher « Liquidation de stocks » sur Amazon.ca →</a></p>
 <p class="partner">Liens affiliés · Vérifie le prix et la livraison sur Amazon.ca.</p>
 </section>""" + FILTER
 
 FILTER = """<script>
 (()=>{
- const list=document.querySelector('#picks'), bar=document.querySelector('#quick'), more=document.querySelector('#nextpick');
- const rows=Array.from(list.children);
+ const list=document.querySelector('#picks'),bar=document.querySelector('#quick');
+ const controls=document.querySelector('#carousel-controls'),toggle=document.querySelector('#playpick');
+ const rows=Array.from(list.children),motion=matchMedia('(prefers-reduced-motion: reduce)');
  const matches=(row,key)=>key==='all'||(key==='half'?Number(row.dataset.off)>=50:Number(row.dataset.price)<Number(key));
- let key='all', limit=6;
- function render(){
-   let n=0;
-   rows.forEach(row=>row.hidden=!matches(row,key)||++n>limit);
-   more.hidden=n<=limit;
-   more.textContent='Voir plus d’aubaines ('+Math.max(0,n-limit)+')';
-   for(const btn of bar.children)btn.setAttribute('aria-pressed',btn.dataset.key===key);
+ let paused=motion.matches, over=false, timer, visible=false;
+ function schedule(){
+   clearTimeout(timer);
+   toggle.textContent=paused?'Reprendre':'Pause';
+   if(paused||over||document.hidden||!visible||controls.hidden)return;
+   timer=setTimeout(()=>{move(1);schedule()},3600);
  }
+ function move(dir){
+   const active=rows.filter(x=>!x.hidden),max=list.scrollWidth-list.clientWidth;
+   if(active.length<2||max<2)return;
+   const step=active[1].offsetLeft-active[0].offsetLeft;
+   const wrap=dir>0?list.scrollLeft>=max-2:list.scrollLeft<=2;
+   const left=wrap?(dir>0?0:max):list.scrollLeft+dir*step;
+   list.scrollTo({left,behavior:wrap||motion.matches?'instant':'smooth'});
+ }
+ function refresh(){
+   controls.hidden=list.scrollWidth<=list.clientWidth+1;
+   schedule();
+ }
+ function pause(){paused=true;schedule()}
  for(const btn of bar.children){
    btn.hidden=!rows.some(row=>matches(row,btn.dataset.key));
-   btn.onclick=()=>{key=btn.dataset.key;limit=6;render()};
+   btn.onclick=()=>{
+     for(const row of rows)row.hidden=!matches(row,btn.dataset.key);
+     for(const b of bar.children)b.setAttribute('aria-pressed',b===btn);
+     list.scrollLeft=0;refresh();
+   };
  }
- more.onclick=()=>{limit+=6;render()};
- bar.hidden=false;render();
+ document.querySelector('#prevpick').onclick=()=>{pause();move(-1)};
+ document.querySelector('#nextpick').onclick=()=>{pause();move(1)};
+ toggle.onclick=()=>{paused=!paused;schedule()};
+ list.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){over=true;schedule()}});
+ list.addEventListener('pointerleave',()=>{over=false;schedule()});
+ list.addEventListener('pointerdown',pause,{passive:true});
+ list.addEventListener('focusin',pause);
+ list.addEventListener('wheel',e=>{if(e.deltaX)pause()},{passive:true});
+ document.addEventListener('visibilitychange',schedule);
+ motion.addEventListener('change',pause);
+ new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;schedule()},{threshold:0.3}).observe(list);
+ new ResizeObserver(refresh).observe(list);
+ bar.hidden=false;refresh();
 })();
 </script>"""
 
@@ -82,7 +113,7 @@ header.home{box-shadow:inset 0 -30px #f7f9fc}
 .home .rq-ch.mk>span:first-child{display:none}
 .home #rq-r{padding:8px;color:#101c30}
 main.wrap nav{background:#f7f9fc;border-bottom:1px solid #dee4ed}
-main.wrap nav a,#quick button,#nextpick{background:white;color:#101c30;border:1px solid #d9dfea;font:bold 14px Arial,sans-serif;padding:9px 14px;border-radius:999px;cursor:pointer}
+main.wrap nav a,#quick button,#carousel-controls button{background:white;color:#101c30;border:1px solid #d9dfea;font:bold 14px Arial,sans-serif;padding:9px 14px;border-radius:999px;cursor:pointer}
 main.wrap nav a[aria-current],#quick button[aria-pressed=true]{background:#ffda15;border-color:#ffda15}
 #top5{margin:14px 0;padding:0}
 .pickhead{display:flex;align-items:center;justify-content:space-between;gap:6px}
@@ -102,7 +133,7 @@ main.wrap nav a[aria-current],#quick button[aria-pressed=true]{background:#ffda1
 #picks .px b{background:#ffe03c;padding:2px 5px;border-radius:6px;color:#111;font-size:20px}
 #picks .go,.home #rq-l .go{background:#d1001b;color:white;box-shadow:none;border-radius:24px;font:bold 14px/1.3 Arial,sans-serif;padding:12px 2px}
 #picks .go:hover{background:#9b0015}
-#nextpick:not([hidden]){display:block;margin:14px auto 0}
+
 .partner{text-align:center;font-size:14px;color:#465771;margin:8px 0}
 @media(max-width:999px){#picks{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:699px){
@@ -149,4 +180,17 @@ main.wrap .bt span{white-space:normal}
 .pickhead a{font-size:12px}
 #picks .px b{font-size:17px}
 }
+"""
+
+CSS += """
+#picks{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 50px)/6);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 0}
+#picks::-webkit-scrollbar{display:none}
+#picks .deal{scroll-snap-align:start}
+#picks .deal:focus-within{outline:3px solid #184ba3;outline-offset:-3px}
+#carousel-controls:not([hidden]){display:flex;gap:10px;justify-content:center;align-items:center;margin:10px 0}
+#carousel-controls button{min-width:44px;min-height:42px;font-size:18px}
+#carousel-controls #playpick{font-size:14px;min-width:114px}
+#carousel-controls button:hover{background:#ffda15}
+@media(max-width:999px){#picks{grid-auto-columns:calc((100% - 20px)/3)}}
+@media(max-width:699px){#picks{grid-auto-columns:calc((100% - 8px)/2)}}
 """

@@ -5,6 +5,7 @@ Lit les identifiants dans les variables d'environnement AMZ_CLIENT_ID et
 AMZ_CLIENT_SECRET (Secrets GitHub). Ne touche pas aux deals ajoutés à la main :
 seuls les deals marqués "source": "api" sont remplacés à chaque passage.
 """
+from catalogue import classify
 import json, os, sys, time, datetime, pathlib, urllib.request, urllib.error
 
 ROOT = pathlib.Path(__file__).parent
@@ -169,10 +170,10 @@ def to_deal(item, cat, today, tier="volume", minpct=MIN_SAVING, badge=""):
     price = dig(listing, "price", "money", "amount") or dig(listing, "price", "amount")
     try: price = round(float(price), 2)
     except (TypeError, ValueError): price = None
-    return {"r": 0.5, "cat": cat, "asin": item["asin"], "pct": pct, "amzPct": pct, "flag": flag,
+    return classify({"r": 0.5, "cat": cat, "asin": item["asin"], "pct": pct, "amzPct": pct, "flag": flag,
             "brand": brand, "name": title[:110], "why": "", "badge": badge, "tier": tier,
             "img": dig(item, "images", "primary", "large", "url") or "",
-            "live": True, "added": today, "source": "api", **({"price": price} if price else {})}
+            "live": True, "added": today, "source": "api", **({"price": price} if price else {})})
 
 
 def main():
@@ -253,6 +254,7 @@ def main():
         limite = (datetime.date.today() - datetime.timedelta(days=2)).isoformat()
         vus = {d["asin"] for d in found}
         found += [d for d in anciens if d["asin"] not in vus and (d.get("added") or "") >= limite]
+    found = [x for d in found if (x := classify(d))]
     manual = [d for d in data["deals"] if d.get("source") != "api"]
     manual_asins = {d.get("asin") for d in manual}
     data["deals"] = manual + [d for d in found if d["asin"] not in manual_asins]

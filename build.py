@@ -2,6 +2,8 @@
 """Génère le site statique rabaisflashqc.ca à partir de data.json."""
 from zoneinfo import ZoneInfo
 import re, json, html, os, sys, datetime, pathlib, urllib.parse
+from functools import lru_cache
+from catalogue import classify, acceptable
 import seo_pages
 import boxing
 
@@ -16,14 +18,7 @@ NEWSLETTER_ACTION = ""  # URL du formulaire MailerLite, à remplir
 DISCLOSURE = "En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises."
 
 data = json.loads((ROOT / "data.json").read_text())
-def fiche_publiable(d):
-    # Manuel médical classé à tort en mode et image générique Amazon, toutes tailles.
-    if d.get("asin") == "5604547301":
-        return False
-    return not any("01RmK+J4pJL" in urllib.parse.unquote(str(d.get(k) or ""))
-                   for k in ("img", "img_url"))
-
-data["deals"] = [d for d in data["deals"] if fiche_publiable(d)]
+data["deals"] = [x for d in data["deals"] if (x := classify(d))]
 DEALS, STORES, LUXE = data["deals"], data["stores"], set(data["luxe"])
 STORE_CAT = data.get("store_cat", {})
 HOME_STORES = ["Clarins","Lancôme","Kérastase","Ninja","Nespresso","Shark","Apple","Sony","Bose","LEGO","Yupik","La Roche-Posay"]
@@ -50,7 +45,7 @@ except Exception: VERIF = {}
 def _vok(v):
     try: return (datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(v["seen"])).total_seconds() < 36 * 3600
     except Exception: return False
-VERIF = {a: v for a, v in VERIF.items() if isinstance(v, dict) and fiche_publiable(v) and _vok(v)}
+VERIF = {a: v for a, v in VERIF.items() if isinstance(v, dict) and acceptable(v) and _vok(v)}
 STRICT = bool(VERIF)
 def _verifie(d):
     """Applique le prix vérifié à un deal (catalogue ou scan). None = à retirer."""
@@ -97,7 +92,7 @@ def load_scan():
     """Deals scannés (éclaireur) + deals du jour trouvés dans Chrome (suivi/deals_chrome.json), avec les prix vérifiés appliqués."""
     L = []
     for f in ("suivi/deals_chrome.json",):  # seule source de prix affichables : Keepa lu dans les dernières 72 h
-        try: L += [x for x in json.loads((ROOT / f).read_text()) if fiche_publiable(x) and x.get("asin") in KEEPA_FRAIS and x["asin"] not in RETIRES]
+        try: L += [x for raw in json.loads((ROOT / f).read_text()) if (x := classify(raw)) and x.get("asin") in KEEPA_FRAIS and x["asin"] not in RETIRES]
         except Exception: pass
     vus, out = set(), []
     for x in L:
@@ -107,7 +102,7 @@ def load_scan():
             if y.get("verifie"): y["seen"] = y["verifie"]
             out.append(y)
     return out
-NOW = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-4)))
+NOW = datetime.datetime.now(ZoneInfo("America/Toronto"))
 MOIS = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"]
 TODAY = f"{NOW.day} {MOIS[NOW.month-1]} {NOW.year}"
 e = html.escape
@@ -551,7 +546,7 @@ RECHERCHE = """<section class="rq" id="recherche" aria-label="Chercher un deal">
 
 FOUILLE = """<p class="fx">Tous les rabais vérifiés du site sont ici : <b><span id="ftot">…</span> produits</b>. Tape un mot (« Dyson », « pantoufles », « LEGO sous 30 »), choisis un rayon ou un prix, et trie comme tu veux. Ça va vite, promis.</p>
 <form id="ff" role="search" autocomplete="off"><input id="fq" type="search" placeholder="Ex. : casque, Barbie, cadeau pour elle sous 50" aria-label="Chercher un rabais" enterkeyhint="search"><select id="ft" aria-label="Trier"><option value="best">Meilleurs deals d'abord</option><option value="pct">Plus gros %</option><option value="eco">Plus grosse économie $</option><option value="bas">Prix : du plus bas</option><option value="haut">Prix : du plus haut</option></select></form>
-<div class="fch" id="fc"><button type="button" class="on" data-v="">Tout</button><button type="button" data-v="beaute">💄 Beauté</button><button type="button" data-v="maison">🏠 Maison</button><button type="button" data-v="tech">🎧 Tech</button><button type="button" data-v="gaming">🎮 Gaming</button><button type="button" data-v="enfants">🧸 Enfants et jouets</button><button type="button" data-v="femme">👩 Femme</button><button type="button" data-v="homme">👨 Homme</button><button type="button" data-v="animaux">🐶 Animaux</button><button type="button" data-v="plein-air">🏕️ Plein air</button></div>
+<div class="fch" id="fc"><button type="button" class="on" data-v="">Tout</button><button type="button" data-v="beaute">Soins et beauté</button><button type="button" data-v="maison">🏠 Maison</button><button type="button" data-v="tech">🎧 Tech</button><button type="button" data-v="gaming">🎮 Gaming</button><button type="button" data-v="enfants">🧸 Enfants et jouets</button><button type="button" data-v="femme">👩 Femme</button><button type="button" data-v="homme">👨 Homme</button><button type="button" data-v="animaux">🐶 Animaux</button><button type="button" data-v="plein-air">🏕️ Plein air</button><button type="button" data-v="epicerie">Épicerie</button><button type="button" data-v="livres">Livres</button><button type="button" data-v="medias">Musique et films</button></div>
 <div class="fch" id="fm"><button type="button" class="on" data-v="0">Tous les prix</button><button type="button" data-v="25">Sous 25 $</button><button type="button" data-v="50">Sous 50 $</button><button type="button" data-v="100">Sous 100 $</button><button type="button" data-v="200">Sous 200 $</button><label class="fhh"><input type="checkbox" id="fh"> 🔥 Ça vaut le clic seulement</label></div>
 <p id="fn" class="fn" aria-live="polite">Chargement des rabais…</p><ul id="fl" class="fl"></ul><button type="button" id="fp" class="fpb" hidden></button>
 <p class="fx">Les prix viennent d'Amazon et peuvent changer à tout moment. Chaque carte dit quand le prix a été observé.</p>
@@ -593,15 +588,6 @@ def _jour(iso):
     try: t = datetime.date.fromisoformat(iso); return f"{'1er' if t.day == 1 else t.day} {_MO[t.month-1]}"
     except Exception: return "récemment"
 def _money(v): return f"{v:,.2f} $".replace(",", " ").replace(".", ",")
-def _old_price(price, pct):
-    """Prix d'avant recalculé depuis le prix et le % affichés par Amazon, arrondi au prix rond le plus proche (x,99 ou x,95)."""
-    raw = price / (1 - pct / 100)
-    for c in (0.99, 0.95, 0.98, 0.00):
-        cand = int(raw) + c if c else round(raw)
-        for k in (cand, cand - 1, cand + 1):
-            if k > price and abs(k - raw) <= max(0.35, raw * 0.006): return round(k, 2)
-    return round(raw, 2)
-
 def _recent(iso, days=3):
     try: return (datetime.date.today() - datetime.date.fromisoformat(iso)).days <= days
     except Exception: return False
@@ -631,8 +617,8 @@ def deal_html(d):
     why = f'<p class="why">{e(d["why"])}</p>' if d.get("why") else ""
     prix = ""
     if d.get("live") and pct and d.get("price"):
-        avant = _money(d["was"]) if d.get("was") else "env. " + f'{round(d["price"] / (1 - pct / 100)):,} $'.replace(",", " ")
-        prix = (f'<p class="px"><s>{avant}</s> <b>{_money(d["price"])}</b>'
+        avant = f'<s>{_money(d["was"])}</s> ' if d.get("was") and d["was"] > d["price"] else ""
+        prix = (f'<p class="px">{avant}<b>{_money(d["price"])}</b>'
                 f'<span>-{pct} %</span><small>prix vérifié le {_jour(d.get("added"))}</small></p>')
     why = prix + why
     until = f' data-until="{d["until"]}"' if d.get("until") else ""
@@ -913,18 +899,29 @@ def _index_tous(now, hors):
     L = [x for x in load_scan() if rfd_ok(x, now, hors) and (x.get("pct") or 0) >= 15]
     return L + _api_index(now, hors, {x["asin"] for x in L})
 
-_NV = []
+@lru_cache(maxsize=1)
+def catalogue_public():
+    """Un seul instantané par génération, partagé par le compteur et la recherche."""
+    now = datetime.datetime.now(datetime.timezone.utc)
+    unique = {}
+    for x in _index_tous(now, HORS_SAISON(now)):
+        asin = x.get("asin", "")
+        if not re.fullmatch(r"[A-Z0-9]{10}", asin) or not (x.get("title") or "").strip():
+            continue
+        if not (x.get("price") or 0) > 0 or not 15 <= (x.get("pct") or 0) <= 85:
+            continue
+        if not (x.get("img_url") or any(k in PHOTOS_OK for k in (asin, asin+"-2", asin+"-3"))):
+            continue
+        unique.setdefault(asin, x)
+    return tuple(unique.values())
+
 def n_verifies():
-    """Nombre unique de deals vérifiés affichables : le même chiffre sur l'accueil, Offres du jour et le chercheur (demande d'Alex, 9 déc.)."""
-    if not _NV:
-        now = datetime.datetime.now(datetime.timezone.utc)
-        _NV.append(len(_index_tous(now, HORS_SAISON(now))))
-    return _NV[0]
+    return len(catalogue_public())
 
 def index_recherche():
     """Index de TOUS les deals vérifiés affichables, pour le chercheur de rabais intelligent (site_recherche.js -> /recherche.js)."""
-    now = datetime.datetime.now(datetime.timezone.utc); hors = HORS_SAISON(now); out = []
-    for x in _index_tous(now, hors):
+    out = []
+    for x in catalogue_public():
         vt, vc = verdict(x)
         ph = next((st for st in (x["asin"], f'{x["asin"]}-2', f'{x["asin"]}-3') if st in PHOTOS_OK), None)
         s = datetime.datetime.fromisoformat(x.get("verifie") or x.get("posted") or x["seen"]).astimezone(ZoneInfo("America/Toronto"))
@@ -1242,12 +1239,14 @@ def fresh_strip(n=30):
     Une marque par carte. Si l'API n'a rien de frais, on retombe sur l'ancienne bannière (Keepa)."""
     now = datetime.datetime.now(datetime.timezone.utc); hors = HORS_SAISON(now)
     L = []
+    valid_ids = {x["asin"] for x in catalogue_public()}
     for d in data["deals"]:
+        if d.get("asin") not in valid_ids: continue
         t = d.get("name") or ""
         if (d.get("source") != "api" or not d.get("price") or not d.get("img") or d.get("asin") in RETIRES or _age(d) > 1
-                or not (25 <= (d.get("pct") or 0) <= 65) or d["cat"] in ("epicerie", "halloween", "animaux") or d["price"] < 12
+                or not (25 <= (d.get("pct") or 0) <= 65) or d["cat"] in ("epicerie", "halloween", "animaux", "livres", "medias") or d["price"] < 12
                 or _JUNK.search(t) or len(t) < 18 or hors.search(t)): continue
-        L.append({**d, "title": t, "img_url": d["img"], "live": True, "amzPct": d["pct"], "was": d.get("was") or round(d["price"] / (1 - d["pct"] / 100), 2), "seen": d["added"] + "T06:30:00-05:00"})
+        L.append({**d, "title": t, "img_url": d["img"], "live": True, "amzPct": d["pct"], "was": d.get("was"), "seen": d["added"] + "T06:30:00-05:00"})
     jouet = lambda x: bool(_JOUETS.search(x["title"])) and not _PAS_JOUET.search(x["title"]) and x["price"] <= 300
     com = sorted([x for x in L if x["cat"] not in ("beaute", "jouets") and 25 <= x["price"] <= 800], key=lambda x: -(gain(x) + x["pct"] / 10))
     bea = sorted([x for x in L if x["cat"] == "beaute"], key=lambda x: -(gain(x) + x["pct"] / 10))
@@ -1344,8 +1343,7 @@ def fresh_top5():
     return picks
 
 def index_recherche_n():
-    now = datetime.datetime.now(datetime.timezone.utc); hors = HORS_SAISON(now)
-    return _index_tous(now, hors)
+    return list(catalogue_public())
 
 def rfd_block(cats=None):
     L = load_scan()
@@ -1722,6 +1720,7 @@ def jouets_extra():
             + '<h2>🛍️ Pas juste des jouets? Magasine par thème</h2><div class="jth">' + themes + '</div>')
 
 def main():
+    catalogue_public.cache_clear()
     OUT.mkdir(exist_ok=True)
     a_verifier()
     urls = []
@@ -1730,7 +1729,7 @@ def main():
             (OUT / slug).mkdir(exist_ok=True)
             (OUT / slug / "index.html").write_text('<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Rabais Flash QC</title><meta name="robots" content="noindex"><link rel="canonical" href="' + DOMAIN + '/"><meta http-equiv="refresh" content="0;url=/"></head><body><a href="/">Rabais Flash QC</a></body></html>')
             continue
-        items = order([d for d in DEALS if f(d)])
+        items = order([d for d in DEALS if d["cat"] not in ("livres", "medias") and f(d)])
         extra = after = ""
         topblock = ""
         if slug == "":
@@ -1779,7 +1778,7 @@ def main():
         extra = ("".join(f'<p class="seas" style="display:block"><a href="/{a["slug"]}/" style="color:#fff;font-weight:700">📖 Notre guide : {e(a["h1"])} →</a></p>' for a in _arts) + '<h2>Nos idées</h2><div class="tgs">' + "".join(tile_block(f"{g}|{k}", i, t, w, sp(q, hi)) or f'<a class="tmore" href="{e(sp(q, hi))}" target="_blank" rel="sponsored nofollow noopener">{i} {e(t)} : voir sur Amazon.ca →</a>' for k,(i,t,w,q,hi) in enumerate(tiles))
                  + '</div><p class="small">Tous les liens ouvrent Amazon.ca. Prix vus sur Amazon.ca, ils peuvent changer.</p>'
                  + '<h2>Les autres guides</h2><p class="more">' + "".join(f'<a href="/idees-cadeaux/{x[0]}/">{e(x[2])}</a>' for x in GUIDES if x[0] != g) + '</p><h2>Les rabais du moment pour ce guide</h2>')
-        items = order([d for d in DEALS if f(d)])
+        items = order([d for d in DEALS if d["cat"] not in ("livres", "medias") and f(d)])
         if g in GUIDE_PRIX: extra = rfd_prix_block(*GUIDE_PRIX[g]) + extra
         write(slug, page(slug, title, h1, intro, items, extra, "", brands)); urls.append(slug)
     _je = jouets_extra()
@@ -1789,6 +1788,8 @@ def main():
     write("jouets", _pj); urls.append("jouets")
     write("offres-du-jour", offres_du_jour_page()); urls.append("offres-du-jour")
     n_rq = index_recherche()
+    if n_rq != n_verifies():
+        raise ValueError("Écart entre le compteur et le catalogue publié")
     write("recherche", simple("recherche", f"Chercher parmi {n_rq} rabais Amazon vérifiés | Rabais Flash QC", f"🔎 Fouille les {n_rq} rabais du moment",
           FOUILLE.replace("FQV", NOW.strftime("%Y%m%d%H%M")))); urls.append("recherche")
     write("courriel", simple("courriel", "Les deals du jour par courriel, gratuit | Rabais Flash QC", "📬 Les deals du jour par courriel",
@@ -1814,7 +1815,6 @@ def main():
     for a in ARTICLES:
         write(a["slug"], article(a)); urls.append(a["slug"])
     urls += seo_pages.generer(sys.modules[__name__])  # pages SEO /rabais/... (8 déc. 2026)
-    index_recherche()
     (OUT / "CNAME").write_text("rabaisflashqc.ca\n")
     # Google Search Console (14 déc. 2026)
     GSC='<meta name="google-site-verification" content="Zr9a0JlGeJHjL7RyW-iRbA0cXL2i96ycVZ6awRhuvtU" />'

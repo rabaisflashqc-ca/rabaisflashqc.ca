@@ -12,7 +12,7 @@ var SYN={casque:["casque","headphone","ecouteur"],ecouteur:["ecouteur","buds","c
 cafe:["cafe","espresso","expresso","nespresso","keurig"],montre:["montre","watch"],tele:["tele","televiseur","tv"],parfum:["parfum","eau de"],
 "haut-parleur":["haut-parleur","enceinte","speaker","boombox"],brosse:["brosse"],jouet:["jouet","lego","barbie","hot wheels","playmobil","fisher-price","nerf","peluche","puzzle","casse-tete","ravensburger","poupee","transformers","pokemon","squishmallow","jeu de societe","board game","figurine","mattel","hasbro"],pantoufle:["pantoufle","slipper"],
 lego:["lego"],bebe:["bebe","nourrisson","siege d auto","tout-petit"]};
-var CATS={"enfants":["enfants","jouets"],"mode":["homme","femme"],"femme":["femme","beaute"]};
+var CATS={"enfants":["enfants","jouets"],"mode":["homme","femme"],"femme":["femme"]};
 var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
 var $$=function(v){return v.toFixed(2).replace(".",",").replace(",00","")+" $"};
 function parse(t){var s=n(t),max=0,cat="";if(/\blui\b|\bhomme\b/.test(s)){cat="homme";s=s.replace(/\b(lui|homme)\b/g," ")}else if(/\belle\b|\bfemme\b/.test(s)){cat="femme";s=s.replace(/\b(elle|femme)\b/g," ")}else if(/\benfants?\b/.test(s)){cat="enfants";s=s.replace(/\benfants?\b/g," ")}var m=s.match(/(sous|moins de|max|<)\s*(\d+)/);var m=m;if(m){max=+m[2];s=s.replace(m[0]," ")}
