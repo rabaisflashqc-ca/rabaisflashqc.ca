@@ -1247,6 +1247,14 @@ def fresh_strip(n=30):
                 or not (25 <= (d.get("pct") or 0) <= 65) or d["cat"] in ("epicerie", "halloween", "animaux", "livres", "medias") or d["price"] < 12
                 or _JUNK.search(t) or len(t) < 18 or hors.search(t)): continue
         L.append({**d, "title": t, "img_url": d["img"], "live": True, "amzPct": d["pct"], "was": d.get("was"), "seen": d["added"] + "T06:30:00-05:00"})
+    # Privilégier les comparaisons de prix sans réduire le catalogue ni répéter les marques.
+    with_basis = [x for x in L if (x.get("was") or 0) > x["price"]]
+    if (len({_marque_top(x) for x in with_basis}) >= n
+            and sum(x["cat"] == "beaute" for x in with_basis) >= 3
+            and sum(x["cat"] == "jouets" and _JOUETS.search(x["title"]) is not None
+                    and not _PAS_JOUET.search(x["title"]) and x["price"] <= 300 for x in with_basis) >= 3
+            and sum(x["cat"] not in ("beaute","jouets") and 25 <= x["price"] <= 800 for x in with_basis) >= 6):
+        L = with_basis
     jouet = lambda x: bool(_JOUETS.search(x["title"])) and not _PAS_JOUET.search(x["title"]) and x["price"] <= 300
     com = sorted([x for x in L if x["cat"] not in ("beaute", "jouets") and 25 <= x["price"] <= 800], key=lambda x: -(gain(x) + x["pct"] / 10))
     bea = sorted([x for x in L if x["cat"] == "beaute"], key=lambda x: -(gain(x) + x["pct"] / 10))
