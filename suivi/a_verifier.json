@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-21T19:12+00:00",
+ "genere": "2026-12-21T19:41+00:00",
  "produits": [
   {
    "asin": "B0B729HMJY",
@@ -10,11 +10,6 @@
    "asin": "B0CKX2D1MG",
    "titre": "Clinique Clinique Smart Clinical Repair Wrinkle Correcting Face Cream With Hyaluronic Acid + Peptides | Anti-Aging + Hy",
    "prix_affiche": 60.6
-  },
-  {
-   "asin": "B00NVAWTLY",
-   "titre": "Fossil Fossil Men's Nate Quartz Stainless Steel and Leather Chronograph Watch, Color: Black, Dark Brown (Model: JR148",
-   "prix_affiche": 129.67
   },
   {
    "asin": "B0CHXGY211",
@@ -77,6 +72,16 @@
    "prix_affiche": 150.0
   },
   {
+   "asin": "B001SQLI9C",
+   "titre": "Fossil Fossil Men's Coachman Quartz Stainless Steel and Leather Chronograph Watch, Color: Silver, Brown (Model: CH256",
+   "prix_affiche": 150.0
+  },
+  {
+   "asin": "B00AFTTQ8I",
+   "titre": "Fossil Fossil Men's FS4813 Grant Stainless Steel Watch with Leather Band",
+   "prix_affiche": 150.0
+  },
+  {
    "asin": "B06XXWTV3H",
    "titre": "Uriage Uriage Xémose Cleansing Soothing Oil - Face & Body Cleanser & Shower Gel - Long-Lasting Comfort For Dry, Sensi",
    "prix_affiche": 14.8
@@ -102,11 +107,6 @@
    "prix_affiche": 62.99
   },
   {
-   "asin": "B000BRJBXE",
-   "titre": "Sorel Sorel Women's CARIBOU Boot, Buff, 7 M US | Warm feet in cold and snow, waterproof protection on the go, robust",
-   "prix_affiche": 160.0
-  },
-  {
    "asin": "B01JUUHMG0",
    "titre": "Uriage Uriage Bariéderm-CICA Repair Cream With Copper-Zinc & Hyaluronic Acid, 40ml | Multi-Purpose Cream For Marks, W",
    "prix_affiche": 11.03
@@ -120,11 +120,6 @@
    "asin": "B08BXBCNMQ",
    "titre": "Samsonite Samsonite Omni 2 Spinner Large, Model Number - 138454-7722, Arctic Silver",
    "prix_affiche": 181.35
-  },
-  {
-   "asin": "B0DFWM9K9N",
-   "titre": "Clinique Clinique Smart Clinical Repair Overnight Recovery Cream + Mask",
-   "prix_affiche": 49.8
   },
   {
    "asin": "B0CPT8W3RV",
@@ -242,6 +237,11 @@
    "prix_affiche": 179.0
   },
   {
+   "asin": "B0G3KV181G",
+   "titre": "UGG UGG W COZY, DUSTY ORCHID, 11",
+   "prix_affiche": 109.99
+  },
+  {
    "asin": "B089HTQXX4",
    "titre": "STAUB STAUB 40503-120 Matte Black 10 Piece Utensil Set",
    "prix_affiche": 109.99
@@ -342,11 +342,6 @@
    "prix_affiche": 25.59
   },
   {
-   "asin": "B0CLW8T26T",
-   "titre": "Columbia Columbia Women's Snowtrot Shorty, Black/Sea Salt, 8",
-   "prix_affiche": 99.98
-  },
-  {
    "asin": "B000RN6XTW",
    "titre": "Clinique Clinique Happy For Men Eau de Toilette Cologne Spray | Notes of Kaffir Lime + Mandarin, 50ml",
    "prix_affiche": 77.7
@@ -360,6 +355,11 @@
    "asin": "B00BMJTOSW",
    "titre": "Cetaphil Cetaphil Gentle Skin Cleanser (473ml) - Dermatolgoist Recommended Face Wash | Niacinamide & Vitamin B5, dermat",
    "prix_affiche": 14.99
+  },
+  {
+   "asin": "B0DFWM9K9N",
+   "titre": "Clinique Clinique Smart Clinical Repair Overnight Recovery Cream + Mask",
+   "prix_affiche": 49.8
   },
   {
    "asin": "B0DFWJNR6P",
@@ -514,7 +514,7 @@
   {
    "asin": "B0C92T2JTY",
    "titre": "Vaseline Vaseline Lip Therapy Tube - Rosy Lips - 10 g | Moisturizing Lip Balm, Hydrates for instantly smooth and nouris",
-   "prix_affiche": 4.99
+   "prix_affiche": 4.96
   },
   {
    "asin": "B0BDT66J9Y",
@@ -577,14 +577,14 @@
    "prix_affiche": 169.99
   },
   {
-   "asin": "B0CBSQ4WK5",
-   "titre": "STAUB Staub Ceramique 6 Piece Ceramic Bowl Set in Macaron Colours, Mixed Colours | 400 ml, Stackable, Dishwasher and",
-   "prix_affiche": 84.99
-  },
-  {
    "asin": "B01EZAA0PU",
    "titre": "STAUB STAUB Cast Iron 10-inch Frying Pan Double Handle, Cherry Red | Made in France, Enamel Coating, 2.8L, All Stove",
    "prix_affiche": 169.99
+  },
+  {
+   "asin": "B0CBSQ4WK5",
+   "titre": "STAUB Staub Ceramique 6 Piece Ceramic Bowl Set in Macaron Colours, Mixed Colours | 400 ml, Stackable, Dishwasher and",
+   "prix_affiche": 84.99
   },
   {
    "asin": "B073Q9PSWD",
@@ -677,11 +677,6 @@
    "prix_affiche": 159.0
   },
   {
-   "asin": "B0FJTJQWT5",
-   "titre": "Shark Shark Navigator Robot Vacuum + Self-Empty Base, Grey, RV2120AECA | SmartPath Navigation, Up to 50% More Suctio",
-   "prix_affiche": 299.99
-  },
-  {
    "asin": "B0D6SX8VLQ",
    "titre": "Amazon Amazon Echo Dot Max (newest model), Alexa speaker with room-filling sound and nearly 2x bass, Great for living",
    "prix_affiche": 84.99
@@ -689,6 +684,11 @@
   {
    "asin": "B0DN45YMP6",
    "titre": "JBL JBL Vibe Beam 2 - True Wireless Noise Cancelling Earbuds - Black | JBL Pure Bass sound, Active Noise Cancellin",
+   "prix_affiche": 49.98
+  },
+  {
+   "asin": "B0DW994GH9",
+   "titre": "JBL JBL Vibe Flex 2 - True Wireless Earbuds - Black",
    "prix_affiche": 49.98
   },
   {
@@ -700,11 +700,6 @@
    "asin": "B0CZCB3B6S",
    "titre": "Nespresso Nespresso Vertuo Pop+ Pod Coffee & Espresso Machine Pink | By De'Longhi. Compact one-touch machine, Centrifusi",
    "prix_affiche": 79.0
-  },
-  {
-   "asin": "B0CB6M9J9F",
-   "titre": "Hot Wheels Hot Wheels City Downtown Ice Cream Swirl Playset and Toy Car",
-   "prix_affiche": 9.0
   },
   {
    "asin": "B0DCH8LG5V",
@@ -745,11 +740,6 @@
    "asin": "B0F2GRSBY2",
    "titre": "Shark Shark® PowerPro Plus Cordless Stick Vacuum, Pure Water, IZ377H | HyperVelocity Suction, FloorDetect Technology",
    "prix_affiche": 249.99
-  },
-  {
-   "asin": "B0G43TTGWT",
-   "titre": "Barbie ​Barbie Pets Skate and Run Pup Blonde Doll | Skating Puppy, Leash, Matching Skates, Sunglasses, and Pet Access",
-   "prix_affiche": 19.99
   },
   {
    "asin": "B07S6CGNCY",
@@ -827,6 +817,16 @@
    "prix_affiche": 5.45
   },
   {
+   "asin": "B01MG8I044",
+   "titre": "TIMOTHY'S Timothy's Certified Breakfast Blend K-Cup Pods for Keurig Coffee Makers, Box of 48",
+   "prix_affiche": 22.12
+  },
+  {
+   "asin": "B0CMGKRZMS",
+   "titre": "Barbie Barbie Dream Besties Teresa Doll and Accessories | Fashion Doll Wearing Removable Fashions and Video-Game Them",
+   "prix_affiche": 18.0
+  },
+  {
    "asin": "B0FX65C59X",
    "titre": "Barbie Barbie Marilyn Monroe Signature Collectible Doll | Wearing Pink Dress Including Oversized Bow, Doll Sculpted t",
    "prix_affiche": 74.95
@@ -837,14 +837,14 @@
    "prix_affiche": 299.99
   },
   {
-   "asin": "B07KWXWLLK",
-   "titre": "REAL COFFEE GREAT TASTE. EVERY DAY Espresso Coffee Pods, Variety Pack 100 For Nespresso Original Line Machines | 9 Premium Blends | Rich Crema |",
-   "prix_affiche": 43.16
-  },
-  {
    "asin": "B08YZCCK9C",
    "titre": "Nespresso Nespresso Lattissima One Pod Coffee & Espresso Machine Shadow Black | By De'Longhi. Hot coffee and milk recipe",
    "prix_affiche": 289.0
+  },
+  {
+   "asin": "B07KWXWLLK",
+   "titre": "REAL COFFEE GREAT TASTE. EVERY DAY Espresso Coffee Pods, Variety Pack 100 For Nespresso Original Line Machines | 9 Premium Blends | Rich Crema |",
+   "prix_affiche": 43.16
   },
   {
    "asin": "B0BXPFSMPL",
@@ -902,11 +902,6 @@
    "prix_affiche": 49.99
   },
   {
-   "asin": "B0FBX85MLS",
-   "titre": "Shark Shark® PowerPro Cordless Vacuum, IZ370HC | Hypervelocity Suction, Floor Detect, HEPA Filtration System and Ant",
-   "prix_affiche": 249.99
-  },
-  {
    "asin": "B0GHYKY79N",
    "titre": "JBL JBL Go 5 - Ultra-Portable Waterproof & Drop-Proof Speaker with JBL Legendary Sound & Ambient Edge Lighting, Ai",
    "prix_affiche": 49.98
@@ -955,11 +950,6 @@
    "asin": "B0G3X75YWJ",
    "titre": "Barbie ​Barbie Team Barbie Roll and Reveal Pop Star Doll and Accessories | Blonde Fashion Doll & 8 Surprises and a Di",
    "prix_affiche": 25.49
-  },
-  {
-   "asin": "B0FX665XQL",
-   "titre": "Barbie Barbie Mindful Moves Doll in Yoga Clothes with 6 Guided Meditation Audio Clips, Music and Lights, Puppy with 6",
-   "prix_affiche": 21.23
   },
   {
    "asin": "B0FQKMQQ21",
@@ -1067,6 +1057,11 @@
    "prix_affiche": 53.95
   },
   {
+   "asin": "B0G5QKTYPR",
+   "titre": "LEGO LEGO Minifigures Shrek Series 6-Pack 66815 | Mystery Box Set, 6 Collectible Shrek Toys, Boys & Girls, Ages 6+,",
+   "prix_affiche": 24.0
+  },
+  {
    "asin": "B0DPJ7MG3L",
    "titre": "Playmobil PLAYMOBIL Large Excavator",
    "prix_affiche": 74.2
@@ -1140,11 +1135,6 @@
    "asin": "B0CGFCSKJ4",
    "titre": "Melissa & Doug Melissa & Doug Sticker WOW!™ Sticker Stamper and 24-Page Activity Pad, 300 Stickers, Arts and Crafts Fidget To",
    "prix_affiche": 7.83
-  },
-  {
-   "asin": "B0CN1MGVC8",
-   "titre": "Melissa & Doug Melissa & Doug Sticker Wow! Astronaut Stamper Toy and Activity Pad | 300 Surprise Stickers, Astronaut Stamper,",
-   "prix_affiche": 12.2
   },
   {
    "asin": "B0FF6XB1YZ",
@@ -1242,11 +1232,6 @@
    "prix_affiche": 349.99
   },
   {
-   "asin": "B0D1HPP7XF",
-   "titre": "JBL JBL Clip 5 - Ultra-Portable, Waterproof & Dustproof Bluetooth Speaker, Big Pro Sound with Punchy bass, Integra",
-   "prix_affiche": 69.98
-  },
-  {
    "asin": "B08T5QN2TR",
    "titre": "Anker Anker USB C Charger, 715 Charger (Nano II 65W), GaN II PPS Fast Compact Foldable Charger for MacBook Pro/Air,",
    "prix_affiche": 34.99
@@ -1317,6 +1302,11 @@
    "prix_affiche": 7.91
   },
   {
+   "asin": "B000FQ9IG6",
+   "titre": "Melissa & Doug Melissa & Doug Sushi Slicing Wooden Play Food SetPretend Play Kitchen Toys, Pretend Wooden Sushi FoodFor Kids",
+   "prix_affiche": 28.1
+  },
+  {
    "asin": "B0H98P8PLR",
    "titre": "CLDURHGE 50 Pack Silicone Thumb Grip Caps for PS5 Controller Accessories, Colorful Joystick Covers for PS4 PS3 PS2 Xbox",
    "prix_affiche": 9.33
@@ -1335,11 +1325,6 @@
    "asin": "B0DRW5TL43",
    "titre": "LEGO LEGO Speed Champions Porsche 911 GT3 RS Super Car Toy - Model Kit & Pretend Play Toy for Boys & Girls, Ages 9+",
    "prix_affiche": 25.52
-  },
-  {
-   "asin": "B0FFTBH4ZF",
-   "titre": "Barbie Barbie Signature Collectible @Barbiestyle Fashion Doll, Fashion Week Doll New York Street Style Clothes with B",
-   "prix_affiche": 55.08
   },
   {
    "asin": "B0FJZ2FVM4",
@@ -1443,7 +1428,7 @@
   },
   {
    "asin": "B0B69KJH18",
-   "titre": "Oral-B Oral-B iO Genuine Replacement Brush Heads, Ultimate Clean, Black, 4ct | Deep Clean Plaque Removal, 12 Month Su",
+   "titre": "Oral-B Oral-B iO Ultimate Clean Refills Black 4ct | Deep Clean Plaque Removal, 12 Month Supply, Compatible Exclusivel",
    "prix_affiche": 44.99
   },
   {
@@ -1482,6 +1467,11 @@
    "prix_affiche": 37.35
   },
   {
+   "asin": "B0CGKNP82F",
+   "titre": "Starbucks STARBUCKS Smooth Caramel, For NESPRESSO Original, 51 g | For Original Line, Flavoured Blonde Roast",
+   "prix_affiche": 7.47
+  },
+  {
    "asin": "B08DJ8Z3WH",
    "titre": "Shark Shark Navigator Swivel Pro Complete Upright Vacuum, Red, NV150C | HEPA filter, Anti-Allergen Seal, crevice/uph",
    "prix_affiche": 149.99
@@ -1510,11 +1500,6 @@
    "asin": "B00AE229DA",
    "titre": "Kicking Horse Coffee Kicking Horse Coffee, Whole Bean, 1 lb - Certified Organic, Fairtrade, Kosher Coffee, Grizzly Claw - Dark Roas",
    "prix_affiche": 17.97
-  },
-  {
-   "asin": "B0FMS7PPHV",
-   "titre": "LEGO LEGO Creator 3 in 1 Turtle with a Water Lily Flower 31377 | Building Toys for Girls & Boys, Ages 7+, 3 Buildin",
-   "prix_affiche": 9.86
   },
   {
    "asin": "B0G2T3S9RN",
@@ -1622,11 +1607,6 @@
    "prix_affiche": 18.03
   },
   {
-   "asin": "B079FJQ3YR",
-   "titre": "Cetaphil Cetaphil Gentle Makeup Remover Face Wipes, Removes Waterproof Makeup, 25 ct | Hypoallergenic, paraben-free, fr",
-   "prix_affiche": 8.97
-  },
-  {
    "asin": "B00N75PA7S",
    "titre": "Yupik Yupik Raw Whole Cashews, 1 kg, Gluten-Free, Kosher, Vegan, Crunchy Nuts, Unsalted, Unroasted, Oil-Free, Source",
    "prix_affiche": 19.99
@@ -1687,14 +1667,14 @@
    "prix_affiche": 63.99
   },
   {
-   "asin": "B0G2T2KWM9",
-   "titre": "LEGO LEGO ONE PIECE Battle at Drum Castle 75645 | Building Toys for Boys & Girls, Ages 9+, 6 Minifigures, Castle To",
-   "prix_affiche": 123.98
-  },
-  {
    "asin": "B0GC4XP6S2",
    "titre": "Hot Wheels ​Hot Wheels City Mega Loop Car Wash Playset & Color Shifters Vehicle | Track Set with 1:64 Scale Vehicle that",
    "prix_affiche": 47.85
+  },
+  {
+   "asin": "B0DQ92TQ62",
+   "titre": "Play-Doh Play-Doh Barbie Ruffles and Bows Set, Make Doll Clothes with Modeling Compound & 9 Fashion Accessories, Arts &",
+   "prix_affiche": 16.77
   },
   {
    "asin": "B00C3MXOSS",
@@ -1727,11 +1707,6 @@
    "prix_affiche": 33.14
   },
   {
-   "asin": "B096XK167B",
-   "titre": "LUKAT Shooting Game Toy for Kids Age 6-12, Toy Foam Blasters Gun Boys and Girls | Popper Air Toy Guns with Moving Sh",
-   "prix_affiche": 39.99
-  },
-  {
    "asin": "B09YR3BWFT",
    "titre": "XSHOT XSHOT Skins Dread Foam Dart Blaster (12 Dart) by ZURU x Sonic The Hedgehog Toy Foam Dart Blaster for Kids, Tee",
    "prix_affiche": 19.6
@@ -1742,24 +1717,9 @@
    "prix_affiche": 9.49
   },
   {
-   "asin": "B0D79RK435",
-   "titre": "Crayola Crayola POPS 3D Minecraft Activity Set",
-   "prix_affiche": 12.3
-  },
-  {
-   "asin": "B08MQNZTML",
-   "titre": "Crayola Crayola Canada Washable Paint Sticks,6CT, Holiday Toys, Gift for Boys and Girls, Kids, Stocking, Arts and Craf",
-   "prix_affiche": 6.15
-  },
-  {
    "asin": "B0GXWXV7N5",
    "titre": "CeraVe CeraVe Intensive Moisturizing Balm, with 5% Hydro-Urea & Shea Butter, 8oz | For Very Dry Skin, 72H Hydration,",
    "prix_affiche": 20.73
-  },
-  {
-   "asin": "B079FHH8K9",
-   "titre": "Cetaphil Cetaphil Daily Hydrating Lotion 24hr Hydration (88ml) - Derm Recommended | 24hr moisture, fragrance-free, para",
-   "prix_affiche": 13.47
   },
   {
    "asin": "B08PR1MXCF",
@@ -1785,6 +1745,11 @@
    "asin": "B0DHLJ6TR9",
    "titre": "LEGO LEGO Botanicals Pretty Pink Flower Bouquet Building Set for Adults for Women & Men - Artificial Flowers for De",
    "prix_affiche": 64.99
+  },
+  {
+   "asin": "B0G1V1JW15",
+   "titre": "Hot Wheels ​Hot Wheels 1:16 Scale Remote-Control Rodger Dodger Toy Car | Battery-Powered RC Black Vehicle with Yellow/Red",
+   "prix_affiche": 19.36
   },
   {
    "asin": "B0FJZGYY2K",
@@ -1895,6 +1860,101 @@
    "asin": "B0CGFF2G5V",
    "titre": "Melissa & Doug Melissa & Doug Sticker Wow!™ 24-Page Activity Pad and Sticker Stamper, 300 Stickers, Arts and Crafts Fidget To",
    "prix_affiche": 14.43
+  },
+  {
+   "asin": "B06XVPP4P5",
+   "titre": "Crayola Crayola Scented Mini Inspiration Art Case, Scents, Markers, Colouring Book, Gift for Boys and Girls, Kids, Age",
+   "prix_affiche": 23.62
+  },
+  {
+   "asin": "B00NVAWTLY",
+   "titre": "Fossil Fossil Men's Nate Quartz Stainless Steel and Leather Chronograph Watch, Color: Black, Dark Brown (Model: JR148",
+   "prix_affiche": 129.67
+  },
+  {
+   "asin": "B000BRJBXE",
+   "titre": "Sorel Sorel Women's CARIBOU Boot, Buff, 7 M US | Warm feet in cold and snow, waterproof protection on the go, robust",
+   "prix_affiche": 160.0
+  },
+  {
+   "asin": "B0CLW8T26T",
+   "titre": "Columbia Columbia Women's Snowtrot Shorty, Black/Sea Salt, 8",
+   "prix_affiche": 99.98
+  },
+  {
+   "asin": "B0FJTJQWT5",
+   "titre": "Shark Shark Navigator Robot Vacuum + Self-Empty Base, Grey, RV2120AECA | SmartPath Navigation, Up to 50% More Suctio",
+   "prix_affiche": 299.99
+  },
+  {
+   "asin": "B0CB6M9J9F",
+   "titre": "Hot Wheels Hot Wheels City Downtown Ice Cream Swirl Playset and Toy Car",
+   "prix_affiche": 9.0
+  },
+  {
+   "asin": "B0G43TTGWT",
+   "titre": "Barbie ​Barbie Pets Skate and Run Pup Blonde Doll | Skating Puppy, Leash, Matching Skates, Sunglasses, and Pet Access",
+   "prix_affiche": 19.99
+  },
+  {
+   "asin": "B0FBX85MLS",
+   "titre": "Shark Shark® PowerPro Cordless Vacuum, IZ370HC | Hypervelocity Suction, Floor Detect, HEPA Filtration System and Ant",
+   "prix_affiche": 249.99
+  },
+  {
+   "asin": "B0FX665XQL",
+   "titre": "Barbie Barbie Mindful Moves Doll in Yoga Clothes with 6 Guided Meditation Audio Clips, Music and Lights, Puppy with 6",
+   "prix_affiche": 21.23
+  },
+  {
+   "asin": "B0CN1MGVC8",
+   "titre": "Melissa & Doug Melissa & Doug Sticker Wow! Astronaut Stamper Toy and Activity Pad | 300 Surprise Stickers, Astronaut Stamper,",
+   "prix_affiche": 12.2
+  },
+  {
+   "asin": "B0D1HPP7XF",
+   "titre": "JBL JBL Clip 5 - Ultra-Portable, Waterproof & Dustproof Bluetooth Speaker, Big Pro Sound with Punchy bass, Integra",
+   "prix_affiche": 69.98
+  },
+  {
+   "asin": "B0FFTBH4ZF",
+   "titre": "Barbie Barbie Signature Collectible @Barbiestyle Fashion Doll, Fashion Week Doll New York Street Style Clothes with B",
+   "prix_affiche": 55.08
+  },
+  {
+   "asin": "B0FMS7PPHV",
+   "titre": "LEGO LEGO Creator 3 in 1 Turtle with a Water Lily Flower 31377 | Building Toys for Girls & Boys, Ages 7+, 3 Buildin",
+   "prix_affiche": 9.86
+  },
+  {
+   "asin": "B079FJQ3YR",
+   "titre": "Cetaphil Cetaphil Gentle Makeup Remover Face Wipes, Removes Waterproof Makeup, 25 ct | Hypoallergenic, paraben-free, fr",
+   "prix_affiche": 8.97
+  },
+  {
+   "asin": "B0G2T2KWM9",
+   "titre": "LEGO LEGO ONE PIECE Battle at Drum Castle 75645 | Building Toys for Boys & Girls, Ages 9+, 6 Minifigures, Castle To",
+   "prix_affiche": 123.98
+  },
+  {
+   "asin": "B096XK167B",
+   "titre": "LUKAT Shooting Game Toy for Kids Age 6-12, Toy Foam Blasters Gun Boys and Girls | Popper Air Toy Guns with Moving Sh",
+   "prix_affiche": 39.99
+  },
+  {
+   "asin": "B0D79RK435",
+   "titre": "Crayola Crayola POPS 3D Minecraft Activity Set",
+   "prix_affiche": 12.3
+  },
+  {
+   "asin": "B08MQNZTML",
+   "titre": "Crayola Crayola Canada Washable Paint Sticks,6CT, Holiday Toys, Gift for Boys and Girls, Kids, Stocking, Arts and Craf",
+   "prix_affiche": 6.15
+  },
+  {
+   "asin": "B079FHH8K9",
+   "titre": "Cetaphil Cetaphil Daily Hydrating Lotion 24hr Hydration (88ml) - Derm Recommended | 24hr moisture, fragrance-free, para",
+   "prix_affiche": 13.47
   },
   {
    "asin": "B076G76DWY",
@@ -3635,11 +3695,6 @@
    "asin": "B0GFGJ38D7",
    "titre": "caraseoul caraseoul Heartleaf Cica Calming Grinding Cleansing Balm | Makeup Remover with, Vegan, Non-Greasy Texture, Cle",
    "prix_affiche": 18.99
-  },
-  {
-   "asin": "B0G3KV181G",
-   "titre": "UGG UGG W COZY, DUSTY ORCHID, 11",
-   "prix_affiche": 109.99
   },
   {
    "asin": "B01N5GH5O3",
@@ -8437,11 +8492,6 @@
    "prix_affiche": 194.99
   },
   {
-   "asin": "B0DW994GH9",
-   "titre": "JBL JBL Vibe Flex 2 - True Wireless Earbuds - Black",
-   "prix_affiche": 49.98
-  },
-  {
    "asin": "B0DW99BZST",
    "titre": "JBL JBL Vibe Flex 2 - True Wireless Earbuds - Blue",
    "prix_affiche": 49.98
@@ -9190,11 +9240,6 @@
    "asin": "B0D6T21FCB",
    "titre": "Bezzerwizzer Monkey Palace (Bilingual French/English Version) - A Game by Asmodee | Ages 10+ - 2 to 4 Players - 30 to 45 Mi",
    "prix_affiche": 29.68
-  },
-  {
-   "asin": "B01MG8I044",
-   "titre": "TIMOTHY'S Timothy's Certified Breakfast Blend K-Cup Pods for Keurig Coffee Makers, Box of 48",
-   "prix_affiche": 22.12
   },
   {
    "asin": "B0851FS48T",
@@ -10915,11 +10960,6 @@
    "asin": "B07WQQC5ND",
    "titre": "RockDove RockDove Men's Nomad Slipper with Memory Foam, 9.5-10.5, Black | Indoor/Outdoor Sole, Non-Slip, Memory Foam, M",
    "prix_affiche": 24.99
-  },
-  {
-   "asin": "B0G5QKTYPR",
-   "titre": "LEGO LEGO Minifigures Shrek Series 6-Pack 66815 | Mystery Box Set, 6 Collectible Shrek Toys, Boys & Girls, Ages 6+,",
-   "prix_affiche": 24.0
   },
   {
    "asin": "B0DN6Q7VDD",
@@ -14390,11 +14430,6 @@
    "asin": "B0CHBMZXMH",
    "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz/530mL, Passion Fruit, BC151PRC | Cordless travel design, BlastBla",
    "prix_affiche": 44.98
-  },
-  {
-   "asin": "B0CGKNP82F",
-   "titre": "Starbucks STARBUCKS Smooth Caramel, For NESPRESSO Original, 51 g | For Original Line, Flavoured Blonde Roast",
-   "prix_affiche": 7.47
   },
   {
    "asin": "B0DTJJ993C",
