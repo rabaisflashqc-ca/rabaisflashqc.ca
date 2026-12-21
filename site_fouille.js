@@ -26,7 +26,7 @@ var TRI={best:function(a,b){return(b.r+(b.h?15:0)+Math.min(b.e,150)/10)-(a.r+(a.
 eco:function(a,b){return b.e-a.e},bas:function(a,b){return a.p-b.p},haut:function(a,b){return b.p-a.p}};
 function carte(x){var u="https://www.amazon.ca/dp/"+x.a+"?tag="+TAG;
  return'<li><a href="'+u+'" target="_blank" rel="sponsored nofollow noopener"><div class="fi">'+(x.i?'<img src="'+esc(x.i)+'" alt="" loading="lazy">':'<span>🛍️</span>')+'<b>-'+x.r+' %</b></div>'
- +'<h3>'+esc(x.t)+'</h3><p class="fpx"><strong>'+$$(x.p)+'</strong>'+(x.w?' <s>'+$$(x.w)+'</s>':'')+'</p>'
+ +'<h3>'+esc(x.t)+'</h3><p class="fpx">'+(x.w?'<s title="Prix de référence">'+$$(x.w)+'</s> ':'')+'<strong>'+$$(x.p)+'</strong></p>'
  +(x.e>=1?'<p class="fe">Tu économises '+x.e+' $</p>':'')+(x.v?'<p class="fv">'+esc(x.v)+'</p>':'')
  +'<p class="fd">Prix observé le '+esc(x.d)+'</p><span class="fb">Voir le deal 👉</span></a></li>'}
 function go(){var p=parse(q.value),L=D.filter(function(x){return ok(x,p)});L.sort(TRI[tri.value]||TRI.best);

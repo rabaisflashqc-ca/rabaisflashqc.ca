@@ -152,6 +152,39 @@ def dig(o, *path):
     return o
 
 
+def reference_price(listing, price, pct):
+    """Use monetary values from this offer only. A rounded percentage is insufficient."""
+    from decimal import Decimal, InvalidOperation
+    info = listing.get("price") or {}
+    if not isinstance(info, dict) or not price or price <= 0:
+        return None
+    def money(field):
+        obj = dig(info, field, "money") or {}
+        if not isinstance(obj, dict) or obj.get("currency", "CAD") != "CAD":
+            return None
+        try:
+            amount = Decimal(str(obj.get("amount")))
+            if amount.is_finite() and amount > 0 and amount == amount.quantize(Decimal("0.01")):
+                return amount
+        except (InvalidOperation, ValueError):
+            pass
+        return None
+    if dig(info, "money", "currency") not in (None, "CAD"):
+        return None
+    current = Decimal(str(price))
+    basis = money("savingBasis")
+    saved = money("savings")
+    if basis is None and saved is not None:
+        basis = current + saved
+    if basis is None or basis <= current:
+        return None
+    if saved is not None and abs(basis-current-saved) > Decimal("0.01"):
+        return None
+    if abs(100*(basis-current)/basis-pct) >= 1:
+        return None
+    return float(basis)
+
+
 def to_deal(item, cat, today, tier="volume", minpct=MIN_SAVING, badge=""):
     listing = dig(item, "offersV2", "listings")
     listing = listing[0] if isinstance(listing, list) and listing else (listing or {})
@@ -170,10 +203,12 @@ def to_deal(item, cat, today, tier="volume", minpct=MIN_SAVING, badge=""):
     price = dig(listing, "price", "money", "amount") or dig(listing, "price", "amount")
     try: price = round(float(price), 2)
     except (TypeError, ValueError): price = None
+    was = reference_price(listing, price, pct)
     return classify({"r": 0.5, "cat": cat, "asin": item["asin"], "pct": pct, "amzPct": pct, "flag": flag,
             "brand": brand, "name": title[:110], "why": "", "badge": badge, "tier": tier,
             "img": dig(item, "images", "primary", "large", "url") or "",
-            "live": True, "added": today, "source": "api", **({"price": price} if price else {})})
+            "live": True, "added": today, "source": "api", **({"price": price} if price else {}),
+            **({"was": was} if was else {})})
 
 
 def main():
