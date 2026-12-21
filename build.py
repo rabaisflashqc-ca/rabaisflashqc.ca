@@ -3,6 +3,7 @@
 from zoneinfo import ZoneInfo
 import re, json, html, os, sys, datetime, pathlib, urllib.parse
 import seo_pages
+import boxing
 
 ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "docs"
@@ -734,16 +735,7 @@ def top5():
     fp = fresh_strip(30)
     if fp:
         TOP_ASINS.clear(); TOP_ASINS.update(x["asin"] for x in fp)
-        n = len(fp)
-        cards = "".join(rfd_card(x, "🧸 Jouet à la mode" if x.get("_voie") == "j" else "💄 Beauté" if x.get("_voie") == "e" else "⭐ Gros rabais" if x.get("_voie") == "c" else ("🔥 Petit prix" if x["price"] <= 30 else "⭐ Grande marque")) for x in fp)
-        dup = cards.replace('<li class="deal', '<li aria-hidden="true" class="deal').replace('<a ', '<a tabindex="-1" ')
-        return [], (f'<section class="topbox" id="top5" aria-label="Les gros rabais du moment"><h2>🔥 Les gros rabais du moment</h2>'
-                    f'<p class="topsub">{n} offres vérifiées aujourd\'hui, jouets à la mode, grandes marques à plus de 150 $ et petits prix. Ça défile tout seul, touche une carte pour l\'arrêter. Ça change souvent!</p>'
-                    f'<div class="stripw"><ol class="top5 strip" id="strip" aria-label="Offres du moment">{cards}{dup}</ol></div>'
-                    '<div class="share">📣 Partage les rabais : '
-                    '<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Frabaisflashqc.ca%2F" target="_blank" rel="noopener">Facebook</a>'
-                    '<a href="https://wa.me/?text=Les%20meilleurs%20rabais%20du%20jour%20%F0%9F%91%89%20https%3A%2F%2Frabaisflashqc.ca%2F" target="_blank" rel="noopener">WhatsApp</a>'
-                    '<button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(\'https://rabaisflashqc.ca/\');this.textContent=\'Lien copié ✓\'">Copier le lien</button></div></section>')
+        return [], boxing.selection(fp, rfd_card, e(search("liquidation de stocks")))
     return _top5_catalogue()
 
 def _top5_catalogue():
@@ -889,32 +881,11 @@ def garmin_block(n=6):
             f'<ul class="deals">{"".join(deal_html(x) for x in out)}</ul>{more}</section>')
 
 def hero_accueil():
-    """Haut de l'accueil (demande d'Alex du 16 nov. : « ça vaut le clic », émotion, urgence, temps limité, économies, plaisir).
-    Les chiffres sont réels, recalculés à chaque build à partir des deals vérifiés affichables. Aucune heure, aucun faux compte à rebours.
-    Retourne (pastille au-dessus du H1, bloc sous le H1)."""
-    now = datetime.datetime.now(datetime.timezone.utc); hors = HORS_SAISON(now)
-    L = [x for x in load_scan() if rfd_ok(x, now, hors)]
-    hot = [x for x in L if verdict(x)[1] == "v hot"]
-    n = n_verifies()
-    kick = ''  # allégé le 8 déc. : la pastille répétait le titre
-    _m = ["🎄 Joyeux temps des Fêtes", "🎁 Sauve gros sur tes cadeaux de Noël", "🛡️ Rabais triés pour toi", "⚜️ Entreprise du Québec"]
-    strip = ''  # allégé le 8 déc. : bande défilante retirée (petit texte, répétait le héros)
-    cd = ('<div class="cdw" id="cdw" hidden><p class="cdl" id="cdl"></p><div class="cdg" id="cdg" aria-live="off">'
-          '<div><b id="cd-d">0</b><span>jours</span></div><div><b id="cd-h">0</b><span>heures</span></div>'
-          '<div><b id="cd-m">0</b><span>minutes</span></div><div><b id="cd-s">0</b><span>secondes</span></div></div>'
-          '<p class="cdn">L\'événement se termine lundi à minuit. Certaines offres éclair partent avant.</p></div>'
-          '<script>(function(){var w=document.getElementById("cdw");if(!w)return;var A=Date.parse("2026-11-27T05:00:00Z"),F=Date.parse("2026-12-01T05:00:00Z");'
-          'var l=document.getElementById("cdl"),D=document.getElementById("cd-d"),H=document.getElementById("cd-h"),M=document.getElementById("cd-m"),S=document.getElementById("cd-s");'
-          'function p(x){return x<10?"0"+x:""+x}function t(){var n=Date.now();if(n>=F){w.hidden=true;return false}var m=(n<A?A:F)-n;'
-          'l.textContent=n<A?"Le Vendredi fou commence dans":(m<216e5?"Dernières heures du Cyber lundi":"Fin du Cyber lundi dans");'
-          'D.textContent=Math.floor(m/864e5);H.textContent=p(Math.floor(m/36e5)%24);M.textContent=p(Math.floor(m/6e4)%60);S.textContent=p(Math.floor(m/1e3)%60);w.hidden=false;return true}'
-          'if(t())setInterval(t,1000)})();</script>')
-    bas = ('<p class="sig">On <b>repère, on vérifie le prix et on trie</b> les rabais d\'Amazon.ca pour le Québec. Tape ce que tu veux : on te montre ceux qui valent le clic.</p>'
-           + cd + re.sub(r'<div class="rq-ch"><span>En un clic :</span>.*?</div>\n', '', RECHERCHE, count=1, flags=re.S).replace("RQV", NOW.strftime("%Y%m%d%H%M")).replace('<span id="rq-mk"></span>', '<span id="rq-mk"><button type="button" data-q="Apple">Apple</button><button type="button" data-q="Samsung">Samsung</button><button type="button" data-q="LEGO">LEGO</button><button type="button" data-q="Dyson">Dyson</button><button type="button" data-q="Ninja">Ninja</button><button type="button" data-q="Shark">Shark</button><button type="button" data-q="Adidas">Adidas</button><button type="button" data-q="Levi\'s">Levi\'s</button><button type="button" data-q="Columbia">Columbia</button><button type="button" data-q="Garmin">Garmin</button><button type="button" data-q="Keurig">Keurig</button><button type="button" data-q="Philips">Philips</button></span>') +
-           garmin_block() +
-           f'<div class="hst"><div><b>{format(n,",").replace(",","&nbsp;")}</b><span>deals vérifiés</span></div><div><b class="g">30 % et +</b><span>de rabais vérifié</span></div><div><b>{NOW.day} {MOIS[NOW.month-1]}</b><span>dernière mise à jour</span></div></div>'
-)
-    return kick, bas, strip
+    """Bannière et moteur de recherche de la page d’accueil."""
+    search = re.sub(r'<div class="rq-ch"><span>En un clic :</span>.*?</div>\n', '', RECHERCHE, count=1, flags=re.S).replace("RQV", NOW.strftime("%Y%m%d%H%M")).replace('<span id="rq-mk"></span>', '<span id="rq-mk"><button type="button" data-q="Apple">Apple</button><button type="button" data-q="Samsung">Samsung</button><button type="button" data-q="LEGO">LEGO</button><button type="button" data-q="Dyson">Dyson</button><button type="button" data-q="Ninja">Ninja</button><button type="button" data-q="Shark">Shark</button><button type="button" data-q="Adidas">Adidas</button><button type="button" data-q="Levi\'s">Levi\'s</button><button type="button" data-q="Columbia">Columbia</button><button type="button" data-q="Garmin">Garmin</button><button type="button" data-q="Keurig">Keurig</button><button type="button" data-q="Philips">Philips</button></span>')
+    return boxing.hero(search, n_verifies(), NOW.astimezone(ZoneInfo("America/Toronto")).date())
+
+
 
 def _api_index(now, hors, vus):
     """9 déc. : deals dont le prix vient de l'API officielle Amazon (scan du jour, affichés 2 jours, accord d'Alex du 8 déc.).
@@ -970,6 +941,15 @@ def page(slug, title, h1, intro, items, extra="", after="", brands=()):
           "publisher":{"@type":"Organization","name":"Rabais Flash QC","url":DOMAIN+"/","sameAs":[FB,IG,TT]}}
     bud = BUDGET if sum(1 for d in items if d.get("price")) >= 4 else ""
     hero = hero_accueil() if slug == "" else ""
+    if hero:
+        h1 = hero[3]
+        title = f"{h1} · Rabais vérifiés et triés | Rabais Flash QC"
+        ld["name"] = title
+        intro = "Découvre les rabais Amazon.ca vérifiés et triés pour toi au Québec. Filtre les aubaines par prix ou par réduction."
+        banner = ""
+        nav = nav.replace(">Accueil<", f">{h1.title()}<", 1)
+        tabbar = tabbar.replace('href="/idees-cadeaux/"><b>🎁</b>Cadeaux', 'href="/"><b>⚡</b>Accueil', 1).replace('Top 5','Aubaines')
+        bud = bud.replace('ul.deals>li','main > ul.deals>li')
     lst = mix(items, [b for b in brands if b in STORES]) or '<li class="empty">On est en train de dénicher les prochains deals pour cette section. Reviens bientôt!</li>'
     return f"""<!doctype html>
 <html lang="fr-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -981,7 +961,7 @@ def page(slug, title, h1, intro, items, extra="", after="", brands=()):
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 160'%3E%3Cpath d='M62 0 L8 92 L44 92 L28 160 L94 58 L58 58 L78 0 Z' fill='%23C1121F'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Semi+Condensed:wght@500;700&display=swap">
-<style>{CSS}</style>
+<style>{CSS}{boxing.CSS if hero else ""}</style>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head>
 <body{" class=\"hw\"" if slug == "halloween" else ""}><header{" class=\"home\"" if slug == "" else ""}>{HWFLOAT if slug == "halloween" else ""}{hero[2] if hero else ""}<div class="wrap" style="position:relative"><a class="logo" href="/">{BOLT} RABAIS <b>FLASH</b> QC</a>
 {hero[0] if hero else ""}<h1>{e(h1).replace("clic?", "<b class=\"hl\">clic?</b>", 1) if hero else e(h1)}</h1>{hero[1] if hero else '<p class="intro">' + e(intro) + "</p>"}<p class="upd">Mis à jour le {TODAY}</p>{HWCOUNT if slug == "halloween" else ""}</div></header>
@@ -1778,7 +1758,7 @@ def main():
             if False:
                 hwblock = ('<h2>🎃 Halloween : les meilleurs rabais du moment</h2><ul class="deals">' + "".join(deal_html(x) for x in hw) + '</ul>'
                            '<p class="more"><a href="/halloween/">Voir tous les rabais Halloween →</a></p>')
-            extra = (("" if (vf_strip() or xmas_strip()) else season_banner()) + topblock + prevf_block(12) + tri_block() + "<!--NL-->" + famille_block() + gift_chips() + rfd_block() + brand_block() + dealcat_block() + hwblock + '<h2>Plus de deals</h2>')
+            extra = (topblock + garmin_block() + prevf_block(12) + tri_block() + "<!--NL-->" + famille_block() + gift_chips() + rfd_block() + brand_block() + dealcat_block() + hwblock + '<h2>Plus de deals</h2>')
             items = [x for x in items if x["cat"] != "halloween"][:12]
             after = ('<h2>Les offres de tes marques préférées</h2><p class="more">' + pills + '</p>'
                      '<h2>📖 Nos guides d\'achat</h2><p class="more">' + "".join(f'<a href="/{a["slug"]}/">{e(a["h1"])}</a>' for a in ARTICLES) + '</p>'
