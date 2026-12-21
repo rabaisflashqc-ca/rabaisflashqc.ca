@@ -16,6 +16,14 @@ NEWSLETTER_ACTION = ""  # URL du formulaire MailerLite, à remplir
 DISCLOSURE = "En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises."
 
 data = json.loads((ROOT / "data.json").read_text())
+def fiche_publiable(d):
+    # Manuel médical classé à tort en mode et image générique Amazon, toutes tailles.
+    if d.get("asin") == "5604547301":
+        return False
+    return not any("01RmK+J4pJL" in urllib.parse.unquote(str(d.get(k) or ""))
+                   for k in ("img", "img_url"))
+
+data["deals"] = [d for d in data["deals"] if fiche_publiable(d)]
 DEALS, STORES, LUXE = data["deals"], data["stores"], set(data["luxe"])
 STORE_CAT = data.get("store_cat", {})
 HOME_STORES = ["Clarins","Lancôme","Kérastase","Ninja","Nespresso","Shark","Apple","Sony","Bose","LEGO","Yupik","La Roche-Posay"]
@@ -42,7 +50,7 @@ except Exception: VERIF = {}
 def _vok(v):
     try: return (datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(v["seen"])).total_seconds() < 36 * 3600
     except Exception: return False
-VERIF = {a: v for a, v in VERIF.items() if isinstance(v, dict) and _vok(v)}
+VERIF = {a: v for a, v in VERIF.items() if isinstance(v, dict) and fiche_publiable(v) and _vok(v)}
 STRICT = bool(VERIF)
 def _verifie(d):
     """Applique le prix vérifié à un deal (catalogue ou scan). None = à retirer."""
@@ -89,7 +97,7 @@ def load_scan():
     """Deals scannés (éclaireur) + deals du jour trouvés dans Chrome (suivi/deals_chrome.json), avec les prix vérifiés appliqués."""
     L = []
     for f in ("suivi/deals_chrome.json",):  # seule source de prix affichables : Keepa lu dans les dernières 72 h
-        try: L += [x for x in json.loads((ROOT / f).read_text()) if x.get("asin") in KEEPA_FRAIS and x["asin"] not in RETIRES]
+        try: L += [x for x in json.loads((ROOT / f).read_text()) if fiche_publiable(x) and x.get("asin") in KEEPA_FRAIS and x["asin"] not in RETIRES]
         except Exception: pass
     vus, out = set(), []
     for x in L:
