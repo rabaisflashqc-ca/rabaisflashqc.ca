@@ -602,7 +602,7 @@ def crossed_price(price, pct, was):
     amount = calculated_basis(price, pct)
     if not amount:
         return ""
-    return f'<span class="calc-ref" title="Prix de référence calculé à partir du rabais affiché">≈ <s>{_money(amount)}</s></span> '
+    return f'<span class="calc-ref" title="Prix de référence calculé à partir du rabais affiché"><s>{_money(amount)}</s></span> '
 
 def _recent(iso, days=3):
     try: return (datetime.date.today() - datetime.date.fromisoformat(iso)).days <= days
