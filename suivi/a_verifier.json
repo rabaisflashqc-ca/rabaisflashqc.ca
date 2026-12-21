@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-20T23:46+00:00",
+ "genere": "2026-12-21T00:40+00:00",
  "produits": [
   {
    "asin": "B0B729HMJY",
@@ -77,6 +77,11 @@
    "prix_affiche": 25.99
   },
   {
+   "asin": "B0GLSK2LRC",
+   "titre": "Conair Conair InfinitiPRO 1 1/4\" Curl Secret Auto Curling Iron, Dual Voltage, Blue | 3 curl directions, Medium to Lon",
+   "prix_affiche": 62.99
+  },
+  {
    "asin": "B0GLSXY2JL",
    "titre": "Conair Conair CD1032C Curl Secret 1 ¼ inch Barrel Auto Hair Curler in Navy - 3 curl directions - Medium to Long Hair",
    "prix_affiche": 62.99
@@ -87,6 +92,16 @@
    "prix_affiche": 11.99
   },
   {
+   "asin": "B07V25CN6C",
+   "titre": "GUESS Guess Seductive for Women Frag Mist 250 Ml, 250 Milliliters",
+   "prix_affiche": 10.0
+  },
+  {
+   "asin": "B000BRJBXE",
+   "titre": "Sorel Sorel Women's CARIBOU Boot, Buff, 7 M US | Warm feet in cold and snow, waterproof protection on the go, robust",
+   "prix_affiche": 160.0
+  },
+  {
    "asin": "B0GT28CSYM",
    "titre": "Dyson Dyson V8 Cyclone Cordless Vacuum",
    "prix_affiche": 349.97
@@ -95,11 +110,6 @@
    "asin": "B01JUUHMG0",
    "titre": "Uriage Uriage Bariéderm-CICA Repair Cream With Copper-Zinc & Hyaluronic Acid, 40ml | Multi-Purpose Cream For Marks, W",
    "prix_affiche": 11.03
-  },
-  {
-   "asin": "B0CLR8QXKW",
-   "titre": "Columbia Columbia Men's Glennaker Lake II Rain Jacket, Black/City Grey, Large",
-   "prix_affiche": 59.84
   },
   {
    "asin": "B08BXBCNMQ",
@@ -130,6 +140,11 @@
    "asin": "B07ZL93X8S",
    "titre": "Conair Conair Curling Iron, Double-Ceramic, Clamp-Free, 1\", White/Rose Gold | Hair curler curling wand with instant h",
    "prix_affiche": 17.31
+  },
+  {
+   "asin": "B0CLTD8X8D",
+   "titre": "Our Place Our Place Large Always Pan, 12.5\" Ceramic Nonstick Pan | Patented 10-in-1 ceramic frying pan with lid & spatul",
+   "prix_affiche": 149.0
   },
   {
    "asin": "B0BHF17V3K",
@@ -182,14 +197,14 @@
    "prix_affiche": 300.99
   },
   {
-   "asin": "B0B75Q388N",
-   "titre": "Dyson Dyson Ball Animal 3 Upright Vacuum",
-   "prix_affiche": 349.99
-  },
-  {
    "asin": "B073Q9K2H3",
    "titre": "Amazon Basics Amazon Basics Enameled Cast Iron Round Dutch Oven with Lid and Dual Handles, Heavy-Duty, 6-Quart, Red",
    "prix_affiche": 62.99
+  },
+  {
+   "asin": "B073R8Z56H",
+   "titre": "U-Taste Measuring Cups, U-Taste Measuring Cups and Spoons Set of 15 in 18/8 Stainless Steel : 7 Measuring Cups and 7 M",
+   "prix_affiche": 46.99
   },
   {
    "asin": "B01DZ7C502",
@@ -275,6 +290,11 @@
    "asin": "B0CLRBFWV2",
    "titre": "Columbia Columbia Men's Ascender II Hooded Softshell Jacket, Black, Large",
    "prix_affiche": 97.49
+  },
+  {
+   "asin": "B0CLRBXSPG",
+   "titre": "Columbia Columbia Men's Watertight II Waterproof Rain Jacket, City Grey, Large",
+   "prix_affiche": 89.96
   },
   {
    "asin": "B0DQVKSHGN",
@@ -372,14 +392,14 @@
    "prix_affiche": 15.99
   },
   {
-   "asin": "B0D3RS57M4",
-   "titre": "Kitsch Kitsch Rosemary & Biotin Shampoo Bar Soap for Hair Growth - 91g | Strengthening, Thickening & Volumizing Hair",
-   "prix_affiche": 15.99
-  },
-  {
    "asin": "B0CCSQS8Y7",
    "titre": "Kitsch Kitsch Satin Heatless Curler Set, No Heat Damage Styling - Ivory | Heatless Curls Overnight w/34\" Hair Waver &",
    "prix_affiche": 17.59
+  },
+  {
+   "asin": "B0D3RS57M4",
+   "titre": "Kitsch Kitsch Rosemary & Biotin Shampoo Bar Soap for Hair Growth - 91g | Strengthening, Thickening & Volumizing Hair",
+   "prix_affiche": 15.99
   },
   {
    "asin": "B0DWY24SK4",
@@ -387,14 +407,9 @@
    "prix_affiche": 28.79
   },
   {
-   "asin": "B0BNLWJ6QJ",
-   "titre": "Kitsch Kitsch Satin Heatless Curler Set, No Heat Damage Styling - Charcoal | Heatless Curls Overnight w/34\" Hair Wave",
-   "prix_affiche": 17.59
-  },
-  {
-   "asin": "B0CDF7GJ4Y",
-   "titre": "Kitsch Kitsch Wrapped Microfiber Hair Towel Wrap for Women, Terracotta, XL Plush | Ultra Absorbent Microfiber Bath To",
-   "prix_affiche": 27.19
+   "asin": "B0FLQHJJBT",
+   "titre": "Kitsch Kitsch Wrapped Microfiber Hair Towel Wrap for Women, Terracotta, XL Plush | Ultra Absorbent Microfiber Hair To",
+   "prix_affiche": 26.39
   },
   {
    "asin": "B0DKVVK2DQ",
@@ -452,11 +467,6 @@
    "prix_affiche": 160.0
   },
   {
-   "asin": "B079FP6942",
-   "titre": "Cetaphil Cetaphil Hydrating Anti-Aging Night Cream, Hyaluronic Acid, 48g | Face moisturizer for dry skin, vitamin C & E",
-   "prix_affiche": 19.56
-  },
-  {
    "asin": "B01M72UU6B",
    "titre": "Lancôme Lancôme Bi-Facil Double Action Eye Makeup Remover with Bi-Phase Formula - Effortlessly Removes Waterproof Make",
    "prix_affiche": 95.0
@@ -480,6 +490,11 @@
    "asin": "B0CJF94M8J",
    "titre": "TrendPlain TrendPlain 470ml Olive Oil Spray Bottle for Kitchen Gadgets - 2 in 1 Olive Oil Dispenser Bottle and Air Fryer",
    "prix_affiche": 13.99
+  },
+  {
+   "asin": "B079FP6942",
+   "titre": "Cetaphil Cetaphil Hydrating Anti-Aging Night Cream, Hyaluronic Acid, 48g | Face moisturizer for dry skin, vitamin C & E",
+   "prix_affiche": 19.96
   },
   {
    "asin": "B08TMKHLV8",
@@ -510,11 +525,6 @@
    "asin": "B07YST59CJ",
    "titre": "STAUB STAUB La Cocotte 5.25 L Enameled Cast Iron Dutch Oven, White Truffle, Round | Made in France, Self-Basting Lid",
    "prix_affiche": 292.49
-  },
-  {
-   "asin": "B0CWGSP1WY",
-   "titre": "BIODANCE BIODANCE Hydro Cera-nol Real Deep Mask, Hydrogel Mask, Soothing, Moisturising, Nutritious, Korean Skin Care, 3",
-   "prix_affiche": 20.82
   },
   {
    "asin": "B076FHJ3K5",
@@ -672,8 +682,8 @@
    "prix_affiche": 20.0
   },
   {
-   "asin": "B09B2SRGXH",
-   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Designed for Alexa+, Clou",
+   "asin": "B09B2SBHQK",
+   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Designed for Alexa+, Char",
    "prix_affiche": 74.99
   },
   {
@@ -762,6 +772,11 @@
    "prix_affiche": 39.99
   },
   {
+   "asin": "B0FS1VRTD5",
+   "titre": "Barbie Barbie Signature Kenbassadors Lenny Kravitz Doll | Collectible Fashion Doll From Kenbassadors Collection, Wear",
+   "prix_affiche": 58.21
+  },
+  {
    "asin": "B08NLKHQ3Q",
    "titre": "Goliath Goliath Sequence Premium Edition - Stunning Set with Giant Board, Exclusive Chips and Deluxe Cards , Blue",
    "prix_affiche": 26.17
@@ -790,11 +805,6 @@
    "asin": "B09R9CCZFH",
    "titre": "Crayola Crayola Color Wonder Pages and Mini Markers, Bluey",
    "prix_affiche": 5.45
-  },
-  {
-   "asin": "B0DRW6GDXN",
-   "titre": "LEGO LEGO Wicked Emerald City & Kiamo Ko Castle Building Toy - Elphaba & Glinda Toy Figures, 2 Buildable Playsets,",
-   "prix_affiche": 59.97
   },
   {
    "asin": "B0CMGKRZMS",
@@ -875,6 +885,11 @@
    "asin": "B00006JZCG",
    "titre": "Melissa & Doug Melissa & Doug Pattern Blocks and Boards with 120 Multi-Colored Wooden Shape Tiles, 5 Double-Sided Puzzle Boar",
    "prix_affiche": 24.19
+  },
+  {
+   "asin": "B0D6JKTRHP",
+   "titre": "SEGA Sonic X Shadow Generations - Nintendo Switch",
+   "prix_affiche": 39.99
   },
   {
    "asin": "B0D88SMLS2",
@@ -1007,16 +1022,6 @@
    "prix_affiche": 11.96
   },
   {
-   "asin": "B009Q3YX8W",
-   "titre": "Melissa & Doug Melissa & Doug Slice & Bake Christmas Wooden Cookie Play Set | 28 Pieces, 12 Wooden Cookies, 12 Toppings, Cook",
-   "prix_affiche": 23.9
-  },
-  {
-   "asin": "B0F4LV8TC5",
-   "titre": "Melissa & Doug Melissa & Doug Blockables Dinosaur Wooden Building Block Toy Set | 69 Piece Set, 33 Wooden Blocks, Connectors,",
-   "prix_affiche": 35.6
-  },
-  {
    "asin": "B073ZFR8XC",
    "titre": "Nespresso Nespresso Essenza Mini Single Serve Pod Espresso Machine White | By Breville. Ultra-compact design, 19-bar hig",
    "prix_affiche": 99.0
@@ -1037,13 +1042,13 @@
    "prix_affiche": 23.74
   },
   {
-   "asin": "B0BT8BY881",
-   "titre": "Playmobil Playmobil Tactical Unit - All-Terrain Vehicle",
+   "asin": "B0DPJ7MG3L",
+   "titre": "Playmobil PLAYMOBIL Large Excavator",
    "prix_affiche": 74.2
   },
   {
-   "asin": "B0DPJ7MG3L",
-   "titre": "Playmobil PLAYMOBIL Large Excavator",
+   "asin": "B0BT8BY881",
+   "titre": "Playmobil Playmobil Tactical Unit - All-Terrain Vehicle",
    "prix_affiche": 74.2
   },
   {
@@ -1082,14 +1087,14 @@
    "prix_affiche": 46.99
   },
   {
-   "asin": "B0CZ6LXL8R",
-   "titre": "Anker Anker Prime 100W 3-Port GaN USB C Foldable Laptop Charger | Fast 100W charger with 2 USB-C and 1 USB-A, up to",
-   "prix_affiche": 59.99
-  },
-  {
    "asin": "B0DCBB2YTR",
    "titre": "Anker Anker Laptop Power Bank, 25,000mAh, 3-Port Battery Pack, 165W Total Output | 100W Max per Port, Built-In Retra",
    "prix_affiche": 119.99
+  },
+  {
+   "asin": "B0CZ6LXL8R",
+   "titre": "Anker Anker Prime 100W 3-Port GaN USB C Foldable Laptop Charger | Fast 100W charger with 2 USB-C and 1 USB-A, up to",
+   "prix_affiche": 59.99
   },
   {
    "asin": "B0DRC7PPFZ",
@@ -1127,9 +1132,9 @@
    "prix_affiche": 9.45
   },
   {
-   "asin": "B089KN8G5D",
-   "titre": "Keurig Keurig K-Slim Single Serve K-Cup Pod Coffee Maker, Featuring Simple Push Button Controls And MultiStream Techn",
-   "prix_affiche": 94.98
+   "asin": "B0CPJMSNL1",
+   "titre": "grace & stella grace & stella Award Winning Hydrocolloid Patches with Salicylic Acid (Multishape, 36 Count) - Covers with Tea",
+   "prix_affiche": 9.45
   },
   {
    "asin": "B07S1CNXTS",
@@ -1282,11 +1287,6 @@
    "prix_affiche": 31.3
   },
   {
-   "asin": "B0FMS7W6RC",
-   "titre": "LEGO LEGO Marvel Mech Battle: Spider-Man vs. Doc Ock 76338 | Building Toys for Boys & Girls, Ages 6+, Super Hero Me",
-   "prix_affiche": 28.48
-  },
-  {
    "asin": "B0BCMDJMHZ",
    "titre": "Hot Wheels Hot Wheels Barbie RC Corvette from the Movie, Remote-Control Toy Car | Battery-Operated Full-Function RC Vehic",
    "prix_affiche": 39.98
@@ -1322,14 +1322,19 @@
    "prix_affiche": 13.67
   },
   {
+   "asin": "B00Y8YOEOM",
+   "titre": "Melissa & Doug Melissa & Doug Puffy Sticker Play Set – On the Farm, 52 Reusable Stickers with 2 Fold-Out Scenes, Restickable",
+   "prix_affiche": 7.91
+  },
+  {
    "asin": "B00EJAEUBC",
    "titre": "Spin Master Melissa & Doug Scissor Skills Activity Book With Pair of Child-Safe Scissors (20 Pages)",
    "prix_affiche": 8.9
   },
   {
-   "asin": "B00Y8YOEOM",
-   "titre": "Melissa & Doug Melissa & Doug Puffy Sticker Play Set – On the Farm, 52 Reusable Stickers with 2 Fold-Out Scenes, Restickable",
-   "prix_affiche": 7.91
+   "asin": "B0DSCJ2D77",
+   "titre": "Ms. Rachel Ms. Rachel Rainbow Color Sorter, Electronic Learning Toy, Lights & Sounds | Color Sorter With Lights And Sound",
+   "prix_affiche": 14.27
   },
   {
    "asin": "B0H98P8PLR",
@@ -1472,11 +1477,6 @@
    "prix_affiche": 26.97
   },
   {
-   "asin": "B08P286Q26",
-   "titre": "Nerf Franklin Sports NERF Pro Grip Youth Foam Football - Blue + Black | Great First Toy for Backyard Games, Beach D",
-   "prix_affiche": 17.99
-  },
-  {
    "asin": "B08KJJFFY8",
    "titre": "Exquisite Gaming Call of Duty: Monkey Bomb Cable Guy Original Controller and Phone Holder",
    "prix_affiche": 29.96
@@ -1497,8 +1497,8 @@
    "prix_affiche": 44.99
   },
   {
-   "asin": "B083Q1S2NV",
-   "titre": "Starbucks STARBUCKS By Nespresso Pike Place Roast Coffee Capsules, 5 Boxes, 265 g",
+   "asin": "B083PTTL8C",
+   "titre": "Starbucks STARBUCKS By Nespresso Blonde Espresso Roast Coffee Capsules, 5-Pack",
    "prix_affiche": 37.35
   },
   {
@@ -1507,14 +1507,9 @@
    "prix_affiche": 59.98
   },
   {
-   "asin": "B083PTTL8C",
-   "titre": "Starbucks STARBUCKS By Nespresso Blonde Espresso Roast Coffee Capsules, 5-Pack",
+   "asin": "B083Q1S2NV",
+   "titre": "Starbucks STARBUCKS By Nespresso Pike Place Roast Coffee Capsules, 5 Boxes, 265 g",
    "prix_affiche": 37.35
-  },
-  {
-   "asin": "B0C2WYC529",
-   "titre": "Starbucks Starbucks by Nespresso Blonde Espresso Roast Nespresso Coffee Capsules, Original Line Compatible, 10 Nespresso",
-   "prix_affiche": 7.47
   },
   {
    "asin": "B0GMK494ST",
@@ -1547,9 +1542,19 @@
    "prix_affiche": 60.78
   },
   {
+   "asin": "B0FMS7PPHV",
+   "titre": "LEGO LEGO Creator 3 in 1 Turtle with a Water Lily Flower 31377 | Building Toys for Girls & Boys, Ages 7+, 3 Buildin",
+   "prix_affiche": 9.86
+  },
+  {
    "asin": "B0FMS7YJFM",
    "titre": "LEGO LEGO Creator 3 in 1 Wild Animals: Colorful Hummingbird 31384 | Building Toys for Girls & Boys, Ages 8+, 3 Buil",
    "prix_affiche": 30.38
+  },
+  {
+   "asin": "B0G2T3S9RN",
+   "titre": "LEGO LEGO Creator 3 in 1 Music Decor Piano with Cat 31392 | Building Toys for Girls & Boys, Ages 9+, 3 Building Opt",
+   "prix_affiche": 53.17
   },
   {
    "asin": "B0BT8BKJX7",
@@ -1617,14 +1622,14 @@
    "prix_affiche": 11.2
   },
   {
-   "asin": "B0FMS9FNVR",
-   "titre": "LEGO LEGO Botanicals Flowering Cactus 11509 | Building Toys for Girls & Boys, Ages 9+, Artificial Cactus Craft Kit,",
-   "prix_affiche": 35.0
-  },
-  {
    "asin": "B0CV2KSL3V",
    "titre": "LEGO LEGO Botanicals Chrysanthemum Building Set for Adults Ages 18+ - Artificial Flower for Dinner Table Centerpiec",
    "prix_affiche": 31.0
+  },
+  {
+   "asin": "B0FMS9FNVR",
+   "titre": "LEGO LEGO Botanicals Flowering Cactus 11509 | Building Toys for Girls & Boys, Ages 9+, Artificial Cactus Craft Kit,",
+   "prix_affiche": 35.0
   },
   {
    "asin": "B0D1Y23LJ8",
@@ -1692,14 +1697,14 @@
    "prix_affiche": 19.99
   },
   {
-   "asin": "B0G2T2Q1RH",
-   "titre": "LEGO LEGO Festive Gingerbread House 40809 | Christmas Craft & Decoration, Building Toy, Girls & Boys, Ages 10+, San",
-   "prix_affiche": 39.98
-  },
-  {
    "asin": "B0FMS6XW8W",
    "titre": "LEGO LEGO City Tractor 60498 | Building Toys for Boys & Girls, Ages 6+, Pretend Play Tractor Toy, Farmer Minifigure",
    "prix_affiche": 19.98
+  },
+  {
+   "asin": "B0G2T2Q1RH",
+   "titre": "LEGO LEGO Festive Gingerbread House 40809 | Christmas Craft & Decoration, Building Toy, Girls & Boys, Ages 10+, San",
+   "prix_affiche": 39.98
   },
   {
    "asin": "B0DRW8G3WK",
@@ -1715,6 +1720,11 @@
    "asin": "B0DRW654CT",
    "titre": "LEGO LEGO Creator 3 in 1 Haunted Mansion Building Toy for Kids - Halloween Building Blocks & Learning Toy for Girls",
    "prix_affiche": 79.98
+  },
+  {
+   "asin": "B0FMYZ1H2L",
+   "titre": "LEGO LEGO Star Wars Yoda Bust 75438 | Building Sets for Adults, Ages 18+, Collectible Model for Display, Bedroom &",
+   "prix_affiche": 36.39
   },
   {
    "asin": "B0CRHXFQ8P",
@@ -1742,11 +1752,6 @@
    "prix_affiche": 12.0
   },
   {
-   "asin": "B07RX1WPXJ",
-   "titre": "Ravensburger Ravensburger 12867 Disney Frozen 2 - Magic of The Forest - 100 Piece Jigsaw Puzzle for Kids - Every Piece is U",
-   "prix_affiche": 15.5
-  },
-  {
    "asin": "B0DDPJLGK9",
    "titre": "donciety Family Table Game, Geometric Chess Game, Chess Board Game Set, Desktop Interactive Game for Kids Adult Family",
    "prix_affiche": 15.98
@@ -1767,11 +1772,6 @@
    "prix_affiche": 16.69
   },
   {
-   "asin": "B0CFZFXSL5",
-   "titre": "Hasbro Monopoly Deal Card Game | Quick-Playing Card Game | Fun Games for Families and Kids | Ages 8 and Up | 2 to 5 P",
-   "prix_affiche": 6.36
-  },
-  {
    "asin": "B08SYN9W4J",
    "titre": "Nerf Nerf Elite Ace SD-1 Party Pack - 10 Blasters and 20 Official Nerf Elite Darts - Pull-Down Priming Handle, Sigh",
    "prix_affiche": 33.14
@@ -1780,6 +1780,11 @@
    "asin": "B096XK167B",
    "titre": "LUKAT Shooting Game Toy for Kids Age 6-12, Toy Foam Blasters Gun Boys and Girls | Popper Air Toy Guns with Moving Sh",
    "prix_affiche": 39.99
+  },
+  {
+   "asin": "B09YR3BWFT",
+   "titre": "XSHOT XSHOT Skins Dread Foam Dart Blaster (12 Dart) by ZURU x Sonic The Hedgehog Toy Foam Dart Blaster for Kids, Tee",
+   "prix_affiche": 19.6
   },
   {
    "asin": "B0BRYJ615C",
@@ -1815,11 +1820,6 @@
    "asin": "B0CLFPDVZ4",
    "titre": "Paula's Choice Paula's Choice BOOST 10% Azelaic Acid Booster Cream Gel Face Serum, 30 mL | Oil-Free Azelaic Acid Serum with L",
    "prix_affiche": 46.4
-  },
-  {
-   "asin": "B0CXTMJK8T",
-   "titre": "Yupik Yupik Roasted Salted Mixed Deluxe Nuts, 200 g, Kosher, Gluten-free, Non-GMO, Savory Blend of Almonds, Cashews,",
-   "prix_affiche": 7.19
   },
   {
    "asin": "B0G2T3JF5X",
@@ -1870,11 +1870,6 @@
    "asin": "B0FMSBH9FS",
    "titre": "LEGO LEGO Star Wars Siege of Mandalore Battle Pack 75449 | Building Toys for Boys & Girls, Ages 6+, Pretend Play To",
    "prix_affiche": 24.86
-  },
-  {
-   "asin": "B0G2SZQS1C",
-   "titre": "LEGO LEGO Botanicals Rocking Plants 11506 | Building Toys for Girls & Boys, Ages 9+, Decor for Dorm Room or Kids Be",
-   "prix_affiche": 24.99
   },
   {
    "asin": "B09CFP2PHS",
@@ -1967,6 +1962,91 @@
    "prix_affiche": 23.62
   },
   {
+   "asin": "B0CLR8QXKW",
+   "titre": "Columbia Columbia Men's Glennaker Lake II Rain Jacket, Black/City Grey, Large",
+   "prix_affiche": 59.84
+  },
+  {
+   "asin": "B0B75Q388N",
+   "titre": "Dyson Dyson Ball Animal 3 Upright Vacuum",
+   "prix_affiche": 349.99
+  },
+  {
+   "asin": "B0BNLWJ6QJ",
+   "titre": "Kitsch Kitsch Satin Heatless Curler Set, No Heat Damage Styling - Charcoal | Heatless Curls Overnight w/34\" Hair Wave",
+   "prix_affiche": 17.59
+  },
+  {
+   "asin": "B0CDF7GJ4Y",
+   "titre": "Kitsch Kitsch Wrapped Microfiber Hair Towel Wrap for Women, Terracotta, XL Plush | Ultra Absorbent Microfiber Bath To",
+   "prix_affiche": 27.19
+  },
+  {
+   "asin": "B0CWGSP1WY",
+   "titre": "BIODANCE BIODANCE Hydro Cera-nol Real Deep Mask, Hydrogel Mask, Soothing, Moisturising, Nutritious, Korean Skin Care, 3",
+   "prix_affiche": 20.82
+  },
+  {
+   "asin": "B09B2SRGXH",
+   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Designed for Alexa+, Clou",
+   "prix_affiche": 74.99
+  },
+  {
+   "asin": "B0DRW6GDXN",
+   "titre": "LEGO LEGO Wicked Emerald City & Kiamo Ko Castle Building Toy - Elphaba & Glinda Toy Figures, 2 Buildable Playsets,",
+   "prix_affiche": 59.97
+  },
+  {
+   "asin": "B009Q3YX8W",
+   "titre": "Melissa & Doug Melissa & Doug Slice & Bake Christmas Wooden Cookie Play Set | 28 Pieces, 12 Wooden Cookies, 12 Toppings, Cook",
+   "prix_affiche": 23.9
+  },
+  {
+   "asin": "B0F4LV8TC5",
+   "titre": "Melissa & Doug Melissa & Doug Blockables Dinosaur Wooden Building Block Toy Set | 69 Piece Set, 33 Wooden Blocks, Connectors,",
+   "prix_affiche": 35.6
+  },
+  {
+   "asin": "B089KN8G5D",
+   "titre": "Keurig Keurig K-Slim Single Serve K-Cup Pod Coffee Maker, Featuring Simple Push Button Controls And MultiStream Techn",
+   "prix_affiche": 94.98
+  },
+  {
+   "asin": "B0FMS7W6RC",
+   "titre": "LEGO LEGO Marvel Mech Battle: Spider-Man vs. Doc Ock 76338 | Building Toys for Boys & Girls, Ages 6+, Super Hero Me",
+   "prix_affiche": 28.48
+  },
+  {
+   "asin": "B08P286Q26",
+   "titre": "Nerf Franklin Sports NERF Pro Grip Youth Foam Football - Blue + Black | Great First Toy for Backyard Games, Beach D",
+   "prix_affiche": 17.99
+  },
+  {
+   "asin": "B0C2WYC529",
+   "titre": "Starbucks Starbucks by Nespresso Blonde Espresso Roast Nespresso Coffee Capsules, Original Line Compatible, 10 Nespresso",
+   "prix_affiche": 7.47
+  },
+  {
+   "asin": "B07RX1WPXJ",
+   "titre": "Ravensburger Ravensburger 12867 Disney Frozen 2 - Magic of The Forest - 100 Piece Jigsaw Puzzle for Kids - Every Piece is U",
+   "prix_affiche": 15.5
+  },
+  {
+   "asin": "B0CFZFXSL5",
+   "titre": "Hasbro Monopoly Deal Card Game | Quick-Playing Card Game | Fun Games for Families and Kids | Ages 8 and Up | 2 to 5 P",
+   "prix_affiche": 6.36
+  },
+  {
+   "asin": "B0CXTMJK8T",
+   "titre": "Yupik Yupik Roasted Salted Mixed Deluxe Nuts, 200 g, Kosher, Gluten-free, Non-GMO, Savory Blend of Almonds, Cashews,",
+   "prix_affiche": 7.19
+  },
+  {
+   "asin": "B0G2SZQS1C",
+   "titre": "LEGO LEGO Botanicals Rocking Plants 11506 | Building Toys for Girls & Boys, Ages 9+, Decor for Dorm Room or Kids Be",
+   "prix_affiche": 24.99
+  },
+  {
    "asin": "B0CBNKWMVW",
    "titre": "Calvin Klein Calvin Klein Reyna Novelty Satchel, Caramel Combo, One Size, Core Cherub White, One Size",
    "prix_affiche": 113.82
@@ -1975,11 +2055,6 @@
    "asin": "B019D9P4GS",
    "titre": "Clinique Clinique Beyond Perfecting Liquid Lightweight Full Coverage Foundation + Concealer For Dry Combination to Oily",
    "prix_affiche": 32.4
-  },
-  {
-   "asin": "B0GLSK2LRC",
-   "titre": "Conair Conair InfinitiPRO 1 1/4\" Curl Secret Auto Curling Iron, Dual Voltage, Blue | 3 curl directions, Medium to Lon",
-   "prix_affiche": 62.99
   },
   {
    "asin": "B0FSPGSL9K",
@@ -2000,11 +2075,6 @@
    "asin": "B0DDVP2KB4",
    "titre": "Nespresso Nespresso Gran Lattissima Pod Coffee & Espresso Machine Black | By De'Longhi. Hot coffee and milk recipes, fro",
    "prix_affiche": 449.0
-  },
-  {
-   "asin": "B0D6JKTRHP",
-   "titre": "SEGA Sonic X Shadow Generations - Nintendo Switch",
-   "prix_affiche": 39.99
   },
   {
    "asin": "B07JKB2H59",
@@ -2062,11 +2132,6 @@
    "prix_affiche": 70.39
   },
   {
-   "asin": "B09YR3BWFT",
-   "titre": "XSHOT XSHOT Skins Dread Foam Dart Blaster (12 Dart) by ZURU x Sonic The Hedgehog Toy Foam Dart Blaster for Kids, Tee",
-   "prix_affiche": 19.6
-  },
-  {
    "asin": "B0G2F2K8HL",
    "titre": "XSHOT XSHOT Skins Pro Series Longshot 2.0 Blaster (40 Darts) By ZURU | Improved precision tube, full & half-length d",
    "prix_affiche": 44.97
@@ -2080,11 +2145,6 @@
    "asin": "B0BH4RF4JZ",
    "titre": "UGG UGG Women's Classic Ultra Mini Platform Boot Black 8 Medium US",
    "prix_affiche": 97.5
-  },
-  {
-   "asin": "B000BRJBXE",
-   "titre": "Sorel Sorel Women's CARIBOU Boot, Buff, 7 M US | Warm feet in cold and snow, waterproof protection on the go, robust",
-   "prix_affiche": 160.0
   },
   {
    "asin": "B01M4R7D9A",
@@ -2132,11 +2192,6 @@
    "prix_affiche": 127.5
   },
   {
-   "asin": "B0CLRBXSPG",
-   "titre": "Columbia Columbia Men's Watertight II Waterproof Rain Jacket, City Grey, Large",
-   "prix_affiche": 89.99
-  },
-  {
    "asin": "B0G2T43599",
    "titre": "LEGO LEGO Speed Champions Ferrari 499P 77261 | Building Toy for Boys & Girls, Ages 9+, Detailed Toy Car for Kids, P",
    "prix_affiche": 29.99
@@ -2150,11 +2205,6 @@
    "asin": "B07CV5GDGQ",
    "titre": "Muskoka Roastery Coffee Co. Muskoka Roastery Coffee, Black Bear, Whole Bean Coffee, 400g | Dark Roast",
    "prix_affiche": 15.97
-  },
-  {
-   "asin": "B0FMS7PPHV",
-   "titre": "LEGO LEGO Creator 3 in 1 Turtle with a Water Lily Flower 31377 | Building Toys for Girls & Boys, Ages 7+, 3 Buildin",
-   "prix_affiche": 9.86
   },
   {
    "asin": "B00AG37H8Y",
@@ -2295,11 +2345,6 @@
    "asin": "B0CHBMZXMH",
    "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz/530mL, Passion Fruit, BC151PRC | Cordless travel design, BlastBla",
    "prix_affiche": 44.98
-  },
-  {
-   "asin": "B0FMYZ1H2L",
-   "titre": "LEGO LEGO Star Wars Yoda Bust 75438 | Building Sets for Adults, Ages 18+, Collectible Model for Display, Bedroom &",
-   "prix_affiche": 36.39
   },
   {
    "asin": "5604547301",
@@ -2920,11 +2965,6 @@
    "asin": "B0GLQY2196",
    "titre": "Alex and Ani Alex and Ani Horse Rope Textured Charm Bangle, Shiny Silver",
    "prix_affiche": 42.21
-  },
-  {
-   "asin": "B07V25CN6C",
-   "titre": "GUESS Guess Seductive for Women Frag Mist 250 Ml, 250 Milliliters",
-   "prix_affiche": 10.0
   },
   {
    "asin": "B00IWQP2R0",
@@ -11662,11 +11702,6 @@
    "prix_affiche": 12.2
   },
   {
-   "asin": "B0CPJMSNL1",
-   "titre": "grace & stella grace & stella Award Winning Hydrocolloid Patches with Salicylic Acid (Multishape, 36 Count) - Covers with Tea",
-   "prix_affiche": 9.45
-  },
-  {
    "asin": "B0CKD7XJQY",
    "titre": "Shark Shark® SpeedStyle Hair Dryer, RapidGloss Finisher, Ionic, White, HD331C | High-speed wet-to-dry styling, no he",
    "prix_affiche": 149.99
@@ -13395,11 +13430,6 @@
    "asin": "B0D94XYL18",
    "titre": "Hasbro Gaming Operation Electronic Board Game with All-in-One Carrying Case | 2 Ways to Play | Ages 6+ | 1+ Players | 10 Min",
    "prix_affiche": 18.0
-  },
-  {
-   "asin": "B0DSCJ2D77",
-   "titre": "Ms. Rachel Ms. Rachel Rainbow Color Sorter, Electronic Learning Toy, Lights & Sounds | Color Sorter With Lights And Sound",
-   "prix_affiche": 14.27
   },
   {
    "asin": "B08XTKZ5N3",
@@ -15525,11 +15555,6 @@
    "asin": "B0H7GL12N1",
    "titre": "CASCHO Smart Watch for Women with 1.85\" HD Fitness Tracker, Answer/Make Calls,120+ Sports, Heart Rate/SpO2/Sleep Moni",
    "prix_affiche": 29.99
-  },
-  {
-   "asin": "B0G2T3S9RN",
-   "titre": "LEGO LEGO Creator 3 in 1 Music Decor Piano with Cat 31392 | Building Toys for Girls & Boys, Ages 9+, 3 Building Opt",
-   "prix_affiche": 53.17
   },
   {
    "asin": "B0G2T2PLFX",
