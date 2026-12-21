@@ -1,5 +1,5 @@
 {
- "date": "2026-12-20T21:12-04:00",
+ "date": "2026-12-20T21:58-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -27,7 +27,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   22,
+   23,
    [
     "2026-12-17T03:07:19+00:00",
     "2026-12-17T07:52:34+00:00"
@@ -85,8 +85,8 @@
     "2026-11-28T16:54:34+00:00"
    ]
   ],
-  "avant_filtre_date": 131,
-  "apres_filtre_date": 36
+  "avant_filtre_date": 130,
+  "apres_filtre_date": 35
  },
  "items": [
   {
@@ -113,7 +113,7 @@
    "price": 365.0,
    "was": 795.0,
    "votes": 23,
-   "posts": 21,
+   "posts": 22,
    "time": "2026-12-19T04:18:30+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-bulova-lunar-pilot-chronograph-365-2837298/",
    "asin": "B07PGX73WQ",
@@ -700,24 +700,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0BPFRP372.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-trekure-6000a-booster-pack-26800mah-jump-starter-car-battery-2837471/",
-   "title": "TREKURE 6000A Booster Pack, 26800mAh Jump Starter for Car Battery",
-   "price": 77.99,
-   "was": 129.99,
-   "votes": 0,
-   "posts": 0,
-   "time": "2026-12-21T00:51:44+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-trekure-6000a-booster-pack-26800mah-jump-starter-car-battery-2837471/",
-   "asin": "B0FXB1T7F8",
-   "pct": 40,
-   "cat": "plein-air",
-   "link": "https://www.amazon.ca/dp/B0FXB1T7F8?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FXB1T7F8.jpg"
   }
  ]
 }
