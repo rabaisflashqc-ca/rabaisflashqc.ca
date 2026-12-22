@@ -1,10 +1,15 @@
 {
- "genere": "2026-12-22T03:18+00:00",
+ "genere": "2026-12-22T03:29+00:00",
  "produits": [
   {
    "asin": "B07F8ZJ83G",
    "titre": "Clinique Clinique 3-Step Dramatically Different Hydrating Jelly Face Moisturizer With Hyaluronic Acid, 125ml",
    "prix_affiche": 20.4
+  },
+  {
+   "asin": "B0CBT1N8Y7",
+   "titre": "Clinique Clinique Moisture Surge Broad Spectrum SPF 28 Sheer Hydrator Face Moisturizer With Hyaluronic Acid, Aloe Biofe",
+   "prix_affiche": 29.4
   },
   {
    "asin": "B0B729HMJY",
@@ -62,9 +67,9 @@
    "prix_affiche": 78.91
   },
   {
-   "asin": "B0CBNKWMVW",
-   "titre": "Calvin Klein Calvin Klein Reyna Novelty Satchel, Caramel Combo, One Size, Core Cherub White, One Size",
-   "prix_affiche": 113.82
+   "asin": "B0FSF6CKJB",
+   "titre": "Litfun Litfun Fuzzy House Slippers for Women Comfortable Memory Foam Warm Shoes | Fluffy Winter Bedroom Slippers with",
+   "prix_affiche": 29.99
   },
   {
    "asin": "B017SN1OI8",
@@ -92,6 +97,11 @@
    "prix_affiche": 25.99
   },
   {
+   "asin": "B0CKK9JDNL",
+   "titre": "Kate Spade New York kate spade new york AirTag Holder with Gold Ring Clip - City Leopard | Stylish, Anti-Scratch, and Protective C",
+   "prix_affiche": 13.99
+  },
+  {
    "asin": "B0GLSK2LRC",
    "titre": "Conair Conair InfinitiPRO 1 1/4\" Curl Secret Auto Curling Iron, Dual Voltage, Blue | 3 curl directions, Medium to Lon",
    "prix_affiche": 62.99
@@ -107,6 +117,11 @@
    "prix_affiche": 11.99
   },
   {
+   "asin": "B07V25CN6C",
+   "titre": "GUESS Guess Seductive for Women Frag Mist 250 Ml, 250 Milliliters",
+   "prix_affiche": 10.0
+  },
+  {
    "asin": "B01JUUHMG0",
    "titre": "Uriage Uriage Bariéderm-CICA Repair Cream With Copper-Zinc & Hyaluronic Acid, 40ml | Multi-Purpose Cream For Marks, W",
    "prix_affiche": 11.03
@@ -117,9 +132,9 @@
    "prix_affiche": 59.84
   },
   {
-   "asin": "B08BXBCNMQ",
-   "titre": "Samsonite Samsonite Omni 2 Spinner Large, Model Number - 138454-7722, Arctic Silver",
-   "prix_affiche": 181.36
+   "asin": "B0DPRGTS2X",
+   "titre": "UGG W Classic Micro",
+   "prix_affiche": 109.99
   },
   {
    "asin": "B0CPT8W3RV",
@@ -135,11 +150,6 @@
    "asin": "B005H05SXM",
    "titre": "Cuisinart Cuisinart Chef's Classic 11-Piece Stainless Pots and Pans Set | 77-11GC, Stainless Steel cookware with Even-He",
    "prix_affiche": 168.0
-  },
-  {
-   "asin": "B09S4PVZ81",
-   "titre": "Kitsch Kitsch Satin Heatless Curler Set, No Heat Damage Styling - Sunset Tie Dye | Heatless Curls Overnight w/34\" Hai",
-   "prix_affiche": 15.19
   },
   {
    "asin": "B07ZL93X8S",
@@ -175,11 +185,6 @@
    "asin": "B000GHNLN0",
    "titre": "Clinique Clinique True Bronze Blendable Pressed Powder Bronzer | Sun-Kissed Glow + Natural Finish, Sunkissed",
    "prix_affiche": 41.3
-  },
-  {
-   "asin": "B002SPVNKG",
-   "titre": "Clinique Clinique Even Better Makeup Medium Coverage Foundation Broad Spectrum SPF 15 | Evens Skin Tone + Reduces Dark",
-   "prix_affiche": 34.3
   },
   {
    "asin": "B0D9PMVR92",
@@ -232,9 +237,9 @@
    "prix_affiche": 599.99
   },
   {
-   "asin": "B089QGGQGK",
-   "titre": "Kristin Ess Kristin Ess Hair 2 Inch Titanium Soft Bend Curling Iron for Big Blowout Waves + Volume, Smooth, Shiny Curls, L",
-   "prix_affiche": 70.89
+   "asin": "B07Y6TJ4Z1",
+   "titre": "Amazon Basics Amazon Basics Enameled Cast Iron Round Dutch Oven with Lid and Dual Handles, Heavy-Duty, 6-Quart, Matte Navy",
+   "prix_affiche": 68.64
   },
   {
    "asin": "B0CLTKGWQX",
@@ -255,6 +260,11 @@
    "asin": "B0G3KTKJ72",
    "titre": "UGG UGG W COZY, DUSTY ORCHID, 06",
    "prix_affiche": 109.99
+  },
+  {
+   "asin": "B0DPRDX7ZS",
+   "titre": "UGG W Classic Micro",
+   "prix_affiche": 120.07
   },
   {
    "asin": "B089HTQXX4",
@@ -280,11 +290,6 @@
    "asin": "B0DLYLHS8H",
    "titre": "Calvin Klein Calvin Klein Fay Drawstring Adjustable Hobo, Brown/Khaki/Black, One Size",
    "prix_affiche": 85.79
-  },
-  {
-   "asin": "B0DNNZYY7G",
-   "titre": "Sorel Sorel Women's Joan Rhapsody Chelsea Wedge Boot",
-   "prix_affiche": 142.49
   },
   {
    "asin": "B0CLRBFWV2",
@@ -327,11 +332,6 @@
    "prix_affiche": 24.02
   },
   {
-   "asin": "B09MTYV3KZ",
-   "titre": "Kate Spade New York kate spade new york Charmed Life Apple Ring Dish | 3.25 x 3.5 inch, porcelain | jewelry tray, trinket dish for",
-   "prix_affiche": 25.59
-  },
-  {
    "asin": "B000RN6XTW",
    "titre": "Clinique Clinique Happy For Men Eau de Toilette Cologne Spray | Notes of Kaffir Lime + Mandarin, 50ml",
    "prix_affiche": 77.7
@@ -360,6 +360,26 @@
    "asin": "B0GFP4SZML",
    "titre": "Aquaphor Aquaphor Naturally Inspired Lip Repair Stick, Aloe Vera & Shea Butter, 4.8g",
    "prix_affiche": 5.49
+  },
+  {
+   "asin": "B09JVQQ99K",
+   "titre": "Litfun Litfun Fuzzy Slippers for Women Memory Foam Indoor House Shoes | Warm Fluffy Lining, Faux Suede Upper, Cushion",
+   "prix_affiche": 29.99
+  },
+  {
+   "asin": "B0FLD33LV6",
+   "titre": "RockDove RockDove Women's Microsuede Moc Toe Platform Slipper, 9, Chestnut | Cute, Fluffy, Warm, Comfortable, Memory Fo",
+   "prix_affiche": 26.99
+  },
+  {
+   "asin": "B0FCDVQHNJ",
+   "titre": "DREAM PAIRS DREAM PAIRS Women's Platform Slippers Genuine Suede,Chestnut,9 | 1.57-Inch,Comfortable Warm Cozy,Slip On,for F",
+   "prix_affiche": 49.99
+  },
+  {
+   "asin": "B0D6VKCKHW",
+   "titre": "DREAM PAIRS DREAM PAIRS Women's Waterproof Winter Snow Boots,Chestnut,8 | Slip-resistant ,Warm Cozy Fur,Comfortable,Mid Ca",
+   "prix_affiche": 59.99
   },
   {
    "asin": "B0CKK5RC8W",
@@ -427,11 +447,6 @@
    "prix_affiche": 11.16
   },
   {
-   "asin": "B0BVPNQW1C",
-   "titre": "Sacheu Sacheu Lip Liner STAY-N Peel Off Lip Stain, Longwear, p-INKED | Water-resistant, transfer & smudge-proof, lip",
-   "prix_affiche": 14.39
-  },
-  {
    "asin": "B0CCSS9J87",
    "titre": "Kitsch Kitsch Satin Heatless Curler Set, No Heat Damage Styling - Micro Dot | Heatless Curls Overnight w/34\" Hair Wav",
    "prix_affiche": 17.59
@@ -440,6 +455,16 @@
    "asin": "B0D9S3XNNK",
    "titre": "bebealy bebealy Genuine Suede Mini Snow Boots for women, Fuzzy Lined Ankle Boots | Warm Winter Boots with Cushioned, L",
    "prix_affiche": 55.99
+  },
+  {
+   "asin": "B0G3KXNDP7",
+   "titre": "UGG UGG W DISQUETTE HERITAGE, CHESTNUT, 08",
+   "prix_affiche": 139.99
+  },
+  {
+   "asin": "B0B5FLBM17",
+   "titre": "UGG UGG Women's Goldenstar Clog Sneaker, Black, 7",
+   "prix_affiche": 131.99
   },
   {
    "asin": "B0DNWC2PXY",
@@ -572,24 +597,19 @@
    "prix_affiche": 76.49
   },
   {
-   "asin": "B07X6J43HS",
-   "titre": "STAUB STAUB Premium Silicone Multipurpose Serving Spoon for Cookware - Kitchen Utensil, Non-Stick Gadget, Black",
-   "prix_affiche": 15.29
-  },
-  {
    "asin": "B00B05G6H0",
    "titre": "STAUB STAUB Pans 10-Inch Cast Iron Frying Pan - All Cooktops, Pouring Spout, Cherry, 1004415",
    "prix_affiche": 169.99
   },
   {
-   "asin": "B07PX3XGH2",
-   "titre": "ZWILLING ZWILLING Contemporary Steak Cutlery Set 8 Piece, Stainless Steel | High Carbon Stainless Steel, Forged Serrate",
-   "prix_affiche": 110.49
-  },
-  {
    "asin": "B0CBSQ4WK5",
    "titre": "STAUB Staub Ceramique 6 Piece Ceramic Bowl Set in Macaron Colours, Mixed Colours | 400 ml, Stackable, Dishwasher and",
    "prix_affiche": 84.99
+  },
+  {
+   "asin": "B07PX3XGH2",
+   "titre": "ZWILLING ZWILLING Contemporary Steak Cutlery Set 8 Piece, Stainless Steel | High Carbon Stainless Steel, Forged Serrate",
+   "prix_affiche": 110.49
   },
   {
    "asin": "B01EZAA0PU",
@@ -615,6 +635,11 @@
    "asin": "B0D87PKYYK",
    "titre": "Hasbro Gaming Jenga Official Hasbro Games | Digital Die for 6 More Ways to Play | Original Wood Block Game | Stacking Tower",
    "prix_affiche": 9.41
+  },
+  {
+   "asin": "B0FK1PTMTP",
+   "titre": "Barbie Barbie Signature Doll, Miley Cyrus Posable Collectible in Faux Leather Outfit with Hood and Heels",
+   "prix_affiche": 39.0
   },
   {
    "asin": "B0CB4ZF48Z",
@@ -662,11 +687,6 @@
    "prix_affiche": 29.0
   },
   {
-   "asin": "B0C3ZTKRGX",
-   "titre": "TOSY TOSY Flying Disc - 16 Million Colors RGB LEDs, Extremely Bright, Smart Modes, Christmas & Birthday Gift for Te",
-   "prix_affiche": 27.49
-  },
-  {
    "asin": "B08KYF47JC",
    "titre": "Nespresso Nespresso Vertuo Next Pod Coffee & Espresso Machine Matte Black | By Breville. Centrifusion technology, full r",
    "prix_affiche": 113.98
@@ -675,6 +695,11 @@
    "asin": "B0H96FFSY6",
    "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine White Gold | By De'Longhi. Stylish compact one-touc",
    "prix_affiche": 94.49
+  },
+  {
+   "asin": "B0D712DKKD",
+   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Black & Gold | By Breville. Stylish compact one-tou",
+   "prix_affiche": 93.99
   },
   {
    "asin": "B0FJTJQWT5",
@@ -705,11 +730,6 @@
    "asin": "B0CZCB3B6S",
    "titre": "Nespresso Nespresso Vertuo Pop+ Pod Coffee & Espresso Machine Pink | By De'Longhi. Compact one-touch machine, Centrifusi",
    "prix_affiche": 79.0
-  },
-  {
-   "asin": "B0CB6M9J9F",
-   "titre": "Hot Wheels Hot Wheels City Downtown Ice Cream Swirl Playset and Toy Car",
-   "prix_affiche": 9.0
   },
   {
    "asin": "B0DCH8LG5V",
@@ -755,6 +775,11 @@
    "asin": "B0F2GRSBY2",
    "titre": "Shark Shark® PowerPro Plus Cordless Stick Vacuum, Pure Water, IZ377H | HyperVelocity Suction, FloorDetect Technology",
    "prix_affiche": 249.99
+  },
+  {
+   "asin": "B0FK5RPCY5",
+   "titre": "Squishmallows SQDI - Medium Plush (12\" Squishmallows) (Disney Pixar - Zurg) (CP of 6 - SIOC)",
+   "prix_affiche": 16.1
   },
   {
    "asin": "B07S6CGNCY",
@@ -967,11 +992,6 @@
    "prix_affiche": 25.49
   },
   {
-   "asin": "B0FX665XQL",
-   "titre": "Barbie Barbie Mindful Moves Doll in Yoga Clothes with 6 Guided Meditation Audio Clips, Music and Lights, Puppy with 6",
-   "prix_affiche": 21.23
-  },
-  {
    "asin": "B0FQKMQQ21",
    "titre": "Marvel SPD N1 NERF Blaster",
    "prix_affiche": 21.44
@@ -1012,14 +1032,14 @@
    "prix_affiche": 116.98
   },
   {
-   "asin": "B0BLS3QJTX",
-   "titre": "Amazon Amazon Echo Show 8, with Spatial Audio, Smart Home Hub, Designed for Alexa+, Glacier White",
-   "prix_affiche": 129.99
-  },
-  {
    "asin": "B0FSR8WPZ3",
    "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Glacier White and Made for Amazon Wal",
    "prix_affiche": 116.98
+  },
+  {
+   "asin": "B0BLS3QJTX",
+   "titre": "Amazon Amazon Echo Show 8, with Spatial Audio, Smart Home Hub, Designed for Alexa+, Glacier White",
+   "prix_affiche": 129.99
   },
   {
    "asin": "B0FSR8BP92",
@@ -1092,6 +1112,11 @@
    "prix_affiche": 99.99
   },
   {
+   "asin": "B0953DJ39N",
+   "titre": "Ninja Ninja Single-Serve Combo Coffee Maker, K-Cup Pods & Grounds, Black, PB051C | Pods or grounds brewing for flexi",
+   "prix_affiche": 119.99
+  },
+  {
    "asin": "B07TSPB7L6",
    "titre": "Shark Shark® Rocket Pro Cordless Stick Vacuum, IZ140C | Lightweight , Self-Cleaning Brushroll, Green",
    "prix_affiche": 199.99
@@ -1119,7 +1144,7 @@
   {
    "asin": "B0FFTCJR4W",
    "titre": "Hot Wheels Hot Wheels City Shark Chomp Beach Playset and 1:64 Scale Toy Car | 1:64 Scale Die-Cast Vehicle and Track Set,",
-   "prix_affiche": 22.93
+   "prix_affiche": 22.92
   },
   {
    "asin": "B0CS4ZWBXF",
@@ -1142,8 +1167,18 @@
    "prix_affiche": 9.45
   },
   {
+   "asin": "B089KN8G5D",
+   "titre": "Keurig Keurig K-Slim Single Serve K-Cup Pod Coffee Maker, Featuring Simple Push Button Controls And MultiStream Techn",
+   "prix_affiche": 94.98
+  },
+  {
    "asin": "B07S1CNXTS",
    "titre": "Shark Shark Navigator® Pet Pro Upright Vacuum with Self-Cleaning Brushroll, 3XL Capacity, 12ft Extendable Hose, Idea",
+   "prix_affiche": 169.99
+  },
+  {
+   "asin": "B0F75LXJ2Q",
+   "titre": "Amazon Amazon Ember 32\" 2-Series with Fire TV (newest model), HD smart TV with Alexa Remote, fast streaming, Dolby Au",
    "prix_affiche": 169.99
   },
   {
@@ -1155,6 +1190,11 @@
    "asin": "B0DRW73TRY",
    "titre": "LEGO LEGO Ideas Disney Pixar Luxo Jr. - Room Decor and Building Set for Adults - Office and Desk Decor for Women an",
    "prix_affiche": 62.24
+  },
+  {
+   "asin": "B0FMYYFBQ2",
+   "titre": "LEGO LEGO Speed Champions F1 ACADEMY LEGO Race Car 77258 | Building Toys for Boys & Girls, Ages 10+, Toy Race Car f",
+   "prix_affiche": 23.99
   },
   {
    "asin": "B0BQ4GX864",
@@ -1195,11 +1235,6 @@
    "asin": "B0FSLF9YZW",
    "titre": "Ravensburger Ravensburger Terracotta Mansion 1000 Piece Puzzle for Adults",
    "prix_affiche": 20.99
-  },
-  {
-   "asin": "B08C7ZW4BM",
-   "titre": "Refresh Sports Toy Rocket Launcher for Kids: Outdoor Toys Slingshot - Best Gifts for Boys - Fun Gifts for 8 9 10 11 12 13 14",
-   "prix_affiche": 24.97
   },
   {
    "asin": "B000090W81",
@@ -1257,11 +1292,6 @@
    "prix_affiche": 39.98
   },
   {
-   "asin": "B0G1VH82W7",
-   "titre": "Hot Wheels ​Hot Wheels Monster Trucks All-Terrain Great Bite RC | Remote-Control Toy, Drives on Land & in Water, Stunt Wh",
-   "prix_affiche": 56.68
-  },
-  {
    "asin": "B0D2PCM6GH",
    "titre": "Ravensburger Ravensburger My Haven Artist's Shed 1000 Piece Jigsaw Puzzle | Relaxing Puzzle Imagery | Every Piece Unique wi",
    "prix_affiche": 20.99
@@ -1277,19 +1307,14 @@
    "prix_affiche": 7.98
   },
   {
-   "asin": "B01M11KA8E",
-   "titre": "Uriage Uriage Bariéderm-CICA Insulating Repairing Hand Cream, 50ml | Heavy Moisturizer, Nourishing Cream for Hands &",
-   "prix_affiche": 8.16
-  },
-  {
    "asin": "B0CGY3FHDR",
    "titre": "LEGO LEGO Creator 3 in 1 Retro Camera Toy, Transforms from Toy Camera to Retro Video Camera to Retro TV Set, Photog",
    "prix_affiche": 18.03
   },
   {
-   "asin": "B0G27VD9XX",
-   "titre": "Barbie Barbie in the Nutcracker Land of Sweets Nikki Ballerina Doll | Fashion Doll Wearing Ballet Tutus, Including Ca",
-   "prix_affiche": 16.99
+   "asin": "B0FMS9WGSL",
+   "titre": "LEGO LEGO City Fries Food Truck 60488 | Building Toys for Boys & Girls, Ages 5+, Toy Truck for Pretend Play, 2 Mini",
+   "prix_affiche": 17.99
   },
   {
    "asin": "B08HFVTF4M",
@@ -1362,11 +1387,6 @@
    "prix_affiche": 32.11
   },
   {
-   "asin": "B07G14HTBZ",
-   "titre": "Keurig Keurig K-Mini Single Serve K-Cup Pod Coffee Maker, Made from at Least 20% Recycled Plastic, Matte Black",
-   "prix_affiche": 79.99
-  },
-  {
    "asin": "B0G35G3K4J",
    "titre": "Hot Wheels Hot Wheels XL Toy Race or Sports Car, Truck, or Wagon, 1:43 Scale Die-Cast Vehicle, Large-Sized Vehicle for Pl",
    "prix_affiche": 5.2
@@ -1432,11 +1452,6 @@
    "prix_affiche": 26.97
   },
   {
-   "asin": "B08P286Q26",
-   "titre": "Nerf Franklin Sports NERF Pro Grip Youth Foam Football - Blue + Black | Great First Toy for Backyard Games, Beach D",
-   "prix_affiche": 17.99
-  },
-  {
    "asin": "B0G3BC4NXD",
    "titre": "CeraVe CeraVe Skin Renewing Vitamin C Eye Cream with Caffeine, 15mL | Brighten & De-Puff Under Eyes, Hydrating Anti-A",
    "prix_affiche": 28.65
@@ -1467,14 +1482,14 @@
    "prix_affiche": 37.35
   },
   {
-   "asin": "B083Q1S2NV",
-   "titre": "Starbucks STARBUCKS By Nespresso Pike Place Roast Coffee Capsules, 5 Boxes, 265 g",
-   "prix_affiche": 37.35
-  },
-  {
    "asin": "B06XHWQJKN",
    "titre": "Nespresso Nespresso Aeroccino 3 Milk Frother, Hot & Cold Foam, Black | One-touch hot or cold milk froth, hot milk option",
    "prix_affiche": 59.98
+  },
+  {
+   "asin": "B083Q1S2NV",
+   "titre": "Starbucks STARBUCKS By Nespresso Pike Place Roast Coffee Capsules, 5 Boxes, 265 g",
+   "prix_affiche": 37.35
   },
   {
    "asin": "B08DJ8Z3WH",
@@ -1517,6 +1532,11 @@
    "prix_affiche": 53.17
   },
   {
+   "asin": "B0BT8BKJX7",
+   "titre": "Playmobil Playmobil Tactical Unit - Rescue Aircraft",
+   "prix_affiche": 98.47
+  },
+  {
    "asin": "B07XC3JGK6",
    "titre": "Hot Wheels Hot Wheels Mario Kart Set of 4 Die-Cast Toy Cars | Mario Kart Vehicles with Attached Character Drivers, Includ",
    "prix_affiche": 25.2
@@ -1525,11 +1545,6 @@
    "asin": "B088B4SN1C",
    "titre": "Hasbro Nerf Elite 2.0 50-Dart Refill Pack - 50 Official Nerf Elite 2.0 Foam Darts - Compatible with All Nerf Blasters",
    "prix_affiche": 12.97
-  },
-  {
-   "asin": "B0DK7YL4YD",
-   "titre": "Nerf Nerf Pyrostrike Megabow, 42-Inch Bow Fires Arrows Up to 105 Feet, 2 Arrows with Soft Tips, Kids Outdoor Toys &",
-   "prix_affiche": 67.36
   },
   {
    "asin": "B07JDLL4LP",
@@ -1612,14 +1627,14 @@
    "prix_affiche": 143.0
   },
   {
-   "asin": "B0CRHXFQ8P",
-   "titre": "Playmobil Playmobil Advent Calendar: Trip to the Christmas Market",
-   "prix_affiche": 31.78
-  },
-  {
    "asin": "B0D1XZPTQD",
    "titre": "Playmobil PLAYMOBIL Bedroom with Baby Corner",
    "prix_affiche": 39.65
+  },
+  {
+   "asin": "B0CRHXFQ8P",
+   "titre": "Playmobil Playmobil Advent Calendar: Trip to the Christmas Market",
+   "prix_affiche": 31.78
   },
   {
    "asin": "B0FJZ2L5JX",
@@ -1644,7 +1659,7 @@
   {
    "asin": "B0DJ19VGDD",
    "titre": "LEGO LEGO Botanicals Mini Orchid Building Set - Artificial, Fake Orchid for Home Decor, Adults Ages 18+ - Gift for",
-   "prix_affiche": 31.99
+   "prix_affiche": 31.98
   },
   {
    "asin": "B0G2T2Q1RH",
@@ -1664,7 +1679,7 @@
   {
    "asin": "B0CV2HGKDQ",
    "titre": "LEGO LEGO Icons Plum Blossom Building Sets for Adults - Artificial Flower for Dinner Table Centerpiece, Living Room",
-   "prix_affiche": 31.99
+   "prix_affiche": 31.98
   },
   {
    "asin": "B0DRW8G3WK",
@@ -1725,11 +1740,6 @@
    "asin": "B08SYN9W4J",
    "titre": "Nerf Nerf Elite Ace SD-1 Party Pack - 10 Blasters and 20 Official Nerf Elite Darts - Pull-Down Priming Handle, Sigh",
    "prix_affiche": 33.14
-  },
-  {
-   "asin": "B09YR3BWFT",
-   "titre": "XSHOT XSHOT Skins Dread Foam Dart Blaster (12 Dart) by ZURU x Sonic The Hedgehog Toy Foam Dart Blaster for Kids, Tee",
-   "prix_affiche": 19.6
   },
   {
    "asin": "B0BRYJ615C",
@@ -1817,6 +1827,11 @@
    "prix_affiche": 79.86
   },
   {
+   "asin": "B0BN15GCB7",
+   "titre": "Hot Wheels Hot Wheels City Ultimate T-Rex Transporter & 2 Die-Cast Toy Cars​ | Hauler Transforms into Stomping Dino with",
+   "prix_affiche": 91.76
+  },
+  {
    "asin": "B0DL6DHLDM",
    "titre": "Hot Wheels Hot Wheels Monster Trucks Sharks vs. Dinos Dragon Destruction Playset | Includes 1:64 Scale Great Bite and Rag",
    "prix_affiche": 50.95
@@ -1852,11 +1867,6 @@
    "prix_affiche": 25.49
   },
   {
-   "asin": "B016BS5EVO",
-   "titre": "Nerf Dog Nerf Dog VP6808 Squeak Tennis Balls Dog Toy (3 Pack) Medium",
-   "prix_affiche": 6.39
-  },
-  {
    "asin": "B0CGFF2G5V",
    "titre": "Melissa & Doug Melissa & Doug Sticker Wow!™ 24-Page Activity Pad and Sticker Stamper, 300 Stickers, Arts and Crafts Fidget To",
    "prix_affiche": 14.43
@@ -1872,14 +1882,114 @@
    "prix_affiche": 23.62
   },
   {
+   "asin": "B0CBNKWMVW",
+   "titre": "Calvin Klein Calvin Klein Reyna Novelty Satchel, Caramel Combo, One Size, Core Cherub White, One Size",
+   "prix_affiche": 113.82
+  },
+  {
+   "asin": "B08BXBCNMQ",
+   "titre": "Samsonite Samsonite Omni 2 Spinner Large, Model Number - 138454-7722, Arctic Silver",
+   "prix_affiche": 181.36
+  },
+  {
+   "asin": "B09S4PVZ81",
+   "titre": "Kitsch Kitsch Satin Heatless Curler Set, No Heat Damage Styling - Sunset Tie Dye | Heatless Curls Overnight w/34\" Hai",
+   "prix_affiche": 15.19
+  },
+  {
+   "asin": "B002SPVNKG",
+   "titre": "Clinique Clinique Even Better Makeup Medium Coverage Foundation Broad Spectrum SPF 15 | Evens Skin Tone + Reduces Dark",
+   "prix_affiche": 34.3
+  },
+  {
+   "asin": "B089QGGQGK",
+   "titre": "Kristin Ess Kristin Ess Hair 2 Inch Titanium Soft Bend Curling Iron for Big Blowout Waves + Volume, Smooth, Shiny Curls, L",
+   "prix_affiche": 70.89
+  },
+  {
+   "asin": "B0DNNZYY7G",
+   "titre": "Sorel Sorel Women's Joan Rhapsody Chelsea Wedge Boot",
+   "prix_affiche": 142.49
+  },
+  {
+   "asin": "B09MTYV3KZ",
+   "titre": "Kate Spade New York kate spade new york Charmed Life Apple Ring Dish | 3.25 x 3.5 inch, porcelain | jewelry tray, trinket dish for",
+   "prix_affiche": 25.59
+  },
+  {
+   "asin": "B0BVPNQW1C",
+   "titre": "Sacheu Sacheu Lip Liner STAY-N Peel Off Lip Stain, Longwear, p-INKED | Water-resistant, transfer & smudge-proof, lip",
+   "prix_affiche": 14.39
+  },
+  {
+   "asin": "B07X6J43HS",
+   "titre": "STAUB STAUB Premium Silicone Multipurpose Serving Spoon for Cookware - Kitchen Utensil, Non-Stick Gadget, Black",
+   "prix_affiche": 15.29
+  },
+  {
+   "asin": "B0C3ZTKRGX",
+   "titre": "TOSY TOSY Flying Disc - 16 Million Colors RGB LEDs, Extremely Bright, Smart Modes, Christmas & Birthday Gift for Te",
+   "prix_affiche": 27.49
+  },
+  {
+   "asin": "B0CB6M9J9F",
+   "titre": "Hot Wheels Hot Wheels City Downtown Ice Cream Swirl Playset and Toy Car",
+   "prix_affiche": 9.0
+  },
+  {
+   "asin": "B0FX665XQL",
+   "titre": "Barbie Barbie Mindful Moves Doll in Yoga Clothes with 6 Guided Meditation Audio Clips, Music and Lights, Puppy with 6",
+   "prix_affiche": 21.23
+  },
+  {
+   "asin": "B08C7ZW4BM",
+   "titre": "Refresh Sports Toy Rocket Launcher for Kids: Outdoor Toys Slingshot - Best Gifts for Boys - Fun Gifts for 8 9 10 11 12 13 14",
+   "prix_affiche": 24.97
+  },
+  {
+   "asin": "B0G1VH82W7",
+   "titre": "Hot Wheels ​Hot Wheels Monster Trucks All-Terrain Great Bite RC | Remote-Control Toy, Drives on Land & in Water, Stunt Wh",
+   "prix_affiche": 56.68
+  },
+  {
+   "asin": "B01M11KA8E",
+   "titre": "Uriage Uriage Bariéderm-CICA Insulating Repairing Hand Cream, 50ml | Heavy Moisturizer, Nourishing Cream for Hands &",
+   "prix_affiche": 8.16
+  },
+  {
+   "asin": "B0G27VD9XX",
+   "titre": "Barbie Barbie in the Nutcracker Land of Sweets Nikki Ballerina Doll | Fashion Doll Wearing Ballet Tutus, Including Ca",
+   "prix_affiche": 16.99
+  },
+  {
+   "asin": "B07G14HTBZ",
+   "titre": "Keurig Keurig K-Mini Single Serve K-Cup Pod Coffee Maker, Made from at Least 20% Recycled Plastic, Matte Black",
+   "prix_affiche": 79.99
+  },
+  {
+   "asin": "B08P286Q26",
+   "titre": "Nerf Franklin Sports NERF Pro Grip Youth Foam Football - Blue + Black | Great First Toy for Backyard Games, Beach D",
+   "prix_affiche": 17.99
+  },
+  {
+   "asin": "B0DK7YL4YD",
+   "titre": "Nerf Nerf Pyrostrike Megabow, 42-Inch Bow Fires Arrows Up to 105 Feet, 2 Arrows with Soft Tips, Kids Outdoor Toys &",
+   "prix_affiche": 67.36
+  },
+  {
+   "asin": "B09YR3BWFT",
+   "titre": "XSHOT XSHOT Skins Dread Foam Dart Blaster (12 Dart) by ZURU x Sonic The Hedgehog Toy Foam Dart Blaster for Kids, Tee",
+   "prix_affiche": 19.6
+  },
+  {
+   "asin": "B016BS5EVO",
+   "titre": "Nerf Dog Nerf Dog VP6808 Squeak Tennis Balls Dog Toy (3 Pack) Medium",
+   "prix_affiche": 6.39
+  },
+  {
    "asin": "B00AFTTQ8I",
    "titre": "Fossil Fossil Men's FS4813 Grant Stainless Steel Watch with Leather Band",
    "prix_affiche": 150.0
-  },
-  {
-   "asin": "B07Y6TJ4Z1",
-   "titre": "Amazon Basics Amazon Basics Enameled Cast Iron Round Dutch Oven with Lid and Dual Handles, Heavy-Duty, 6-Quart, Matte Navy",
-   "prix_affiche": 68.64
   },
   {
    "asin": "B01M4R7D9A",
@@ -1915,11 +2025,6 @@
    "asin": "B0BDT66J9Y",
    "titre": "Shark Shark® FlexStyle Hair Dryer & Styler, Stone, HD430C | No heat damage, healthy-looking hair, fast drying, 1.25\"",
    "prix_affiche": 249.99
-  },
-  {
-   "asin": "B0FK1PTMTP",
-   "titre": "Barbie Barbie Signature Doll, Miley Cyrus Posable Collectible in Faux Leather Outfit with Hood and Heels",
-   "prix_affiche": 39.0
   },
   {
    "asin": "B0CJVN6QZJ",
@@ -1995,11 +2100,6 @@
    "asin": "B0DRW69H11",
    "titre": "LEGO LEGO Creator 3 in 1 Wild Animals: Majestic Rhino with Birds 31171 | Building Toy for Boys & Girls, Ages 9+, Gi",
    "prix_affiche": 53.95
-  },
-  {
-   "asin": "B0953DJ39N",
-   "titre": "Ninja Ninja Single-Serve Combo Coffee Maker, K-Cup Pods & Grounds, Black, PB051C | Pods or grounds brewing for flexi",
-   "prix_affiche": 119.99
   },
   {
    "asin": "B0CZ6LXL8R",
@@ -2230,16 +2330,6 @@
    "asin": "B07PGGDJSG",
    "titre": "Logitech G Logitech G G923 Racing Wheel and Pedals (Xbox, PC) | TRUEFORCE up to 1000 Hz Force Feedback, Responsive Pedal,",
    "prix_affiche": 349.98
-  },
-  {
-   "asin": "B0CKK9JDNL",
-   "titre": "Kate Spade New York kate spade new york AirTag Holder with Gold Ring Clip - City Leopard | Stylish, Anti-Scratch, and Protective C",
-   "prix_affiche": 13.99
-  },
-  {
-   "asin": "B0D712DKKD",
-   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Black & Gold | By Breville. Stylish compact one-tou",
-   "prix_affiche": 93.99
   },
   {
    "asin": "B0G5QKTYPR",
@@ -2920,11 +3010,6 @@
    "asin": "B072BDNLRZ",
    "titre": "Applied Nutrition Skin revitalization Applied Nutrition Liquid Collagen 4000 Milligram Tubes, 20 Count",
    "prix_affiche": 39.0
-  },
-  {
-   "asin": "B07V25CN6C",
-   "titre": "GUESS Guess Seductive for Women Frag Mist 250 Ml, 250 Milliliters",
-   "prix_affiche": 10.0
   },
   {
    "asin": "B00IWQP2R0",
@@ -5680,11 +5765,6 @@
    "asin": "B0D93L38N5",
    "titre": "Body Glove BODY GLOVE Men’s Slides, Cushioned Slide-on Sandal Slippers with Padded Adjustable Strap (Black, MEN US: 9)",
    "prix_affiche": 39.99
-  },
-  {
-   "asin": "B09JVQQ99K",
-   "titre": "Litfun Litfun Fuzzy Slippers for Women Memory Foam Indoor House Shoes | Warm Fluffy Lining, Faux Suede Upper, Cushion",
-   "prix_affiche": 29.99
   },
   {
    "asin": "B0DWZP933S",
@@ -9237,11 +9317,6 @@
    "prix_affiche": 13.9
   },
   {
-   "asin": "B0FK5RPCY5",
-   "titre": "Squishmallows SQDI - Medium Plush (12\" Squishmallows) (Disney Pixar - Zurg) (CP of 6 - SIOC)",
-   "prix_affiche": 16.1
-  },
-  {
    "asin": "B0FCYTX3CG",
    "titre": "Star Wars Star Wars ActionVerse The Mandalorian 4.5-Inch Action Figure & Accessories, Reusable Accessory Storage Rack, T",
    "prix_affiche": 8.45
@@ -11637,11 +11712,6 @@
    "prix_affiche": 9.45
   },
   {
-   "asin": "B089KN8G5D",
-   "titre": "Keurig Keurig K-Slim Single Serve K-Cup Pod Coffee Maker, Featuring Simple Push Button Controls And MultiStream Techn",
-   "prix_affiche": 94.98
-  },
-  {
    "asin": "B0CKD7XJQY",
    "titre": "Shark Shark® SpeedStyle Hair Dryer, RapidGloss Finisher, Ionic, White, HD331C | High-speed wet-to-dry styling, no he",
    "prix_affiche": 149.99
@@ -11685,11 +11755,6 @@
    "asin": "B0FNGK6JZP",
    "titre": "GoPro GoPro MAX2 - Waterproof 360 + Traditional Action Camera with Touch Screen, Spherical 8K Video, 29MP 360 Photos",
    "prix_affiche": 468.81
-  },
-  {
-   "asin": "B0F75LXJ2Q",
-   "titre": "Amazon Amazon Ember 32\" 2-Series with Fire TV (newest model), HD smart TV with Alexa Remote, fast streaming, Dolby Au",
-   "prix_affiche": 169.99
   },
   {
    "asin": "1542023343",
@@ -13435,11 +13500,6 @@
    "asin": "B0H412VXXK",
    "titre": "CC-Los CC-Los Men's Lightweight Winter Snow Boots Grey Size 9-9.5 | 400 GSM Polar Fleece Lining, Wide Fit, Removable",
    "prix_affiche": 49.99
-  },
-  {
-   "asin": "B0FMS9WGSL",
-   "titre": "LEGO LEGO City Fries Food Truck 60488 | Building Toys for Boys & Girls, Ages 5+, Toy Truck for Pretend Play, 2 Mini",
-   "prix_affiche": 17.99
   },
   {
    "asin": "B0G2T2HZQ4",
@@ -15560,11 +15620,6 @@
    "asin": "B0G2T2PLFX",
    "titre": "LEGO LEGO Marvel Iron Man and His Awesome Friends Ultron vs. Iron Man 11209 | Preschool Building Toys for Boys & Gi",
    "prix_affiche": 21.26
-  },
-  {
-   "asin": "B0BT8BKJX7",
-   "titre": "Playmobil Playmobil Tactical Unit - Rescue Aircraft",
-   "prix_affiche": 98.49
   },
   {
    "asin": "B0BHH1SMG7",
