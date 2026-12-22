@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21T19:00-04:00",
+ "date": "2026-12-21T21:51-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -94,8 +94,8 @@
    "title": "$6.28-Rubik's cube-Amazon-YMMV",
    "price": 6.28,
    "was": 9.97,
-   "votes": 35,
-   "posts": 7,
+   "votes": 46,
+   "posts": 10,
    "time": "2026-12-21T18:22:47+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-6-28-rubiks-cube-amazon-ymmv-2837549/",
    "asin": "B0GGVHS2VJ",
@@ -112,7 +112,7 @@
    "title": "ATL? Kasa Matter Smart Plug KP125MP2, Energy Monitoring, 15A, 2-Pack - $25.99",
    "price": 25.99,
    "was": 39.99,
-   "votes": 30,
+   "votes": 31,
    "posts": 19,
    "time": "2026-12-19T02:23:48+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-atl-kasa-matter-smart-plug-kp125mp2-energy-monitoring-15a-2-pack-25-99-2837289/",
@@ -124,24 +124,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07RCNB2L3.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-bulova-lunar-pilot-chronograph-365-2837298/",
-   "title": "Bulova Lunar Pilot Chronograph $365",
-   "price": 365.0,
-   "was": 795.0,
-   "votes": 25,
-   "posts": 22,
-   "time": "2026-12-19T04:18:30+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-bulova-lunar-pilot-chronograph-365-2837298/",
-   "asin": "B07PGX73WQ",
-   "pct": 54,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B07PGX73WQ?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B07PGX73WQ.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-fantastik-all-purpose-disinfectant-cleaner-spray-3-8l-subscribe-save-5-63-2837482/",
@@ -160,6 +142,24 @@
    "morts": 1,
    "doute": true,
    "img": "/img/p/B00CM29C76.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-bulova-lunar-pilot-chronograph-365-2837298/",
+   "title": "Bulova Lunar Pilot Chronograph $365",
+   "price": 365.0,
+   "was": 795.0,
+   "votes": 24,
+   "posts": 23,
+   "time": "2026-12-19T04:18:30+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-bulova-lunar-pilot-chronograph-365-2837298/",
+   "asin": "B07PGX73WQ",
+   "pct": 54,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B07PGX73WQ?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B07PGX73WQ.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-little-trees-air-fresheners-24-pack-up-57-off-hot-2837287/",
@@ -418,8 +418,8 @@
    "title": "Jamieson Zinc 25 mg Extra Strength 100 Tablets - $4.79 (50% off)",
    "price": 4.79,
    "was": 9.58,
-   "votes": 6,
-   "posts": 7,
+   "votes": 8,
+   "posts": 11,
    "time": "2026-12-21T12:14:30+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-jamieson-zinc-25-mg-extra-strength-100-tablets-4-79-50-off-2837506/",
    "asin": "B000LQJUX6",
@@ -504,6 +504,24 @@
    "img": "/img/p/B09VPBF8NY.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-samsung-40-viewfinity-s8-s85th-5k2k-144hz-hrm-monitor-w-thunderbolt-5-hub-799-99-2837516/",
+   "title": "Samsung 40\" ViewFinity S8 S85TH 5K2K 144Hz HRM Monitor w/ Thunderbolt 5 hub @ $799.99",
+   "price": 799.99,
+   "was": 1499.9,
+   "votes": 3,
+   "posts": 9,
+   "time": "2026-12-21T14:38:46+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-samsung-40-viewfinity-s8-s85th-5k2k-144hz-hrm-monitor-w-thunderbolt-5-hub-799-99-2837516/",
+   "asin": "B0GYQJ4FHH",
+   "pct": 47,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0GYQJ4FHH?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0GYQJ4FHH.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-ninja-foodi-digital-air-fry-oven-8-1-stainless-sale-159-98-259-99-2836904/",
    "title": "Ninja® Foodi Digital Air Fry Oven, 8-in-1, Stainless on sale $159.98($259.99)",
    "price": 159.98,
@@ -520,24 +538,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07SCGY2H6.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-samsung-40-viewfinity-s8-s85th-5k2k-144hz-hrm-monitor-w-thunderbolt-5-hub-799-99-2837516/",
-   "title": "Samsung 40\" ViewFinity S8 S85TH 5K2K 144Hz HRM Monitor w/ Thunderbolt 5 hub @ $799.99",
-   "price": 799.99,
-   "was": 1499.9,
-   "votes": 2,
-   "posts": 7,
-   "time": "2026-12-21T14:38:46+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-samsung-40-viewfinity-s8-s85th-5k2k-144hz-hrm-monitor-w-thunderbolt-5-hub-799-99-2837516/",
-   "asin": "B0GYQJ4FHH",
-   "pct": 47,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0GYQJ4FHH?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0GYQJ4FHH.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-intex-26355eh-rectangular-above-ground-pool-set-689-98-40-off-2836837/",
