@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-23T21:19+00:00",
+ "genere": "2026-12-23T21:30+00:00",
  "produits": [
   {
    "asin": "B00STAYV6C",
@@ -97,11 +97,6 @@
    "prix_affiche": 95.98
   },
   {
-   "asin": "B019HPS6XQ",
-   "titre": "Uriage Uriage Xémose Lipid-Replenishing Cream with Shea butter, 400ml | Moisturizer for Very Dry & Sensitive Skin Pro",
-   "prix_affiche": 21.98
-  },
-  {
    "asin": "B01JUUHMG0",
    "titre": "Uriage Uriage Bariéderm-CICA Repair Cream With Copper-Zinc & Hyaluronic Acid, 40ml | Multi-Purpose Cream For Marks, W",
    "prix_affiche": 11.03
@@ -117,24 +112,14 @@
    "prix_affiche": 99.99
   },
   {
-   "asin": "B08BXBCNMQ",
-   "titre": "Samsonite Samsonite Omni 2 Spinner Large, Model Number - 138454-7722, Arctic Silver",
-   "prix_affiche": 180.8
-  },
-  {
-   "asin": "B0FJSNWNLW",
-   "titre": "grace & stella grace and stella Eye Roller with Cooling Metal Rollerball - Under Eye Cream for Dark Circles - With Caffeine a",
+   "asin": "B0CVBGLZ5S",
+   "titre": "grace & stella grace & stella Under Eye Brightener Balm Stick - Travel Essentials - Caffeine Eye Cream for Dark Circles, Puff",
    "prix_affiche": 9.45
   },
   {
    "asin": "B0CPT8W3RV",
    "titre": "grace & stella grace & stella Under Eye Masks With Retinol - Revitalizing Under Eye Patches for The Wrinkles & Dark Circles -",
    "prix_affiche": 18.95
-  },
-  {
-   "asin": "B0CVBGLZ5S",
-   "titre": "grace & stella grace & stella Under Eye Brightener Balm Stick - Travel Essentials - Caffeine Eye Cream for Dark Circles, Puff",
-   "prix_affiche": 9.45
   },
   {
    "asin": "B0CMS2CBX6",
@@ -452,6 +437,11 @@
    "prix_affiche": 11.16
   },
   {
+   "asin": "B0GGYGFHKD",
+   "titre": "Sacheu Sacheu Lip Liner STAY-N Peel Off Lip Stain, Longwear, Low Key | Water-resistant, transfer & smudge-proof, lip",
+   "prix_affiche": 14.39
+  },
+  {
    "asin": "B0GL22N4GY",
    "titre": "Dr.Reju-All Dr.Reju-All Advanced PDRN Rejuvenating Lip Serum 10ml | Hydrating Lip Balm, Lipozip PDRN for Glowy, Dewy Lips,",
    "prix_affiche": 15.12
@@ -470,11 +460,6 @@
    "asin": "B0CCSS9J87",
    "titre": "Kitsch Kitsch Satin Heatless Curler Set, No Heat Damage Styling - Micro Dot | Heatless Curls Overnight w/34\" Hair Wav",
    "prix_affiche": 17.59
-  },
-  {
-   "asin": "B0C2ZGQ15W",
-   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
-   "prix_affiche": 63.99
   },
   {
    "asin": "B0B5FLLSJ8",
@@ -515,6 +500,11 @@
    "asin": "B099RN4FCW",
    "titre": "Pyunkang Yul PYUNKANG YUL Deep Clear Cleansing Balm 100ml 3.38 Fl.oz.",
    "prix_affiche": 19.19
+  },
+  {
+   "asin": "B08PR1MWBV",
+   "titre": "Aveeno Aveeno Calm + Restore Oat Gel Face Moisturizer for Sensitive Skin, 48g | Oat gel facial moisturizer, lightweig",
+   "prix_affiche": 24.66
   },
   {
    "asin": "B000GI0NGW",
@@ -722,11 +712,6 @@
    "prix_affiche": 74.99
   },
   {
-   "asin": "B0GW9K31LY",
-   "titre": "Bandai Namco Bluey's Happy Snaps: Deluxe Edition | AMAZON EXCLUSIVE - Nintendo Switch",
-   "prix_affiche": 29.99
-  },
-  {
    "asin": "B0F2GRYPD1",
    "titre": "Shark Shark Navigator Robot Vacuum, Self-Empty Base, White, AV2110S | SmartPath LiDAR Navigation, Powerful Suction f",
    "prix_affiche": 299.99
@@ -757,11 +742,6 @@
    "prix_affiche": 28.77
   },
   {
-   "asin": "B0D6JKTRHP",
-   "titre": "SEGA Sonic X Shadow Generations - Nintendo Switch",
-   "prix_affiche": 36.45
-  },
-  {
    "asin": "B0H7CSMXT9",
    "titre": "Ninja Ninja DualZone Air Fryer, 10 qt (9.5 L) Smart, 6-in-1, Grey, DZ950C | DualZone technology with Smart Finish &",
    "prix_affiche": 179.99
@@ -785,11 +765,6 @@
    "asin": "B01AD1TDZ8",
    "titre": "Melissa & Doug Melissa & Doug Sunny Patch Trixie Ladybug Flashlight with Easy-Grip HandleKid Tent Lantern, Toddler Toy Flashl",
    "prix_affiche": 10.66
-  },
-  {
-   "asin": "B0H5YHFTMY",
-   "titre": "Outright Games The Grinch 2 in 1 Game Collection - Nintendo Switch (Amazon Exclusive)",
-   "prix_affiche": 39.99
   },
   {
    "asin": "B01MRX9US8",
@@ -860,11 +835,6 @@
    "asin": "B0FX65C59X",
    "titre": "Barbie Barbie Marilyn Monroe Signature Collectible Doll | Wearing Pink Dress Including Oversized Bow, Doll Sculpted t",
    "prix_affiche": 74.95
-  },
-  {
-   "asin": "B000FGECAI",
-   "titre": "Educational Insights Educational Insights Kanoodle | 3D Brain Teaser Puzzles for Kids, Spatial Puzzle Games for Adults, Teens and K",
-   "prix_affiche": 11.98
   },
   {
    "asin": "B0FML4FZSF",
@@ -1012,16 +982,6 @@
    "prix_affiche": 20.2
   },
   {
-   "asin": "B0H34K6KSD",
-   "titre": "Ubisoft RAYMAN LEGENDS RETOLD LE - Nintendo Switch 2",
-   "prix_affiche": 34.96
-  },
-  {
-   "asin": "B0FQYQ8FLY",
-   "titre": "Nintendo Hades II (CAN Version) - Physical Edition",
-   "prix_affiche": 44.96
-  },
-  {
    "asin": "B0GJ6R749L",
    "titre": "Ninja Ninja® UltraCrush Professional Blender, 1000W, 72oz/2.1L XL pitcher, BP201C | Ice crushing power, Total Crushi",
    "prix_affiche": 89.99
@@ -1032,9 +992,19 @@
    "prix_affiche": 179.99
   },
   {
+   "asin": "B0F4LV8TC5",
+   "titre": "Melissa & Doug Melissa & Doug Blockables Dinosaur Wooden Building Block Toy Set | 69 Piece Set, 33 Wooden Blocks, Connectors,",
+   "prix_affiche": 35.03
+  },
+  {
    "asin": "B00JHDC3OC",
    "titre": "Melissa & Doug Melissa & Doug Day of Glamour Puffy Sticker Activity Book – 196 Reusable Stickers with 10 Pages of Background",
    "prix_affiche": 10.8
+  },
+  {
+   "asin": "B019HPS6XQ",
+   "titre": "Uriage Uriage Xémose Lipid-Replenishing Cream with Shea butter, 400ml | Moisturizer for Very Dry & Sensitive Skin Pro",
+   "prix_affiche": 21.98
   },
   {
    "asin": "B01BD1BP7G",
@@ -1075,11 +1045,6 @@
    "asin": "B00P2SL9YG",
    "titre": "Melissa & Doug Melissa & Doug Disney Minnie Mouse Dress-Up Puzzle, 18 Pieces Mix and Match Outfits, Sorting & Matching Toy wi",
    "prix_affiche": 11.96
-  },
-  {
-   "asin": "B0F4LV8TC5",
-   "titre": "Melissa & Doug Melissa & Doug Blockables Dinosaur Wooden Building Block Toy Set | 69 Piece Set, 33 Wooden Blocks, Connectors,",
-   "prix_affiche": 35.6
   },
   {
    "asin": "B073ZFR8XC",
@@ -1207,14 +1172,14 @@
    "prix_affiche": 169.99
   },
   {
+   "asin": "B0FJSNWNLW",
+   "titre": "grace & stella grace and stella Eye Roller with Cooling Metal Rollerball - Under Eye Cream for Dark Circles - With Caffeine a",
+   "prix_affiche": 9.45
+  },
+  {
    "asin": "B0DRW73TRY",
    "titre": "LEGO LEGO Ideas Disney Pixar Luxo Jr. - Room Decor and Building Set for Adults - Office and Desk Decor for Women an",
    "prix_affiche": 62.24
-  },
-  {
-   "asin": "B0DK7Y2RT1",
-   "titre": "Nerf Nerf Minecraft Sword Dart Blaster, Pull Back Priming, Foam Edge, 8 Nerf N1 Darts, Ages 8+",
-   "prix_affiche": 15.67
   },
   {
    "asin": "B0BQ4GX864",
@@ -1269,11 +1234,6 @@
   {
    "asin": "B0GV123FTN",
    "titre": "Outright Games The Grinch 2: Saving Christmas - Nintendo Switch (Amazon Exclusive)",
-   "prix_affiche": 34.99
-  },
-  {
-   "asin": "B0FXBVGKHT",
-   "titre": "Ubisoft Assassin’s Creed Shadows - Nintendo Switch 2",
    "prix_affiche": 34.99
   },
   {
@@ -1334,11 +1294,6 @@
   {
    "asin": "B0C8VP76Z2",
    "titre": "Nintendo Super Mario Bros.™ Wonder (CAN Version)",
-   "prix_affiche": 59.96
-  },
-  {
-   "asin": "B0F22GKPHP",
-   "titre": "Nintendo Super Mario Party™ Jamboree (CAN Version)",
    "prix_affiche": 59.96
   },
   {
@@ -1587,6 +1542,11 @@
    "prix_affiche": 60.78
   },
   {
+   "asin": "B0BT8BKJX7",
+   "titre": "Playmobil Playmobil Tactical Unit - Rescue Aircraft",
+   "prix_affiche": 98.54
+  },
+  {
    "asin": "B07XC3JGK6",
    "titre": "Hot Wheels Hot Wheels Mario Kart Set of 4 Die-Cast Toy Cars | Mario Kart Vehicles with Attached Character Drivers, Includ",
    "prix_affiche": 25.2
@@ -1617,11 +1577,6 @@
    "prix_affiche": 6.07
   },
   {
-   "asin": "B01B13BJ68",
-   "titre": "Playmobil PLAYMOBIL Take Along School House Playset",
-   "prix_affiche": 45.9
-  },
-  {
    "asin": "B0CB6KT7JH",
    "titre": "Hot Wheels Hot Wheels Barbie RC SUV, Remote-Control Pink Vehicle | Fits 2 Fashion Dolls & Accessories, Includes Stickers",
    "prix_affiche": 19.99
@@ -1632,14 +1587,14 @@
    "prix_affiche": 11.2
   },
   {
-   "asin": "B0GJ6Z9M4D",
-   "titre": "Nintendo Super Mario Bros.™ Wonder Nintendo Switch™ 2 Edition + Meetup in Bellabel Park (CAN Version)",
-   "prix_affiche": 84.96
-  },
-  {
    "asin": "B0GXWXV7N5",
    "titre": "CeraVe CeraVe Intensive Moisturizing Balm, with 5% Hydro-Urea & Shea Butter, 8oz | For Very Dry Skin, 72H Hydration,",
    "prix_affiche": 19.97
+  },
+  {
+   "asin": "B00NATZZAI",
+   "titre": "Yupik Yupik Maple Leaf Hard Candies With Pure Maple Syrup, 1 kg, Individually Wrapped, Made in Canada, Authentic Fla",
+   "prix_affiche": 30.03
   },
   {
    "asin": "B0CV2KSL3V",
@@ -1712,14 +1667,14 @@
    "prix_affiche": 21.44
   },
   {
+   "asin": "B0CRGC48HK",
+   "titre": "Eucerin Eucerin Complete Hydration Sunscreen Spray SPF 50, Water Resistant, 170g",
+   "prix_affiche": 16.5
+  },
+  {
    "asin": "B00NAU4710",
    "titre": "Yupik Yupik Dark Chocolate Covered Raisins, 60% Cacao, 1 kg, Kosher, Dried Raisins Dipped in Rich Dark Chocolate, Sm",
    "prix_affiche": 24.19
-  },
-  {
-   "asin": "B0DJ19VGDD",
-   "titre": "LEGO LEGO Botanicals Mini Orchid Building Set - Artificial, Fake Orchid for Home Decor, Adults Ages 18+ - Gift for",
-   "prix_affiche": 31.98
   },
   {
    "asin": "B0DRW8G3WK",
@@ -1727,14 +1682,14 @@
    "prix_affiche": 63.99
   },
   {
-   "asin": "B0G2T2Q1RH",
-   "titre": "LEGO LEGO Festive Gingerbread House 40809 | Christmas Craft & Decoration, Building Toy, Girls & Boys, Ages 10+, San",
-   "prix_affiche": 39.98
+   "asin": "B0DJ19VGDD",
+   "titre": "LEGO LEGO Botanicals Mini Orchid Building Set - Artificial, Fake Orchid for Home Decor, Adults Ages 18+ - Gift for",
+   "prix_affiche": 31.98
   },
   {
    "asin": "B0DRW6C2RF",
    "titre": "LEGO LEGO Botanicals Happy Plants Building Toy for Kids, Girls, and Boys 9+ - Playroom Decor for Desk or Shelf - Gi",
-   "prix_affiche": 19.98
+   "prix_affiche": 19.99
   },
   {
    "asin": "B0FMS6XW8W",
@@ -1802,11 +1757,6 @@
    "prix_affiche": 76.79
   },
   {
-   "asin": "B0F79Z9V31",
-   "titre": "Ubisoft Star Wars Outlaws Gold Edition - Nintendo Switch 2",
-   "prix_affiche": 39.99
-  },
-  {
    "asin": "B08PR1MXCF",
    "titre": "Aveeno Aveeno Calm + Restore Oat Gel Facial Cleanser for Sensitive Skin, 232mL | With nourishing oat & feverfew, for",
    "prix_affiche": 10.44
@@ -1847,14 +1797,14 @@
    "prix_affiche": 22.99
   },
   {
-   "asin": "B0H3ZNQTZN",
-   "titre": "Atari Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack for Nintendo Switch",
-   "prix_affiche": 44.99
-  },
-  {
    "asin": "B0G2T2FLDJ",
    "titre": "LEGO LEGO Botanicals Woodland Mushrooms 11505 | Building Sets for Adults, Ages 18+, Artificial Plants for Display,",
    "prix_affiche": 94.97
+  },
+  {
+   "asin": "B0G2SZQS1C",
+   "titre": "LEGO LEGO Botanicals Rocking Plants 11506 | Building Toys for Girls & Boys, Ages 9+, Decor for Dorm Room or Kids Be",
+   "prix_affiche": 24.98
   },
   {
    "asin": "B09CFP2PHS",
@@ -1942,14 +1892,89 @@
    "prix_affiche": 7.48
   },
   {
+   "asin": "B08BXBCNMQ",
+   "titre": "Samsonite Samsonite Omni 2 Spinner Large, Model Number - 138454-7722, Arctic Silver",
+   "prix_affiche": 180.8
+  },
+  {
+   "asin": "B0C2ZGQ15W",
+   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
+   "prix_affiche": 63.99
+  },
+  {
+   "asin": "B0GW9K31LY",
+   "titre": "Bandai Namco Bluey's Happy Snaps: Deluxe Edition | AMAZON EXCLUSIVE - Nintendo Switch",
+   "prix_affiche": 29.99
+  },
+  {
+   "asin": "B0D6JKTRHP",
+   "titre": "SEGA Sonic X Shadow Generations - Nintendo Switch",
+   "prix_affiche": 36.45
+  },
+  {
+   "asin": "B0H5YHFTMY",
+   "titre": "Outright Games The Grinch 2 in 1 Game Collection - Nintendo Switch (Amazon Exclusive)",
+   "prix_affiche": 39.99
+  },
+  {
+   "asin": "B000FGECAI",
+   "titre": "Educational Insights Educational Insights Kanoodle | 3D Brain Teaser Puzzles for Kids, Spatial Puzzle Games for Adults, Teens and K",
+   "prix_affiche": 11.98
+  },
+  {
+   "asin": "B0H34K6KSD",
+   "titre": "Ubisoft RAYMAN LEGENDS RETOLD LE - Nintendo Switch 2",
+   "prix_affiche": 34.96
+  },
+  {
+   "asin": "B0FQYQ8FLY",
+   "titre": "Nintendo Hades II (CAN Version) - Physical Edition",
+   "prix_affiche": 44.96
+  },
+  {
+   "asin": "B0DK7Y2RT1",
+   "titre": "Nerf Nerf Minecraft Sword Dart Blaster, Pull Back Priming, Foam Edge, 8 Nerf N1 Darts, Ages 8+",
+   "prix_affiche": 15.67
+  },
+  {
+   "asin": "B0FXBVGKHT",
+   "titre": "Ubisoft Assassin’s Creed Shadows - Nintendo Switch 2",
+   "prix_affiche": 34.99
+  },
+  {
+   "asin": "B0F22GKPHP",
+   "titre": "Nintendo Super Mario Party™ Jamboree (CAN Version)",
+   "prix_affiche": 59.96
+  },
+  {
+   "asin": "B01B13BJ68",
+   "titre": "Playmobil PLAYMOBIL Take Along School House Playset",
+   "prix_affiche": 45.9
+  },
+  {
+   "asin": "B0GJ6Z9M4D",
+   "titre": "Nintendo Super Mario Bros.™ Wonder Nintendo Switch™ 2 Edition + Meetup in Bellabel Park (CAN Version)",
+   "prix_affiche": 84.96
+  },
+  {
+   "asin": "B0G2T2Q1RH",
+   "titre": "LEGO LEGO Festive Gingerbread House 40809 | Christmas Craft & Decoration, Building Toy, Girls & Boys, Ages 10+, San",
+   "prix_affiche": 39.98
+  },
+  {
+   "asin": "B0F79Z9V31",
+   "titre": "Ubisoft Star Wars Outlaws Gold Edition - Nintendo Switch 2",
+   "prix_affiche": 39.99
+  },
+  {
+   "asin": "B0H3ZNQTZN",
+   "titre": "Atari Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack for Nintendo Switch",
+   "prix_affiche": 44.99
+  },
+  {
    "asin": "B0765J9WVH",
    "titre": "Samsonite Samsonite Baseboost Spinner Large Exp., Model Number - 79202-1041, Black",
    "prix_affiche": 184.95
-  },
-  {
-   "asin": "B08PR1MWBV",
-   "titre": "Aveeno Aveeno Calm + Restore Oat Gel Face Moisturizer for Sensitive Skin, 48g | Oat gel facial moisturizer, lightweig",
-   "prix_affiche": 24.66
   },
   {
    "asin": "B0DMWFY3NT",
@@ -1972,19 +1997,9 @@
    "prix_affiche": 149.99
   },
   {
-   "asin": "B0BT8BKJX7",
-   "titre": "Playmobil Playmobil Tactical Unit - Rescue Aircraft",
-   "prix_affiche": 98.54
-  },
-  {
    "asin": "B0G7LMRNJ6",
    "titre": "Playmobil PLAYMOBIL Rabbit Hutch",
    "prix_affiche": 19.39
-  },
-  {
-   "asin": "B0CRGC48HK",
-   "titre": "Eucerin Eucerin Complete Hydration Sunscreen Spray SPF 50, Water Resistant, 170g",
-   "prix_affiche": 16.5
   },
   {
    "asin": "B00E4NNCZO",
