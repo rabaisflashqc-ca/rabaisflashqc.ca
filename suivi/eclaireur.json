@@ -1,52 +1,52 @@
 {
- "date": "2026-12-22T23:16-04:00",
+ "date": "2026-12-23T12:45-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-12-16T04:43:14+00:00",
-    "2026-12-16T07:31:08+00:00"
-   ],
-   [
-    "2026-12-22T21:47:58+00:00",
-    "2026-12-22T21:59:43+00:00"
-   ]
-  ],
-  "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   27,
-   27,
-   [
-    "2026-12-16T05:07:41+00:00",
-    "2026-12-16T14:15:09+00:00"
+    "2026-12-16T23:36:34+00:00",
+    "2026-12-17T03:07:19+00:00"
    ],
    [
     "2026-12-22T22:05:26+00:00",
+    "2026-12-23T14:28:54+00:00"
+   ]
+  ],
+  "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
+   21,
+   21,
+   [
+    "2026-12-17T07:52:34+00:00",
+    "2026-12-17T08:44:03+00:00"
+   ],
+   [
+    "2026-12-22T07:29:03+00:00",
     "2026-12-23T02:31:01+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   18,
+   19,
    [
-    "2026-12-18T13:17:47+00:00",
-    "2026-12-18T13:21:04+00:00"
+    "2026-12-18T13:21:04+00:00",
+    "2026-12-18T14:41:07+00:00"
    ],
    [
-    "2026-12-22T22:05:26+00:00",
-    "2026-12-23T02:31:01+00:00"
+    "2026-12-23T02:31:01+00:00",
+    "2026-12-23T14:28:54+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   32,
+   33,
    [
     "2026-12-15T04:40:34+00:00",
     "2026-12-15T08:44:30+00:00"
    ],
    [
-    "2026-12-18T02:45:01+00:00",
-    "2026-12-18T13:03:06+00:00"
+    "2026-12-18T13:03:06+00:00",
+    "2026-12-18T13:17:47+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
@@ -85,8 +85,8 @@
     "2026-12-03T16:34:37+00:00"
    ]
   ],
-  "avant_filtre_date": 133,
-  "apres_filtre_date": 38
+  "avant_filtre_date": 131,
+  "apres_filtre_date": 36
  },
  "items": [
   {
@@ -94,7 +94,7 @@
    "title": "$6.28-Rubik's cube-Amazon-YMMV",
    "price": 6.28,
    "was": 9.97,
-   "votes": 70,
+   "votes": 71,
    "posts": 13,
    "time": "2026-12-21T18:22:47+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-6-28-rubiks-cube-amazon-ymmv-2837549/",
@@ -124,6 +124,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07RCNB2L3.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-ps5-elden-ring-29-96-2837679/",
+   "title": "(PS5) Elden Ring - $29.96",
+   "price": 29.96,
+   "was": 64.99,
+   "votes": 26,
+   "posts": 17,
+   "time": "2026-12-22T21:47:58+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-ps5-elden-ring-29-96-2837679/",
+   "asin": "B09743F8P6",
+   "pct": 54,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B09743F8P6?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B09743F8P6.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-bulova-lunar-pilot-chronograph-365-2837298/",
@@ -198,24 +216,6 @@
    "img": "/img/p/B00F653LE6.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-ps5-elden-ring-29-96-2837679/",
-   "title": "(PS5) Elden Ring - $29.96",
-   "price": 29.96,
-   "was": 64.99,
-   "votes": 18,
-   "posts": 8,
-   "time": "2026-12-22T21:47:58+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-ps5-elden-ring-29-96-2837679/",
-   "asin": "B09743F8P6",
-   "pct": 54,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B09743F8P6?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B09743F8P6.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-lego-wicked-emerald-city-kiamo-ko-castle-860-pieces-43-off-57-00-2837007/",
    "title": "Lego: Wicked Emerald City & Kiamo Ko Castle 860 pieces at 43% off - $57.00",
    "price": 57.0,
@@ -238,8 +238,8 @@
    "title": "LÄRABAR Peanut Butter Chocolate Chip - 16 Pack - $16.12 (45% off S&S)",
    "price": 9.33,
    "was": 21.99,
-   "votes": 15,
-   "posts": 20,
+   "votes": 14,
+   "posts": 21,
    "time": "2026-12-17T18:31:17+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-laerabar-peanut-butter-chocolate-chip-16-pack-16-12-45-off-s-s-2837099/",
    "asin": "B007ZDMXPK",
@@ -250,6 +250,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B007ZDMXPK.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-30-cuisinart-14-pre-seasoned-flat-bottom-carbon-steel-wok-pan-2837634/",
+   "title": "$30 Cuisinart 14\" Pre-Seasoned flat bottom Carbon Steel Wok Pan",
+   "price": 30.0,
+   "was": 50.0,
+   "votes": 14,
+   "posts": 6,
+   "time": "2026-12-22T12:34:24+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-30-cuisinart-14-pre-seasoned-flat-bottom-carbon-steel-wok-pan-2837634/",
+   "asin": "B0DBJTB4P6",
+   "pct": 40,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0DBJTB4P6?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0DBJTB4P6.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-flying-krypto-hovering-superdog-4-2837063/",
@@ -282,7 +300,7 @@
    "pct": 50,
    "cat": "enfants",
    "link": "https://www.amazon.ca/dp/B0FMS5FSL1?tag=coupdecoeurqc-20",
-   "deja": false,
+   "deja": true,
    "morts": 2,
    "doute": true,
    "img": "/img/p/B0FMS5FSL1.jpg"
@@ -306,22 +324,22 @@
    "img": "/img/p/B0FMS727XH.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-30-cuisinart-14-pre-seasoned-flat-bottom-carbon-steel-wok-pan-2837634/",
-   "title": "$30 Cuisinart 14\" Pre-Seasoned flat bottom Carbon Steel Wok Pan",
-   "price": 30.0,
-   "was": 50.0,
+   "url": "https://forums.redflagdeals.com/amazon-ca-leviton-decora-smart-dimmer-z-wave-switch-white-39-99-2837680/",
+   "title": "Leviton Decora Smart Dimmer Z-Wave switch, white $39.99",
+   "price": 39.99,
+   "was": 65.0,
    "votes": 11,
-   "posts": 6,
-   "time": "2026-12-22T12:34:24+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-30-cuisinart-14-pre-seasoned-flat-bottom-carbon-steel-wok-pan-2837634/",
-   "asin": "B0DBJTB4P6",
-   "pct": 40,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0DBJTB4P6?tag=coupdecoeurqc-20",
+   "posts": 17,
+   "time": "2026-12-22T21:59:43+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-leviton-decora-smart-dimmer-z-wave-switch-white-39-99-2837680/",
+   "asin": "B01AFU1JU4",
+   "pct": 38,
+   "cat": "enfants",
+   "link": "https://www.amazon.ca/dp/B01AFU1JU4?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B0DBJTB4P6.jpg"
+   "img": "/img/p/B01AFU1JU4.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-miele-type-fjm-dust-bag-4-bags-2-filters-2837249/",
@@ -382,7 +400,7 @@
    "title": "Philips Sonicare 4100 Rechargeable Electric Toothbrush, 1 Brush Head, on sale $49.95($84.99)",
    "price": 49.95,
    "was": 84.99,
-   "votes": 9,
+   "votes": 8,
    "posts": 18,
    "time": "2026-12-17T08:54:12+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-philips-sonicare-4100-rechargeable-electric-toothbrush-1-brush-head-sale-49-95-84-99-2837036/",
@@ -396,11 +414,29 @@
    "img": "/img/p/B09LD8PTNJ.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-wurkos-hd03-edc-clipon-flashlight-25-29-2837647/",
+   "title": "Wurkos HD03 EDC Clipon Flashlight - $25.29",
+   "price": 25.29,
+   "was": 45.99,
+   "votes": 8,
+   "posts": 18,
+   "time": "2026-12-22T15:50:47+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-wurkos-hd03-edc-clipon-flashlight-25-29-2837647/",
+   "asin": "B0FFMSL1R2",
+   "pct": 45,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0FFMSL1R2?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FFMSL1R2.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-asus-vivobook-laptop-17-3-c-fhd-intel-core-5-120u-16gb-ram-512gb-ssd-sale-899-1049-99-2837037/",
    "title": "ASUS Vivobook Laptop, 17.3” FHD , Intel Core 5 120U, 16GB RAM, 512GB SSD on sale $899($1049.99)",
    "price": 899.0,
    "was": 1049.9,
-   "votes": 8,
+   "votes": 7,
    "posts": 5,
    "time": "2026-12-17T09:10:37+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-asus-vivobook-laptop-17-3-c-fhd-intel-core-5-120u-16gb-ram-512gb-ssd-sale-899-1049-99-2837037/",
@@ -414,40 +450,22 @@
    "img": "/img/p/B0FK61ZYTK.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-wurkos-hd03-edc-clipon-flashlight-25-29-2837647/",
-   "title": "Wurkos HD03 EDC Clipon Flashlight - $25.29",
-   "price": 25.29,
-   "was": 45.99,
-   "votes": 6,
-   "posts": 15,
-   "time": "2026-12-22T15:50:47+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-wurkos-hd03-edc-clipon-flashlight-25-29-2837647/",
-   "asin": "B0FFMSL1R2",
-   "pct": 45,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0FFMSL1R2?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FFMSL1R2.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-leviton-decora-smart-dimmer-z-wave-switch-white-39-99-2837680/",
-   "title": "Leviton Decora Smart Dimmer Z-Wave switch, white $39.99",
-   "price": 39.99,
-   "was": 65.0,
+   "url": "https://forums.redflagdeals.com/amazon-ca-samsung-40-viewfinity-s8-s85th-5k2k-144hz-hrm-monitor-w-thunderbolt-5-hub-799-99-2837516/",
+   "title": "Samsung 40\" ViewFinity S8 S85TH 5K2K 144Hz HRM Monitor w/ Thunderbolt 5 hub @ $799.99",
+   "price": 799.99,
+   "was": 1499.9,
    "votes": 4,
-   "posts": 7,
-   "time": "2026-12-22T21:59:43+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-leviton-decora-smart-dimmer-z-wave-switch-white-39-99-2837680/",
-   "asin": "B0D2DQXBC2",
-   "pct": 38,
-   "cat": "enfants",
-   "link": "https://www.amazon.ca/dp/B0D2DQXBC2?tag=coupdecoeurqc-20",
+   "posts": 15,
+   "time": "2026-12-21T14:38:46+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-samsung-40-viewfinity-s8-s85th-5k2k-144hz-hrm-monitor-w-thunderbolt-5-hub-799-99-2837516/",
+   "asin": "B0GYQJ4FHH",
+   "pct": 47,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0GYQJ4FHH?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B0D2DQXBC2.jpg"
+   "img": "/img/p/B0GYQJ4FHH.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-naturehike-4-person-instant-camping-tent-139-0-42-2837048/",
@@ -484,42 +502,6 @@
    "morts": 1,
    "doute": true,
    "img": "/img/p/B09VPBF8NY.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-samsung-40-viewfinity-s8-s85th-5k2k-144hz-hrm-monitor-w-thunderbolt-5-hub-799-99-2837516/",
-   "title": "Samsung 40\" ViewFinity S8 S85TH 5K2K 144Hz HRM Monitor w/ Thunderbolt 5 hub @ $799.99",
-   "price": 799.99,
-   "was": 1499.9,
-   "votes": 3,
-   "posts": 11,
-   "time": "2026-12-21T14:38:46+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-samsung-40-viewfinity-s8-s85th-5k2k-144hz-hrm-monitor-w-thunderbolt-5-hub-799-99-2837516/",
-   "asin": "B0GYQJ4FHH",
-   "pct": 47,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0GYQJ4FHH?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0GYQJ4FHH.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-ninja-foodi-digital-air-fry-oven-8-1-stainless-sale-159-98-259-99-2836904/",
-   "title": "Ninja® Foodi Digital Air Fry Oven, 8-in-1, Stainless on sale $159.98($259.99)",
-   "price": 159.98,
-   "was": 259.99,
-   "votes": 2,
-   "posts": 12,
-   "time": "2026-12-16T07:31:08+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-ninja-foodi-digital-air-fry-oven-8-1-stainless-sale-159-98-259-99-2836904/",
-   "asin": "B07SCGY2H6",
-   "pct": 38,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B07SCGY2H6?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B07SCGY2H6.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-timothys-rainforest-espresso-k-cup-coffee-pods-48-count-keurig-coffee-makers-sale-22-12-37-49-2837032/",
@@ -576,22 +558,22 @@
    "img": "/img/p/B01MG8I044.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-philips-google-tv-50-4k-gaming-uhd-144hz-google-tv-hdr10-50pug7674-f6-sale-449-549-2837620/",
-   "title": "Philips Google TV 50\" 4K Gaming UHD 144Hz, Google TV, HDR10 (50PUG7674/F6) on sale $449($549)",
-   "price": 449.0,
-   "was": 549.0,
+   "url": "https://forums.redflagdeals.com/amazon-ca-maxwell-house-house-blend-coffee-certified-compostable-k-cup-coffee-pods-60-pods-25-99-33-off-2837507/",
+   "title": "Maxwell House House Blend Coffee Certified Compostable K-Cup Coffee Pods, 60 Pods $25.99 (33% off)",
+   "price": 25.99,
+   "was": 38.79,
    "votes": 1,
-   "posts": 0,
-   "time": "2026-12-22T06:12:21+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-philips-google-tv-50-4k-gaming-uhd-144hz-google-tv-hdr10-50pug7674-f6-sale-449-549-2837620/",
-   "asin": "B0DFG6HRV1",
-   "pct": 18,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0DFG6HRV1?tag=coupdecoeurqc-20",
+   "posts": 5,
+   "time": "2026-12-21T12:31:58+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-maxwell-house-house-blend-coffee-certified-compostable-k-cup-coffee-pods-60-pods-25-99-33-off-2837507/",
+   "asin": "B089XZ173K",
+   "pct": 33,
+   "cat": "epicerie",
+   "link": "https://www.amazon.ca/dp/B089XZ173K?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B0DFG6HRV1.jpg"
+   "img": "/img/p/B089XZ173K.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-columbia-mens-powder-lite-ii-glovecold-weather-gloves-41-24-25-off-2837650/",
@@ -666,58 +648,40 @@
    "img": "/img/p/B0BPFRP372.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-maxwell-house-house-blend-coffee-certified-compostable-k-cup-coffee-pods-60-pods-25-99-33-off-2837507/",
-   "title": "Maxwell House House Blend Coffee Certified Compostable K-Cup Coffee Pods, 60 Pods $25.99 (33% off)",
-   "price": 25.99,
-   "was": 38.79,
+   "url": "https://forums.redflagdeals.com/amazon-ca-philips-google-tv-50-4k-gaming-uhd-144hz-google-tv-hdr10-50pug7674-f6-sale-449-549-2837620/",
+   "title": "Philips Google TV 50\" 4K Gaming UHD 144Hz, Google TV, HDR10 (50PUG7674/F6) on sale $449($549)",
+   "price": 449.0,
+   "was": 549.0,
    "votes": 0,
-   "posts": 4,
-   "time": "2026-12-21T12:31:58+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-maxwell-house-house-blend-coffee-certified-compostable-k-cup-coffee-pods-60-pods-25-99-33-off-2837507/",
-   "asin": "B089XZ173K",
-   "pct": 33,
-   "cat": "epicerie",
-   "link": "https://www.amazon.ca/dp/B089XZ173K?tag=coupdecoeurqc-20",
+   "posts": 0,
+   "time": "2026-12-22T06:12:21+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-philips-google-tv-50-4k-gaming-uhd-144hz-google-tv-hdr10-50pug7674-f6-sale-449-549-2837620/",
+   "asin": "B0DFG6HRV1",
+   "pct": 18,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0DFG6HRV1?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B089XZ173K.jpg"
+   "img": "/img/p/B0DFG6HRV1.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-hisense-55e6sf-55-e6-series-hi-qled-4k-uhd-smart-fire-tv-2026-sale-397-99-425-99-2837614/",
-   "title": "Hisense 55E6SF - 55\" E6 Series Hi-QLED 4K UHD Smart Fire TV(2026) on sale $397.99($425.99)",
-   "price": 397.99,
-   "was": 425.99,
+   "url": "https://forums.redflagdeals.com/amazon-ca-ninja-hyperheat-i-6-5-qt-pressure-cooker-simpliserve-i-pot-cy-149-98-100-off-2837732/",
+   "title": "Ninja HyperHeat™ 6.5-qt Pressure Cooker with SimpliServe™ Pot​ - $149.98 ($100 off)",
+   "price": 149.98,
+   "was": 249.98,
    "votes": 0,
-   "posts": 2,
-   "time": "2026-12-22T05:00:34+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-hisense-55e6sf-55-e6-series-hi-qled-4k-uhd-smart-fire-tv-2026-sale-397-99-425-99-2837614/",
-   "asin": "B0GH6CDFC2",
-   "pct": 7,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0GH6CDFC2?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0GH6CDFC2.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-samsung-27-inch-odyssey-g5-qhd-va-gaming-monitor-180hz-sale-199-99-349-99-atl-2837618/",
-   "title": "SAMSUNG 27 inch Odyssey G5 QHD VA Gaming Monitor 180Hz on sale $199.99($349.99) ATL",
-   "price": 199.99,
-   "was": 349.99,
-   "votes": 0,
-   "posts": 1,
-   "time": "2026-12-22T05:51:19+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-samsung-27-inch-odyssey-g5-qhd-va-gaming-monitor-180hz-sale-199-99-349-99-atl-2837618/",
-   "asin": "B0HG3JY4YC",
-   "pct": 43,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0HG3JY4YC?tag=coupdecoeurqc-20",
+   "posts": 6,
+   "time": "2026-12-23T14:28:54+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-ninja-hyperheat-i-6-5-qt-pressure-cooker-simpliserve-i-pot-cy-149-98-100-off-2837732/",
+   "asin": "B0GGDQ2ZF8",
+   "pct": 40,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0GGDQ2ZF8?tag=coupdecoeurqc-20",
    "deja": true,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B0HG3JY4YC.jpg"
+   "img": "/img/p/B0GGDQ2ZF8.jpg"
   }
  ]
 }
