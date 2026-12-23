@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23T16:11-04:00",
+ "date": "2026-12-23T17:19-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -9,20 +9,20 @@
     "2026-12-17T03:07:19+00:00"
    ],
    [
-    "2026-12-23T18:17:10+00:00",
-    "2026-12-23T19:31:01+00:00"
+    "2026-12-23T14:28:54+00:00",
+    "2026-12-23T20:47:20+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   23,
-   23,
+   22,
+   22,
    [
     "2026-12-17T07:52:34+00:00",
     "2026-12-17T08:44:03+00:00"
    ],
    [
-    "2026-12-22T07:29:03+00:00",
-    "2026-12-23T02:31:01+00:00"
+    "2026-12-23T02:31:01+00:00",
+    "2026-12-23T19:31:01+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
@@ -33,16 +33,16 @@
     "2026-12-18T18:07:08+00:00"
    ],
    [
-    "2026-12-23T18:17:10+00:00",
-    "2026-12-23T19:31:01+00:00"
+    "2026-12-23T19:31:01+00:00",
+    "2026-12-23T20:47:20+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
    32,
    [
-    "2026-12-15T12:58:12+00:00",
-    "2026-12-15T13:18:59+00:00"
+    "2026-12-15T08:44:30+00:00",
+    "2026-12-15T12:58:12+00:00"
    ],
    [
     "2026-12-18T13:21:04+00:00",
@@ -53,39 +53,39 @@
    44,
    44,
    [
-    "2026-12-10T14:30:03+00:00",
-    "2026-12-10T16:23:25+00:00"
+    "2026-12-10T12:29:33+00:00",
+    "2026-12-10T14:30:03+00:00"
    ],
    [
-    "2026-12-15T04:40:34+00:00",
-    "2026-12-15T08:44:30+00:00"
+    "2026-12-15T04:32:46+00:00",
+    "2026-12-15T04:40:34+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-04T05:22:49+00:00",
-    "2026-12-04T12:23:40+00:00"
+    "2026-12-03T19:17:03+00:00",
+    "2026-12-04T05:22:49+00:00"
    ],
    [
-    "2026-12-10T03:28:29+00:00",
-    "2026-12-10T12:29:33+00:00"
+    "2026-12-10T02:32:33+00:00",
+    "2026-12-10T03:28:29+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-26T19:45:36+00:00",
-    "2026-11-26T19:52:35+00:00"
+    "2026-11-26T03:59:45+00:00",
+    "2026-11-26T19:45:36+00:00"
    ],
    [
-    "2026-12-03T18:47:48+00:00",
-    "2026-12-03T19:17:03+00:00"
+    "2026-12-03T16:34:37+00:00",
+    "2026-12-03T18:47:48+00:00"
    ]
   ],
-  "avant_filtre_date": 130,
+  "avant_filtre_date": 131,
   "apres_filtre_date": 37
  },
  "items": [
@@ -342,6 +342,24 @@
    "img": "/img/p/B0FJB9SWR6.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-miele-type-fjm-dust-bag-4-bags-2-filters-2837249/",
+   "title": "Miele Type FJM,Dust Bag, 4 Bags and 2 Filters",
+   "price": 14.99,
+   "was": 19.99,
+   "votes": 11,
+   "posts": 0,
+   "time": "2026-12-18T21:11:35+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-miele-type-fjm-dust-bag-4-bags-2-filters-2837249/",
+   "asin": "B00UTFZB82",
+   "pct": 25,
+   "cat": "mode",
+   "link": "https://www.amazon.ca/dp/B00UTFZB82?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B00UTFZB82.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-leviton-decora-smart-dimmer-z-wave-switch-white-39-99-2837680/",
    "title": "Leviton Decora Smart Dimmer Z-Wave switch, white $39.99",
    "price": 39.99,
@@ -358,24 +376,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B01AFU1JU4.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-miele-type-fjm-dust-bag-4-bags-2-filters-2837249/",
-   "title": "Miele Type FJM,Dust Bag, 4 Bags and 2 Filters",
-   "price": 14.99,
-   "was": 19.99,
-   "votes": 10,
-   "posts": 0,
-   "time": "2026-12-18T21:11:35+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-miele-type-fjm-dust-bag-4-bags-2-filters-2837249/",
-   "asin": "B00UTFZB82",
-   "pct": 25,
-   "cat": "mode",
-   "link": "https://www.amazon.ca/dp/B00UTFZB82?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B00UTFZB82.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-jamieson-zinc-25-mg-extra-strength-100-tablets-4-79-50-off-2837506/",
@@ -414,6 +414,24 @@
    "img": "/img/p/B09LD8PTNJ.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-wurkos-hd03-edc-clipon-flashlight-25-29-2837647/",
+   "title": "Wurkos HD03 EDC Clipon Flashlight - $25.29",
+   "price": 25.29,
+   "was": 45.99,
+   "votes": 8,
+   "posts": 19,
+   "time": "2026-12-22T15:50:47+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-wurkos-hd03-edc-clipon-flashlight-25-29-2837647/",
+   "asin": "B0FFMSL1R2",
+   "pct": 45,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0FFMSL1R2?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FFMSL1R2.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-asus-vivobook-laptop-17-3-c-fhd-intel-core-5-120u-16gb-ram-512gb-ssd-sale-899-1049-99-2837037/",
    "title": "ASUS Vivobook Laptop, 17.3” FHD , Intel Core 5 120U, 16GB RAM, 512GB SSD on sale $899($1049.99)",
    "price": 899.0,
@@ -430,24 +448,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0FK61ZYTK.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-wurkos-hd03-edc-clipon-flashlight-25-29-2837647/",
-   "title": "Wurkos HD03 EDC Clipon Flashlight - $25.29",
-   "price": 25.29,
-   "was": 45.99,
-   "votes": 7,
-   "posts": 19,
-   "time": "2026-12-22T15:50:47+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-wurkos-hd03-edc-clipon-flashlight-25-29-2837647/",
-   "asin": "B0FFMSL1R2",
-   "pct": 45,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0FFMSL1R2?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FFMSL1R2.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-samsung-40-viewfinity-s8-s85th-5k2k-144hz-hrm-monitor-w-thunderbolt-5-hub-799-99-2837516/",
@@ -592,24 +592,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0CLQLS92W.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-autoutlet-digital-angle-finder-laser-4-side-magnetic-rechargeable-6-99-atl-2837754/",
-   "title": "AUTOUTLET Digital Angle Finder with Laser, 4-Side Magnetic, Rechargeable $6.99 ATL",
-   "price": 6.99,
-   "was": null,
-   "votes": 1,
-   "posts": 7,
-   "time": "2026-12-23T18:17:10+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-autoutlet-digital-angle-finder-laser-4-side-magnetic-rechargeable-6-99-atl-2837754/",
-   "asin": "B0GVCXH826",
-   "pct": null,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0GVCXH826?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 2,
-   "doute": true,
-   "img": "/img/p/B0GVCXH826.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-usb-c-rechargeable-electric-lighter-flexible-neck-7-99-35-off-2837096/",
