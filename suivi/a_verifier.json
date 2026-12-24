@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-24T15:12+00:00",
+ "genere": "2026-12-24T16:02+00:00",
  "produits": [
   {
    "asin": "B00STAYV6C",
@@ -27,14 +27,14 @@
    "prix_affiche": 29.4
   },
   {
-   "asin": "B08MBCXBXK",
-   "titre": "Clinique Clinique For Men Daily Face Moisturizer With Hyaluronic Acid + Glycerin | Anti-Aging, Hydrating + Brightening,",
-   "prix_affiche": 37.8
-  },
-  {
    "asin": "B08LKFTGLJ",
    "titre": "Clinique Clinique Even Better All-Over Full Coverage Concealer + Eraser For Dark Circles | Hydrating, Brightening + Dep",
    "prix_affiche": 25.2
+  },
+  {
+   "asin": "B08MBCXBXK",
+   "titre": "Clinique Clinique For Men Daily Face Moisturizer With Hyaluronic Acid + Glycerin | Anti-Aging, Hydrating + Brightening,",
+   "prix_affiche": 37.8
   },
   {
    "asin": "B000WZAL5M",
@@ -45,6 +45,11 @@
    "asin": "B00TLD7MRG",
    "titre": "Clinique Clinique 3-Step Dramatically Different Moisturizing + Hydrating Face Cream For Dry Skin Types",
    "prix_affiche": 28.8
+  },
+  {
+   "asin": "B004JVW1SA",
+   "titre": "Clinique Clinique Redness Solutions Instant Relief Mineral Pressed Powder Makeup | Redness Correcting + Appropriate for",
+   "prix_affiche": 30.6
   },
   {
    "asin": "B0F933KJVY",
@@ -90,16 +95,6 @@
    "asin": "B0CC2HZ8WL",
    "titre": "d'alba Piedmont d'alba Piedmont Italian White Truffle Intensive Grinding Cream, Volufiline 50,000ppm, elasticity care and nour",
    "prix_affiche": 39.99
-  },
-  {
-   "asin": "B0GLSK2LRC",
-   "titre": "Conair Conair InfinitiPRO 1 1/4\" Curl Secret Auto Curling Iron, Dual Voltage, Blue | 3 curl directions, Medium to Lon",
-   "prix_affiche": 62.99
-  },
-  {
-   "asin": "B07V25CN6C",
-   "titre": "GUESS Guess Seductive for Women Frag Mist 250 Ml, 250 Milliliters",
-   "prix_affiche": 10.0
   },
   {
    "asin": "B0G3KTKJ72",
@@ -202,19 +197,14 @@
    "prix_affiche": 35.7
   },
   {
-   "asin": "B000Q34RLY",
-   "titre": "Clinique Clinique Aromatics Elixir Eau de Parfum Spray | Notes of Bulgarian Rose, Ylang Ylang, Patchouli, Jasmine + Vet",
-   "prix_affiche": 37.8
+   "asin": "B008IBDY74",
+   "titre": "Clinique Clinique Clarifying Lotion 1.0, 1, 2, 3 & 4 | Exfoliating Face Toner with Witch Hazel | 5 Formulas for Every S",
+   "prix_affiche": 33.6
   },
   {
    "asin": "B0016LU1BK",
    "titre": "Clinique Clinique Redness Solutions Soothing Oil Free Face Cream Cleanser with Probiotic Technology | Appropriate for S",
    "prix_affiche": 29.4
-  },
-  {
-   "asin": "B008IBDY74",
-   "titre": "Clinique Clinique Clarifying Lotion 1.0, 1, 2, 3 & 4 | Exfoliating Face Toner with Witch Hazel | 5 Formulas for Every S",
-   "prix_affiche": 33.6
   },
   {
    "asin": "B09FG8TJDD",
@@ -495,6 +485,11 @@
    "asin": "B0D7X5X3QF",
    "titre": "Kitsch Kitsch Exfoliating Gloves – Exfoliating Mitt - 2pc Black & Terracotta | Korean Exfoliating Mit & Deep Exfoliat",
    "prix_affiche": 14.39
+  },
+  {
+   "asin": "B0D5CP2YDB",
+   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
+   "prix_affiche": 63.99
   },
   {
    "asin": "B0CCSS9J87",
@@ -847,11 +842,6 @@
    "prix_affiche": 26.0
   },
   {
-   "asin": "B001L2MD2E",
-   "titre": "Yankee Candle Yankee Candle Large Scented Candle Jar | Sparkling Cinnamon | Premium Plant Soy Wax Blend | 150 Hour Burn Time",
-   "prix_affiche": 19.97
-  },
-  {
    "asin": "B0G67C4NZM",
    "titre": "Amazon Echo Dot Max with Evolux Smart Bulb",
    "prix_affiche": 104.98
@@ -897,14 +887,14 @@
    "prix_affiche": 149.98
   },
   {
-   "asin": "B08YZCCK9C",
-   "titre": "Nespresso Nespresso Lattissima One Pod Coffee & Espresso Machine Shadow Black | By De'Longhi. Hot coffee and milk recipe",
-   "prix_affiche": 289.0
-  },
-  {
    "asin": "B0BXPFSMPL",
    "titre": "Nespresso Nespresso Vertuo Creatista Pod Coffee & Espresso Machine Stainless Steel | By Breville. Hot & iced coffee and",
    "prix_affiche": 599.0
+  },
+  {
+   "asin": "B08YZCCK9C",
+   "titre": "Nespresso Nespresso Lattissima One Pod Coffee & Espresso Machine Shadow Black | By De'Longhi. Hot coffee and milk recipe",
+   "prix_affiche": 289.0
   },
   {
    "asin": "B07KWXWLLK",
@@ -982,11 +972,6 @@
    "prix_affiche": 89.99
   },
   {
-   "asin": "B0HD92WV1L",
-   "titre": "Shark Shark® PowerDetect Speed™ Cordless Vacuum, 60-Minute Runtime, IA1241C | PowerDetect Intelligence senses dirt &",
-   "prix_affiche": 349.99
-  },
-  {
    "asin": "B005KMDV9A",
    "titre": "Shark Shark® Navigator Lift-Away Vacuum, HEPA, Pet Hair, White and Silver, NV356E | Detachable pod for under-furnitu",
    "prix_affiche": 179.99
@@ -1050,11 +1035,6 @@
    "asin": "B00NAU3X38",
    "titre": "Yupik Yupik Milk Chocolate Covered Almonds, 1 kg, Kosher, Whole Nuts, Almonds Dipped in Fine Milk Chocolate, Smooth",
    "prix_affiche": 23.74
-  },
-  {
-   "asin": "B0G7LFGPNG",
-   "titre": "Playmobil PLAYMOBIL Offroad Quad",
-   "prix_affiche": 10.0
   },
   {
    "asin": "B08VDWCZMB",
@@ -1412,11 +1392,6 @@
    "prix_affiche": 37.35
   },
   {
-   "asin": "B0F63ZGHGG",
-   "titre": "Roku Roku® Streaming Stick™ 2025 - HD Roku Streaming Device for TV with Voice Remote - Free & Live TV",
-   "prix_affiche": 29.99
-  },
-  {
    "asin": "B0GMK494ST",
    "titre": "Amazon Amazon Kids Echo Dot (newest model), kid-tuned Alexa, crisp vocals and rich sound, 1 year of Kids+ included, p",
    "prix_affiche": 119.99
@@ -1532,16 +1507,6 @@
    "prix_affiche": 71.0
   },
   {
-   "asin": "B0CRHXFQ8P",
-   "titre": "Playmobil Playmobil Advent Calendar: Trip to the Christmas Market",
-   "prix_affiche": 31.64
-  },
-  {
-   "asin": "B0D1XZPTQD",
-   "titre": "Playmobil PLAYMOBIL Bedroom with Baby Corner",
-   "prix_affiche": 39.63
-  },
-  {
    "asin": "B003FW0YZG",
    "titre": "Hot Wheels Hot Wheels 50-Pack of 1:64 Scale Vehicles (Styles May Vary)​ | Set of 50 Individually Packaged Toy Cars & Truc",
    "prix_affiche": 79.5
@@ -1560,6 +1525,11 @@
    "asin": "B0GSFX6NY1",
    "titre": "Uriage Uriage Cleansing Oil, Face & Body, Derm-Phy, 1 L | Soap-free gel-oil texture with glycerin and Uriage Thermal",
    "prix_affiche": 21.44
+  },
+  {
+   "asin": "B0CRGC48HK",
+   "titre": "Eucerin Eucerin Complete Hydration Sunscreen Spray SPF 50, Water Resistant, 170g",
+   "prix_affiche": 16.5
   },
   {
    "asin": "B00NAU4710",
@@ -1600,6 +1570,11 @@
    "asin": "B0FMS8X45Q",
    "titre": "LEGO LEGO City Police Prisoner Transport Van 60479 | Building Toys for Boys & Girls, Ages 6+, Toy for Pretend Play,",
    "prix_affiche": 19.98
+  },
+  {
+   "asin": "B0CV2HGKDQ",
+   "titre": "LEGO LEGO Icons Plum Blossom Building Sets for Adults - Artificial Flower for Dinner Table Centerpiece, Living Room",
+   "prix_affiche": 31.98
   },
   {
    "asin": "B07YR9T251",
@@ -1677,11 +1652,6 @@
    "prix_affiche": 94.97
   },
   {
-   "asin": "B0FMSBH9FS",
-   "titre": "LEGO LEGO Star Wars Siege of Mandalore Battle Pack 75449 | Building Toys for Boys & Girls, Ages 6+, Pretend Play To",
-   "prix_affiche": 24.86
-  },
-  {
    "asin": "B09QMF7M56",
    "titre": "The World Game Super Skills - English - Action Game for Competitive People - Beat Your Friends at 120 Challenges - Fun Group",
    "prix_affiche": 34.99
@@ -1690,11 +1660,6 @@
    "asin": "B0CBNR2ML6",
    "titre": "Mattel Games Mattel Games UNO Show ‘Em No Mercy Card Game, Ages 7+, 2-6 Players | Includes Extra Cards, Special Rules & Tou",
    "prix_affiche": 12.38
-  },
-  {
-   "asin": "B0G7LPPZFK",
-   "titre": "Playmobil PLAYMOBIL Large Tractor with Potato Harvester",
-   "prix_affiche": 79.52
   },
   {
    "asin": "B0DLHBJ6JW",
@@ -1740,6 +1705,61 @@
    "asin": "B076G76DWY",
    "titre": "Crayola Crayola My First Crayola Palm-Grip Crayons Arts & Crafts (Bilingual) 3 Count (Pack of 1)",
    "prix_affiche": 7.48
+  },
+  {
+   "asin": "B0GLSK2LRC",
+   "titre": "Conair Conair InfinitiPRO 1 1/4\" Curl Secret Auto Curling Iron, Dual Voltage, Blue | 3 curl directions, Medium to Lon",
+   "prix_affiche": 62.99
+  },
+  {
+   "asin": "B07V25CN6C",
+   "titre": "GUESS Guess Seductive for Women Frag Mist 250 Ml, 250 Milliliters",
+   "prix_affiche": 10.0
+  },
+  {
+   "asin": "B000Q34RLY",
+   "titre": "Clinique Clinique Aromatics Elixir Eau de Parfum Spray | Notes of Bulgarian Rose, Ylang Ylang, Patchouli, Jasmine + Vet",
+   "prix_affiche": 37.8
+  },
+  {
+   "asin": "B001L2MD2E",
+   "titre": "Yankee Candle Yankee Candle Large Scented Candle Jar | Sparkling Cinnamon | Premium Plant Soy Wax Blend | 150 Hour Burn Time",
+   "prix_affiche": 19.97
+  },
+  {
+   "asin": "B0HD92WV1L",
+   "titre": "Shark Shark® PowerDetect Speed™ Cordless Vacuum, 60-Minute Runtime, IA1241C | PowerDetect Intelligence senses dirt &",
+   "prix_affiche": 349.99
+  },
+  {
+   "asin": "B0G7LFGPNG",
+   "titre": "Playmobil PLAYMOBIL Offroad Quad",
+   "prix_affiche": 10.0
+  },
+  {
+   "asin": "B0F63ZGHGG",
+   "titre": "Roku Roku® Streaming Stick™ 2025 - HD Roku Streaming Device for TV with Voice Remote - Free & Live TV",
+   "prix_affiche": 29.99
+  },
+  {
+   "asin": "B0CRHXFQ8P",
+   "titre": "Playmobil Playmobil Advent Calendar: Trip to the Christmas Market",
+   "prix_affiche": 31.64
+  },
+  {
+   "asin": "B0D1XZPTQD",
+   "titre": "Playmobil PLAYMOBIL Bedroom with Baby Corner",
+   "prix_affiche": 39.63
+  },
+  {
+   "asin": "B0FMSBH9FS",
+   "titre": "LEGO LEGO Star Wars Siege of Mandalore Battle Pack 75449 | Building Toys for Boys & Girls, Ages 6+, Pretend Play To",
+   "prix_affiche": 24.86
+  },
+  {
+   "asin": "B0G7LPPZFK",
+   "titre": "Playmobil PLAYMOBIL Large Tractor with Potato Harvester",
+   "prix_affiche": 79.52
   },
   {
    "asin": "B0CCWV9FPB",
@@ -2120,11 +2140,6 @@
    "asin": "B0C43LBFZR",
    "titre": "MATKAS MATKAS Korean Retinol Neck Cream for Tightening & Firming Anti Aging 100mL | Neck & Face Moisturizer Retinol C",
    "prix_affiche": 17.99
-  },
-  {
-   "asin": "B004JVW1SA",
-   "titre": "Clinique Clinique Redness Solutions Instant Relief Mineral Pressed Powder Makeup | Redness Correcting + Appropriate for",
-   "prix_affiche": 30.6
   },
   {
    "asin": "B07TQMRB43",
@@ -15642,11 +15657,6 @@
    "prix_affiche": 21.99
   },
   {
-   "asin": "B0CRGC48HK",
-   "titre": "Eucerin Eucerin Complete Hydration Sunscreen Spray SPF 50, Water Resistant, 170g",
-   "prix_affiche": 16.5
-  },
-  {
    "asin": "B0HKYKN8ZY",
    "titre": "Mixa Mixa Panthenol Comfort Anti-Itching Cream | For Very Dry and Atopy-Prone Skin, Babies, Children, and Adults, w",
    "prix_affiche": 14.99
@@ -15935,11 +15945,6 @@
    "asin": "B0FMR2HB73",
    "titre": "SOCICO SOCICO Mens Digital Watch Waterproof LED Light 12/24H Military Style | Large Face, Stopwatch, Alarm, Soft Band",
    "prix_affiche": 18.99
-  },
-  {
-   "asin": "B0CV2HGKDQ",
-   "titre": "LEGO LEGO Icons Plum Blossom Building Sets for Adults - Artificial Flower for Dinner Table Centerpiece, Living Room",
-   "prix_affiche": 31.98
   },
   {
    "asin": "B0FMSBTFR6",
