@@ -1,12 +1,12 @@
 {
- "date": "2026-12-24T12:38-04:00",
+ "date": "2026-12-24T13:28-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-12-17T17:19:33+00:00",
-    "2026-12-17T18:23:12+00:00"
+    "2026-12-17T18:23:12+00:00",
+    "2026-12-17T18:31:17+00:00"
    ],
    [
     "2026-12-24T15:05:28+00:00",
@@ -14,11 +14,11 @@
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   19,
-   19,
+   17,
+   17,
    [
-    "2026-12-17T16:48:55+00:00",
-    "2026-12-18T02:45:01+00:00"
+    "2026-12-18T02:45:01+00:00",
+    "2026-12-18T14:41:07+00:00"
    ],
    [
     "2026-12-24T06:15:50+00:00",
@@ -112,8 +112,8 @@
    "title": "Knipex 87 01 125 Cobra Pliers - $38.95 - 365 day low",
    "price": 38.95,
    "was": 49.94,
-   "votes": 46,
-   "posts": 23,
+   "votes": 48,
+   "posts": 25,
    "time": "2026-12-23T21:31:08+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-knipex-87-01-125-cobra-pliers-38-95-365-day-low-2837774/",
    "asin": "B000X4J2H0",
@@ -418,8 +418,8 @@
    "title": "Jamieson Ultra-Strength Omega-3 900 mg, 75 Count + MORE- $14.89 (26% off)",
    "price": 14.89,
    "was": 20.12,
-   "votes": 5,
-   "posts": 0,
+   "votes": 7,
+   "posts": 1,
    "time": "2026-12-24T15:05:28+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-jamieson-ultra-strength-omega-3-900-mg-75-count-more-14-89-26-off-2837831/",
    "asin": "B0D2G4VZB9",
@@ -466,6 +466,24 @@
    "morts": 1,
    "doute": true,
    "img": "/img/p/B09VPBF8NY.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-knipex-cobra-plier-250mm-10-2837785/",
+   "title": "Knipex Cobra Plier 250mm (10\")",
+   "price": 44.95,
+   "was": 54.28,
+   "votes": 2,
+   "posts": 2,
+   "time": "2026-12-24T01:05:05+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-knipex-cobra-plier-250mm-10-2837785/",
+   "asin": "B000X4J2H0",
+   "pct": 17,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B000X4J2H0?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B000X4J2H0.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-timothys-breakfast-blend-k-cup-pods-48-pack-22-12-41-off-2837214/",
@@ -520,24 +538,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0CLQLS92W.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-knipex-cobra-plier-250mm-10-2837785/",
-   "title": "Knipex Cobra Plier 250mm (10\")",
-   "price": 44.95,
-   "was": 54.28,
-   "votes": 1,
-   "posts": 2,
-   "time": "2026-12-24T01:05:05+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-knipex-cobra-plier-250mm-10-2837785/",
-   "asin": "B000X4J2H0",
-   "pct": 17,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B000X4J2H0?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B000X4J2H0.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-usb-c-rechargeable-electric-lighter-flexible-neck-7-99-35-off-2837096/",
