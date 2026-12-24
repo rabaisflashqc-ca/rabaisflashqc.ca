@@ -1,11 +1,6 @@
 {
- "genere": "2026-12-24T23:05+00:00",
+ "genere": "2026-12-24T23:42+00:00",
  "produits": [
-  {
-   "asin": "B0C9VVP2TL",
-   "titre": "UGG UGG Women's Classic Ultra Mini Platform Fashion Boot, Sand,7",
-   "prix_affiche": 97.5
-  },
   {
    "asin": "B00STAYV6C",
    "titre": "Fossil Fossil Men's Grant Quartz Stainless Steel and Leather Chronograph Watch, Color: Black, Navy (Model: FS5061)",
@@ -27,19 +22,14 @@
    "prix_affiche": 21.6
   },
   {
-   "asin": "B002SPVA9K",
-   "titre": "Clinique Clinique Even Better Makeup Medium Coverage Foundation Broad Spectrum SPF 15 | Evens Skin Tone + Reduces Dark",
-   "prix_affiche": 29.4
+   "asin": "B000WZAL5M",
+   "titre": "Clinique Clinique 3-Step Dramatically Different Moisturizing Oil Free Gel For Combination Oily to Oily Skin Types, 50ml",
+   "prix_affiche": 15.0
   },
   {
    "asin": "B08LKFTGLJ",
    "titre": "Clinique Clinique Even Better All-Over Full Coverage Concealer + Eraser For Dark Circles | Hydrating, Brightening + Dep",
    "prix_affiche": 25.2
-  },
-  {
-   "asin": "B000WZAL5M",
-   "titre": "Clinique Clinique 3-Step Dramatically Different Moisturizing Oil Free Gel For Combination Oily to Oily Skin Types, 50ml",
-   "prix_affiche": 15.0
   },
   {
    "asin": "B08MBCXBXK",
@@ -50,11 +40,6 @@
    "asin": "B00TLD7MRG",
    "titre": "Clinique Clinique 3-Step Dramatically Different Moisturizing + Hydrating Face Cream For Dry Skin Types",
    "prix_affiche": 28.8
-  },
-  {
-   "asin": "B004JVW1SA",
-   "titre": "Clinique Clinique Redness Solutions Instant Relief Mineral Pressed Powder Makeup | Redness Correcting + Appropriate for",
-   "prix_affiche": 30.6
   },
   {
    "asin": "B0F933KJVY",
@@ -97,19 +82,14 @@
    "prix_affiche": 39.99
   },
   {
-   "asin": "B0GLSK2LRC",
-   "titre": "Conair Conair InfinitiPRO 1 1/4\" Curl Secret Auto Curling Iron, Dual Voltage, Blue | 3 curl directions, Medium to Lon",
-   "prix_affiche": 62.99
-  },
-  {
    "asin": "B0G3KTKJ72",
    "titre": "UGG UGG W COZY, DUSTY ORCHID, 06",
    "prix_affiche": 95.98
   },
   {
-   "asin": "B0FJLNLKSJ",
-   "titre": "d'alba Piedmont d'Alba White Truffle Intensive The Real Eye Patch (68 Patches), Under Eye Care, Hydrating, Revitalizing, De-pu",
-   "prix_affiche": 27.99
+   "asin": "B01JUUHMG0",
+   "titre": "Uriage Uriage Bariéderm-CICA Repair Cream With Copper-Zinc & Hyaluronic Acid, 40ml | Multi-Purpose Cream For Marks, W",
+   "prix_affiche": 11.03
   },
   {
    "asin": "B0DPJHBY4H",
@@ -127,11 +107,6 @@
    "prix_affiche": 21.0
   },
   {
-   "asin": "B0FJSNWNLW",
-   "titre": "grace & stella grace and stella Eye Roller with Cooling Metal Rollerball - Under Eye Cream for Dark Circles - With Caffeine a",
-   "prix_affiche": 9.45
-  },
-  {
    "asin": "B0CVBGLZ5S",
    "titre": "grace & stella grace & stella Under Eye Brightener Balm Stick - Travel Essentials - Caffeine Eye Cream for Dark Circles, Puff",
    "prix_affiche": 9.45
@@ -142,14 +117,19 @@
    "prix_affiche": 18.95
   },
   {
-   "asin": "B0CMS2CBX6",
-   "titre": "Sorel Sorel Women's Tivoli V Waterproof Winter Boot | Snow Boots",
-   "prix_affiche": 135.9
-  },
-  {
    "asin": "B00H2ZDX00",
    "titre": "Fossil Fossil Men's FS4867 Dean Chronograph Stainless Steel Watch - Gold-Tone",
    "prix_affiche": 187.51
+  },
+  {
+   "asin": "B09S4PVZ81",
+   "titre": "Kitsch Kitsch Satin Heatless Curler Set, No Heat Damage Styling - Sunset Tie Dye | Heatless Curls Overnight w/34\" Hai",
+   "prix_affiche": 15.19
+  },
+  {
+   "asin": "B07ZL93X8S",
+   "titre": "Conair Conair Curling Iron, Double-Ceramic, Clamp-Free, 1\", White/Rose Gold | Hair curler curling wand with instant h",
+   "prix_affiche": 17.31
   },
   {
    "asin": "B0GT8M7C12",
@@ -182,14 +162,14 @@
    "prix_affiche": 33.6
   },
   {
-   "asin": "B091482YD7",
-   "titre": "Clinique Clinique Moisture Surge 100H Auto-Replenishing Hydrator Oil Free Face Moisturizer With Hyaluronic Acid For All",
-   "prix_affiche": 43.4
-  },
-  {
    "asin": "B004ZJQ5E2",
    "titre": "Clinique Clinique All About Clean Liquid Facial Soap Mild | Gentle Face Cleanser For Dry Combination Skin | Type 2 Face",
    "prix_affiche": 26.6
+  },
+  {
+   "asin": "B091482YD7",
+   "titre": "Clinique Clinique Moisture Surge 100H Auto-Replenishing Hydrator Oil Free Face Moisturizer With Hyaluronic Acid For All",
+   "prix_affiche": 43.4
   },
   {
    "asin": "B005FD707S",
@@ -205,6 +185,11 @@
    "asin": "B000UJHB4Y",
    "titre": "Clinique Clinique All About Eyes Rich Eye Cream For Dark Circles With Hyaluronic Acid | Hydrating, Brightening + Depuff",
    "prix_affiche": 35.7
+  },
+  {
+   "asin": "B008IBDY74",
+   "titre": "Clinique Clinique Clarifying Lotion 1.0, 1, 2, 3 & 4 | Exfoliating Face Toner with Witch Hazel | 5 Formulas for Every S",
+   "prix_affiche": 33.6
   },
   {
    "asin": "B0016LU1BK",
@@ -267,6 +252,11 @@
    "prix_affiche": 599.99
   },
   {
+   "asin": "B01DZ7C502",
+   "titre": "grace & stella grace & stella Award Winning Under Eye Mask - Gifts for Her - Birthday Gifts for Women - Gel Eye Patches for D",
+   "prix_affiche": 19.95
+  },
+  {
    "asin": "B01M4MCUAF",
    "titre": "TruSkin TruSkin Vitamin C Serum For Face – Anti Aging Formula with Vitamin C, Hyaluronic Acid, Vitamin E – Brightening",
    "prix_affiche": 24.99
@@ -280,11 +270,6 @@
    "asin": "B0CLSDYFS3",
    "titre": "Columbia Columbia Men's Tipton Peak III Insulated Jacket, Black, 4X Tall",
    "prix_affiche": 152.51
-  },
-  {
-   "asin": "B01DZ7C502",
-   "titre": "grace & stella grace & stella Award Winning Under Eye Mask - Gifts for Her - Birthday Gifts for Women - Gel Eye Patches for D",
-   "prix_affiche": 19.95
   },
   {
    "asin": "B0859BS5ZP",
@@ -347,14 +332,14 @@
    "prix_affiche": 599.99
   },
   {
-   "asin": "B0HDVZK5KP",
-   "titre": "Dyson Dyson Special Edition Supersonic Nural Hair Dryer Plum Copper | Dyson Supersonic Nural™ hair dryer in Plum and",
+   "asin": "B0DMXJPM4T",
+   "titre": "Dyson Dyson Supersonic Nural | Dyson Nural hair dryer with intelligent sensor technology in Ceramic pink",
    "prix_affiche": 449.99
   },
   {
-   "asin": "B0HDVVDGZW",
-   "titre": "Dyson Limited edition Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Plum and Copper",
-   "prix_affiche": 599.99
+   "asin": "B0HDVZK5KP",
+   "titre": "Dyson Dyson Special Edition Supersonic Nural Hair Dryer Plum Copper | Dyson Supersonic Nural™ hair dryer in Plum and",
+   "prix_affiche": 449.99
   },
   {
    "asin": "B0FV13BPYQ",
@@ -395,11 +380,6 @@
    "asin": "B0CKK5RC8W",
    "titre": "Samsonite Samsonite Freeform Spinner Large Exp., Model Number - 88384-1598, Navy Blue",
    "prix_affiche": 230.39
-  },
-  {
-   "asin": "B0HDW41TZ7",
-   "titre": "Dyson Limited edition Dyson Airstrait™ straightener in Plum and Copper | Hair Straightener",
-   "prix_affiche": 549.99
   },
   {
    "asin": "B0CJH3R48Z",
@@ -452,11 +432,6 @@
    "prix_affiche": 11.19
   },
   {
-   "asin": "B0GZT6FLDF",
-   "titre": "Dr.Reju-All Dr.Reju-All Advanced PDRN Hair Density Scalp Serum 15ml | Healtheir Scalp & Strong Roots, Korean Hair Care, Ro",
-   "prix_affiche": 23.92
-  },
-  {
    "asin": "B0DWY24SK4",
    "titre": "Kitsch Kitsch Wrapped Microfiber Hair Towel Wrap for Women, Cherry, XL Plush | Ultra Absorbent Microfiber Bath Towel",
    "prix_affiche": 28.79
@@ -507,14 +482,24 @@
    "prix_affiche": 14.39
   },
   {
-   "asin": "B0D5CP2YDB",
-   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
-   "prix_affiche": 63.99
+   "asin": "B0D7X5X3QF",
+   "titre": "Kitsch Kitsch Exfoliating Gloves – Exfoliating Mitt - 2pc Black & Terracotta | Korean Exfoliating Mit & Deep Exfoliat",
+   "prix_affiche": 14.39
+  },
+  {
+   "asin": "B095PX7DLN",
+   "titre": "Victoria's Secret Victoria's Secret Pure Seduction Mini Fragrance Duo Gift Set",
+   "prix_affiche": 21.55
   },
   {
    "asin": "B0CCSS9J87",
    "titre": "Kitsch Kitsch Satin Heatless Curler Set, No Heat Damage Styling - Micro Dot | Heatless Curls Overnight w/34\" Hair Wav",
    "prix_affiche": 17.59
+  },
+  {
+   "asin": "B0B5FLLSJ8",
+   "titre": "UGG UGG Women's Goldenstar Clog Sneaker, Black, 8",
+   "prix_affiche": 131.99
   },
   {
    "asin": "B0D9S3XNNK",
@@ -547,11 +532,6 @@
    "prix_affiche": 19.19
   },
   {
-   "asin": "B08PR1MWBV",
-   "titre": "Aveeno Aveeno Calm + Restore Oat Gel Face Moisturizer for Sensitive Skin, 48g | Oat gel facial moisturizer, lightweig",
-   "prix_affiche": 24.66
-  },
-  {
    "asin": "B08V3LRCWZ",
    "titre": "Joico Joico Heat Hero Glossing Thermal Protector, Heat Protectant Spray, 180mL | For Most Hair Types, Protect Agains",
    "prix_affiche": 22.94
@@ -565,6 +545,11 @@
    "asin": "B07BH28VBB",
    "titre": "Elemis ELEMIS Dynamic Resurfacing Pads Skin Smoothing Pads 60 Count | Daily exfoliating pads for face. Dual textured",
    "prix_affiche": 73.59
+  },
+  {
+   "asin": "B0GMBTH88B",
+   "titre": "Native Native Hydrating Facial Moisturizer for dry skin, Silicone Free, Fragrance Free, with Vitamin B3 and Shea Butt",
+   "prix_affiche": 15.28
   },
   {
    "asin": "B01M72UU6B",
@@ -672,11 +657,6 @@
    "prix_affiche": 27.99
   },
   {
-   "asin": "B0GSGVR56C",
-   "titre": "Playmobil PLAYMOBIL Christmas Ornament: Classic",
-   "prix_affiche": 7.0
-  },
-  {
    "asin": "B0CB4ZF48Z",
    "titre": "Nespresso Nespresso Vertuo Next Pod Coffee & Espresso Machine Glossy Black | By De'Longhi. Centrifusion technology, full",
    "prix_affiche": 99.0
@@ -712,14 +692,14 @@
    "prix_affiche": 69.99
   },
   {
+   "asin": "B0GSGVR56C",
+   "titre": "Playmobil PLAYMOBIL Christmas Ornament: Classic",
+   "prix_affiche": 7.0
+  },
+  {
    "asin": "B09KJW7D6J",
    "titre": "Amazon Amazon Echo Show 5 Kids (newest model), Designed for kids, with parental controls, Designed for Alexa+, Galaxy",
    "prix_affiche": 74.99
-  },
-  {
-   "asin": "B0G3Q82PQF",
-   "titre": "Mattel Brick Shop Mattel Brick Shop Hot Wheels Lamborghini Miura P400 SV Building Toy Kit | 1523 Pieces, Realistic Details, Cust",
-   "prix_affiche": 98.99
   },
   {
    "asin": "B08KYF47JC",
@@ -882,6 +862,11 @@
    "prix_affiche": 101.98
   },
   {
+   "asin": "B0FMYXQVSQ",
+   "titre": "LEGO LEGO Pokémon Eevee 72151 | Building Sets for Adults, Ages 18+, Collectible Model for Display, Bedroom & Book S",
+   "prix_affiche": 49.99
+  },
+  {
    "asin": "B08QW6RBBX",
    "titre": "Shark Shark® Rocket® Corded Stick Vacuum, Self-Clean, Blue/Silver, HV343AMZ | No Hair wrap, pet Hair Pickup, Lightwe",
    "prix_affiche": 149.99
@@ -922,6 +907,11 @@
    "prix_affiche": 214.99
   },
   {
+   "asin": "B0BN67YC4Q",
+   "titre": "JoJowell JoJowell Shower Steamers Aromatherapy 18 Pack - Birthday Gifts for Women | Valentines Day Gift for Her Him,Sel",
+   "prix_affiche": 23.98
+  },
+  {
    "asin": "B08QX4Y1QG",
    "titre": "Aveeno Aveeno Protect & Hydrate Face Sunscreen Lotion SPF 50 - Broad Spectrum UVA/UVB Protection with Oat Formula - W",
    "prix_affiche": 10.0
@@ -950,6 +940,11 @@
    "asin": "B07SCGY2H6",
    "titre": "Ninja Ninja® Foodi Digital Air Fry Oven, 8-in-1, Stainless, SP101C | Digital Crisp Control Technology, 1800-watt pow",
    "prix_affiche": 159.98
+  },
+  {
+   "asin": "B0FB59FN5M",
+   "titre": "Shark Shark® PowerPro Reveal Plus Cordless Vacuum, Pet Hair, IZ376H | HyperVelocity Suction, Dirt-Reveal Technology,",
+   "prix_affiche": 249.99
   },
   {
    "asin": "B0D4RB3RQN",
@@ -1027,6 +1022,11 @@
    "prix_affiche": 116.98
   },
   {
+   "asin": "B0BLS3Y632",
+   "titre": "Amazon Amazon Echo Show 8 (3rd gen, 2024 release), with Spatial Audio, Smart Home Hub, Designed for Alexa+, Charcoal",
+   "prix_affiche": 129.99
+  },
+  {
    "asin": "B0FSR8WPZ3",
    "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Glacier White and Made for Amazon Wal",
    "prix_affiche": 116.98
@@ -1037,9 +1037,9 @@
    "prix_affiche": 116.98
   },
   {
-   "asin": "B0BLS3Y632",
-   "titre": "Amazon Amazon Echo Show 8 (3rd gen, 2024 release), with Spatial Audio, Smart Home Hub, Designed for Alexa+, Charcoal",
-   "prix_affiche": 129.99
+   "asin": "B0G44VR6QG",
+   "titre": "Ninja Ninja® French Door Premier Air Fryer Oven, 5 qt (4.7 L), FO101C | Largest French door capacity, 5 qt (4.7 L) b",
+   "prix_affiche": 249.98
   },
   {
    "asin": "B073ZFR8XC",
@@ -1112,9 +1112,19 @@
    "prix_affiche": 9.45
   },
   {
+   "asin": "B089KN8G5D",
+   "titre": "Keurig Keurig K-Slim Single Serve K-Cup Pod Coffee Maker, Featuring Simple Push Button Controls And MultiStream Techn",
+   "prix_affiche": 94.98
+  },
+  {
    "asin": "B07S1CNXTS",
    "titre": "Shark Shark Navigator® Pet Pro Upright Vacuum with Self-Cleaning Brushroll, 3XL Capacity, 12ft Extendable Hose, Idea",
    "prix_affiche": 169.99
+  },
+  {
+   "asin": "B0FJSNWNLW",
+   "titre": "grace & stella grace and stella Eye Roller with Cooling Metal Rollerball - Under Eye Cream for Dark Circles - With Caffeine a",
+   "prix_affiche": 9.45
   },
   {
    "asin": "B0DRW73TRY",
@@ -1172,11 +1182,6 @@
    "prix_affiche": 216.07
   },
   {
-   "asin": "B0FB59FN5M",
-   "titre": "Shark Shark® PowerPro Reveal Plus Cordless Vacuum, Pet Hair, IZ376H | HyperVelocity Suction, Dirt-Reveal Technology,",
-   "prix_affiche": 279.99
-  },
-  {
    "asin": "B0D1HPP7XF",
    "titre": "JBL JBL Clip 5 - Ultra-Portable, Waterproof & Dustproof Bluetooth Speaker, Big Pro Sound with Punchy bass, Integra",
    "prix_affiche": 69.98
@@ -1197,13 +1202,13 @@
    "prix_affiche": 69.99
   },
   {
-   "asin": "B0G1TC6D3N",
-   "titre": "Anker Anker Nano USB C Charger Block, 45W Max GaN Charger with Smart Display | 180° Foldable Plug,Smart Recognition,",
+   "asin": "B08T5QN2TR",
+   "titre": "Anker Anker USB C Charger, 715 Charger (Nano II 65W), GaN II PPS Fast Compact Foldable Charger for MacBook Pro/Air,",
    "prix_affiche": 34.99
   },
   {
-   "asin": "B08T5QN2TR",
-   "titre": "Anker Anker USB C Charger, 715 Charger (Nano II 65W), GaN II PPS Fast Compact Foldable Charger for MacBook Pro/Air,",
+   "asin": "B0G1TC6D3N",
+   "titre": "Anker Anker Nano USB C Charger Block, 45W Max GaN Charger with Smart Display | 180° Foldable Plug,Smart Recognition,",
    "prix_affiche": 34.99
   },
   {
@@ -1245,6 +1250,11 @@
    "asin": "B01CPLIC6U",
    "titre": "NIVEA NIVEA Creme All-Purpose Moisturizing Cream, Face Hand Body, 250mL",
    "prix_affiche": 7.98
+  },
+  {
+   "asin": "B01M11KA8E",
+   "titre": "Uriage Uriage Bariéderm-CICA Insulating Repairing Hand Cream, 50ml | Heavy Moisturizer, Nourishing Cream for Hands &",
+   "prix_affiche": 8.16
   },
   {
    "asin": "B0CKCXHP5F",
@@ -1392,11 +1402,6 @@
    "prix_affiche": 74.96
   },
   {
-   "asin": "B0G3BC4NXD",
-   "titre": "CeraVe CeraVe Skin Renewing Vitamin C Eye Cream with Caffeine, 15mL | Brighten & De-Puff Under Eyes, Hydrating Anti-A",
-   "prix_affiche": 28.6
-  },
-  {
    "asin": "B0B69KJH18",
    "titre": "Oral-B Oral-B iO Ultimate Clean Refills Black 4ct | Deep Clean Plaque Removal, 12 Month Supply, Compatible Exclusivel",
    "prix_affiche": 44.99
@@ -1442,19 +1447,24 @@
    "prix_affiche": 17.97
   },
   {
+   "asin": "B0B9MVMVHF",
+   "titre": "pidan pidan Tofu Cat Litter Clumping,Flushable,Plant Based Litter 2 Pack | Natural Ingredients,Odor Control,Dust Fre",
+   "prix_affiche": 29.52
+  },
+  {
    "asin": "B0FMS7PPHV",
    "titre": "LEGO LEGO Creator 3 in 1 Turtle with a Water Lily Flower 31377 | Building Toys for Girls & Boys, Ages 7+, 3 Buildin",
    "prix_affiche": 9.86
   },
   {
+   "asin": "B0FMS7YJFM",
+   "titre": "LEGO LEGO Creator 3 in 1 Wild Animals: Colorful Hummingbird 31384 | Building Toys for Girls & Boys, Ages 8+, 3 Buil",
+   "prix_affiche": 30.38
+  },
+  {
    "asin": "B0FMS8BW3K",
    "titre": "LEGO LEGO Technic NASA Artemis Space Launch System Rocket 42221 | Building Toys for Boys & Girls, Ages 9+, STEM Lea",
    "prix_affiche": 60.78
-  },
-  {
-   "asin": "B0BT8BKJX7",
-   "titre": "Playmobil Playmobil Tactical Unit - Rescue Aircraft",
-   "prix_affiche": 98.27
   },
   {
    "asin": "B07G5M36V7",
@@ -1497,11 +1507,6 @@
    "prix_affiche": 19.97
   },
   {
-   "asin": "B0CV2KSL3V",
-   "titre": "LEGO LEGO Botanicals Chrysanthemum Building Set for Adults Ages 18+ - Artificial Flower for Dinner Table Centerpiec",
-   "prix_affiche": 31.0
-  },
-  {
    "asin": "B0D1Y23LJ8",
    "titre": "Playmobil PLAYMOBIL Construction site",
    "prix_affiche": 41.2
@@ -1520,6 +1525,11 @@
    "asin": "B0D87PKYYK",
    "titre": "Hasbro Gaming Jenga Official Hasbro Games | Digital Die for 6 More Ways to Play | Original Wood Block Game | Stacking Tower",
    "prix_affiche": 18.0
+  },
+  {
+   "asin": "B0G3BC4NXD",
+   "titre": "CeraVe CeraVe Skin Renewing Vitamin C Eye Cream with Caffeine, 15mL | Brighten & De-Puff Under Eyes, Hydrating Anti-A",
+   "prix_affiche": 28.6
   },
   {
    "asin": "B0B3D4JXX7",
@@ -1592,14 +1602,14 @@
    "prix_affiche": 39.98
   },
   {
-   "asin": "B0DRW6C2RF",
-   "titre": "LEGO LEGO Botanicals Happy Plants Building Toy for Kids, Girls, and Boys 9+ - Playroom Decor for Desk or Shelf - Gi",
-   "prix_affiche": 19.98
-  },
-  {
    "asin": "B0DX3RG8C5",
    "titre": "LEGO LEGO Ideas Mineral Collection Building Set for Adults, Ages 18+ - Bedroom or Office Decor with 3 Display Shelv",
    "prix_affiche": 63.72
+  },
+  {
+   "asin": "B0DRW6C2RF",
+   "titre": "LEGO LEGO Botanicals Happy Plants Building Toy for Kids, Girls, and Boys 9+ - Playroom Decor for Desk or Shelf - Gi",
+   "prix_affiche": 19.98
   },
   {
    "asin": "B0FMS8X45Q",
@@ -1692,19 +1702,14 @@
    "prix_affiche": 94.97
   },
   {
-   "asin": "B0FMSBH9FS",
-   "titre": "LEGO LEGO Star Wars Siege of Mandalore Battle Pack 75449 | Building Toys for Boys & Girls, Ages 6+, Pretend Play To",
-   "prix_affiche": 24.86
+   "asin": "B09QMF7M56",
+   "titre": "The World Game Super Skills - English - Action Game for Competitive People - Beat Your Friends at 120 Challenges - Fun Group",
+   "prix_affiche": 34.99
   },
   {
    "asin": "B0CBNR2ML6",
    "titre": "Mattel Games Mattel Games UNO Show ‘Em No Mercy Card Game, Ages 7+, 2-6 Players | Includes Extra Cards, Special Rules & Tou",
    "prix_affiche": 12.38
-  },
-  {
-   "asin": "B09QMF7M56",
-   "titre": "The World Game Super Skills - English - Action Game for Competitive People - Beat Your Friends at 120 Challenges - Fun Group",
-   "prix_affiche": 34.99
   },
   {
    "asin": "B0G7LPPZFK",
@@ -1762,29 +1767,89 @@
    "prix_affiche": 7.48
   },
   {
+   "asin": "B0C9VVP2TL",
+   "titre": "UGG UGG Women's Classic Ultra Mini Platform Fashion Boot, Sand,7",
+   "prix_affiche": 97.5
+  },
+  {
+   "asin": "B002SPVA9K",
+   "titre": "Clinique Clinique Even Better Makeup Medium Coverage Foundation Broad Spectrum SPF 15 | Evens Skin Tone + Reduces Dark",
+   "prix_affiche": 29.4
+  },
+  {
+   "asin": "B004JVW1SA",
+   "titre": "Clinique Clinique Redness Solutions Instant Relief Mineral Pressed Powder Makeup | Redness Correcting + Appropriate for",
+   "prix_affiche": 30.6
+  },
+  {
+   "asin": "B0GLSK2LRC",
+   "titre": "Conair Conair InfinitiPRO 1 1/4\" Curl Secret Auto Curling Iron, Dual Voltage, Blue | 3 curl directions, Medium to Lon",
+   "prix_affiche": 62.99
+  },
+  {
+   "asin": "B0FJLNLKSJ",
+   "titre": "d'alba Piedmont d'Alba White Truffle Intensive The Real Eye Patch (68 Patches), Under Eye Care, Hydrating, Revitalizing, De-pu",
+   "prix_affiche": 27.99
+  },
+  {
+   "asin": "B0CMS2CBX6",
+   "titre": "Sorel Sorel Women's Tivoli V Waterproof Winter Boot | Snow Boots",
+   "prix_affiche": 135.9
+  },
+  {
+   "asin": "B0HDVVDGZW",
+   "titre": "Dyson Limited edition Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Plum and Copper",
+   "prix_affiche": 599.99
+  },
+  {
+   "asin": "B0HDW41TZ7",
+   "titre": "Dyson Limited edition Dyson Airstrait™ straightener in Plum and Copper | Hair Straightener",
+   "prix_affiche": 549.99
+  },
+  {
+   "asin": "B0GZT6FLDF",
+   "titre": "Dr.Reju-All Dr.Reju-All Advanced PDRN Hair Density Scalp Serum 15ml | Healtheir Scalp & Strong Roots, Korean Hair Care, Ro",
+   "prix_affiche": 23.92
+  },
+  {
+   "asin": "B0D5CP2YDB",
+   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
+   "prix_affiche": 63.99
+  },
+  {
+   "asin": "B08PR1MWBV",
+   "titre": "Aveeno Aveeno Calm + Restore Oat Gel Face Moisturizer for Sensitive Skin, 48g | Oat gel facial moisturizer, lightweig",
+   "prix_affiche": 24.66
+  },
+  {
+   "asin": "B0G3Q82PQF",
+   "titre": "Mattel Brick Shop Mattel Brick Shop Hot Wheels Lamborghini Miura P400 SV Building Toy Kit | 1523 Pieces, Realistic Details, Cust",
+   "prix_affiche": 98.99
+  },
+  {
+   "asin": "B0BT8BKJX7",
+   "titre": "Playmobil Playmobil Tactical Unit - Rescue Aircraft",
+   "prix_affiche": 98.27
+  },
+  {
+   "asin": "B0CV2KSL3V",
+   "titre": "LEGO LEGO Botanicals Chrysanthemum Building Set for Adults Ages 18+ - Artificial Flower for Dinner Table Centerpiec",
+   "prix_affiche": 31.0
+  },
+  {
+   "asin": "B0FMSBH9FS",
+   "titre": "LEGO LEGO Star Wars Siege of Mandalore Battle Pack 75449 | Building Toys for Boys & Girls, Ages 6+, Pretend Play To",
+   "prix_affiche": 24.86
+  },
+  {
    "asin": "B00AFTTQ8I",
    "titre": "Fossil Fossil Men's FS4813 Grant Stainless Steel Watch with Leather Band",
    "prix_affiche": 150.0
   },
   {
-   "asin": "B07ZL93X8S",
-   "titre": "Conair Conair Curling Iron, Double-Ceramic, Clamp-Free, 1\", White/Rose Gold | Hair curler curling wand with instant h",
-   "prix_affiche": 17.31
-  },
-  {
-   "asin": "B0B5FLLSJ8",
-   "titre": "UGG UGG Women's Goldenstar Clog Sneaker, Black, 8",
-   "prix_affiche": 131.99
-  },
-  {
    "asin": "B0CRMWHW47",
    "titre": "Stanley Stanley Quencher H2.0 Tumbler with Handle and Straw 30 oz | Flowstate 3-Position Lid | Cup Holder Compatible f",
    "prix_affiche": 26.0
-  },
-  {
-   "asin": "B0D7X5X3QF",
-   "titre": "Kitsch Kitsch Exfoliating Gloves – Exfoliating Mitt - 2pc Black & Terracotta | Korean Exfoliating Mit & Deep Exfoliat",
-   "prix_affiche": 14.39
   },
   {
    "asin": "B0GMBVNNRD",
@@ -1835,11 +1900,6 @@
    "asin": "B0CV2HGKDQ",
    "titre": "LEGO LEGO Icons Plum Blossom Building Sets for Adults - Artificial Flower for Dinner Table Centerpiece, Living Room",
    "prix_affiche": 31.98
-  },
-  {
-   "asin": "B008IBDY74",
-   "titre": "Clinique Clinique Clarifying Lotion 1.0, 1, 2, 3 & 4 | Exfoliating Face Toner with Witch Hazel | 5 Formulas for Every S",
-   "prix_affiche": 33.6
   },
   {
    "asin": "B07V25CN6C",
@@ -2722,11 +2782,6 @@
    "prix_affiche": 12.99
   },
   {
-   "asin": "B01JUUHMG0",
-   "titre": "Uriage Uriage Bariéderm-CICA Repair Cream With Copper-Zinc & Hyaluronic Acid, 40ml | Multi-Purpose Cream For Marks, W",
-   "prix_affiche": 11.03
-  },
-  {
    "asin": "B0CLR8QXKW",
    "titre": "Columbia Columbia Men's Glennaker Lake II Rain Jacket, Black/City Grey, Large",
    "prix_affiche": 59.84
@@ -2975,11 +3030,6 @@
    "asin": "B0H8YPJTJZ",
    "titre": "SHAPERMINT SHAPERMINT Jelly Bras for Women, Wireless Jelly Bra, Full Coverage, S-4XL | Soft jelly strips provide wire-fre",
    "prix_affiche": 33.91
-  },
-  {
-   "asin": "B09S4PVZ81",
-   "titre": "Kitsch Kitsch Satin Heatless Curler Set, No Heat Damage Styling - Sunset Tie Dye | Heatless Curls Overnight w/34\" Hai",
-   "prix_affiche": 15.19
   },
   {
    "asin": "B00CMFQVAE",
@@ -11007,11 +11057,6 @@
    "prix_affiche": 260.0
   },
   {
-   "asin": "B0G44VR6QG",
-   "titre": "Ninja Ninja® French Door Premier Air Fryer Oven, 5 qt (4.7 L), FO101C | Largest French door capacity, 5 qt (4.7 L) b",
-   "prix_affiche": 249.98
-  },
-  {
    "asin": "B00EYGB9YW",
    "titre": "STAUB STAUB Rabbit KNOB, Silver, Regular",
    "prix_affiche": 24.99
@@ -11565,11 +11610,6 @@
    "asin": "B005H05SXM",
    "titre": "Cuisinart Cuisinart Chef's Classic 11-Piece Stainless Pots and Pans Set | 77-11GC, Stainless Steel cookware with Even-He",
    "prix_affiche": 168.0
-  },
-  {
-   "asin": "B089KN8G5D",
-   "titre": "Keurig Keurig K-Slim Single Serve K-Cup Pod Coffee Maker, Featuring Simple Push Button Controls And MultiStream Techn",
-   "prix_affiche": 94.98
   },
   {
    "asin": "B0CKD7XJQY",
@@ -12785,11 +12825,6 @@
    "asin": "B0BSP3N82M",
    "titre": "e.l.f. e.l.f. SKIN Suntouchable Whoa Glow SPF 30, Sunbeam | Face Sunscreen & Makeup Primer with Hyaluronic Acid, Vega",
    "prix_affiche": 11.0
-  },
-  {
-   "asin": "B01M11KA8E",
-   "titre": "Uriage Uriage Bariéderm-CICA Insulating Repairing Hand Cream, 50ml | Heavy Moisturizer, Nourishing Cream for Hands &",
-   "prix_affiche": 8.16
   },
   {
    "asin": "B0F3RZZZF9",
@@ -14922,19 +14957,9 @@
    "prix_affiche": 53.17
   },
   {
-   "asin": "B0FMYXQVSQ",
-   "titre": "LEGO LEGO Pokémon Eevee 72151 | Building Sets for Adults, Ages 18+, Collectible Model for Display, Bedroom & Book S",
-   "prix_affiche": 64.98
-  },
-  {
    "asin": "B0G2T2PLFX",
    "titre": "LEGO LEGO Marvel Iron Man and His Awesome Friends Ultron vs. Iron Man 11209 | Preschool Building Toys for Boys & Gi",
    "prix_affiche": 21.26
-  },
-  {
-   "asin": "B0FMS7YJFM",
-   "titre": "LEGO LEGO Creator 3 in 1 Wild Animals: Colorful Hummingbird 31384 | Building Toys for Girls & Boys, Ages 8+, 3 Buil",
-   "prix_affiche": 30.38
   },
   {
    "asin": "B0G2T2MRNF",
