@@ -1,6 +1,11 @@
 {
- "genere": "2026-12-24T03:09+00:00",
+ "genere": "2026-12-24T03:38+00:00",
  "produits": [
+  {
+   "asin": "B0C9VHWMNM",
+   "titre": "UGG UGG Women's Classic Ultra Mini Platform Fashion Boot, Sand,9 | Casual boots",
+   "prix_affiche": 97.5
+  },
   {
    "asin": "B00STAYV6C",
    "titre": "Fossil Fossil Men's Grant Quartz Stainless Steel and Leather Chronograph Watch, Color: Black, Navy (Model: FS5061)",
@@ -27,19 +32,29 @@
    "prix_affiche": 37.8
   },
   {
+   "asin": "B002SPVA9K",
+   "titre": "Clinique Clinique Even Better Makeup Medium Coverage Foundation Broad Spectrum SPF 15 | Evens Skin Tone + Reduces Dark",
+   "prix_affiche": 29.4
+  },
+  {
    "asin": "B00TLD7MRG",
    "titre": "Clinique Clinique 3-Step Dramatically Different Moisturizing + Hydrating Face Cream For Dry Skin Types",
    "prix_affiche": 28.8
   },
   {
+   "asin": "B000WZAL5M",
+   "titre": "Clinique Clinique 3-Step Dramatically Different Moisturizing Oil Free Gel For Combination Oily to Oily Skin Types, 50ml",
+   "prix_affiche": 15.0
+  },
+  {
+   "asin": "B004JVW1SA",
+   "titre": "Clinique Clinique Redness Solutions Instant Relief Mineral Pressed Powder Makeup | Redness Correcting + Appropriate for",
+   "prix_affiche": 30.6
+  },
+  {
    "asin": "B07TQMRB43",
    "titre": "Clinique Clinique For Men Maximum Hydrator 72-Hour Auto-Replenishing Oil Free Hydrating Face Moisturizer With Hyaluroni",
    "prix_affiche": 37.2
-  },
-  {
-   "asin": "B0CVB99N37",
-   "titre": "Clinique Clinique Pop Longwear Lipstick | Long Lasting, Satin, Matte + Shine, Blush Pop",
-   "prix_affiche": 21.6
   },
   {
    "asin": "B0F933KJVY",
@@ -77,11 +92,6 @@
    "prix_affiche": 25.2
   },
   {
-   "asin": "B0BXMX5D5Y",
-   "titre": "Clinique Clinique Even Better Pore Defying Face Primer With Hyaluronic Acid + Niacinamide For All Skin Types | Blurs Po",
-   "prix_affiche": 33.0
-  },
-  {
    "asin": "B0CSCW5S4D",
    "titre": "ANGENIL ANGENIL Travel Essentials Heat Resistant Mat, Heat Tools for Curling Irons | Silicone Heat Resistant Mat for H",
    "prix_affiche": 6.18
@@ -92,9 +102,9 @@
    "prix_affiche": 39.99
   },
   {
-   "asin": "B0GLSK2LRC",
-   "titre": "Conair Conair InfinitiPRO 1 1/4\" Curl Secret Auto Curling Iron, Dual Voltage, Blue | 3 curl directions, Medium to Lon",
-   "prix_affiche": 62.99
+   "asin": "B07V25CN6C",
+   "titre": "GUESS Guess Seductive for Women Frag Mist 250 Ml, 250 Milliliters",
+   "prix_affiche": 10.0
   },
   {
    "asin": "B0G3KTKJ72",
@@ -167,6 +177,11 @@
    "prix_affiche": 13.95
   },
   {
+   "asin": "B00CVZ3NJ2",
+   "titre": "Clinique Clinique Dramatically Different Moisturizing Lotion+ | Hydrating Face Moisturizer With Glycerin and Urea | Str",
+   "prix_affiche": 33.6
+  },
+  {
    "asin": "B091482YD7",
    "titre": "Clinique Clinique Moisture Surge 100H Auto-Replenishing Hydrator Oil Free Face Moisturizer With Hyaluronic Acid For All",
    "prix_affiche": 43.4
@@ -182,6 +197,11 @@
    "prix_affiche": 35.7
   },
   {
+   "asin": "B008IBDY74",
+   "titre": "Clinique Clinique Clarifying Lotion 1.0, 1, 2, 3 & 4 | Exfoliating Face Toner with Witch Hazel | 5 Formulas for Every S",
+   "prix_affiche": 33.6
+  },
+  {
    "asin": "B00BNAQDVG",
    "titre": "Clinique Clinique All About Clean Liquid Facial Soap | Gentle Face Cleanser For Oily Skin | Type 3 & 4 Face Wash | Step",
    "prix_affiche": 26.6
@@ -195,11 +215,6 @@
    "asin": "B004I76HCG",
    "titre": "Clinique Clinique Clarifying Lotion 1.0, 1, 2, 3 & 4 | Exfoliating Face Toner with Witch Hazel | 5 Formulas for Every S",
    "prix_affiche": 21.0
-  },
-  {
-   "asin": "B004117GI8",
-   "titre": "Clinique Clinique Clarifying Lotion 1.0, 1, 2, 3 & 4 | Exfoliating Face Toner with Witch Hazel | 5 Formulas for Every S",
-   "prix_affiche": 33.6
   },
   {
    "asin": "B0D9PMVR92",
@@ -232,11 +247,6 @@
    "prix_affiche": 184.95
   },
   {
-   "asin": "B0DQM2DR97",
-   "titre": "Clinique Clinique Moisture Surge Active Glow Serum with Lactic Acid, Hyaluronic Acid + Vitamin C | Hydrating, Lightweig",
-   "prix_affiche": 60.2
-  },
-  {
    "asin": "B0HDVRZ1ZB",
    "titre": "Dyson Dyson Airwrap™ Multi-styler and dryer Complete Long with Travel bag and Diffuser (Bundle)",
    "prix_affiche": 599.99
@@ -257,13 +267,8 @@
    "prix_affiche": 19.99
   },
   {
-   "asin": "B0FP927ZKQ",
-   "titre": "Thunaraz Thunaraz 3 Pcs Bracelets for Women 925 Sterling Silver Plated Bracelet CZ | Silver Tone Bracelet for Women Dai",
-   "prix_affiche": 16.99
-  },
-  {
-   "asin": "B0CLSG82GP",
-   "titre": "Columbia Columbia Men's Tipton Peak III Insulated Jacket, Black, 4X Big, Black, 4X",
+   "asin": "B0CLSDYFS3",
+   "titre": "Columbia Columbia Men's Tipton Peak III Insulated Jacket, Black, 4X Tall",
    "prix_affiche": 152.51
   },
   {
@@ -272,8 +277,8 @@
    "prix_affiche": 44.87
   },
   {
-   "asin": "B09KCNRMB7",
-   "titre": "Clinique Clinique High Impact Waterproof Mascara, Black",
+   "asin": "B00021VMB8",
+   "titre": "Clinique Clinique Lash Doubling Mascara | Lengthening, Defining + Safe for Sensitive Eyes, Black",
    "prix_affiche": 26.6
   },
   {
@@ -294,6 +299,11 @@
   {
    "asin": "B08Q7LYHSZ",
    "titre": "Pyunkang Yul Pyunkang Yul PKY Calming Moisture Barrier Cream Instantly Soothes Sensitive Skin, Hyaluronic Acid & Ceramide f",
+   "prix_affiche": 14.99
+  },
+  {
+   "asin": "B09FVCJH5H",
+   "titre": "FRAMAR FRAMAR Wet Hair Brush for Women, Vented Hair Brush, Curved Detangler, Black | Professional Vent Brush Cuts Dry",
    "prix_affiche": 14.99
   },
   {
@@ -417,6 +427,11 @@
    "prix_affiche": 15.99
   },
   {
+   "asin": "B0CCSQS8Y7",
+   "titre": "Kitsch Kitsch Satin Heatless Curler Set, No Heat Damage Styling - Ivory | Heatless Curls Overnight w/34\" Hair Waver &",
+   "prix_affiche": 17.59
+  },
+  {
    "asin": "B0DRM4J2YM",
    "titre": "Kitsch Kitsch Volumizing Rice Protein Dry Shampoo Powder Pump 28g - Invisible | Absorbs Oil, Non-Greasy, Light-to-Med",
    "prix_affiche": 11.19
@@ -427,18 +442,8 @@
    "prix_affiche": 23.92
   },
   {
-   "asin": "B0DWY24SK4",
-   "titre": "Kitsch Kitsch Wrapped Microfiber Hair Towel Wrap for Women, Cherry, XL Plush | Ultra Absorbent Microfiber Bath Towel",
-   "prix_affiche": 28.79
-  },
-  {
    "asin": "B0FWDN31HY",
    "titre": "Kitsch Kitsch Rosemary & Biotin Shampoo for Hair Growth – 364ml | Volumizing Shampoo for Women & Men – Boosts Fullnes",
-   "prix_affiche": 15.99
-  },
-  {
-   "asin": "B09FB1YXF1",
-   "titre": "Kitsch Kitsch Rice Water Shampoo Bar Soap for Hair Growth – 91g | Strengthening Hair Shampoo for Women & Men – Reduce",
    "prix_affiche": 15.99
   },
   {
@@ -505,11 +510,6 @@
    "asin": "B0CMVQZR9S",
    "titre": "Sorel Sorel Women's Out N About IV Classic Waterproof",
    "prix_affiche": 119.98
-  },
-  {
-   "asin": "B0DT468CJC",
-   "titre": "Pyunkang Yul Pyunkang Yul PKY Calming Skincare Gift Set Instantly Calms Sensitive Skin, Exfoliating Toner, Soothing Serum,",
-   "prix_affiche": 39.19
   },
   {
    "asin": "B099RN4FCW",
@@ -607,11 +607,6 @@
    "prix_affiche": 16.99
   },
   {
-   "asin": "B0H6ZR44T9",
-   "titre": "Casavok 2 Inch Large Barrel Curling Iron for Long Hair, Dual Voltage 100-240V | With EU/UK Adapter, Ceramic Tourmaline",
-   "prix_affiche": 42.74
-  },
-  {
    "asin": "B07X6J43HS",
    "titre": "STAUB STAUB Premium Silicone Multipurpose Serving Spoon for Cookware - Kitchen Utensil, Non-Stick Gadget, Black",
    "prix_affiche": 15.29
@@ -687,6 +682,11 @@
    "prix_affiche": 98.99
   },
   {
+   "asin": "B0F5RXD6KJ",
+   "titre": "Ninja Ninja Artisan Pizza Oven, Outdoor Electric, Grey, MO201C | Electric heat for outdoor cooking, 5-in-1 functions",
+   "prix_affiche": 199.0
+  },
+  {
    "asin": "B08KYF47JC",
    "titre": "Nespresso Nespresso Vertuo Next Pod Coffee & Espresso Machine Matte Black | By Breville. Centrifusion technology, full r",
    "prix_affiche": 113.98
@@ -695,6 +695,11 @@
    "asin": "B0H96FFSY6",
    "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine White Gold | By De'Longhi. Stylish compact one-touc",
    "prix_affiche": 94.49
+  },
+  {
+   "asin": "B0DR3CK8Q7",
+   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Silver | By De'Longhi. Stylish compact one-touch ma",
+   "prix_affiche": 93.99
   },
   {
    "asin": "B0D6SX8VLQ",
@@ -712,13 +717,18 @@
    "prix_affiche": 79.0
   },
   {
+   "asin": "B0CB6M9J9F",
+   "titre": "Hot Wheels Hot Wheels City Downtown Ice Cream Swirl Playset and Toy Car",
+   "prix_affiche": 9.0
+  },
+  {
    "asin": "B0DCH8LG5V",
    "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Matte Black | By De'Longhi. Stylish compact one-tou",
    "prix_affiche": 94.0
   },
   {
-   "asin": "B09B2SBHQK",
-   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Designed for Alexa+, Char",
+   "asin": "B09B2SRGXH",
+   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Designed for Alexa+, Clou",
    "prix_affiche": 74.99
   },
   {
@@ -862,6 +872,11 @@
    "prix_affiche": 229.99
   },
   {
+   "asin": "B0CG82GX6S",
+   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Charcoal + Evolux Smart B",
+   "prix_affiche": 94.98
+  },
+  {
    "asin": "B0D88SMLS2",
    "titre": "Ninja Ninja SLUSHi Professional Frozen Drink Maker, Black, FS301C | RapidChill Technology for smooth frozen drinks,",
    "prix_affiche": 279.99
@@ -912,9 +927,9 @@
    "prix_affiche": 179.99
   },
   {
-   "asin": "B01MTB55WH",
-   "titre": "Anker Anker soundcore 2 Bluetooth Speaker, 24H Playtime, Bluetooth 6 | IPX7 Waterproof, 12W Stereo Sound, BassUp, 66",
-   "prix_affiche": 44.99
+   "asin": "B0DJ19FVRD",
+   "titre": "LEGO LEGO City Holiday Adventure Camper Van Building Toy Set - Vacation Toy for Kids, Boys and Girls, Ages 6+ - Inc",
+   "prix_affiche": 26.04
   },
   {
    "asin": "B019HPS6XQ",
@@ -937,14 +952,14 @@
    "prix_affiche": 116.98
   },
   {
-   "asin": "B0FSR8BP92",
-   "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Amethyst and Made for Amazon Wall Mou",
-   "prix_affiche": 116.98
-  },
-  {
    "asin": "B0BLS3Y632",
    "titre": "Amazon Amazon Echo Show 8 (3rd gen, 2024 release), with Spatial Audio, Smart Home Hub, Designed for Alexa+, Charcoal",
    "prix_affiche": 129.99
+  },
+  {
+   "asin": "B0FSR8BP92",
+   "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Amethyst and Made for Amazon Wall Mou",
+   "prix_affiche": 116.98
   },
   {
    "asin": "B073ZFR8XC",
@@ -1052,6 +1067,11 @@
    "prix_affiche": 69.98
   },
   {
+   "asin": "B0G2T43599",
+   "titre": "LEGO LEGO Speed Champions Ferrari 499P 77261 | Building Toy for Boys & Girls, Ages 9+, Detailed Toy Car for Kids, P",
+   "prix_affiche": 29.98
+  },
+  {
    "asin": "B0DVLQN538",
    "titre": "Fisher-Price Fisher-Price Baby to Toddler Bath 4-in-1 Sling 'N Seat Tub with Removable Infant Support and 2 Toys, Pacific P",
    "prix_affiche": 59.49
@@ -1074,11 +1094,6 @@
   {
    "asin": "B0GV123FTN",
    "titre": "Outright Games The Grinch 2: Saving Christmas - Nintendo Switch (Amazon Exclusive)",
-   "prix_affiche": 34.99
-  },
-  {
-   "asin": "B0FXBVGKHT",
-   "titre": "Ubisoft Assassin’s Creed Shadows - Nintendo Switch 2",
    "prix_affiche": 34.99
   },
   {
@@ -1145,11 +1160,6 @@
    "asin": "B0F22GKPHP",
    "titre": "Nintendo Super Mario Party™ Jamboree (CAN Version)",
    "prix_affiche": 59.96
-  },
-  {
-   "asin": "B01M11KA8E",
-   "titre": "Uriage Uriage Bariéderm-CICA Insulating Repairing Hand Cream, 50ml | Heavy Moisturizer, Nourishing Cream for Hands &",
-   "prix_affiche": 8.16
   },
   {
    "asin": "B0CKCXHP5F",
@@ -1237,6 +1247,11 @@
    "prix_affiche": 14.03
   },
   {
+   "asin": "B00NAU5PN4",
+   "titre": "Yupik Yupik Dark Chocolate Covered Blueberries, 60% Cacao, 1 kg, Kosher, Whole Dried Blueberries Dipped in Rich Dark",
+   "prix_affiche": 32.83
+  },
+  {
    "asin": "B0DQVSZD36",
    "titre": "Playmobil PLAYMOBIL NHL Zamboni Machine",
    "prix_affiche": 22.4
@@ -1280,11 +1295,6 @@
    "asin": "B0CHBMZXMH",
    "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz/530mL, Passion Fruit, BC151PRC | Cordless travel design, BlastBla",
    "prix_affiche": 44.98
-  },
-  {
-   "asin": "B0G53V17VS",
-   "titre": "Ninja Ninja BlendBOSS Personal Blender, 26 oz (770 ml), Cyberspace, DB351CCY | 1200-peak-watt motor, travel essentia",
-   "prix_affiche": 149.98
   },
   {
    "asin": "B083Q1S2NV",
@@ -1332,19 +1342,14 @@
    "prix_affiche": 17.97
   },
   {
-   "asin": "B0B9MVMVHF",
-   "titre": "pidan pidan Tofu Cat Litter Clumping,Flushable,Plant Based Litter 2 Pack | Natural Ingredients,Odor Control,Dust Fre",
-   "prix_affiche": 29.53
+   "asin": "B0FMS7PPHV",
+   "titre": "LEGO LEGO Creator 3 in 1 Turtle with a Water Lily Flower 31377 | Building Toys for Girls & Boys, Ages 7+, 3 Buildin",
+   "prix_affiche": 9.86
   },
   {
    "asin": "B0FMS8BW3K",
    "titre": "LEGO LEGO Technic NASA Artemis Space Launch System Rocket 42221 | Building Toys for Boys & Girls, Ages 9+, STEM Lea",
    "prix_affiche": 60.78
-  },
-  {
-   "asin": "B0G2T3S9RN",
-   "titre": "LEGO LEGO Creator 3 in 1 Music Decor Piano with Cat 31392 | Building Toys for Girls & Boys, Ages 9+, 3 Building Opt",
-   "prix_affiche": 53.17
   },
   {
    "asin": "B07G5M36V7",
@@ -1370,11 +1375,6 @@
    "asin": "B0CXTL4Q7Q",
    "titre": "Yupik Yupik Tuxedo Mix, 185 g, Chocolatey Bites, Tuxedo Cake Flavor, Blend of Chocolates, Cookies & Cream, Brownie B",
    "prix_affiche": 6.07
-  },
-  {
-   "asin": "B09QSMQBZK",
-   "titre": "Ravensburger Ravensburger Monster Minecraft",
-   "prix_affiche": 16.96
   },
   {
    "asin": "B0GJ6Z9M4D",
@@ -1437,11 +1437,6 @@
    "prix_affiche": 71.0
   },
   {
-   "asin": "B0G2T2471K",
-   "titre": "LEGO LEGO Shrek: Shrek, Donkey & Puss in Boots 72423 | Collectible Building Set for Adults, Ages 18+, Movie Display",
-   "prix_affiche": 143.0
-  },
-  {
    "asin": "B0CRHXFQ8P",
    "titre": "Playmobil Playmobil Advent Calendar: Trip to the Christmas Market",
    "prix_affiche": 31.44
@@ -1479,7 +1474,7 @@
   {
    "asin": "B0DRW6C2RF",
    "titre": "LEGO LEGO Botanicals Happy Plants Building Toy for Kids, Girls, and Boys 9+ - Playroom Decor for Desk or Shelf - Gi",
-   "prix_affiche": 19.99
+   "prix_affiche": 19.98
   },
   {
    "asin": "B0DX3RG8C5",
@@ -1487,14 +1482,14 @@
    "prix_affiche": 63.72
   },
   {
-   "asin": "B0FMS6XW8W",
-   "titre": "LEGO LEGO City Tractor 60498 | Building Toys for Boys & Girls, Ages 6+, Pretend Play Tractor Toy, Farmer Minifigure",
-   "prix_affiche": 19.98
-  },
-  {
    "asin": "B0DRW6KZKF",
    "titre": "LEGO LEGO Technic Ferrari FXX K Kids Toy Car - Building Toy for Girls & Boys - Ferrari Car Toy for Ages 10+ - Makes",
    "prix_affiche": 63.98
+  },
+  {
+   "asin": "B0FMS6XW8W",
+   "titre": "LEGO LEGO City Tractor 60498 | Building Toys for Boys & Girls, Ages 6+, Pretend Play Tractor Toy, Farmer Minifigure",
+   "prix_affiche": 19.98
   },
   {
    "asin": "B0FMS8X45Q",
@@ -1547,6 +1542,11 @@
    "prix_affiche": 34.98
   },
   {
+   "asin": "B0BNNDTNTH",
+   "titre": "LADVATKIN Wooden Puzzle Game Popular Board Games for Family Night, Pattern Matching Puzzle Game with Bell, Block Match P",
+   "prix_affiche": 19.99
+  },
+  {
    "asin": "B0G4XLT29N",
    "titre": "Melissa & Doug Melissa & Doug Build-A-House Wooden Toolbox Pretend Play Construction | 51 Pieces, House-Shaped Toolbox, 4 Kid",
    "prix_affiche": 34.7
@@ -1592,19 +1592,9 @@
    "prix_affiche": 12.38
   },
   {
-   "asin": "B0BN15GCB7",
-   "titre": "Hot Wheels Hot Wheels City Ultimate T-Rex Transporter & 2 Die-Cast Toy Cars​ | Hauler Transforms into Stomping Dino with",
-   "prix_affiche": 91.41
-  },
-  {
    "asin": "B0DLHBJ6JW",
    "titre": "Fisher-Price Fisher-Price Wood Montessori Object Permanence Box Learning Activity | Wooden Box and 4 Shapes, Expert Play Ti",
    "prix_affiche": 12.63
-  },
-  {
-   "asin": "B00UB7P0XY",
-   "titre": "Gamewright Gamewright Outfoxed! A Cooperative Whodunit Board Game for Kids 5+",
-   "prix_affiche": 24.27
   },
   {
    "asin": "B0G7JFMPS6",
@@ -1647,6 +1637,126 @@
    "prix_affiche": 18.56
   },
   {
+   "asin": "B076G76DWY",
+   "titre": "Crayola Crayola My First Crayola Palm-Grip Crayons Arts & Crafts (Bilingual) 3 Count (Pack of 1)",
+   "prix_affiche": 7.48
+  },
+  {
+   "asin": "B0CVB99N37",
+   "titre": "Clinique Clinique Pop Longwear Lipstick | Long Lasting, Satin, Matte + Shine, Blush Pop",
+   "prix_affiche": 21.6
+  },
+  {
+   "asin": "B0BXMX5D5Y",
+   "titre": "Clinique Clinique Even Better Pore Defying Face Primer With Hyaluronic Acid + Niacinamide For All Skin Types | Blurs Po",
+   "prix_affiche": 33.0
+  },
+  {
+   "asin": "B0GLSK2LRC",
+   "titre": "Conair Conair InfinitiPRO 1 1/4\" Curl Secret Auto Curling Iron, Dual Voltage, Blue | 3 curl directions, Medium to Lon",
+   "prix_affiche": 62.99
+  },
+  {
+   "asin": "B004117GI8",
+   "titre": "Clinique Clinique Clarifying Lotion 1.0, 1, 2, 3 & 4 | Exfoliating Face Toner with Witch Hazel | 5 Formulas for Every S",
+   "prix_affiche": 33.6
+  },
+  {
+   "asin": "B0DQM2DR97",
+   "titre": "Clinique Clinique Moisture Surge Active Glow Serum with Lactic Acid, Hyaluronic Acid + Vitamin C | Hydrating, Lightweig",
+   "prix_affiche": 60.2
+  },
+  {
+   "asin": "B0FP927ZKQ",
+   "titre": "Thunaraz Thunaraz 3 Pcs Bracelets for Women 925 Sterling Silver Plated Bracelet CZ | Silver Tone Bracelet for Women Dai",
+   "prix_affiche": 16.99
+  },
+  {
+   "asin": "B0CLSG82GP",
+   "titre": "Columbia Columbia Men's Tipton Peak III Insulated Jacket, Black, 4X Big, Black, 4X",
+   "prix_affiche": 152.51
+  },
+  {
+   "asin": "B09KCNRMB7",
+   "titre": "Clinique Clinique High Impact Waterproof Mascara, Black",
+   "prix_affiche": 26.6
+  },
+  {
+   "asin": "B0DWY24SK4",
+   "titre": "Kitsch Kitsch Wrapped Microfiber Hair Towel Wrap for Women, Cherry, XL Plush | Ultra Absorbent Microfiber Bath Towel",
+   "prix_affiche": 28.79
+  },
+  {
+   "asin": "B09FB1YXF1",
+   "titre": "Kitsch Kitsch Rice Water Shampoo Bar Soap for Hair Growth – 91g | Strengthening Hair Shampoo for Women & Men – Reduce",
+   "prix_affiche": 15.99
+  },
+  {
+   "asin": "B0DT468CJC",
+   "titre": "Pyunkang Yul Pyunkang Yul PKY Calming Skincare Gift Set Instantly Calms Sensitive Skin, Exfoliating Toner, Soothing Serum,",
+   "prix_affiche": 39.19
+  },
+  {
+   "asin": "B0H6ZR44T9",
+   "titre": "Casavok 2 Inch Large Barrel Curling Iron for Long Hair, Dual Voltage 100-240V | With EU/UK Adapter, Ceramic Tourmaline",
+   "prix_affiche": 42.74
+  },
+  {
+   "asin": "B09B2SBHQK",
+   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Designed for Alexa+, Char",
+   "prix_affiche": 74.99
+  },
+  {
+   "asin": "B01MTB55WH",
+   "titre": "Anker Anker soundcore 2 Bluetooth Speaker, 24H Playtime, Bluetooth 6 | IPX7 Waterproof, 12W Stereo Sound, BassUp, 66",
+   "prix_affiche": 44.99
+  },
+  {
+   "asin": "B0FXBVGKHT",
+   "titre": "Ubisoft Assassin’s Creed Shadows - Nintendo Switch 2",
+   "prix_affiche": 34.99
+  },
+  {
+   "asin": "B01M11KA8E",
+   "titre": "Uriage Uriage Bariéderm-CICA Insulating Repairing Hand Cream, 50ml | Heavy Moisturizer, Nourishing Cream for Hands &",
+   "prix_affiche": 8.16
+  },
+  {
+   "asin": "B0G53V17VS",
+   "titre": "Ninja Ninja BlendBOSS Personal Blender, 26 oz (770 ml), Cyberspace, DB351CCY | 1200-peak-watt motor, travel essentia",
+   "prix_affiche": 149.98
+  },
+  {
+   "asin": "B0B9MVMVHF",
+   "titre": "pidan pidan Tofu Cat Litter Clumping,Flushable,Plant Based Litter 2 Pack | Natural Ingredients,Odor Control,Dust Fre",
+   "prix_affiche": 29.53
+  },
+  {
+   "asin": "B0G2T3S9RN",
+   "titre": "LEGO LEGO Creator 3 in 1 Music Decor Piano with Cat 31392 | Building Toys for Girls & Boys, Ages 9+, 3 Building Opt",
+   "prix_affiche": 53.17
+  },
+  {
+   "asin": "B09QSMQBZK",
+   "titre": "Ravensburger Ravensburger Monster Minecraft",
+   "prix_affiche": 16.96
+  },
+  {
+   "asin": "B0G2T2471K",
+   "titre": "LEGO LEGO Shrek: Shrek, Donkey & Puss in Boots 72423 | Collectible Building Set for Adults, Ages 18+, Movie Display",
+   "prix_affiche": 143.0
+  },
+  {
+   "asin": "B0BN15GCB7",
+   "titre": "Hot Wheels Hot Wheels City Ultimate T-Rex Transporter & 2 Die-Cast Toy Cars​ | Hauler Transforms into Stomping Dino with",
+   "prix_affiche": 91.41
+  },
+  {
+   "asin": "B00UB7P0XY",
+   "titre": "Gamewright Gamewright Outfoxed! A Cooperative Whodunit Board Game for Kids 5+",
+   "prix_affiche": 24.27
+  },
+  {
    "asin": "B00DNJRHQ0",
    "titre": "Clinique Clinique High Impact Waterproof Mascara, Black/Brown",
    "prix_affiche": 26.6
@@ -1672,19 +1782,9 @@
    "prix_affiche": 13.0
   },
   {
-   "asin": "B0DJ19FVRD",
-   "titre": "LEGO LEGO City Holiday Adventure Camper Van Building Toy Set - Vacation Toy for Kids, Boys and Girls, Ages 6+ - Inc",
-   "prix_affiche": 26.04
-  },
-  {
    "asin": "B0BT8BKJX7",
    "titre": "Playmobil Playmobil Tactical Unit - Rescue Aircraft",
    "prix_affiche": 98.54
-  },
-  {
-   "asin": "B0BNNDTNTH",
-   "titre": "LADVATKIN Wooden Puzzle Game Popular Board Games for Family Night, Pattern Matching Puzzle Game with Bell, Block Match P",
-   "prix_affiche": 19.99
   },
   {
    "asin": "B0G7LPPZFK",
@@ -1717,16 +1817,6 @@
    "prix_affiche": 159.95
   },
   {
-   "asin": "B0CLSDYFS3",
-   "titre": "Columbia Columbia Men's Tipton Peak III Insulated Jacket, Black, 4X Tall",
-   "prix_affiche": 152.51
-  },
-  {
-   "asin": "B09FVCJH5H",
-   "titre": "FRAMAR FRAMAR Wet Hair Brush for Women, Vented Hair Brush, Curved Detangler, Black | Professional Vent Brush Cuts Dry",
-   "prix_affiche": 14.99
-  },
-  {
    "asin": "B000GI0NGW",
    "titre": "Clinique Clinique All About Clean Liquid Facial Soap Extra Mild | Gentle Face Cleanser For Dry Skin | Type 1 Face Wash",
    "prix_affiche": 32.0
@@ -1735,11 +1825,6 @@
    "asin": "B0CPG7W3PB",
    "titre": "Fisher-Price Fisher-Price Laugh & Learn Smart Stages Chair, Teal, Multilanguage | English, Spanish, French, Portuguese, Mus",
    "prix_affiche": 39.99
-  },
-  {
-   "asin": "B0CG82GX6S",
-   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Charcoal + Evolux Smart B",
-   "prix_affiche": 94.98
   },
   {
    "asin": "B0H34K6KSD",
@@ -2187,11 +2272,6 @@
    "prix_affiche": 25.49
   },
   {
-   "asin": "B076G76DWY",
-   "titre": "Crayola Crayola My First Crayola Palm-Grip Crayons Arts & Crafts (Bilingual) 3 Count (Pack of 1)",
-   "prix_affiche": 7.48
-  },
-  {
    "asin": "B0C2ZGQ15W",
    "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
    "prix_affiche": 63.99
@@ -2560,11 +2640,6 @@
    "asin": "B0HF969S9R",
    "titre": "grace & stella grace & stella Lip Balm Butter Trio, 3 Lip Balms & Moisturizers in 1 Set | 3 Flavors, Vanilla Ice Cream, Toffe",
    "prix_affiche": 29.95
-  },
-  {
-   "asin": "B0C9VHWMNM",
-   "titre": "UGG UGG Women's Classic Ultra Mini Platform Fashion Boot, Sand,9 | Casual boots",
-   "prix_affiche": 97.5
   },
   {
    "asin": "B07W69B227",
@@ -3095,11 +3170,6 @@
    "asin": "B081SD3DRC",
    "titre": "Head & Shoulders Head & Shoulders Clarifying Shampoo for buildup, Supreme Anti Dandruff, Scalp Detox, Hydrates, Deep Moisturiza",
    "prix_affiche": 8.39
-  },
-  {
-   "asin": "B07V25CN6C",
-   "titre": "GUESS Guess Seductive for Women Frag Mist 250 Ml, 250 Milliliters",
-   "prix_affiche": 10.0
   },
   {
    "asin": "B0G3KV9SZF",
@@ -9472,11 +9542,6 @@
    "prix_affiche": 149.59
   },
   {
-   "asin": "B0DR3CK8Q7",
-   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Silver | By De'Longhi. Stylish compact one-touch ma",
-   "prix_affiche": 93.99
-  },
-  {
    "asin": "B0FJJ3517W",
    "titre": "Ring Ring Wired Doorbell 2K (newest model), Retinal 2K with wide-angle video, up to 6x Enhanced Zoom, and Two-Way T",
    "prix_affiche": 54.99
@@ -12659,11 +12724,6 @@
   {
    "asin": "B0G2T39CMJ",
    "titre": "LEGO LEGO Speed Champions BMW M3 (E30) 77263 | Building Toy for Boys & Girls, Ages 9+, Detailed Toy Car for Kids, P",
-   "prix_affiche": 29.98
-  },
-  {
-   "asin": "B0G2T43599",
-   "titre": "LEGO LEGO Speed Champions Ferrari 499P 77261 | Building Toy for Boys & Girls, Ages 9+, Detailed Toy Car for Kids, P",
    "prix_affiche": 29.98
   },
   {
