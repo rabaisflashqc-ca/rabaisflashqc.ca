@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-24T17:49+00:00",
+ "genere": "2026-12-24T17:54+00:00",
  "produits": [
   {
    "asin": "B00STAYV6C",
@@ -32,14 +32,14 @@
    "prix_affiche": 25.2
   },
   {
-   "asin": "B08MBCXBXK",
-   "titre": "Clinique Clinique For Men Daily Face Moisturizer With Hyaluronic Acid + Glycerin | Anti-Aging, Hydrating + Brightening,",
-   "prix_affiche": 37.8
-  },
-  {
    "asin": "B000WZAL5M",
    "titre": "Clinique Clinique 3-Step Dramatically Different Moisturizing Oil Free Gel For Combination Oily to Oily Skin Types, 50ml",
    "prix_affiche": 15.0
+  },
+  {
+   "asin": "B08MBCXBXK",
+   "titre": "Clinique Clinique For Men Daily Face Moisturizer With Hyaluronic Acid + Glycerin | Anti-Aging, Hydrating + Brightening,",
+   "prix_affiche": 37.8
   },
   {
    "asin": "B00TLD7MRG",
@@ -72,13 +72,13 @@
    "prix_affiche": 150.0
   },
   {
-   "asin": "B00AFTTQ8I",
-   "titre": "Fossil Fossil Men's FS4813 Grant Stainless Steel Watch with Leather Band",
+   "asin": "B00E4NNCZO",
+   "titre": "Fossil Fossil Men's Grant Quartz Stainless Steel and Leather Chronograph Watch, Color: Rose Gold, Navy (Model: FS4835",
    "prix_affiche": 150.0
   },
   {
-   "asin": "B00E4NNCZO",
-   "titre": "Fossil Fossil Men's Grant Quartz Stainless Steel and Leather Chronograph Watch, Color: Rose Gold, Navy (Model: FS4835",
+   "asin": "B00AFTTQ8I",
+   "titre": "Fossil Fossil Men's FS4813 Grant Stainless Steel Watch with Leather Band",
    "prix_affiche": 150.0
   },
   {
@@ -140,6 +140,11 @@
    "asin": "B00H2ZDX00",
    "titre": "Fossil Fossil Men's FS4867 Dean Chronograph Stainless Steel Watch - Gold-Tone",
    "prix_affiche": 187.51
+  },
+  {
+   "asin": "B07ZL93X8S",
+   "titre": "Conair Conair Curling Iron, Double-Ceramic, Clamp-Free, 1\", White/Rose Gold | Hair curler curling wand with instant h",
+   "prix_affiche": 17.31
   },
   {
    "asin": "B0GT8M7C12",
@@ -442,9 +447,9 @@
    "prix_affiche": 23.92
   },
   {
-   "asin": "B0F2GSXSHJ",
-   "titre": "Kitsch Kitsch Hair Taming Wand – With Biotin, Aloe & Vitamin E - 18mL | Fly Away Stick For Hair – Clear Hair Mascara",
-   "prix_affiche": 15.17
+   "asin": "B0DWY24SK4",
+   "titre": "Kitsch Kitsch Wrapped Microfiber Hair Towel Wrap for Women, Cherry, XL Plush | Ultra Absorbent Microfiber Bath Towel",
+   "prix_affiche": 28.79
   },
   {
    "asin": "B0DKVVK2DQ",
@@ -592,14 +597,14 @@
    "prix_affiche": 83.2
   },
   {
-   "asin": "B01E1QZ6U2",
-   "titre": "Rogaine Rogaine Women's Hair Loss & Thinning Treatment, 5% Minoxidil Foam, 2 Month Supply 1x60g",
-   "prix_affiche": 40.79
-  },
-  {
    "asin": "B07PJ7FKTK",
    "titre": "Cake Beauty Cake Beauty Curl Defining Cream, The Curl Friend - Moisturizes and Defines Curls – For Frizz Control & Detangl",
    "prix_affiche": 11.94
+  },
+  {
+   "asin": "B01E1QZ6U2",
+   "titre": "Rogaine Rogaine Women's Hair Loss & Thinning Treatment, 5% Minoxidil Foam, 2 Month Supply 1x60g",
+   "prix_affiche": 40.79
   },
   {
    "asin": "B002XZLAWM",
@@ -727,11 +732,6 @@
    "prix_affiche": 94.49
   },
   {
-   "asin": "B0DR3CK8Q7",
-   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Silver | By De'Longhi. Stylish compact one-touch ma",
-   "prix_affiche": 93.99
-  },
-  {
    "asin": "B0D712DKKD",
    "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Black & Gold | By Breville. Stylish compact one-tou",
    "prix_affiche": 93.99
@@ -857,12 +857,12 @@
    "prix_affiche": 104.98
   },
   {
-   "asin": "B0G67DQ238",
+   "asin": "B0G67P75H3",
    "titre": "Amazon Echo Dot Max with Evolux Smart Bulb",
    "prix_affiche": 104.98
   },
   {
-   "asin": "B0G67P75H3",
+   "asin": "B0G67DQ238",
    "titre": "Amazon Echo Dot Max with Evolux Smart Bulb",
    "prix_affiche": 104.98
   },
@@ -992,6 +992,11 @@
    "prix_affiche": 57.99
   },
   {
+   "asin": "B01MTB55WH",
+   "titre": "Anker Anker soundcore 2 Bluetooth Speaker, 24H Playtime, Bluetooth 6 | IPX7 Waterproof, 12W Stereo Sound, BassUp, 66",
+   "prix_affiche": 44.99
+  },
+  {
    "asin": "B0DJ19FVRD",
    "titre": "LEGO LEGO City Holiday Adventure Camper Van Building Toy Set - Vacation Toy for Kids, Boys and Girls, Ages 6+ - Inc",
    "prix_affiche": 26.04
@@ -1042,11 +1047,6 @@
    "prix_affiche": 23.74
   },
   {
-   "asin": "B08VDWCZMB",
-   "titre": "Ravensburger Ravensburger Northern Lights 500 Large Format Piece Jigsaw Puzzle for Adults – Every Piece is Unique, Softclic",
-   "prix_affiche": 19.96
-  },
-  {
    "asin": "B0CT7LFN1L",
    "titre": "Melissa & Doug Melissa & Doug Salad Spinner 28-Piece Play Kitchen Toy | 28 Pieces, Wooden Salad Spinner, Pretend Play Food Se",
    "prix_affiche": 25.1
@@ -1085,11 +1085,6 @@
    "asin": "B0DRC7PPFZ",
    "titre": "Anker Anker Zolo MagSafe-Compatible Wireless Charger, 15W Max Qi2-Certified | Magnetic Charging Pad for iPhone 17/16",
    "prix_affiche": 19.99
-  },
-  {
-   "asin": "B0DJ19581W",
-   "titre": "LEGO LEGO Creator 3 in 1 Playful Cat Toy - Building Toy with 3 Building Options, Cat, Dog, or Pigeon - Animal Figur",
-   "prix_affiche": 20.28
   },
   {
    "asin": "B0FFTCJR4W",
@@ -1517,14 +1512,14 @@
    "prix_affiche": 71.0
   },
   {
-   "asin": "B0CRHXFQ8P",
-   "titre": "Playmobil Playmobil Advent Calendar: Trip to the Christmas Market",
-   "prix_affiche": 31.64
-  },
-  {
    "asin": "B0D1XZPTQD",
    "titre": "Playmobil PLAYMOBIL Bedroom with Baby Corner",
    "prix_affiche": 39.63
+  },
+  {
+   "asin": "B0CRHXFQ8P",
+   "titre": "Playmobil Playmobil Advent Calendar: Trip to the Christmas Market",
+   "prix_affiche": 31.64
   },
   {
    "asin": "B003FW0YZG",
@@ -1585,11 +1580,6 @@
    "asin": "B0FMS8X45Q",
    "titre": "LEGO LEGO City Police Prisoner Transport Van 60479 | Building Toys for Boys & Girls, Ages 6+, Toy for Pretend Play,",
    "prix_affiche": 19.98
-  },
-  {
-   "asin": "B0CV2HGKDQ",
-   "titre": "LEGO LEGO Icons Plum Blossom Building Sets for Adults - Artificial Flower for Dinner Table Centerpiece, Living Room",
-   "prix_affiche": 31.98
   },
   {
    "asin": "B07YR9T251",
@@ -1667,6 +1657,11 @@
    "prix_affiche": 94.97
   },
   {
+   "asin": "B0FMSBH9FS",
+   "titre": "LEGO LEGO Star Wars Siege of Mandalore Battle Pack 75449 | Building Toys for Boys & Girls, Ages 6+, Pretend Play To",
+   "prix_affiche": 24.86
+  },
+  {
    "asin": "B09QMF7M56",
    "titre": "The World Game Super Skills - English - Action Game for Competitive People - Beat Your Friends at 120 Challenges - Fun Group",
    "prix_affiche": 34.99
@@ -1727,19 +1722,34 @@
    "prix_affiche": 7.48
   },
   {
-   "asin": "B07ZL93X8S",
-   "titre": "Conair Conair Curling Iron, Double-Ceramic, Clamp-Free, 1\", White/Rose Gold | Hair curler curling wand with instant h",
-   "prix_affiche": 17.31
+   "asin": "B0F2GSXSHJ",
+   "titre": "Kitsch Kitsch Hair Taming Wand – With Biotin, Aloe & Vitamin E - 18mL | Fly Away Stick For Hair – Clear Hair Mascara",
+   "prix_affiche": 15.17
+  },
+  {
+   "asin": "B0DR3CK8Q7",
+   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Silver | By De'Longhi. Stylish compact one-touch ma",
+   "prix_affiche": 93.99
+  },
+  {
+   "asin": "B08VDWCZMB",
+   "titre": "Ravensburger Ravensburger Northern Lights 500 Large Format Piece Jigsaw Puzzle for Adults – Every Piece is Unique, Softclic",
+   "prix_affiche": 19.96
+  },
+  {
+   "asin": "B0DJ19581W",
+   "titre": "LEGO LEGO Creator 3 in 1 Playful Cat Toy - Building Toy with 3 Building Options, Cat, Dog, or Pigeon - Animal Figur",
+   "prix_affiche": 20.28
+  },
+  {
+   "asin": "B0CV2HGKDQ",
+   "titre": "LEGO LEGO Icons Plum Blossom Building Sets for Adults - Artificial Flower for Dinner Table Centerpiece, Living Room",
+   "prix_affiche": 31.98
   },
   {
    "asin": "B008IBDY74",
    "titre": "Clinique Clinique Clarifying Lotion 1.0, 1, 2, 3 & 4 | Exfoliating Face Toner with Witch Hazel | 5 Formulas for Every S",
    "prix_affiche": 33.6
-  },
-  {
-   "asin": "B01MTB55WH",
-   "titre": "Anker Anker soundcore 2 Bluetooth Speaker, 24H Playtime, Bluetooth 6 | IPX7 Waterproof, 12W Stereo Sound, BassUp, 66",
-   "prix_affiche": 44.99
   },
   {
    "asin": "B0CRGC48HK",
@@ -1775,11 +1785,6 @@
    "asin": "B0F63ZGHGG",
    "titre": "Roku Roku® Streaming Stick™ 2025 - HD Roku Streaming Device for TV with Voice Remote - Free & Live TV",
    "prix_affiche": 29.99
-  },
-  {
-   "asin": "B0FMSBH9FS",
-   "titre": "LEGO LEGO Star Wars Siege of Mandalore Battle Pack 75449 | Building Toys for Boys & Girls, Ages 6+, Pretend Play To",
-   "prix_affiche": 24.86
   },
   {
    "asin": "B0CCWV9FPB",
