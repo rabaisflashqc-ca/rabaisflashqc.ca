@@ -1,6 +1,11 @@
 {
- "genere": "2026-12-24T17:58+00:00",
+ "genere": "2026-12-24T19:40+00:00",
  "produits": [
+  {
+   "asin": "B0C9VVP2TL",
+   "titre": "UGG UGG Women's Classic Ultra Mini Platform Fashion Boot, Sand,7",
+   "prix_affiche": 97.5
+  },
   {
    "asin": "B00STAYV6C",
    "titre": "Fossil Fossil Men's Grant Quartz Stainless Steel and Leather Chronograph Watch, Color: Black, Navy (Model: FS5061)",
@@ -72,13 +77,13 @@
    "prix_affiche": 150.0
   },
   {
-   "asin": "B00E4NNCZO",
-   "titre": "Fossil Fossil Men's Grant Quartz Stainless Steel and Leather Chronograph Watch, Color: Rose Gold, Navy (Model: FS4835",
+   "asin": "B00AFTTQ8I",
+   "titre": "Fossil Fossil Men's FS4813 Grant Stainless Steel Watch with Leather Band",
    "prix_affiche": 150.0
   },
   {
-   "asin": "B00AFTTQ8I",
-   "titre": "Fossil Fossil Men's FS4813 Grant Stainless Steel Watch with Leather Band",
+   "asin": "B00E4NNCZO",
+   "titre": "Fossil Fossil Men's Grant Quartz Stainless Steel and Leather Chronograph Watch, Color: Rose Gold, Navy (Model: FS4835",
    "prix_affiche": 150.0
   },
   {
@@ -687,12 +692,12 @@
    "prix_affiche": 44.99
   },
   {
-   "asin": "B09B94RL1R",
+   "asin": "B09B93ZDG4",
    "titre": "Amazon Amazon Echo Dot (5th gen), Vibrant sounding Alexa speaker, Great for bedrooms, dining rooms and offices, Desig",
    "prix_affiche": 44.99
   },
   {
-   "asin": "B09B93ZDG4",
+   "asin": "B09B94RL1R",
    "titre": "Amazon Amazon Echo Dot (5th gen), Vibrant sounding Alexa speaker, Great for bedrooms, dining rooms and offices, Desig",
    "prix_affiche": 44.99
   },
@@ -822,6 +827,11 @@
    "prix_affiche": 179.99
   },
   {
+   "asin": "B0F2GRSBY2",
+   "titre": "Shark Shark® PowerPro Plus Cordless Stick Vacuum, Pure Water, IZ377H | HyperVelocity Suction, FloorDetect Technology",
+   "prix_affiche": 249.99
+  },
+  {
    "asin": "B07S6CGNCY",
    "titre": "Hasbro Hasbro Twister Game, Party Game, Classic Board Game for 2 or More Players, Indoor and Outdoor Game for Kids 6",
    "prix_affiche": 15.98
@@ -925,6 +935,11 @@
    "asin": "B093KFZ92B",
    "titre": "Ninja Ninja NC301C, CREAMi Ice Cream, Gelato, Milkshake, Sorbet, Smoothie Bowl, and Lite Ice Cream Maker, 7 One-Touc",
    "prix_affiche": 169.99
+  },
+  {
+   "asin": "B089X2NKFV",
+   "titre": "Shark Shark® Anti-Allergen Cordless Stick Vacuum, 40-Minute Runtime, IZ362H | HyperVelocity suction, pet hair remove",
+   "prix_affiche": 229.99
   },
   {
    "asin": "B0DPKRC84P",
@@ -1047,6 +1062,11 @@
    "prix_affiche": 23.74
   },
   {
+   "asin": "B08VDWCZMB",
+   "titre": "Ravensburger Ravensburger Northern Lights 500 Large Format Piece Jigsaw Puzzle for Adults – Every Piece is Unique, Softclic",
+   "prix_affiche": 19.96
+  },
+  {
    "asin": "B0CT7LFN1L",
    "titre": "Melissa & Doug Melissa & Doug Salad Spinner 28-Piece Play Kitchen Toy | 28 Pieces, Wooden Salad Spinner, Pretend Play Food Se",
    "prix_affiche": 25.1
@@ -1110,6 +1130,11 @@
    "asin": "B0DRW73TRY",
    "titre": "LEGO LEGO Ideas Disney Pixar Luxo Jr. - Room Decor and Building Set for Adults - Office and Desk Decor for Women an",
    "prix_affiche": 62.24
+  },
+  {
+   "asin": "B0FMYT1FJS",
+   "titre": "LEGO LEGO Technic Jeep Wrangler Rubicon SUV 42227 | Building Toys for Boys & Girls, Ages 10+, Model Car Kit for Dis",
+   "prix_affiche": 58.97
   },
   {
    "asin": "B0BQ4GX864",
@@ -1492,11 +1517,6 @@
    "prix_affiche": 18.0
   },
   {
-   "asin": "B072M2SB11",
-   "titre": "Melissa & Doug Melissa & Doug Fresh Mart Grocery Wooden Play Store | Wooden Grocery Store, Conveyor Belt, Scanner, Card Swipe",
-   "prix_affiche": 305.4
-  },
-  {
    "asin": "B0B3D4JXX7",
    "titre": "Cetaphil Cetaphil Cream to Foam Hydrating Cleanser 473ml, Derm Recommended Face Wash | Gentle foaming cleanser, sensiti",
    "prix_affiche": 13.99
@@ -1542,6 +1562,11 @@
    "prix_affiche": 21.44
   },
   {
+   "asin": "B0CRGC48HK",
+   "titre": "Eucerin Eucerin Complete Hydration Sunscreen Spray SPF 50, Water Resistant, 170g",
+   "prix_affiche": 16.5
+  },
+  {
    "asin": "B00NAU4710",
    "titre": "Yupik Yupik Dark Chocolate Covered Raisins, 60% Cacao, 1 kg, Kosher, Dried Raisins Dipped in Rich Dark Chocolate, Sm",
    "prix_affiche": 24.19
@@ -1570,11 +1595,6 @@
    "asin": "B0DX3RG8C5",
    "titre": "LEGO LEGO Ideas Mineral Collection Building Set for Adults, Ages 18+ - Bedroom or Office Decor with 3 Display Shelv",
    "prix_affiche": 63.72
-  },
-  {
-   "asin": "B0DRW6KZKF",
-   "titre": "LEGO LEGO Technic Ferrari FXX K Kids Toy Car - Building Toy for Girls & Boys - Ferrari Car Toy for Ages 10+ - Makes",
-   "prix_affiche": 63.98
   },
   {
    "asin": "B0FMS8X45Q",
@@ -1617,6 +1637,11 @@
    "prix_affiche": 27.17
   },
   {
+   "asin": "B0CXTL17KQ",
+   "titre": "Yupik Yupik Take A Hike Mix, 200 g, Gluten-Free, Non-GMO, Energizing Snack, Sweet & Salty Trail Mix, Crunchy Nuts, D",
+   "prix_affiche": 5.59
+  },
+  {
    "asin": "B0CXTP3994",
    "titre": "Yupik Yupik Maple Chipotle Almonds, 185 g, Crunchy Savory Snack, Sweet & Spicy Almonds, Made with Natural Ingredient",
    "prix_affiche": 5.59
@@ -1647,6 +1672,11 @@
    "prix_affiche": 34.73
   },
   {
+   "asin": "B072M2SB11",
+   "titre": "Melissa & Doug Melissa & Doug Fresh Mart Grocery Wooden Play Store | Wooden Grocery Store, Conveyor Belt, Scanner, Card Swipe",
+   "prix_affiche": 320.4
+  },
+  {
    "asin": "B0H3ZNQTZN",
    "titre": "Atari Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack for Nintendo Switch",
    "prix_affiche": 44.99
@@ -1662,14 +1692,14 @@
    "prix_affiche": 24.86
   },
   {
-   "asin": "B09QMF7M56",
-   "titre": "The World Game Super Skills - English - Action Game for Competitive People - Beat Your Friends at 120 Challenges - Fun Group",
-   "prix_affiche": 34.99
-  },
-  {
    "asin": "B0CBNR2ML6",
    "titre": "Mattel Games Mattel Games UNO Show ‘Em No Mercy Card Game, Ages 7+, 2-6 Players | Includes Extra Cards, Special Rules & Tou",
    "prix_affiche": 12.38
+  },
+  {
+   "asin": "B09QMF7M56",
+   "titre": "The World Game Super Skills - English - Action Game for Competitive People - Beat Your Friends at 120 Challenges - Fun Group",
+   "prix_affiche": 34.99
   },
   {
    "asin": "B0G7LPPZFK",
@@ -1685,6 +1715,11 @@
    "asin": "B00UB7P0XY",
    "titre": "Gamewright Gamewright Outfoxed! A Cooperative Whodunit Board Game for Kids 5+",
    "prix_affiche": 24.27
+  },
+  {
+   "asin": "B07FN1PKRX",
+   "titre": "Crayola Crayola 04-5176 Colour Chemistry Lab Set, STEAM, Holiday Toys, DIY, Science Projects, Gift for Boys and Girls,",
+   "prix_affiche": 20.97
   },
   {
    "asin": "B0DYG6SQ2R",
@@ -1722,6 +1757,11 @@
    "prix_affiche": 7.48
   },
   {
+   "asin": "B0DRW6KZKF",
+   "titre": "LEGO LEGO Technic Ferrari FXX K Kids Toy Car - Building Toy for Girls & Boys - Ferrari Car Toy for Ages 10+ - Makes",
+   "prix_affiche": 63.98
+  },
+  {
    "asin": "B0F2GSXSHJ",
    "titre": "Kitsch Kitsch Hair Taming Wand – With Biotin, Aloe & Vitamin E - 18mL | Fly Away Stick For Hair – Clear Hair Mascara",
    "prix_affiche": 15.17
@@ -1730,11 +1770,6 @@
    "asin": "B0DR3CK8Q7",
    "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Silver | By De'Longhi. Stylish compact one-touch ma",
    "prix_affiche": 93.99
-  },
-  {
-   "asin": "B08VDWCZMB",
-   "titre": "Ravensburger Ravensburger Northern Lights 500 Large Format Piece Jigsaw Puzzle for Adults – Every Piece is Unique, Softclic",
-   "prix_affiche": 19.96
   },
   {
    "asin": "B0DJ19581W",
@@ -1750,11 +1785,6 @@
    "asin": "B008IBDY74",
    "titre": "Clinique Clinique Clarifying Lotion 1.0, 1, 2, 3 & 4 | Exfoliating Face Toner with Witch Hazel | 5 Formulas for Every S",
    "prix_affiche": 33.6
-  },
-  {
-   "asin": "B0CRGC48HK",
-   "titre": "Eucerin Eucerin Complete Hydration Sunscreen Spray SPF 50, Water Resistant, 170g",
-   "prix_affiche": 16.5
   },
   {
    "asin": "B07V25CN6C",
@@ -11675,11 +11705,6 @@
    "asin": "B0G2T3J4M3",
    "titre": "LEGO LEGO Marvel The Fantastic Four H.E.R.B.I.E. 76339 | Building Toy for Boys & Girls, Ages 10+, Display as Bedroo",
    "prix_affiche": 75.98
-  },
-  {
-   "asin": "B0FMYT1FJS",
-   "titre": "LEGO LEGO Technic Jeep Wrangler Rubicon SUV 42227 | Building Toys for Boys & Girls, Ages 10+, Model Car Kit for Dis",
-   "prix_affiche": 58.97
   },
   {
    "asin": "B0F48KZ5VR",
