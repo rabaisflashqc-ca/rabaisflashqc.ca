@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-25T20:06+00:00",
+ "genere": "2026-12-25T20:50+00:00",
  "produits": [
   {
    "asin": "B00STAYV6C",
@@ -32,14 +32,14 @@
    "prix_affiche": 28.8
   },
   {
-   "asin": "B08MBCXBXK",
-   "titre": "Clinique Clinique For Men Daily Face Moisturizer With Hyaluronic Acid + Glycerin | Anti-Aging, Hydrating + Brightening,",
-   "prix_affiche": 37.8
-  },
-  {
    "asin": "B08LKFTGLJ",
    "titre": "Clinique Clinique Even Better All-Over Full Coverage Concealer + Eraser For Dark Circles | Hydrating, Brightening + Dep",
    "prix_affiche": 25.2
+  },
+  {
+   "asin": "B08MBCXBXK",
+   "titre": "Clinique Clinique For Men Daily Face Moisturizer With Hyaluronic Acid + Glycerin | Anti-Aging, Hydrating + Brightening,",
+   "prix_affiche": 37.8
   },
   {
    "asin": "B000WZAL5M",
@@ -77,11 +77,6 @@
    "prix_affiche": 150.0
   },
   {
-   "asin": "B0B729HMJY",
-   "titre": "Clinique Clinique Smart Clinical Repair Wrinkle Correcting Face Cream With Hyaluronic Acid + Peptides | Anti-Aging + Hy",
-   "prix_affiche": 61.8
-  },
-  {
    "asin": "B0CSCW5S4D",
    "titre": "ANGENIL ANGENIL Travel Essentials Heat Resistant Mat, Heat Tools for Curling Irons | Silicone Heat Resistant Mat for H",
    "prix_affiche": 6.18
@@ -90,6 +85,11 @@
    "asin": "B0CC2HZ8WL",
    "titre": "d'alba Piedmont d'alba Piedmont Italian White Truffle Intensive Grinding Cream, Volufiline 50,000ppm, elasticity care and nour",
    "prix_affiche": 39.99
+  },
+  {
+   "asin": "B0GLSK2LRC",
+   "titre": "Conair Conair InfinitiPRO 1 1/4\" Curl Secret Auto Curling Iron, Dual Voltage, Blue | 3 curl directions, Medium to Lon",
+   "prix_affiche": 62.99
   },
   {
    "asin": "B0G3KTKJ72",
@@ -262,11 +262,6 @@
    "prix_affiche": 19.99
   },
   {
-   "asin": "B0FP927ZKQ",
-   "titre": "Thunaraz Thunaraz 3 Pcs Bracelets for Women 925 Sterling Silver Plated Bracelet CZ | Silver Tone Bracelet for Women Dai",
-   "prix_affiche": 16.99
-  },
-  {
    "asin": "B0CLSDYFS3",
    "titre": "Columbia Columbia Men's Tipton Peak III Insulated Jacket, Black, 4X Tall",
    "prix_affiche": 152.51
@@ -347,9 +342,9 @@
    "prix_affiche": 449.99
   },
   {
-   "asin": "B0DMXJPM4T",
-   "titre": "Dyson Dyson Supersonic Nural | Dyson Nural hair dryer with intelligent sensor technology in Ceramic pink",
-   "prix_affiche": 449.99
+   "asin": "B0HDVVDGZW",
+   "titre": "Dyson Limited edition Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Plum and Copper",
+   "prix_affiche": 599.99
   },
   {
    "asin": "B0FV13BPYQ",
@@ -490,6 +485,11 @@
    "asin": "B0GGYGFHKD",
    "titre": "Sacheu Sacheu Low Key, Lip Liner STAY-N Peel Off Lip Stain, Longwear | Transfer-Proof and Smudge-Proof Matte Tint, Wa",
    "prix_affiche": 14.39
+  },
+  {
+   "asin": "B0D5CP2YDB",
+   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
+   "prix_affiche": 63.99
   },
   {
    "asin": "B0CCSS9J87",
@@ -710,11 +710,6 @@
    "asin": "B0BFC8DR7C",
    "titre": "Amazon Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock, Designed for Alexa+, Ocean B",
    "prix_affiche": 69.99
-  },
-  {
-   "asin": "B0GSGVR56C",
-   "titre": "Playmobil PLAYMOBIL Christmas Ornament: Classic",
-   "prix_affiche": 7.0
   },
   {
    "asin": "B09KJW7D6J",
@@ -1002,11 +997,6 @@
    "prix_affiche": 21.98
   },
   {
-   "asin": "B0CKD97NNX",
-   "titre": "Ninja Ninja Cold Press Juicer, NeverClog Powerful Compact Slow Juicer with Total Pulp Control, XL Pulp Container and",
-   "prix_affiche": 129.98
-  },
-  {
    "asin": "B01BD1BP7G",
    "titre": "Shark Shark Rocket Lightweight Corded Stick Vacuum, 2-in-1 Handheld, Blue HV300C | Ultra-lightweight under 9 lbs (4.",
    "prix_affiche": 129.99
@@ -1017,6 +1007,11 @@
    "prix_affiche": 116.98
   },
   {
+   "asin": "B0BLS3Y632",
+   "titre": "Amazon Amazon Echo Show 8 (3rd gen, 2024 release), with Spatial Audio, Smart Home Hub, Designed for Alexa+, Charcoal",
+   "prix_affiche": 129.99
+  },
+  {
    "asin": "B0FSR8WPZ3",
    "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Glacier White and Made for Amazon Wal",
    "prix_affiche": 116.98
@@ -1025,11 +1020,6 @@
    "asin": "B0FSR8BP92",
    "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Amethyst and Made for Amazon Wall Mou",
    "prix_affiche": 116.98
-  },
-  {
-   "asin": "B0BLS3Y632",
-   "titre": "Amazon Amazon Echo Show 8 (3rd gen, 2024 release), with Spatial Audio, Smart Home Hub, Designed for Alexa+, Charcoal",
-   "prix_affiche": 129.99
   },
   {
    "asin": "B0G44VR6QG",
@@ -1177,11 +1167,6 @@
    "prix_affiche": 6.27
   },
   {
-   "asin": "B00H1LF08I",
-   "titre": "Crayola Crayola 54-1215 Washable Neon Paint, School, Craft, Painting and Art Supplies, Kids, Ages 3,4, 5, 6 and Up, Ba",
-   "prix_affiche": 6.27
-  },
-  {
    "asin": "B0GV123FTN",
    "titre": "Outright Games The Grinch 2: Saving Christmas - Nintendo Switch (Amazon Exclusive)",
    "prix_affiche": 34.99
@@ -1217,13 +1202,13 @@
    "prix_affiche": 34.99
   },
   {
-   "asin": "B08T5QN2TR",
-   "titre": "Anker Anker USB C Charger, 715 Charger (Nano II 65W), GaN II PPS Fast Compact Foldable Charger for MacBook Pro/Air,",
+   "asin": "B0HGQ3VMVB",
+   "titre": "Anker Anker Nano Smart Display Charger, 45W Max Fast Charger USB C for iPhone 17 | 180° Foldable Plug,Smart Recognit",
    "prix_affiche": 34.99
   },
   {
-   "asin": "B0HGQ3VMVB",
-   "titre": "Anker Anker Nano Smart Display Charger, 45W Max Fast Charger USB C for iPhone 17 | 180° Foldable Plug,Smart Recognit",
+   "asin": "B08T5QN2TR",
+   "titre": "Anker Anker USB C Charger, 715 Charger (Nano II 65W), GaN II PPS Fast Compact Foldable Charger for MacBook Pro/Air,",
    "prix_affiche": 34.99
   },
   {
@@ -1492,11 +1477,6 @@
    "prix_affiche": 19.97
   },
   {
-   "asin": "B0D7PTKRVP",
-   "titre": "Hot Wheels Hot Wheels Monster Trucks Loop-And-Flip Trophy Challenge Playset | Includes 1:64 Scale 50th Anniversary Die-Ca",
-   "prix_affiche": 24.48
-  },
-  {
    "asin": "B0D87PKYYK",
    "titre": "Hasbro Gaming Jenga Official Hasbro Games | Digital Die for 6 More Ways to Play | Original Wood Block Game | Stacking Tower",
    "prix_affiche": 17.98
@@ -1602,11 +1582,6 @@
    "prix_affiche": 43.2
   },
   {
-   "asin": "B0BS4CJVK1",
-   "titre": "Crayola Crayola Color Wonder Mess-Free Metallic Paper & Markers Kit, Spidey & Friends",
-   "prix_affiche": 10.97
-  },
-  {
    "asin": "B0CY83CL2D",
    "titre": "Manba ManbaOne Interactive Screen Wireless Gaming Controller (White) | for PC/Switch1/2/iOS/Android,Hall Effect Stic",
    "prix_affiche": 76.79
@@ -1662,11 +1637,6 @@
    "prix_affiche": 27.98
   },
   {
-   "asin": "B0DSYKZLSL",
-   "titre": "Hasbro Nerf Loadout FlareFusion Blaster, 3 Interchangeable Attachment Accessories, 18 Nerf N1 Darts, Kids Toys & Gift",
-   "prix_affiche": 22.56
-  },
-  {
    "asin": "B0H3ZNQTZN",
    "titre": "Atari Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack for Nintendo Switch",
    "prix_affiche": 44.99
@@ -1680,6 +1650,11 @@
    "asin": "B0CBNR2ML6",
    "titre": "Mattel Games Mattel Games UNO Show ‘Em No Mercy Card Game, Ages 7+, 2-6 Players | Includes Extra Cards, Special Rules & Tou",
    "prix_affiche": 12.38
+  },
+  {
+   "asin": "B0DSYKZLSL",
+   "titre": "Hasbro Nerf Loadout FlareFusion Blaster, 3 Interchangeable Attachment Accessories, 18 Nerf N1 Darts, Kids Toys & Gift",
+   "prix_affiche": 22.56
   },
   {
    "asin": "B0G7LPPZFK",
@@ -1752,24 +1727,49 @@
    "prix_affiche": 14.43
   },
   {
+   "asin": "B0B729HMJY",
+   "titre": "Clinique Clinique Smart Clinical Repair Wrinkle Correcting Face Cream With Hyaluronic Acid + Peptides | Anti-Aging + Hy",
+   "prix_affiche": 61.8
+  },
+  {
+   "asin": "B0FP927ZKQ",
+   "titre": "Thunaraz Thunaraz 3 Pcs Bracelets for Women 925 Sterling Silver Plated Bracelet CZ | Silver Tone Bracelet for Women Dai",
+   "prix_affiche": 16.99
+  },
+  {
+   "asin": "B0DMXJPM4T",
+   "titre": "Dyson Dyson Supersonic Nural | Dyson Nural hair dryer with intelligent sensor technology in Ceramic pink",
+   "prix_affiche": 449.99
+  },
+  {
+   "asin": "B0GSGVR56C",
+   "titre": "Playmobil PLAYMOBIL Christmas Ornament: Classic",
+   "prix_affiche": 7.0
+  },
+  {
+   "asin": "B0CKD97NNX",
+   "titre": "Ninja Ninja Cold Press Juicer, NeverClog Powerful Compact Slow Juicer with Total Pulp Control, XL Pulp Container and",
+   "prix_affiche": 129.98
+  },
+  {
+   "asin": "B00H1LF08I",
+   "titre": "Crayola Crayola 54-1215 Washable Neon Paint, School, Craft, Painting and Art Supplies, Kids, Ages 3,4, 5, 6 and Up, Ba",
+   "prix_affiche": 6.27
+  },
+  {
+   "asin": "B0D7PTKRVP",
+   "titre": "Hot Wheels Hot Wheels Monster Trucks Loop-And-Flip Trophy Challenge Playset | Includes 1:64 Scale 50th Anniversary Die-Ca",
+   "prix_affiche": 24.48
+  },
+  {
+   "asin": "B0BS4CJVK1",
+   "titre": "Crayola Crayola Color Wonder Mess-Free Metallic Paper & Markers Kit, Spidey & Friends",
+   "prix_affiche": 10.97
+  },
+  {
    "asin": "B076G76DWY",
    "titre": "Crayola Crayola My First Crayola Palm-Grip Crayons Arts & Crafts (Bilingual) 3 Count (Pack of 1)",
    "prix_affiche": 7.48
-  },
-  {
-   "asin": "B0GLSK2LRC",
-   "titre": "Conair Conair InfinitiPRO 1 1/4\" Curl Secret Auto Curling Iron, Dual Voltage, Blue | 3 curl directions, Medium to Lon",
-   "prix_affiche": 62.99
-  },
-  {
-   "asin": "B0HDVVDGZW",
-   "titre": "Dyson Limited edition Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Plum and Copper",
-   "prix_affiche": 599.99
-  },
-  {
-   "asin": "B0D5CP2YDB",
-   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
-   "prix_affiche": 63.99
   },
   {
    "asin": "B0F5RXD6KJ",
