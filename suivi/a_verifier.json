@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-25T02:29+00:00",
+ "genere": "2026-12-25T02:45+00:00",
  "produits": [
   {
    "asin": "B00STAYV6C",
@@ -22,6 +22,16 @@
    "prix_affiche": 21.6
   },
   {
+   "asin": "B00TLD7MRG",
+   "titre": "Clinique Clinique 3-Step Dramatically Different Moisturizing + Hydrating Face Cream For Dry Skin Types",
+   "prix_affiche": 28.8
+  },
+  {
+   "asin": "B08MBCXBXK",
+   "titre": "Clinique Clinique For Men Daily Face Moisturizer With Hyaluronic Acid + Glycerin | Anti-Aging, Hydrating + Brightening,",
+   "prix_affiche": 37.8
+  },
+  {
    "asin": "B000WZAL5M",
    "titre": "Clinique Clinique 3-Step Dramatically Different Moisturizing Oil Free Gel For Combination Oily to Oily Skin Types, 50ml",
    "prix_affiche": 15.0
@@ -30,16 +40,6 @@
    "asin": "B08LKFTGLJ",
    "titre": "Clinique Clinique Even Better All-Over Full Coverage Concealer + Eraser For Dark Circles | Hydrating, Brightening + Dep",
    "prix_affiche": 25.2
-  },
-  {
-   "asin": "B08MBCXBXK",
-   "titre": "Clinique Clinique For Men Daily Face Moisturizer With Hyaluronic Acid + Glycerin | Anti-Aging, Hydrating + Brightening,",
-   "prix_affiche": 37.8
-  },
-  {
-   "asin": "B00TLD7MRG",
-   "titre": "Clinique Clinique 3-Step Dramatically Different Moisturizing + Hydrating Face Cream For Dry Skin Types",
-   "prix_affiche": 28.8
   },
   {
    "asin": "B07TQMRB43",
@@ -100,11 +100,6 @@
    "asin": "B01JUUHMG0",
    "titre": "Uriage Uriage Bariéderm-CICA Repair Cream With Copper-Zinc & Hyaluronic Acid, 40ml | Multi-Purpose Cream For Marks, W",
    "prix_affiche": 11.03
-  },
-  {
-   "asin": "B0FJLNLKSJ",
-   "titre": "d'alba Piedmont d'Alba White Truffle Intensive The Real Eye Patch (68 Patches), Under Eye Care, Hydrating, Revitalizing, De-pu",
-   "prix_affiche": 27.99
   },
   {
    "asin": "B0DPJHBY4H",
@@ -207,14 +202,14 @@
    "prix_affiche": 29.4
   },
   {
-   "asin": "B00BNAQDVG",
-   "titre": "Clinique Clinique All About Clean Liquid Facial Soap | Gentle Face Cleanser For Oily Skin | Type 3 & 4 Face Wash | Step",
-   "prix_affiche": 26.6
-  },
-  {
    "asin": "B09FG8TJDD",
    "titre": "Clinique Clinique Smart Clinical Repair Wrinkle Correcting Face Serum With Hyaluronic Acid, Peptides + Advanced Retinoi",
    "prix_affiche": 101.5
+  },
+  {
+   "asin": "B00BNAQDVG",
+   "titre": "Clinique Clinique All About Clean Liquid Facial Soap | Gentle Face Cleanser For Oily Skin | Type 3 & 4 Face Wash | Step",
+   "prix_affiche": 26.6
   },
   {
    "asin": "B0GTMLSNK4",
@@ -557,6 +552,11 @@
    "prix_affiche": 73.59
   },
   {
+   "asin": "B0GMBTH88B",
+   "titre": "Native Native Hydrating Facial Moisturizer for dry skin, Silicone Free, Fragrance Free, with Vitamin B3 and Shea Butt",
+   "prix_affiche": 15.28
+  },
+  {
    "asin": "B01M72UU6B",
    "titre": "Lancôme Lancôme Bi-Facil Double Action Eye Makeup Remover with Bi-Phase Formula - Effortlessly Removes Waterproof Make",
    "prix_affiche": 95.0
@@ -640,6 +640,11 @@
    "asin": "B00B05G6H0",
    "titre": "STAUB STAUB Pans 10-Inch Cast Iron Frying Pan - All Cooktops, Pouring Spout, Cherry, 1004415",
    "prix_affiche": 169.99
+  },
+  {
+   "asin": "B0DLGRSFY2",
+   "titre": "Playmobil PLAYMOBIL Pirate Raft with Treasure",
+   "prix_affiche": 13.0
   },
   {
    "asin": "B0GSHCSJ4R",
@@ -847,12 +852,12 @@
    "prix_affiche": 104.98
   },
   {
-   "asin": "B0G67P75H3",
+   "asin": "B0G67DQ238",
    "titre": "Amazon Echo Dot Max with Evolux Smart Bulb",
    "prix_affiche": 104.98
   },
   {
-   "asin": "B0G67DQ238",
+   "asin": "B0G67P75H3",
    "titre": "Amazon Echo Dot Max with Evolux Smart Bulb",
    "prix_affiche": 104.98
   },
@@ -1052,6 +1057,11 @@
    "prix_affiche": 23.74
   },
   {
+   "asin": "B0G7LFGPNG",
+   "titre": "Playmobil PLAYMOBIL Offroad Quad",
+   "prix_affiche": 10.0
+  },
+  {
    "asin": "B0CT7LFN1L",
    "titre": "Melissa & Doug Melissa & Doug Salad Spinner 28-Piece Play Kitchen Toy | 28 Pieces, Wooden Salad Spinner, Pretend Play Food Se",
    "prix_affiche": 25.1
@@ -1085,11 +1095,6 @@
    "asin": "B0DCBB2YTR",
    "titre": "Anker Anker Laptop Power Bank, 25,000mAh, 3-Port Battery Pack, 165W Total Output | 100W Max per Port, Built-in Retra",
    "prix_affiche": 119.99
-  },
-  {
-   "asin": "B0DRC7PPFZ",
-   "titre": "Anker Anker Zolo MagSafe-Compatible Wireless Charger, 15W Max Qi2-Certified | Magnetic Charging Pad for iPhone 17/16",
-   "prix_affiche": 19.99
   },
   {
    "asin": "B0FFTCJR4W",
@@ -1192,13 +1197,13 @@
    "prix_affiche": 69.99
   },
   {
-   "asin": "B08T5QN2TR",
-   "titre": "Anker Anker USB C Charger, 715 Charger (Nano II 65W), GaN II PPS Fast Compact Foldable Charger for MacBook Pro/Air,",
+   "asin": "B0G1TC6D3N",
+   "titre": "Anker Anker Nano USB C Charger Block, 45W Max GaN Charger with Smart Display | 180° Foldable Plug,Smart Recognition,",
    "prix_affiche": 34.99
   },
   {
-   "asin": "B0G1TC6D3N",
-   "titre": "Anker Anker Nano USB C Charger Block, 45W Max GaN Charger with Smart Display | 180° Foldable Plug,Smart Recognition,",
+   "asin": "B08T5QN2TR",
+   "titre": "Anker Anker USB C Charger, 715 Charger (Nano II 65W), GaN II PPS Fast Compact Foldable Charger for MacBook Pro/Air,",
    "prix_affiche": 34.99
   },
   {
@@ -1230,6 +1235,11 @@
    "asin": "B0C8VP76Z2",
    "titre": "Nintendo Super Mario Bros.™ Wonder (CAN Version)",
    "prix_affiche": 59.96
+  },
+  {
+   "asin": "B01M11KA8E",
+   "titre": "Uriage Uriage Bariéderm-CICA Insulating Repairing Hand Cream, 50ml | Heavy Moisturizer, Nourishing Cream for Hands &",
+   "prix_affiche": 8.16
   },
   {
    "asin": "B0CKCXHP5F",
@@ -1387,6 +1397,11 @@
    "prix_affiche": 74.96
   },
   {
+   "asin": "B0FQYLF5NV",
+   "titre": "Nintendo Hyrule Warriors: Age of Imprisonment (CAN Version) - Physical Edition",
+   "prix_affiche": 74.96
+  },
+  {
    "asin": "B0B69KJH18",
    "titre": "Oral-B Oral-B iO Ultimate Clean Refills Black 4ct | Deep Clean Plaque Removal, 12 Month Supply, Compatible Exclusivel",
    "prix_affiche": 44.99
@@ -1395,6 +1410,11 @@
    "asin": "B0B69NSSVB",
    "titre": "Oral-B Oral-B iO Series Gentle Care Replacment Brush Head for Oral-B iO Series Electric Toothbrushes, White, 4 count",
    "prix_affiche": 44.99
+  },
+  {
+   "asin": "B0CHBMZXMH",
+   "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz/530mL, Passion Fruit, BC151PRC | Cordless travel design, BlastBla",
+   "prix_affiche": 44.98
   },
   {
    "asin": "B083Q1S2NV",
@@ -1504,7 +1524,7 @@
   {
    "asin": "B0D87PKYYK",
    "titre": "Hasbro Gaming Jenga Official Hasbro Games | Digital Die for 6 More Ways to Play | Original Wood Block Game | Stacking Tower",
-   "prix_affiche": 18.0
+   "prix_affiche": 17.98
   },
   {
    "asin": "B0G3BC4NXD",
@@ -1692,6 +1712,11 @@
    "prix_affiche": 79.52
   },
   {
+   "asin": "B0DLHBJ6JW",
+   "titre": "Fisher-Price Fisher-Price Wood Montessori Object Permanence Box Learning Activity | Wooden Box and 4 Shapes, Expert Play Ti",
+   "prix_affiche": 12.63
+  },
+  {
    "asin": "B00UB7P0XY",
    "titre": "Gamewright Gamewright Outfoxed! A Cooperative Whodunit Board Game for Kids 5+",
    "prix_affiche": 24.27
@@ -1715,6 +1740,11 @@
    "asin": "B0CBQRXNVW",
    "titre": "Fisher-Price Fisher-Price Glow and Grow Kick & Play Piano Gym, Blue | Baby Playmat, 10 Linkable Toys, Removable Piano, Musi",
    "prix_affiche": 54.97
+  },
+  {
+   "asin": "B0DL6GVZR8",
+   "titre": "Fisher-Price Fisher-Price Laugh & Learn Ready to Go Gift Set | 3 Electronic Baby Toys with Learning Activities, Pretend Pla",
+   "prix_affiche": 28.04
   },
   {
    "asin": "B0GMJQPMSQ",
@@ -1742,6 +1772,16 @@
    "prix_affiche": 7.48
   },
   {
+   "asin": "B0FJLNLKSJ",
+   "titre": "d'alba Piedmont d'Alba White Truffle Intensive The Real Eye Patch (68 Patches), Under Eye Care, Hydrating, Revitalizing, De-pu",
+   "prix_affiche": 27.99
+  },
+  {
+   "asin": "B0DRC7PPFZ",
+   "titre": "Anker Anker Zolo MagSafe-Compatible Wireless Charger, 15W Max Qi2-Certified | Magnetic Charging Pad for iPhone 17/16",
+   "prix_affiche": 19.99
+  },
+  {
    "asin": "B0GT8M7C12",
    "titre": "WEDDINEN WEDDINEN Silver Bracelets for Women, Layered Dainty Silver Plated Bracelet Stack Beaded Paperclip Chain Bracel",
    "prix_affiche": 8.99
@@ -1760,11 +1800,6 @@
    "asin": "B0B5FLLSJ8",
    "titre": "UGG UGG Women's Goldenstar Clog Sneaker, Black, 8",
    "prix_affiche": 131.99
-  },
-  {
-   "asin": "B0GMBTH88B",
-   "titre": "Native Native Hydrating Facial Moisturizer for dry skin, Silicone Free, Fragrance Free, with Vitamin B3 and Shea Butt",
-   "prix_affiche": 15.28
   },
   {
    "asin": "B0D6SZKGT4",
@@ -1805,11 +1840,6 @@
    "asin": "B01CPLIC6U",
    "titre": "NIVEA NIVEA Creme All-Purpose Moisturizing Cream, Face Hand Body, 250mL",
    "prix_affiche": 7.98
-  },
-  {
-   "asin": "B01M11KA8E",
-   "titre": "Uriage Uriage Bariéderm-CICA Insulating Repairing Hand Cream, 50ml | Heavy Moisturizer, Nourishing Cream for Hands &",
-   "prix_affiche": 8.16
   },
   {
    "asin": "B0B9MVMVHF",
@@ -1902,11 +1932,6 @@
    "prix_affiche": 16.5
   },
   {
-   "asin": "B0DLHBJ6JW",
-   "titre": "Fisher-Price Fisher-Price Wood Montessori Object Permanence Box Learning Activity | Wooden Box and 4 Shapes, Expert Play Ti",
-   "prix_affiche": 12.63
-  },
-  {
    "asin": "B0DRW6KZKF",
    "titre": "LEGO LEGO Technic Ferrari FXX K Kids Toy Car - Building Toy for Girls & Boys - Ferrari Car Toy for Ages 10+ - Makes",
    "prix_affiche": 63.98
@@ -1940,11 +1965,6 @@
    "asin": "B0HD92WV1L",
    "titre": "Shark Shark® PowerDetect Speed™ Cordless Vacuum, 60-Minute Runtime, IA1241C | PowerDetect Intelligence senses dirt &",
    "prix_affiche": 349.99
-  },
-  {
-   "asin": "B0G7LFGPNG",
-   "titre": "Playmobil PLAYMOBIL Offroad Quad",
-   "prix_affiche": 10.0
   },
   {
    "asin": "B0F63ZGHGG",
@@ -8312,11 +8332,6 @@
    "prix_affiche": 49.88
   },
   {
-   "asin": "B0DLGRSFY2",
-   "titre": "Playmobil PLAYMOBIL Pirate Raft with Treasure",
-   "prix_affiche": 13.0
-  },
-  {
    "asin": "B0GTBTZD2R",
    "titre": "Blink Blink Solaris 2K+ (newest model) — Solar-powered battery smart security camera, wireless fixed solar panel, 2K",
    "prix_affiche": 59.99
@@ -14222,11 +14237,6 @@
    "prix_affiche": 7.98
   },
   {
-   "asin": "B0CHBMZXMH",
-   "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz/530mL, Passion Fruit, BC151PRC | Cordless travel design, BlastBla",
-   "prix_affiche": 44.98
-  },
-  {
    "asin": "B0DTJJ993C",
    "titre": "Cuisinart Cuisinart Salad Spinner, Non-Skid Base/Serving Bowl, 3-Quart | Wash & spin-dry produce with 3-qt salad spinner",
    "prix_affiche": 14.99
@@ -14430,11 +14440,6 @@
    "asin": "B00609P8L6",
    "titre": "Marware Marware SportGrip Silicone Skin Case for Kindle Cover, Gray (does not fit Kindle Paperwhite or Touch)",
    "prix_affiche": 14.99
-  },
-  {
-   "asin": "B0FQYLF5NV",
-   "titre": "Nintendo Hyrule Warriors: Age of Imprisonment (CAN Version) - Physical Edition",
-   "prix_affiche": 74.96
   },
   {
    "asin": "B0G43TFK86",
