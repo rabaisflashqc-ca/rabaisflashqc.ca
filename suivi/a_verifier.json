@@ -1,10 +1,15 @@
 {
- "genere": "2026-12-25T16:42+00:00",
+ "genere": "2026-12-25T17:02+00:00",
  "produits": [
   {
    "asin": "B00STAYV6C",
    "titre": "Fossil Fossil Men's Grant Quartz Stainless Steel and Leather Chronograph Watch, Color: Black, Navy (Model: FS5061)",
    "prix_affiche": 125.0
+  },
+  {
+   "asin": "B0G3KCK3R9",
+   "titre": "UGG UGG W LOWMEL, Dusted Cocoa, 08",
+   "prix_affiche": 92.75
   },
   {
    "asin": "B001SF0I26",
@@ -117,6 +122,11 @@
    "prix_affiche": 21.0
   },
   {
+   "asin": "B0FJSNWNLW",
+   "titre": "grace & stella grace and stella Eye Roller with Cooling Metal Rollerball - Under Eye Cream for Dark Circles - With Caffeine a",
+   "prix_affiche": 9.45
+  },
+  {
    "asin": "B0CVBGLZ5S",
    "titre": "grace & stella grace & stella Under Eye Brightener Balm Stick - Travel Essentials - Caffeine Eye Cream for Dark Circles, Puff",
    "prix_affiche": 9.45
@@ -125,6 +135,11 @@
    "asin": "B0CPT8W3RV",
    "titre": "grace & stella grace & stella Under Eye Masks With Retinol - Revitalizing Under Eye Patches for The Wrinkles & Dark Circles -",
    "prix_affiche": 18.95
+  },
+  {
+   "asin": "B07ZL93X8S",
+   "titre": "Conair Conair Curling Iron, Double-Ceramic, Clamp-Free, 1\", White/Rose Gold | Hair curler curling wand with instant h",
+   "prix_affiche": 17.31
   },
   {
    "asin": "B0B5VHKY71",
@@ -242,11 +257,6 @@
    "prix_affiche": 599.99
   },
   {
-   "asin": "B01DZ7C502",
-   "titre": "grace & stella grace & stella Award Winning Under Eye Mask - Gifts for Her - Birthday Gifts for Women - Gel Eye Patches for D",
-   "prix_affiche": 19.95
-  },
-  {
    "asin": "B01M4MCUAF",
    "titre": "TruSkin TruSkin Vitamin C Serum For Face – Anti Aging Formula with Vitamin C, Hyaluronic Acid, Vitamin E – Brightening",
    "prix_affiche": 24.99
@@ -260,6 +270,11 @@
    "asin": "B0CLSDYFS3",
    "titre": "Columbia Columbia Men's Tipton Peak III Insulated Jacket, Black, 4X Tall",
    "prix_affiche": 152.51
+  },
+  {
+   "asin": "B01DZ7C502",
+   "titre": "grace & stella grace & stella Award Winning Under Eye Mask - Gifts for Her - Birthday Gifts for Women - Gel Eye Patches for D",
+   "prix_affiche": 19.95
   },
   {
    "asin": "B0859BS5ZP",
@@ -327,11 +342,6 @@
    "prix_affiche": 224.99
   },
   {
-   "asin": "B0CLRBXSPG",
-   "titre": "Columbia Columbia Men's Watertight II Waterproof Rain Jacket, City Grey, Large",
-   "prix_affiche": 89.99
-  },
-  {
    "asin": "B0HDVZK5KP",
    "titre": "Dyson Dyson Special Edition Supersonic Nural Hair Dryer Plum Copper | Dyson Supersonic Nural™ hair dryer in Plum and",
    "prix_affiche": 449.99
@@ -342,9 +352,9 @@
    "prix_affiche": 599.99
   },
   {
-   "asin": "B0DMXJPM4T",
-   "titre": "Dyson Dyson Supersonic Nural | Dyson Nural hair dryer with intelligent sensor technology in Ceramic pink",
-   "prix_affiche": 449.99
+   "asin": "B0HDVVDGZW",
+   "titre": "Dyson Limited edition Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Plum and Copper",
+   "prix_affiche": 599.99
   },
   {
    "asin": "B0FV13BPYQ",
@@ -487,11 +497,6 @@
    "prix_affiche": 14.39
   },
   {
-   "asin": "B0D5CP2YDB",
-   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
-   "prix_affiche": 63.99
-  },
-  {
    "asin": "B0CCSS9J87",
    "titre": "Kitsch Kitsch Satin Heatless Curler Set, No Heat Damage Styling - Micro Dot | Heatless Curls Overnight w/34\" Hair Wav",
    "prix_affiche": 17.59
@@ -535,11 +540,6 @@
    "asin": "B0GGLXQGCM",
    "titre": "OGX OGX® ProGrowth + Peptide Clarifying Shampoo, Gentle Exfoliating Scalp Shampoo Supports Natural Hair Growth by",
    "prix_affiche": 7.97
-  },
-  {
-   "asin": "B0GMBTH88B",
-   "titre": "Native Native Hydrating Facial Moisturizer for dry skin, Silicone Free, Fragrance Free, with Vitamin B3 and Shea Butt",
-   "prix_affiche": 15.28
   },
   {
    "asin": "B01M72UU6B",
@@ -762,6 +762,11 @@
    "prix_affiche": 79.0
   },
   {
+   "asin": "B08V4T782S",
+   "titre": "Hot Wheels Hot Wheels Monster Trucks T-Rex Volcano Playset with 1:64 Scale Race Ace Toy Truck & 1 Toy Car, Track Set with",
+   "prix_affiche": 83.83
+  },
+  {
    "asin": "B0DCH8LG5V",
    "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Matte Black | By De'Longhi. Stylish compact one-tou",
    "prix_affiche": 94.0
@@ -777,8 +782,8 @@
    "prix_affiche": 63.97
   },
   {
-   "asin": "B09B2SBHQK",
-   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Designed for Alexa+, Char",
+   "asin": "B09B2SRGXH",
+   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Designed for Alexa+, Clou",
    "prix_affiche": 74.99
   },
   {
@@ -857,11 +862,6 @@
    "prix_affiche": 104.98
   },
   {
-   "asin": "B0D4QY7DJ6",
-   "titre": "Ravensburger Ravensburger Fisherman's Life 1000 Piece Jigsaw Puzzle for Adults - 12000161 - Handcrafted Tooling, Made in Ge",
-   "prix_affiche": 16.98
-  },
-  {
    "asin": "B0H7K7GMCD",
    "titre": "Shark Shark® Cordless Pet Stick Vacuum, Self-Cleaning Brushroll, IY143HC | Powerful pet Hair Pickup, 40-Minute runti",
    "prix_affiche": 219.99
@@ -925,6 +925,11 @@
    "asin": "B093KFZ92B",
    "titre": "Ninja Ninja NC301C, CREAMi Ice Cream, Gelato, Milkshake, Sorbet, Smoothie Bowl, and Lite Ice Cream Maker, 7 One-Touc",
    "prix_affiche": 169.99
+  },
+  {
+   "asin": "B0CG82GX6S",
+   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Charcoal + Evolux Smart B",
+   "prix_affiche": 94.98
   },
   {
    "asin": "B0DPKRC84P",
@@ -1017,6 +1022,11 @@
    "prix_affiche": 116.98
   },
   {
+   "asin": "B0BLS3Y632",
+   "titre": "Amazon Amazon Echo Show 8 (3rd gen, 2024 release), with Spatial Audio, Smart Home Hub, Designed for Alexa+, Charcoal",
+   "prix_affiche": 129.99
+  },
+  {
    "asin": "B0FSR8WPZ3",
    "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Glacier White and Made for Amazon Wal",
    "prix_affiche": 116.98
@@ -1027,9 +1037,9 @@
    "prix_affiche": 116.98
   },
   {
-   "asin": "B0BLS3Y632",
-   "titre": "Amazon Amazon Echo Show 8 (3rd gen, 2024 release), with Spatial Audio, Smart Home Hub, Designed for Alexa+, Charcoal",
-   "prix_affiche": 129.99
+   "asin": "B0G44VR6QG",
+   "titre": "Ninja Ninja® French Door Premier Air Fryer Oven, 5 qt (4.7 L), FO101C | Largest French door capacity, 5 qt (4.7 L) b",
+   "prix_affiche": 249.98
   },
   {
    "asin": "B073ZFR8XC",
@@ -1060,6 +1070,11 @@
    "asin": "B0DFD2CVFN",
    "titre": "Oral-B Oral-B iO2 Electric Toothbrush Twin Pack, for an Easy Switch to Electric, Black & White, Rechargeable Electric",
    "prix_affiche": 99.99
+  },
+  {
+   "asin": "B0953DJ39N",
+   "titre": "Ninja Ninja Single-Serve Combo Coffee Maker, K-Cup Pods & Grounds, Black, PB051C | Pods or grounds brewing for flexi",
+   "prix_affiche": 119.99
   },
   {
    "asin": "B07TSPB7L6",
@@ -1102,24 +1117,19 @@
    "prix_affiche": 12.99
   },
   {
-   "asin": "B089KN8G5D",
-   "titre": "Keurig Keurig K-Slim Single Serve K-Cup Pod Coffee Maker, Featuring Simple Push Button Controls And MultiStream Techn",
-   "prix_affiche": 94.98
-  },
-  {
    "asin": "B07S1CNXTS",
    "titre": "Shark Shark Navigator® Pet Pro Upright Vacuum with Self-Cleaning Brushroll, 3XL Capacity, 12ft Extendable Hose, Idea",
+   "prix_affiche": 169.99
+  },
+  {
+   "asin": "B0F75LXJ2Q",
+   "titre": "Amazon Amazon Ember 32\" 2-Series with Fire TV (newest model), HD smart TV with Alexa Remote, fast streaming, Dolby Au",
    "prix_affiche": 169.99
   },
   {
    "asin": "B0CF56WHV4",
    "titre": "Anker Anker MagGo 3-in-1 MagSafe-Compatible Qi2 15W Foldable Charging Station | Qi2-Certified Wireless Charging Stan",
    "prix_affiche": 94.99
-  },
-  {
-   "asin": "B0FJSNWNLW",
-   "titre": "grace & stella grace and stella Eye Roller with Cooling Metal Rollerball - Under Eye Cream for Dark Circles - With Caffeine a",
-   "prix_affiche": 9.45
   },
   {
    "asin": "B0DRW73TRY",
@@ -1147,6 +1157,11 @@
    "prix_affiche": 69.98
   },
   {
+   "asin": "B0G2T39CMJ",
+   "titre": "LEGO LEGO Speed Champions BMW M3 (E30) 77263 | Building Toy for Boys & Girls, Ages 9+, Detailed Toy Car for Kids, P",
+   "prix_affiche": 29.98
+  },
+  {
    "asin": "B0D1XZPTQD",
    "titre": "Playmobil PLAYMOBIL Bedroom with Baby Corner",
    "prix_affiche": 35.0
@@ -1159,6 +1174,11 @@
   {
    "asin": "B00CMM6L9S",
    "titre": "Crayola Crayola 10 59ml Paint Jars Assorted Classic Colours Arts & Crafts",
+   "prix_affiche": 6.27
+  },
+  {
+   "asin": "B00H1LF08I",
+   "titre": "Crayola Crayola 54-1215 Washable Neon Paint, School, Craft, Painting and Art Supplies, Kids, Ages 3,4, 5, 6 and Up, Ba",
    "prix_affiche": 6.27
   },
   {
@@ -1367,6 +1387,11 @@
    "prix_affiche": 29.96
   },
   {
+   "asin": "B0FMZVV7VY",
+   "titre": "Nintendo Kirby™ Air Riders (CAN Version)",
+   "prix_affiche": 74.96
+  },
+  {
    "asin": "B0B69KJH18",
    "titre": "Oral-B Oral-B iO Ultimate Clean Refills Black 4ct | Deep Clean Plaque Removal, 12 Month Supply, Compatible Exclusivel",
    "prix_affiche": 44.99
@@ -1410,11 +1435,6 @@
    "asin": "B00AE229DA",
    "titre": "Kicking Horse Coffee Kicking Horse Coffee, Whole Bean, 1 lb - Certified Organic, Fairtrade, Kosher Coffee, Grizzly Claw - Dark Roas",
    "prix_affiche": 17.97
-  },
-  {
-   "asin": "B0FMS7PPHV",
-   "titre": "LEGO LEGO Creator 3 in 1 Turtle with a Water Lily Flower 31377 | Building Toys for Girls & Boys, Ages 7+, 3 Buildin",
-   "prix_affiche": 9.86
   },
   {
    "asin": "B0FMS8BW3K",
@@ -1507,11 +1527,6 @@
    "prix_affiche": 71.0
   },
   {
-   "asin": "B0G2T2471K",
-   "titre": "LEGO LEGO Shrek: Shrek, Donkey & Puss in Boots 72423 | Collectible Building Set for Adults, Ages 18+, Movie Display",
-   "prix_affiche": 143.0
-  },
-  {
    "asin": "B003FW0YZG",
    "titre": "Hot Wheels Hot Wheels 50-Pack of 1:64 Scale Vehicles (Styles May Vary)​ | Set of 50 Individually Packaged Toy Cars & Truc",
    "prix_affiche": 79.5
@@ -1542,14 +1557,14 @@
    "prix_affiche": 39.98
   },
   {
-   "asin": "B0DX3RG8C5",
-   "titre": "LEGO LEGO Ideas Mineral Collection Building Set for Adults, Ages 18+ - Bedroom or Office Decor with 3 Display Shelv",
-   "prix_affiche": 63.72
-  },
-  {
    "asin": "B0DRW6C2RF",
    "titre": "LEGO LEGO Botanicals Happy Plants Building Toy for Kids, Girls, and Boys 9+ - Playroom Decor for Desk or Shelf - Gi",
    "prix_affiche": 19.98
+  },
+  {
+   "asin": "B0DX3RG8C5",
+   "titre": "LEGO LEGO Ideas Mineral Collection Building Set for Adults, Ages 18+ - Bedroom or Office Decor with 3 Display Shelv",
+   "prix_affiche": 63.72
   },
   {
    "asin": "B0FMS6XW8W",
@@ -1604,7 +1619,7 @@
   {
    "asin": "B011U9LQNO",
    "titre": "Naturium Naturium Vitamin C Complex Serum with Hyaluronic Acid, 30 mL | Vitamin C Complex Serum with Hyaluronic Acid &",
-   "prix_affiche": 27.17
+   "prix_affiche": 27.19
   },
   {
    "asin": "B0DRW5DH6Q",
@@ -1687,6 +1702,11 @@
    "prix_affiche": 20.97
   },
   {
+   "asin": "B0DJXWGRV2",
+   "titre": "LEGO LEGO Botanicals Petite Sunny Bouquet Flower Set - DIY Floral Arrangement - Home Decor - Gift for Birthdays - B",
+   "prix_affiche": 33.98
+  },
+  {
    "asin": "B0DYG6SQ2R",
    "titre": "Playmobil PLAYMOBIL Police Station Extension",
    "prix_affiche": 85.0
@@ -1735,6 +1755,51 @@
    "asin": "B076G76DWY",
    "titre": "Crayola Crayola My First Crayola Palm-Grip Crayons Arts & Crafts (Bilingual) 3 Count (Pack of 1)",
    "prix_affiche": 7.48
+  },
+  {
+   "asin": "B0CLRBXSPG",
+   "titre": "Columbia Columbia Men's Watertight II Waterproof Rain Jacket, City Grey, Large",
+   "prix_affiche": 89.99
+  },
+  {
+   "asin": "B0DMXJPM4T",
+   "titre": "Dyson Dyson Supersonic Nural | Dyson Nural hair dryer with intelligent sensor technology in Ceramic pink",
+   "prix_affiche": 449.99
+  },
+  {
+   "asin": "B0D5CP2YDB",
+   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
+   "prix_affiche": 63.99
+  },
+  {
+   "asin": "B0GMBTH88B",
+   "titre": "Native Native Hydrating Facial Moisturizer for dry skin, Silicone Free, Fragrance Free, with Vitamin B3 and Shea Butt",
+   "prix_affiche": 15.28
+  },
+  {
+   "asin": "B09B2SBHQK",
+   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Designed for Alexa+, Char",
+   "prix_affiche": 74.99
+  },
+  {
+   "asin": "B0D4QY7DJ6",
+   "titre": "Ravensburger Ravensburger Fisherman's Life 1000 Piece Jigsaw Puzzle for Adults - 12000161 - Handcrafted Tooling, Made in Ge",
+   "prix_affiche": 16.98
+  },
+  {
+   "asin": "B089KN8G5D",
+   "titre": "Keurig Keurig K-Slim Single Serve K-Cup Pod Coffee Maker, Featuring Simple Push Button Controls And MultiStream Techn",
+   "prix_affiche": 94.98
+  },
+  {
+   "asin": "B0FMS7PPHV",
+   "titre": "LEGO LEGO Creator 3 in 1 Turtle with a Water Lily Flower 31377 | Building Toys for Girls & Boys, Ages 7+, 3 Buildin",
+   "prix_affiche": 9.86
+  },
+  {
+   "asin": "B0G2T2471K",
+   "titre": "LEGO LEGO Shrek: Shrek, Donkey & Puss in Boots 72423 | Collectible Building Set for Adults, Ages 18+, Movie Display",
+   "prix_affiche": 143.0
   },
   {
    "asin": "B0HK33C87C",
@@ -2920,11 +2985,6 @@
    "asin": "B0CPL943JT",
    "titre": "ANGENIL ANGENIL Pro Titanium Flat Iron Hair Straightener and Curler 2 in 1, Dual Voltage Hair Straightening and Curlin",
    "prix_affiche": 47.98
-  },
-  {
-   "asin": "B07ZL93X8S",
-   "titre": "Conair Conair Curling Iron, Double-Ceramic, Clamp-Free, 1\", White/Rose Gold | Hair curler curling wand with instant h",
-   "prix_affiche": 17.31
   },
   {
    "asin": "B0HPNDJK4H",
@@ -9697,11 +9757,6 @@
    "prix_affiche": 59.99
   },
   {
-   "asin": "B0CG82GX6S",
-   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Charcoal + Evolux Smart B",
-   "prix_affiche": 94.98
-  },
-  {
    "asin": "B0D2YCDNV2",
    "titre": "Ninja Ninja FrostVault 50qt/47.3L Hard Cooler, Dry Storage Drawer, Slate Gray | Ninja FrostVault keeps food cool, dr",
    "prix_affiche": 199.99
@@ -10467,11 +10522,6 @@
    "prix_affiche": 260.0
   },
   {
-   "asin": "B0G44VR6QG",
-   "titre": "Ninja Ninja® French Door Premier Air Fryer Oven, 5 qt (4.7 L), FO101C | Largest French door capacity, 5 qt (4.7 L) b",
-   "prix_affiche": 249.98
-  },
-  {
    "asin": "B00EYGB9YW",
    "titre": "STAUB STAUB Rabbit KNOB, Silver, Regular",
    "prix_affiche": 24.99
@@ -10595,11 +10645,6 @@
    "asin": "B07MWRK6MX",
    "titre": "Ravensburger Ravensburger Cozy Retreat 500 Piece Large Format Jigsaw Puzzle for Adults - Every Piece is Unique, Softclick T",
    "prix_affiche": 19.96
-  },
-  {
-   "asin": "B0953DJ39N",
-   "titre": "Ninja Ninja Single-Serve Combo Coffee Maker, K-Cup Pods & Grounds, Black, PB051C | Pods or grounds brewing for flexi",
-   "prix_affiche": 119.99
   },
   {
    "asin": "B0CFZN4LK9",
@@ -11097,11 +11142,6 @@
    "prix_affiche": 14.98
   },
   {
-   "asin": "B0F75LXJ2Q",
-   "titre": "Amazon Amazon Ember 32\" 2-Series with Fire TV (newest model), HD smart TV with Alexa Remote, fast streaming, Dolby Au",
-   "prix_affiche": 169.99
-  },
-  {
    "asin": "1542023343",
    "titre": "Amazon Publishing West with Giraffes: A Novel",
    "prix_affiche": 14.67
@@ -11420,11 +11460,6 @@
    "asin": "B0HDXR9D9R",
    "titre": "Generic Nuvopet Purecoat Pet Grooming Brush for Shedding and Coat Care | for Cats and Dogs, Everyday Grooming, Non-She",
    "prix_affiche": 13.88
-  },
-  {
-   "asin": "B0G2T39CMJ",
-   "titre": "LEGO LEGO Speed Champions BMW M3 (E30) 77263 | Building Toy for Boys & Girls, Ages 9+, Detailed Toy Car for Kids, P",
-   "prix_affiche": 29.98
   },
   {
    "asin": "B0G2T43599",
@@ -13595,11 +13630,6 @@
    "asin": "B0FMS7CRHX",
    "titre": "LEGO LEGO Botanicals Daisies 11508 | Building Toys for Girls & Boys, Ages 9+, Artificial Flowers Craft Kit, Home Dé",
    "prix_affiche": 14.98
-  },
-  {
-   "asin": "B0FMZVV7VY",
-   "titre": "Nintendo Kirby™ Air Riders (CAN Version)",
-   "prix_affiche": 74.96
   },
   {
    "asin": "B0FQYLF5NV",
@@ -16490,11 +16520,6 @@
    "asin": "1913750426",
    "titre": "Britannica Books First Big Book of Why: Why can't penguins fly? Why do we brush our teeth? Why does popcorn pop? The ultimate b",
    "prix_affiche": 32.66
-  },
-  {
-   "asin": "B0DJXWGRV2",
-   "titre": "LEGO LEGO Botanicals Petite Sunny Bouquet Flower Set - DIY Floral Arrangement - Home Decor - Gift for Birthdays - B",
-   "prix_affiche": 33.98
   },
   {
    "asin": "B0G2T44SK9",
