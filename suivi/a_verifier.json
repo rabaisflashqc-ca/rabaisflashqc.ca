@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-25T17:59+00:00",
+ "genere": "2026-12-25T19:26+00:00",
  "produits": [
   {
    "asin": "B00STAYV6C",
@@ -90,11 +90,6 @@
    "asin": "B0CC2HZ8WL",
    "titre": "d'alba Piedmont d'alba Piedmont Italian White Truffle Intensive Grinding Cream, Volufiline 50,000ppm, elasticity care and nour",
    "prix_affiche": 39.99
-  },
-  {
-   "asin": "B0GLSK2LRC",
-   "titre": "Conair Conair InfinitiPRO 1 1/4\" Curl Secret Auto Curling Iron, Dual Voltage, Blue | 3 curl directions, Medium to Lon",
-   "prix_affiche": 62.99
   },
   {
    "asin": "B0G3KTKJ72",
@@ -352,9 +347,9 @@
    "prix_affiche": 449.99
   },
   {
-   "asin": "B0HDVVDGZW",
-   "titre": "Dyson Limited edition Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Plum and Copper",
-   "prix_affiche": 599.99
+   "asin": "B0DMXJPM4T",
+   "titre": "Dyson Dyson Supersonic Nural | Dyson Nural hair dryer with intelligent sensor technology in Ceramic pink",
+   "prix_affiche": 449.99
   },
   {
    "asin": "B0FV13BPYQ",
@@ -497,11 +492,6 @@
    "prix_affiche": 14.39
   },
   {
-   "asin": "B0D5CP2YDB",
-   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
-   "prix_affiche": 63.99
-  },
-  {
    "asin": "B0CCSS9J87",
    "titre": "Kitsch Kitsch Satin Heatless Curler Set, No Heat Damage Styling - Micro Dot | Heatless Curls Overnight w/34\" Hair Wav",
    "prix_affiche": 17.59
@@ -545,6 +535,11 @@
    "asin": "B0GGLXQGCM",
    "titre": "OGX OGX® ProGrowth + Peptide Clarifying Shampoo, Gentle Exfoliating Scalp Shampoo Supports Natural Hair Growth by",
    "prix_affiche": 7.97
+  },
+  {
+   "asin": "B0GMBTH88B",
+   "titre": "Native Native Hydrating Facial Moisturizer for dry skin, Silicone Free, Fragrance Free, with Vitamin B3 and Shea Butt",
+   "prix_affiche": 15.28
   },
   {
    "asin": "B01M72UU6B",
@@ -727,11 +722,6 @@
    "prix_affiche": 74.99
   },
   {
-   "asin": "B0F5RXD6KJ",
-   "titre": "Ninja Ninja Artisan Pizza Oven, Outdoor Electric, Grey, MO201C | Electric heat for outdoor cooking, 5-in-1 functions",
-   "prix_affiche": 199.0
-  },
-  {
    "asin": "B08KYF47JC",
    "titre": "Nespresso Nespresso Vertuo Next Pod Coffee & Espresso Machine Matte Black | By Breville. Centrifusion technology, full r",
    "prix_affiche": 113.98
@@ -760,6 +750,11 @@
    "asin": "B0CZCB3B6S",
    "titre": "Nespresso Nespresso Vertuo Pop+ Pod Coffee & Espresso Machine Pink | By De'Longhi. Compact one-touch machine, Centrifusi",
    "prix_affiche": 79.0
+  },
+  {
+   "asin": "B08V4T782S",
+   "titre": "Hot Wheels Hot Wheels Monster Trucks T-Rex Volcano Playset with 1:64 Scale Race Ace Toy Truck & 1 Toy Car, Track Set with",
+   "prix_affiche": 83.83
   },
   {
    "asin": "B0DCH8LG5V",
@@ -992,6 +987,11 @@
    "prix_affiche": 57.99
   },
   {
+   "asin": "B0GHYH9DN9",
+   "titre": "JBL JBL Xtreme 5 - Portable Waterproof Speaker with Massive Legendary JBL Sound, Ambient Edge Lighting, and a Conv",
+   "prix_affiche": 299.99
+  },
+  {
    "asin": "B0DJ19FVRD",
    "titre": "LEGO LEGO City Holiday Adventure Camper Van Building Toy Set - Vacation Toy for Kids, Boys and Girls, Ages 6+ - Inc",
    "prix_affiche": 26.04
@@ -1000,6 +1000,11 @@
    "asin": "B019HPS6XQ",
    "titre": "Uriage Uriage Xémose Lipid-Replenishing Cream with Shea butter, 400ml | Moisturizer for Very Dry & Sensitive Skin Pro",
    "prix_affiche": 21.98
+  },
+  {
+   "asin": "B0CKD97NNX",
+   "titre": "Ninja Ninja Cold Press Juicer, NeverClog Powerful Compact Slow Juicer with Total Pulp Control, XL Pulp Container and",
+   "prix_affiche": 129.98
   },
   {
    "asin": "B01BD1BP7G",
@@ -1157,14 +1162,14 @@
    "prix_affiche": 29.98
   },
   {
-   "asin": "B0D1XZPTQD",
-   "titre": "Playmobil PLAYMOBIL Bedroom with Baby Corner",
-   "prix_affiche": 35.0
-  },
-  {
    "asin": "B0DLGNF8WG",
    "titre": "Playmobil PLAYMOBIL Starter Pack Rabbit Family",
    "prix_affiche": 17.5
+  },
+  {
+   "asin": "B0D1XZPTQD",
+   "titre": "Playmobil PLAYMOBIL Bedroom with Baby Corner",
+   "prix_affiche": 35.0
   },
   {
    "asin": "B00CMM6L9S",
@@ -1572,6 +1577,11 @@
    "prix_affiche": 19.98
   },
   {
+   "asin": "B0DRW6KZKF",
+   "titre": "LEGO LEGO Technic Ferrari FXX K Kids Toy Car - Building Toy for Girls & Boys - Ferrari Car Toy for Ages 10+ - Makes",
+   "prix_affiche": 63.98
+  },
+  {
    "asin": "B0FMS8X45Q",
    "titre": "LEGO LEGO City Police Prisoner Transport Van 60479 | Building Toys for Boys & Girls, Ages 6+, Toy for Pretend Play,",
    "prix_affiche": 19.98
@@ -1615,11 +1625,6 @@
    "asin": "B0CLFPDVZ4",
    "titre": "Paula's Choice Paula's Choice BOOST 10% Azelaic Acid Booster Cream Gel Face Serum, 30 mL | Oil-Free Azelaic Acid Serum with L",
    "prix_affiche": 46.4
-  },
-  {
-   "asin": "B011U9LQNO",
-   "titre": "Naturium Naturium Vitamin C Complex Serum with Hyaluronic Acid, 30 mL | Vitamin C Complex Serum with Hyaluronic Acid &",
-   "prix_affiche": 27.19
   },
   {
    "asin": "B0DRW5DH6Q",
@@ -1702,11 +1707,6 @@
    "prix_affiche": 20.97
   },
   {
-   "asin": "B0DJXWGRV2",
-   "titre": "LEGO LEGO Botanicals Petite Sunny Bouquet Flower Set - DIY Floral Arrangement - Home Decor - Gift for Birthdays - B",
-   "prix_affiche": 33.98
-  },
-  {
    "asin": "B0DYG6SQ2R",
    "titre": "Playmobil PLAYMOBIL Police Station Extension",
    "prix_affiche": 85.0
@@ -1757,6 +1757,36 @@
    "prix_affiche": 7.48
   },
   {
+   "asin": "B0GLSK2LRC",
+   "titre": "Conair Conair InfinitiPRO 1 1/4\" Curl Secret Auto Curling Iron, Dual Voltage, Blue | 3 curl directions, Medium to Lon",
+   "prix_affiche": 62.99
+  },
+  {
+   "asin": "B0HDVVDGZW",
+   "titre": "Dyson Limited edition Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Plum and Copper",
+   "prix_affiche": 599.99
+  },
+  {
+   "asin": "B0D5CP2YDB",
+   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
+   "prix_affiche": 63.99
+  },
+  {
+   "asin": "B0F5RXD6KJ",
+   "titre": "Ninja Ninja Artisan Pizza Oven, Outdoor Electric, Grey, MO201C | Electric heat for outdoor cooking, 5-in-1 functions",
+   "prix_affiche": 199.0
+  },
+  {
+   "asin": "B011U9LQNO",
+   "titre": "Naturium Naturium Vitamin C Complex Serum with Hyaluronic Acid, 30 mL | Vitamin C Complex Serum with Hyaluronic Acid &",
+   "prix_affiche": 27.19
+  },
+  {
+   "asin": "B0DJXWGRV2",
+   "titre": "LEGO LEGO Botanicals Petite Sunny Bouquet Flower Set - DIY Floral Arrangement - Home Decor - Gift for Birthdays - B",
+   "prix_affiche": 33.98
+  },
+  {
    "asin": "B0DBJ6P1XB",
    "titre": "Shiseido Shiseido Future Solution LX Eye and Lip Contour Regenerating Cream Cream Unisex-0.61 oz",
    "prix_affiche": 171.0
@@ -1765,11 +1795,6 @@
    "asin": "B0DW994GH9",
    "titre": "JBL JBL Vibe Flex 2 - True Wireless Earbuds - Black",
    "prix_affiche": 49.98
-  },
-  {
-   "asin": "B08V4T782S",
-   "titre": "Hot Wheels Hot Wheels Monster Trucks T-Rex Volcano Playset with 1:64 Scale Race Ace Toy Truck & 1 Toy Car, Track Set with",
-   "prix_affiche": 83.83
   },
   {
    "asin": "B09B2SRGXH",
@@ -1790,16 +1815,6 @@
    "asin": "B0CLRBXSPG",
    "titre": "Columbia Columbia Men's Watertight II Waterproof Rain Jacket, City Grey, Large",
    "prix_affiche": 89.99
-  },
-  {
-   "asin": "B0DMXJPM4T",
-   "titre": "Dyson Dyson Supersonic Nural | Dyson Nural hair dryer with intelligent sensor technology in Ceramic pink",
-   "prix_affiche": 449.99
-  },
-  {
-   "asin": "B0GMBTH88B",
-   "titre": "Native Native Hydrating Facial Moisturizer for dry skin, Silicone Free, Fragrance Free, with Vitamin B3 and Shea Butt",
-   "prix_affiche": 15.28
   },
   {
    "asin": "B0D4QY7DJ6",
