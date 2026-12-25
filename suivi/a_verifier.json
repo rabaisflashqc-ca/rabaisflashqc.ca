@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-25T17:50+00:00",
+ "genere": "2026-12-25T17:55+00:00",
  "produits": [
   {
    "asin": "B00STAYV6C",
@@ -267,6 +267,11 @@
    "prix_affiche": 19.99
   },
   {
+   "asin": "B0FP927ZKQ",
+   "titre": "Thunaraz Thunaraz 3 Pcs Bracelets for Women 925 Sterling Silver Plated Bracelet CZ | Silver Tone Bracelet for Women Dai",
+   "prix_affiche": 16.99
+  },
+  {
    "asin": "B0CLSDYFS3",
    "titre": "Columbia Columbia Men's Tipton Peak III Insulated Jacket, Black, 4X Tall",
    "prix_affiche": 152.51
@@ -317,11 +322,6 @@
    "prix_affiche": 71.98
   },
   {
-   "asin": "B0DBJ6P1XB",
-   "titre": "Shiseido Shiseido Future Solution LX Eye and Lip Contour Regenerating Cream Cream Unisex-0.61 oz",
-   "prix_affiche": 171.0
-  },
-  {
    "asin": "B0DLYLHS8H",
    "titre": "Calvin Klein Calvin Klein Fay Drawstring Adjustable Hobo, Brown/Khaki/Black, One Size",
    "prix_affiche": 85.79
@@ -342,14 +342,14 @@
    "prix_affiche": 224.99
   },
   {
-   "asin": "B0HDVZK5KP",
-   "titre": "Dyson Dyson Special Edition Supersonic Nural Hair Dryer Plum Copper | Dyson Supersonic Nural™ hair dryer in Plum and",
-   "prix_affiche": 449.99
-  },
-  {
    "asin": "B0DQVKSHGN",
    "titre": "Dyson Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Ceramic pink and rose gold",
    "prix_affiche": 599.99
+  },
+  {
+   "asin": "B0HDVZK5KP",
+   "titre": "Dyson Dyson Special Edition Supersonic Nural Hair Dryer Plum Copper | Dyson Supersonic Nural™ hair dryer in Plum and",
+   "prix_affiche": 449.99
   },
   {
    "asin": "B0HDVVDGZW",
@@ -495,6 +495,11 @@
    "asin": "B0GGYGFHKD",
    "titre": "Sacheu Sacheu Low Key, Lip Liner STAY-N Peel Off Lip Stain, Longwear | Transfer-Proof and Smudge-Proof Matte Tint, Wa",
    "prix_affiche": 14.39
+  },
+  {
+   "asin": "B0D5CP2YDB",
+   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
+   "prix_affiche": 63.99
   },
   {
    "asin": "B0CCSS9J87",
@@ -752,19 +757,9 @@
    "prix_affiche": 49.98
   },
   {
-   "asin": "B0DW994GH9",
-   "titre": "JBL JBL Vibe Flex 2 - True Wireless Earbuds - Black",
-   "prix_affiche": 49.98
-  },
-  {
    "asin": "B0CZCB3B6S",
    "titre": "Nespresso Nespresso Vertuo Pop+ Pod Coffee & Espresso Machine Pink | By De'Longhi. Compact one-touch machine, Centrifusi",
    "prix_affiche": 79.0
-  },
-  {
-   "asin": "B08V4T782S",
-   "titre": "Hot Wheels Hot Wheels Monster Trucks T-Rex Volcano Playset with 1:64 Scale Race Ace Toy Truck & 1 Toy Car, Track Set with",
-   "prix_affiche": 83.83
   },
   {
    "asin": "B0DCH8LG5V",
@@ -782,8 +777,8 @@
    "prix_affiche": 63.97
   },
   {
-   "asin": "B09B2SRGXH",
-   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Designed for Alexa+, Clou",
+   "asin": "B09B2SBHQK",
+   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Designed for Alexa+, Char",
    "prix_affiche": 74.99
   },
   {
@@ -897,14 +892,14 @@
    "prix_affiche": 149.98
   },
   {
-   "asin": "B0BXPFSMPL",
-   "titre": "Nespresso Nespresso Vertuo Creatista Pod Coffee & Espresso Machine Stainless Steel | By Breville. Hot & iced coffee and",
-   "prix_affiche": 599.0
-  },
-  {
    "asin": "B08YZCCK9C",
    "titre": "Nespresso Nespresso Lattissima One Pod Coffee & Espresso Machine Shadow Black | By De'Longhi. Hot coffee and milk recipe",
    "prix_affiche": 289.0
+  },
+  {
+   "asin": "B0BXPFSMPL",
+   "titre": "Nespresso Nespresso Vertuo Creatista Pod Coffee & Espresso Machine Stainless Steel | By Breville. Hot & iced coffee and",
+   "prix_affiche": 599.0
   },
   {
    "asin": "B0DC96PPZK",
@@ -927,9 +922,9 @@
    "prix_affiche": 169.99
   },
   {
-   "asin": "B0CG82GX6S",
-   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Charcoal + Evolux Smart B",
-   "prix_affiche": 94.98
+   "asin": "B089X2NKFV",
+   "titre": "Shark Shark® Anti-Allergen Cordless Stick Vacuum, 40-Minute Runtime, IZ362H | HyperVelocity suction, pet hair remove",
+   "prix_affiche": 229.99
   },
   {
    "asin": "B0DPKRC84P",
@@ -945,11 +940,6 @@
    "asin": "B07SCGY2H6",
    "titre": "Ninja Ninja® Foodi Digital Air Fry Oven, 8-in-1, Stainless, SP101C | Digital Crisp Control Technology, 1800-watt pow",
    "prix_affiche": 159.98
-  },
-  {
-   "asin": "B0FB59FN5M",
-   "titre": "Shark Shark® PowerPro Reveal Plus Cordless Vacuum, Pet Hair, IZ376H | HyperVelocity Suction, Dirt-Reveal Technology,",
-   "prix_affiche": 249.99
   },
   {
    "asin": "B0D4RB3RQN",
@@ -1022,11 +1012,6 @@
    "prix_affiche": 116.98
   },
   {
-   "asin": "B0BLS3Y632",
-   "titre": "Amazon Amazon Echo Show 8 (3rd gen, 2024 release), with Spatial Audio, Smart Home Hub, Designed for Alexa+, Charcoal",
-   "prix_affiche": 129.99
-  },
-  {
    "asin": "B0FSR8WPZ3",
    "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Glacier White and Made for Amazon Wal",
    "prix_affiche": 116.98
@@ -1035,6 +1020,11 @@
    "asin": "B0FSR8BP92",
    "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Amethyst and Made for Amazon Wall Mou",
    "prix_affiche": 116.98
+  },
+  {
+   "asin": "B0BLS3Y632",
+   "titre": "Amazon Amazon Echo Show 8 (3rd gen, 2024 release), with Spatial Audio, Smart Home Hub, Designed for Alexa+, Charcoal",
+   "prix_affiche": 129.99
   },
   {
    "asin": "B0G44VR6QG",
@@ -1115,6 +1105,11 @@
    "asin": "B0FF6XB1YZ",
    "titre": "Olay Olay Super Serum Body Lotion, Moisturizing Body Lotion for Dry Skin with Super Serum Complex to Slow Visible S",
    "prix_affiche": 12.99
+  },
+  {
+   "asin": "B089KN8G5D",
+   "titre": "Keurig Keurig K-Slim Single Serve K-Cup Pod Coffee Maker, Featuring Simple Push Button Controls And MultiStream Techn",
+   "prix_affiche": 94.98
   },
   {
    "asin": "B07S1CNXTS",
@@ -1365,6 +1360,11 @@
    "asin": "B09D14YFR9",
    "titre": "ZUOLACO Dot 4th Generation Table Holder, ZUOLACO Desktop Stand Mount for Dot 4th Gen, Base Bracket with Light Guide, D",
    "prix_affiche": 22.99
+  },
+  {
+   "asin": "B00NAU47MO",
+   "titre": "Yupik Yupik Dark Chocolate Covered Coffee Beans, 60% Cacao, 1 kg, Kosher, High in Fiber, Coffee Beans Coated in Rich",
+   "prix_affiche": 26.41
   },
   {
    "asin": "B00NAU5PN4",
@@ -1757,6 +1757,36 @@
    "prix_affiche": 7.48
   },
   {
+   "asin": "B0DBJ6P1XB",
+   "titre": "Shiseido Shiseido Future Solution LX Eye and Lip Contour Regenerating Cream Cream Unisex-0.61 oz",
+   "prix_affiche": 171.0
+  },
+  {
+   "asin": "B0DW994GH9",
+   "titre": "JBL JBL Vibe Flex 2 - True Wireless Earbuds - Black",
+   "prix_affiche": 49.98
+  },
+  {
+   "asin": "B08V4T782S",
+   "titre": "Hot Wheels Hot Wheels Monster Trucks T-Rex Volcano Playset with 1:64 Scale Race Ace Toy Truck & 1 Toy Car, Track Set with",
+   "prix_affiche": 83.83
+  },
+  {
+   "asin": "B09B2SRGXH",
+   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Designed for Alexa+, Clou",
+   "prix_affiche": 74.99
+  },
+  {
+   "asin": "B0CG82GX6S",
+   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Charcoal + Evolux Smart B",
+   "prix_affiche": 94.98
+  },
+  {
+   "asin": "B0FB59FN5M",
+   "titre": "Shark Shark® PowerPro Reveal Plus Cordless Vacuum, Pet Hair, IZ376H | HyperVelocity Suction, Dirt-Reveal Technology,",
+   "prix_affiche": 249.99
+  },
+  {
    "asin": "B0CLRBXSPG",
    "titre": "Columbia Columbia Men's Watertight II Waterproof Rain Jacket, City Grey, Large",
    "prix_affiche": 89.99
@@ -1767,29 +1797,14 @@
    "prix_affiche": 449.99
   },
   {
-   "asin": "B0D5CP2YDB",
-   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
-   "prix_affiche": 63.99
-  },
-  {
    "asin": "B0GMBTH88B",
    "titre": "Native Native Hydrating Facial Moisturizer for dry skin, Silicone Free, Fragrance Free, with Vitamin B3 and Shea Butt",
    "prix_affiche": 15.28
   },
   {
-   "asin": "B09B2SBHQK",
-   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Designed for Alexa+, Char",
-   "prix_affiche": 74.99
-  },
-  {
    "asin": "B0D4QY7DJ6",
    "titre": "Ravensburger Ravensburger Fisherman's Life 1000 Piece Jigsaw Puzzle for Adults - 12000161 - Handcrafted Tooling, Made in Ge",
    "prix_affiche": 16.98
-  },
-  {
-   "asin": "B089KN8G5D",
-   "titre": "Keurig Keurig K-Slim Single Serve K-Cup Pod Coffee Maker, Featuring Simple Push Button Controls And MultiStream Techn",
-   "prix_affiche": 94.98
   },
   {
    "asin": "B0FMS7PPHV",
@@ -9840,11 +9855,6 @@
    "asin": "B071VGZ283",
    "titre": "Master Lock Master Lock 5440D 3-1/4\" Wide Electronic Portable Lock Box",
    "prix_affiche": 128.8
-  },
-  {
-   "asin": "B089X2NKFV",
-   "titre": "Shark Shark® Anti-Allergen Cordless Stick Vacuum, 40-Minute Runtime, IZ362H | HyperVelocity suction, pet hair remove",
-   "prix_affiche": 229.99
   },
   {
    "asin": "B0HM3W55SW",
