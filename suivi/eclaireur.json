@@ -1,16 +1,16 @@
 {
- "date": "2026-12-25T16:06-04:00",
+ "date": "2026-12-25T17:18-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-12-18T21:11:35+00:00",
-    "2026-12-19T02:05:59+00:00"
+    "2026-12-19T02:05:59+00:00",
+    "2026-12-19T02:23:48+00:00"
    ],
    [
-    "2026-12-25T14:42:50+00:00",
-    "2026-12-25T15:28:00+00:00"
+    "2026-12-25T15:28:00+00:00",
+    "2026-12-25T21:12:58+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
@@ -27,62 +27,62 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   14,
+   13,
    [
-    "2026-12-22T05:00:34+00:00",
-    "2026-12-22T05:22:03+00:00"
+    "2026-12-22T05:22:03+00:00",
+    "2026-12-22T05:51:19+00:00"
    ],
    [
-    "2026-12-25T14:42:50+00:00",
-    "2026-12-25T15:28:00+00:00"
+    "2026-12-25T15:28:00+00:00",
+    "2026-12-25T21:12:58+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   31,
+   32,
    [
-    "2026-12-17T07:52:34+00:00",
-    "2026-12-17T08:32:31+00:00"
+    "2026-12-17T08:32:31+00:00",
+    "2026-12-17T08:44:03+00:00"
    ],
    [
-    "2026-12-21T18:05:26+00:00",
-    "2026-12-22T03:54:56+00:00"
+    "2026-12-22T03:54:56+00:00",
+    "2026-12-22T05:00:34+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-11T15:26:25+00:00",
-    "2026-12-11T17:35:57+00:00"
+    "2026-12-11T17:35:57+00:00",
+    "2026-12-12T13:13:01+00:00"
    ],
    [
-    "2026-12-16T23:36:34+00:00",
-    "2026-12-17T03:07:19+00:00"
+    "2026-12-17T03:07:19+00:00",
+    "2026-12-17T07:52:34+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-07T12:58:35+00:00",
-    "2026-12-07T16:41:13+00:00"
+    "2026-12-07T16:41:13+00:00",
+    "2026-12-07T23:08:27+00:00"
    ],
    [
-    "2026-12-11T06:57:53+00:00",
-    "2026-12-11T13:56:31+00:00"
+    "2026-12-11T13:56:31+00:00",
+    "2026-12-11T15:26:25+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-28T16:46:31+00:00",
-    "2026-11-28T16:54:34+00:00"
+    "2026-11-28T16:54:34+00:00",
+    "2026-11-29T01:10:57+00:00"
    ],
    [
-    "2026-12-07T05:45:35+00:00",
-    "2026-12-07T05:59:53+00:00"
+    "2026-12-07T05:59:53+00:00",
+    "2026-12-07T12:58:35+00:00"
    ]
   ],
   "avant_filtre_date": 134,
@@ -260,14 +260,14 @@
    "posts": 18,
    "time": "2026-12-24T03:16:50+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-tapo-smart-door-lock-dl100-69-99-2837795/",
-   "asin": "B0CHMZRRT1",
+   "asin": "B0F5BH3HDV",
    "pct": null,
    "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0CHMZRRT1?tag=coupdecoeurqc-20",
-   "deja": false,
+   "link": "https://www.amazon.ca/dp/B0F5BH3HDV?tag=coupdecoeurqc-20",
+   "deja": true,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B0CHMZRRT1.jpg"
+   "img": "/img/p/B0F5BH3HDV.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-lego-technic-monster-jam-sparkle-smash-22-49-50-off-2837320/",
@@ -322,24 +322,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0FJB9SWR6.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-miele-type-fjm-dust-bag-4-bags-2-filters-2837249/",
-   "title": "Miele Type FJM,Dust Bag, 4 Bags and 2 Filters",
-   "price": 14.99,
-   "was": 19.99,
-   "votes": 11,
-   "posts": 0,
-   "time": "2026-12-18T21:11:35+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-miele-type-fjm-dust-bag-4-bags-2-filters-2837249/",
-   "asin": "B00UTFZB82",
-   "pct": 25,
-   "cat": "mode",
-   "link": "https://www.amazon.ca/dp/B00UTFZB82?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B00UTFZB82.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-leviton-decora-smart-dimmer-z-wave-switch-white-39-99-2837680/",
@@ -414,6 +396,24 @@
    "img": "/img/p/B0CNKH9H1D.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-north-face-mens-storm-strike-iii-waterproof-insulated-shoe-sale-122-55-184-99-2837886/",
+   "title": "THE NORTH FACE Men's Storm Strike III Waterproof Insulated Shoe on sale $122.55($184.99)",
+   "price": 122.55,
+   "was": 184.99,
+   "votes": 6,
+   "posts": 4,
+   "time": "2026-12-25T00:19:39+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-north-face-mens-storm-strike-iii-waterproof-insulated-shoe-sale-122-55-184-99-2837886/",
+   "asin": "B09TRX4SDQ",
+   "pct": 34,
+   "cat": "mode",
+   "link": "https://www.amazon.ca/dp/B09TRX4SDQ?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": null
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-sennheiser-hd-599se-open-back-wired-audiophile-headphones-sale-149-95-329-95-2837888/",
    "title": "Sennheiser HD 599SE Open-Back Wired Audiophile Headphones, on sale $149.95($329.95)",
    "price": 149.95,
@@ -455,7 +455,7 @@
    "price": 499.99,
    "was": 599.99,
    "votes": 6,
-   "posts": 12,
+   "posts": 13,
    "time": "2026-12-25T03:05:45+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-tcl-55-qm64l-qd-mini-led-tv-firetv-499-99-ehf-after-100-coupon-2837908/",
    "asin": "B0GBZ1P16S",
@@ -484,24 +484,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07N99Z9JY.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-north-face-mens-storm-strike-iii-waterproof-insulated-shoe-sale-122-55-184-99-2837886/",
-   "title": "THE NORTH FACE Men's Storm Strike III Waterproof Insulated Shoe on sale $122.55($184.99)",
-   "price": 122.55,
-   "was": 184.99,
-   "votes": 5,
-   "posts": 4,
-   "time": "2026-12-25T00:19:39+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-north-face-mens-storm-strike-iii-waterproof-insulated-shoe-sale-122-55-184-99-2837886/",
-   "asin": "B09TRX4SDQ",
-   "pct": 34,
-   "cat": "mode",
-   "link": "https://www.amazon.ca/dp/B09TRX4SDQ?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": null
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-nespresso-compatible-coffee-pods-variety-pack-100-30-21-s-s-discount-2837960/",
@@ -576,6 +558,24 @@
    "img": "/img/p/B000X4J2H0.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-heated-outdoor-cat-house-99-99-2837965/",
+   "title": "Heated Outdoor Cat House - $99.99",
+   "price": 99.99,
+   "was": 249.99,
+   "votes": 3,
+   "posts": 10,
+   "time": "2026-12-25T15:28:00+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-heated-outdoor-cat-house-99-99-2837965/",
+   "asin": "B0H79JCP6M",
+   "pct": 60,
+   "cat": "animaux",
+   "link": "https://www.amazon.ca/dp/B0H79JCP6M?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0H79JCP6M.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-jbl-sense-lite-true-wireless-open-ear-headphones-sale-99-98-179-98-2837893/",
    "title": "JBL Sense Lite - True Wireless Open-Ear Headphones, on sale $99.98($179.98)",
    "price": 99.98,
@@ -592,24 +592,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0FXBS5FWY.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-heated-outdoor-cat-house-99-99-2837965/",
-   "title": "Heated Outdoor Cat House - $99.99",
-   "price": 99.99,
-   "was": 249.99,
-   "votes": 2,
-   "posts": 10,
-   "time": "2026-12-25T15:28:00+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-heated-outdoor-cat-house-99-99-2837965/",
-   "asin": "B0H79JCP6M",
-   "pct": 60,
-   "cat": "animaux",
-   "link": "https://www.amazon.ca/dp/B0H79JCP6M?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0H79JCP6M.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-maxwell-house-house-blend-coffee-certified-compostable-k-cup-coffee-pods-60-pods-25-99-33-off-2837507/",
