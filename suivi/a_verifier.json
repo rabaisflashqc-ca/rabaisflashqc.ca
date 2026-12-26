@@ -1,6 +1,11 @@
 {
- "genere": "2026-12-26T00:22+00:00",
+ "genere": "2026-12-26T01:34+00:00",
  "produits": [
+  {
+   "asin": "B00STAYV6C",
+   "titre": "Fossil Fossil Men's Grant Quartz Stainless Steel and Leather Chronograph Watch, Color: Black, Navy (Model: FS5061)",
+   "prix_affiche": 125.0
+  },
   {
    "asin": "B001SF0I26",
    "titre": "Clinique Clinique Redness Solutions Daily Relief Cream with Microbiome Technology, 50ml",
@@ -35,6 +40,16 @@
    "asin": "B000WZAL5M",
    "titre": "Clinique Clinique 3-Step Dramatically Different Moisturizing Oil Free Gel For Combination Oily to Oily Skin Types, 50ml",
    "prix_affiche": 15.0
+  },
+  {
+   "asin": "B002UF1HVO",
+   "titre": "Clinique Clinique Even Better Makeup Medium Coverage Foundation Broad Spectrum SPF 15 | Evens Skin Tone + Reduces Dark",
+   "prix_affiche": 29.4
+  },
+  {
+   "asin": "B004JVW1SA",
+   "titre": "Clinique Clinique Redness Solutions Instant Relief Mineral Pressed Powder Makeup | Redness Correcting + Appropriate for",
+   "prix_affiche": 30.6
   },
   {
    "asin": "B0F933KJVY",
@@ -87,9 +102,14 @@
    "prix_affiche": 95.98
   },
   {
-   "asin": "B01JUUHMG0",
-   "titre": "Uriage Uriage Bariéderm-CICA Repair Cream With Copper-Zinc & Hyaluronic Acid, 40ml | Multi-Purpose Cream For Marks, W",
-   "prix_affiche": 11.03
+   "asin": "B0FJLNLKSJ",
+   "titre": "d'alba Piedmont d'Alba White Truffle Intensive The Real Eye Patch (68 Patches), Under Eye Care, Hydrating, Revitalizing, De-pu",
+   "prix_affiche": 27.99
+  },
+  {
+   "asin": "B0DPJHBY4H",
+   "titre": "UGG W TASMAN II",
+   "prix_affiche": 99.99
   },
   {
    "asin": "B08BXBCNMQ",
@@ -302,11 +322,6 @@
    "prix_affiche": 85.79
   },
   {
-   "asin": "B0G3KXNKG9",
-   "titre": "UGG UGG W TAZZ II, PORTOBELLO, 07",
-   "prix_affiche": 131.24
-  },
-  {
    "asin": "B00DUCIMCI",
    "titre": "Fossil Fossil Men's Coachman // CH2891, Brown/Silver, 45 mm",
    "prix_affiche": 150.0
@@ -327,19 +342,14 @@
    "prix_affiche": 599.99
   },
   {
-   "asin": "B0DMXJPM4T",
-   "titre": "Dyson Dyson Supersonic Nural | Dyson Nural hair dryer with intelligent sensor technology in Ceramic pink",
-   "prix_affiche": 449.99
-  },
-  {
    "asin": "B0HDVZK5KP",
    "titre": "Dyson Dyson Special Edition Supersonic Nural Hair Dryer Plum Copper | Dyson Supersonic Nural™ hair dryer in Plum and",
    "prix_affiche": 449.99
   },
   {
-   "asin": "B0FV13BPYQ",
-   "titre": "Clinique Clinique Gift Set Full Face Forward: Simply Radiant Makeup Set",
-   "prix_affiche": 59.0
+   "asin": "B0DMXJPM4T",
+   "titre": "Dyson Dyson Supersonic Nural | Dyson Nural hair dryer with intelligent sensor technology in Ceramic pink",
+   "prix_affiche": 449.99
   },
   {
    "asin": "B01IXL8GDK",
@@ -487,6 +497,11 @@
    "prix_affiche": 17.59
   },
   {
+   "asin": "B0D9S3XNNK",
+   "titre": "bebealy bebealy Genuine Suede Mini Snow Boots for women, Fuzzy Lined Ankle Boots | Warm Winter Boots with Cushioned, L",
+   "prix_affiche": 55.99
+  },
+  {
    "asin": "B0G3KXNDP7",
    "titre": "UGG UGG W DISQUETTE HERITAGE, CHESTNUT, 08",
    "prix_affiche": 139.99
@@ -510,6 +525,11 @@
    "asin": "B099RN4FCW",
    "titre": "Pyunkang Yul PYUNKANG YUL Deep Clear Cleansing Balm 100ml 3.38 Fl.oz.",
    "prix_affiche": 19.19
+  },
+  {
+   "asin": "B08PR1MWBV",
+   "titre": "Aveeno Aveeno Calm + Restore Oat Gel Face Moisturizer for Sensitive Skin, 48g | Oat gel facial moisturizer, lightweig",
+   "prix_affiche": 24.66
   },
   {
    "asin": "B08V3LRCWZ",
@@ -695,6 +715,11 @@
    "asin": "B09KJW7D6J",
    "titre": "Amazon Amazon Echo Show 5 Kids (newest model), Designed for kids, with parental controls, Designed for Alexa+, Galaxy",
    "prix_affiche": 74.99
+  },
+  {
+   "asin": "B0F5RXD6KJ",
+   "titre": "Ninja Ninja Artisan Pizza Oven, Outdoor Electric, Grey, MO201C | Electric heat for outdoor cooking, 5-in-1 functions",
+   "prix_affiche": 199.0
   },
   {
    "asin": "B08KYF47JC",
@@ -1007,11 +1032,6 @@
    "prix_affiche": 116.98
   },
   {
-   "asin": "B0G44VR6QG",
-   "titre": "Ninja Ninja® French Door Premier Air Fryer Oven, 5 qt (4.7 L), FO101C | Largest French door capacity, 5 qt (4.7 L) b",
-   "prix_affiche": 249.98
-  },
-  {
    "asin": "B073ZFR8XC",
    "titre": "Nespresso Nespresso Essenza Mini Single Serve Pod Espresso Machine White | By Breville. Ultra-compact design, 19-bar hig",
    "prix_affiche": 99.0
@@ -1052,11 +1072,6 @@
    "prix_affiche": 119.99
   },
   {
-   "asin": "B0CFZN4LK9",
-   "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz. Vessel, Personal Blender for Shakes & Smoothies, BPA Free, Leakp",
-   "prix_affiche": 59.98
-  },
-  {
    "asin": "B07TSPB7L6",
    "titre": "Shark Shark® Rocket Pro Cordless Stick Vacuum, IZ140C | Lightweight , Self-Cleaning Brushroll, Green",
    "prix_affiche": 199.99
@@ -1082,9 +1097,9 @@
    "prix_affiche": 119.99
   },
   {
-   "asin": "B0DRC7PPFZ",
-   "titre": "Anker Anker Zolo MagSafe-Compatible Wireless Charger, 15W Max Qi2-Certified | Magnetic Charging Pad for iPhone 17/16",
-   "prix_affiche": 19.99
+   "asin": "B0G7LK1YSB",
+   "titre": "Playmobil PLAYMOBIL Offroad Buggy",
+   "prix_affiche": 17.0
   },
   {
    "asin": "B0FFTCJR4W",
@@ -1140,11 +1155,6 @@
    "asin": "B0FR5XN7CF",
    "titre": "LEGO LEGO Editions Lionel Messi – Soccer Legend 43015 | Building Toys for Boys & Girls, Ages 12+, Collectible Socce",
    "prix_affiche": 69.98
-  },
-  {
-   "asin": "B0G2T39CMJ",
-   "titre": "LEGO LEGO Speed Champions BMW M3 (E30) 77263 | Building Toy for Boys & Girls, Ages 9+, Detailed Toy Car for Kids, P",
-   "prix_affiche": 29.98
   },
   {
    "asin": "B0DLGNF8WG",
@@ -1517,11 +1527,6 @@
    "prix_affiche": 79.5
   },
   {
-   "asin": "B0B5HT5DLP",
-   "titre": "Hot Wheels Hot Wheels City Transforming Race Tower & 1 Toy Car | 1:64 Scale Vehicle & Track Set & 2 Ways to Play​​, Singl",
-   "prix_affiche": 34.65
-  },
-  {
    "asin": "B007RWWWR8",
    "titre": "Cetaphil Cetaphil Oily Skin Cleanser, Foaming Hydrating Facial Cleanser, 473ml | Niacinamide & Vitamin B5, hydrates whi",
    "prix_affiche": 14.99
@@ -1567,14 +1572,14 @@
    "prix_affiche": 31.98
   },
   {
-   "asin": "B0DX3RG8C5",
-   "titre": "LEGO LEGO Ideas Mineral Collection Building Set for Adults, Ages 18+ - Bedroom or Office Decor with 3 Display Shelv",
-   "prix_affiche": 63.72
-  },
-  {
    "asin": "B0FMS8X45Q",
    "titre": "LEGO LEGO City Police Prisoner Transport Van 60479 | Building Toys for Boys & Girls, Ages 6+, Toy for Pretend Play,",
    "prix_affiche": 19.98
+  },
+  {
+   "asin": "B0DX3RG8C5",
+   "titre": "LEGO LEGO Ideas Mineral Collection Building Set for Adults, Ages 18+ - Bedroom or Office Decor with 3 Display Shelv",
+   "prix_affiche": 63.72
   },
   {
    "asin": "B09F9XMRG5",
@@ -1697,6 +1702,11 @@
    "prix_affiche": 20.97
   },
   {
+   "asin": "B0G2T44SK9",
+   "titre": "LEGO LEGO Botanicals Cosmos Flowers 11514 | Building Toys for Girls & Boys, Ages 9+, Decor for Bedroom & Desk, Arti",
+   "prix_affiche": 16.98
+  },
+  {
    "asin": "B0DYG6SQ2R",
    "titre": "Playmobil PLAYMOBIL Police Station Extension",
    "prix_affiche": 85.0
@@ -1747,24 +1757,49 @@
    "prix_affiche": 7.48
   },
   {
+   "asin": "B01JUUHMG0",
+   "titre": "Uriage Uriage Bariéderm-CICA Repair Cream With Copper-Zinc & Hyaluronic Acid, 40ml | Multi-Purpose Cream For Marks, W",
+   "prix_affiche": 11.03
+  },
+  {
+   "asin": "B0G3KXNKG9",
+   "titre": "UGG UGG W TAZZ II, PORTOBELLO, 07",
+   "prix_affiche": 131.24
+  },
+  {
+   "asin": "B0FV13BPYQ",
+   "titre": "Clinique Clinique Gift Set Full Face Forward: Simply Radiant Makeup Set",
+   "prix_affiche": 59.0
+  },
+  {
+   "asin": "B0G44VR6QG",
+   "titre": "Ninja Ninja® French Door Premier Air Fryer Oven, 5 qt (4.7 L), FO101C | Largest French door capacity, 5 qt (4.7 L) b",
+   "prix_affiche": 249.98
+  },
+  {
+   "asin": "B0CFZN4LK9",
+   "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz. Vessel, Personal Blender for Shakes & Smoothies, BPA Free, Leakp",
+   "prix_affiche": 59.98
+  },
+  {
+   "asin": "B0DRC7PPFZ",
+   "titre": "Anker Anker Zolo MagSafe-Compatible Wireless Charger, 15W Max Qi2-Certified | Magnetic Charging Pad for iPhone 17/16",
+   "prix_affiche": 19.99
+  },
+  {
+   "asin": "B0G2T39CMJ",
+   "titre": "LEGO LEGO Speed Champions BMW M3 (E30) 77263 | Building Toy for Boys & Girls, Ages 9+, Detailed Toy Car for Kids, P",
+   "prix_affiche": 29.98
+  },
+  {
+   "asin": "B0B5HT5DLP",
+   "titre": "Hot Wheels Hot Wheels City Transforming Race Tower & 1 Toy Car | 1:64 Scale Vehicle & Track Set & 2 Ways to Play​​, Singl",
+   "prix_affiche": 34.65
+  },
+  {
    "asin": "B00E4NNCZO",
    "titre": "Fossil Fossil Men's Grant Quartz Stainless Steel and Leather Chronograph Watch, Color: Rose Gold, Navy (Model: FS4835",
    "prix_affiche": 150.0
-  },
-  {
-   "asin": "B0FJLNLKSJ",
-   "titre": "d'alba Piedmont d'Alba White Truffle Intensive The Real Eye Patch (68 Patches), Under Eye Care, Hydrating, Revitalizing, De-pu",
-   "prix_affiche": 27.99
-  },
-  {
-   "asin": "B0DPJHBY4H",
-   "titre": "UGG W TASMAN II",
-   "prix_affiche": 99.99
-  },
-  {
-   "asin": "B0D9S3XNNK",
-   "titre": "bebealy bebealy Genuine Suede Mini Snow Boots for women, Fuzzy Lined Ankle Boots | Warm Winter Boots with Cushioned, L",
-   "prix_affiche": 55.99
   },
   {
    "asin": "B01MRX9US8",
@@ -1782,24 +1817,9 @@
    "prix_affiche": 33.98
   },
   {
-   "asin": "B00STAYV6C",
-   "titre": "Fossil Fossil Men's Grant Quartz Stainless Steel and Leather Chronograph Watch, Color: Black, Navy (Model: FS5061)",
-   "prix_affiche": 125.0
-  },
-  {
-   "asin": "B004JVW1SA",
-   "titre": "Clinique Clinique Redness Solutions Instant Relief Mineral Pressed Powder Makeup | Redness Correcting + Appropriate for",
-   "prix_affiche": 30.6
-  },
-  {
    "asin": "B0HDVVDGZW",
    "titre": "Dyson Limited edition Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Plum and Copper",
    "prix_affiche": 599.99
-  },
-  {
-   "asin": "B08PR1MWBV",
-   "titre": "Aveeno Aveeno Calm + Restore Oat Gel Face Moisturizer for Sensitive Skin, 48g | Oat gel facial moisturizer, lightweig",
-   "prix_affiche": 24.66
   },
   {
    "asin": "B0GMBTH88B",
@@ -1885,11 +1905,6 @@
    "asin": "B0D7PTKRVP",
    "titre": "Hot Wheels Hot Wheels Monster Trucks Loop-And-Flip Trophy Challenge Playset | Includes 1:64 Scale 50th Anniversary Die-Ca",
    "prix_affiche": 24.48
-  },
-  {
-   "asin": "B0F5RXD6KJ",
-   "titre": "Ninja Ninja Artisan Pizza Oven, Outdoor Electric, Grey, MO201C | Electric heat for outdoor cooking, 5-in-1 functions",
-   "prix_affiche": 199.0
   },
   {
    "asin": "B011U9LQNO",
@@ -16605,11 +16620,6 @@
    "asin": "1913750426",
    "titre": "Britannica Books First Big Book of Why: Why can't penguins fly? Why do we brush our teeth? Why does popcorn pop? The ultimate b",
    "prix_affiche": 32.66
-  },
-  {
-   "asin": "B0G2T44SK9",
-   "titre": "LEGO LEGO Botanicals Cosmos Flowers 11514 | Building Toys for Girls & Boys, Ages 9+, Decor for Bedroom & Desk, Arti",
-   "prix_affiche": 16.98
   },
   {
    "asin": "B0DRW88QG9",
