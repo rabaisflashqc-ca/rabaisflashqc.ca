@@ -1,12 +1,12 @@
 {
- "date": "2026-12-25T22:17-04:00",
+ "date": "2026-12-25T22:54-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-12-19T02:23:48+00:00",
-    "2026-12-19T04:18:30+00:00"
+    "2026-12-19T04:18:30+00:00",
+    "2026-12-19T07:07:50+00:00"
    ],
    [
     "2026-12-25T15:28:00+00:00",
@@ -14,8 +14,8 @@
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   21,
-   21,
+   20,
+   20,
    [
     "2026-12-19T03:22:37+00:00",
     "2026-12-19T08:37:12+00:00"
@@ -39,7 +39,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   33,
+   34,
    [
     "2026-12-17T08:32:31+00:00",
     "2026-12-17T08:44:03+00:00"
@@ -86,7 +86,7 @@
    ]
   ],
   "avant_filtre_date": 134,
-  "apres_filtre_date": 42
+  "apres_filtre_date": 41
  },
  "items": [
   {
@@ -124,24 +124,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0DYZW6T1J.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-atl-kasa-matter-smart-plug-kp125mp2-energy-monitoring-15a-2-pack-25-99-2837289/",
-   "title": "ATL? Kasa Matter Smart Plug KP125MP2, Energy Monitoring, 15A, 2-Pack - $25.99",
-   "price": 25.99,
-   "was": 39.99,
-   "votes": 34,
-   "posts": 20,
-   "time": "2026-12-19T02:23:48+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-atl-kasa-matter-smart-plug-kp125mp2-energy-monitoring-15a-2-pack-25-99-2837289/",
-   "asin": "B07RCNB2L3",
-   "pct": 35,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B07RCNB2L3?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B07RCNB2L3.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-ps5-elden-ring-29-96-2837679/",
@@ -486,6 +468,24 @@
    "img": "/img/p/B014WU03LE.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-heated-outdoor-cat-house-99-99-2837965/",
+   "title": "Heated Outdoor Cat House - $99.99",
+   "price": 99.99,
+   "was": 249.99,
+   "votes": 6,
+   "posts": 11,
+   "time": "2026-12-25T15:28:00+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-heated-outdoor-cat-house-99-99-2837965/",
+   "asin": "B0H79JCP6M",
+   "pct": 60,
+   "cat": "animaux",
+   "link": "https://www.amazon.ca/dp/B0H79JCP6M?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0H79JCP6M.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-north-face-womens-thermoball-traction-mule-v-65-98-reg-95-2837863/",
    "title": "The North Face Women's ThermoBall Traction Mule V - $65.98+ (Reg. $95)",
    "price": 66.5,
@@ -502,24 +502,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B07N99Z9JY.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-heated-outdoor-cat-house-99-99-2837965/",
-   "title": "Heated Outdoor Cat House - $99.99",
-   "price": 99.99,
-   "was": 249.99,
-   "votes": 5,
-   "posts": 11,
-   "time": "2026-12-25T15:28:00+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-heated-outdoor-cat-house-99-99-2837965/",
-   "asin": "B0H79JCP6M",
-   "pct": 60,
-   "cat": "animaux",
-   "link": "https://www.amazon.ca/dp/B0H79JCP6M?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0H79JCP6M.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-samsung-40-viewfinity-s8-s85th-5k2k-144hz-hrm-monitor-w-thunderbolt-5-hub-799-99-2837516/",
