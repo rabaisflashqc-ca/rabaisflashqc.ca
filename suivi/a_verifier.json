@@ -1,10 +1,15 @@
 {
- "genere": "2026-12-26T17:00+00:00",
+ "genere": "2026-12-26T17:51+00:00",
  "produits": [
   {
    "asin": "B0GV1T7WT3",
    "titre": "adidas adidas Moves for Him Giftset including Eau de Toilette (50ml) and Body Fragrance (75ml), for him",
    "prix_affiche": 9.99
+  },
+  {
+   "asin": "B0G3KCK3R9",
+   "titre": "UGG UGG W LOWMEL, Dusted Cocoa, 08",
+   "prix_affiche": 92.75
   },
   {
    "asin": "B0CC2HZ8WL",
@@ -112,11 +117,6 @@
    "prix_affiche": 180.34
   },
   {
-   "asin": "B000Z4SIBY",
-   "titre": "Clinique Clinique Clarifying Lotion 1.0, 1, 2, 3 & 4 | Exfoliating Face Toner with Witch Hazel | 5 Formulas for Every S",
-   "prix_affiche": 21.0
-  },
-  {
    "asin": "B0CVBGLZ5S",
    "titre": "grace & stella grace & stella Under Eye Brightener Balm Stick - Travel Essentials - Caffeine Eye Cream for Dark Circles, Puff",
    "prix_affiche": 9.45
@@ -140,11 +140,6 @@
    "asin": "B07ZL93X8S",
    "titre": "Conair Conair Curling Iron, Double-Ceramic, Clamp-Free, 1\", White/Rose Gold | Hair curler curling wand with instant h",
    "prix_affiche": 17.31
-  },
-  {
-   "asin": "B0GT8M7C12",
-   "titre": "WEDDINEN WEDDINEN Silver Bracelets for Women, Layered Dainty Silver Plated Bracelet Stack Beaded Paperclip Chain Bracel",
-   "prix_affiche": 8.99
   },
   {
    "asin": "B0B5VHKY71",
@@ -287,11 +282,6 @@
    "prix_affiche": 68.64
   },
   {
-   "asin": "B089QGGQGK",
-   "titre": "Kristin Ess Kristin Ess Hair 2 Inch Titanium Soft Bend Curling Iron for Big Blowout Waves + Volume, Smooth, Shiny Curls, L",
-   "prix_affiche": 72.07
-  },
-  {
    "asin": "B01M4R7D9A",
    "titre": "Olay Olay Total Effects Night Firming Cream 7-in-One Face Moisturizer, 50 mL",
    "prix_affiche": 19.97
@@ -387,11 +377,6 @@
    "prix_affiche": 37.91
   },
   {
-   "asin": "B0C92T2JTY",
-   "titre": "Vaseline Vaseline Lip Therapy Tube - Rosy Lips - 10 g | Moisturizing Lip Balm, Hydrates for instantly smooth and nouris",
-   "prix_affiche": 4.49
-  },
-  {
    "asin": "B00YPBGIIS",
    "titre": "Neutrogena Neutrogena Hydro Boost Gel Cream Face Moisturizer - Oil-Free Facial Cream with Hyaluronic Acid for Dry Skin -",
    "prix_affiche": 18.03
@@ -437,14 +422,14 @@
    "prix_affiche": 132.0
   },
   {
-   "asin": "B0CRYPN9KP",
-   "titre": "CLARINS Clarins Body Fit Active Gel-Cream | Targets Cellulite | Visibly Lifts, Tightens & Tones | Smoothes Skin | Inst",
-   "prix_affiche": 72.8
-  },
-  {
    "asin": "B0DQYQNV4P",
    "titre": "CLARINS Clarins Water Lip Stain | Buildable Matte Finish | Kiss & Transfer Resistant, Lightweight and Long Lasting | C",
    "prix_affiche": 33.6
+  },
+  {
+   "asin": "B0CRYPN9KP",
+   "titre": "CLARINS Clarins Body Fit Active Gel-Cream | Targets Cellulite | Visibly Lifts, Tightens & Tones | Smoothes Skin | Inst",
+   "prix_affiche": 72.8
   },
   {
    "asin": "B0CRYH42MM",
@@ -757,11 +742,6 @@
    "prix_affiche": 15.29
   },
   {
-   "asin": "B07PX3XGH2",
-   "titre": "ZWILLING ZWILLING Contemporary Steak Cutlery Set 8 Piece, Stainless Steel | High Carbon Stainless Steel, Forged Serrate",
-   "prix_affiche": 110.49
-  },
-  {
    "asin": "B07S6CGNCY",
    "titre": "Hasbro Hasbro Twister Game, Party Game, Classic Board Game for 2 or More Players, Indoor and Outdoor Game for Kids 6",
    "prix_affiche": 9.97
@@ -774,6 +754,11 @@
   {
    "asin": "B09RX446DQ",
    "titre": "Amazon Amazon Echo Dot Kids (5th gen), Designed for kids, with parental controls, Designed for Alexa+, Owl",
+   "prix_affiche": 44.99
+  },
+  {
+   "asin": "B0FD46BDLN",
+   "titre": "Amazon Amazon Echo Dot Kids (5th gen), Designed for kids, with parental controls, Designed for Alexa+, Rainbow Swirl",
    "prix_affiche": 44.99
   },
   {
@@ -857,11 +842,6 @@
    "prix_affiche": 84.99
   },
   {
-   "asin": "B0D6SZKGT4",
-   "titre": "Amazon Amazon Echo Dot Max (newest model), Alexa speaker with room-filling sound and nearly 2x bass, Great for living",
-   "prix_affiche": 84.99
-  },
-  {
    "asin": "B0DN45YMP6",
    "titre": "JBL JBL Vibe Beam 2 - True Wireless Noise Cancelling Earbuds - Black | JBL Pure Bass sound, Active Noise Cancellin",
    "prix_affiche": 49.98
@@ -885,11 +865,6 @@
    "asin": "B0DD4X45YD",
    "titre": "Ninja Ninja® Blast Max Portable Blender, Twist & Go, 22oz/650mL, Grey, BC251CGY | Cordless ice crushing power, trave",
    "prix_affiche": 69.99
-  },
-  {
-   "asin": "B0HL1YFTD3",
-   "titre": "Amazon Amazon Fire TV Stick 4K (newest model) bundle with USB-C Power Cable (1.5m) and 5W Power Adapter",
-   "prix_affiche": 63.97
   },
   {
    "asin": "B09B2SBHQK",
@@ -962,12 +937,12 @@
    "prix_affiche": 104.98
   },
   {
-   "asin": "B0G67P75H3",
+   "asin": "B0G67DQ238",
    "titre": "Amazon Echo Dot Max with Evolux Smart Bulb",
    "prix_affiche": 104.98
   },
   {
-   "asin": "B0G67DQ238",
+   "asin": "B0G67P75H3",
    "titre": "Amazon Echo Dot Max with Evolux Smart Bulb",
    "prix_affiche": 104.98
   },
@@ -985,11 +960,6 @@
    "asin": "B0BZXT6R57",
    "titre": "Amazon Amazon Echo Show 5 (newest model) with Adjustable Stand with USB-C Charging Port, Charcoal, with Alexa+ Early",
    "prix_affiche": 101.98
-  },
-  {
-   "asin": "B0FMYXQVSQ",
-   "titre": "LEGO LEGO Pokémon Eevee 72151 | Building Sets for Adults, Ages 18+, Collectible Model for Display, Bedroom & Book S",
-   "prix_affiche": 49.99
   },
   {
    "asin": "B08QW6RBBX",
@@ -1072,11 +1042,6 @@
    "prix_affiche": 49.98
   },
   {
-   "asin": "B0GHYKY79N",
-   "titre": "JBL JBL Go 5 - Ultra-Portable Waterproof & Drop-Proof Speaker with JBL Legendary Sound & Ambient Edge Lighting, Ai",
-   "prix_affiche": 49.98
-  },
-  {
    "asin": "B0FJB9SWR6",
    "titre": "Hasbro Gaming Monopoly: The Super Mario Galaxy Movie Edition Board Game I Fun Family Games for Kids, Teens, Adults | 2 to 6",
    "prix_affiche": 19.0
@@ -1100,11 +1065,6 @@
    "asin": "B005KMDV9A",
    "titre": "Shark Shark® Navigator Lift-Away Vacuum, HEPA, Pet Hair, White and Silver, NV356E | Detachable pod for under-furnitu",
    "prix_affiche": 179.99
-  },
-  {
-   "asin": "B0GHYH9DN9",
-   "titre": "JBL JBL Xtreme 5 - Portable Waterproof Speaker with Massive Legendary JBL Sound, Ambient Edge Lighting, and a Conv",
-   "prix_affiche": 299.99
   },
   {
    "asin": "B019HPS6XQ",
@@ -1285,11 +1245,6 @@
    "asin": "B08C7ZW4BM",
    "titre": "Refresh Sports Toy Rocket Launcher for Kids: Outdoor Toys Slingshot - Best Gifts for Boys - Fun Gifts for 8 9 10 11 12 13 14",
    "prix_affiche": 24.97
-  },
-  {
-   "asin": "B06XTJ76X2",
-   "titre": "Melissa & Doug Melissa & Doug Wooden Beauty Salon Play Set, 18-Piece Vanity with Pretend Play Toys, Makeup, Mirror, Accessori",
-   "prix_affiche": 63.95
   },
   {
    "asin": "B00CMM6L9S",
@@ -1602,6 +1557,11 @@
    "prix_affiche": 53.17
   },
   {
+   "asin": "B0FMS8BW3K",
+   "titre": "LEGO LEGO Technic NASA Artemis Space Launch System Rocket 42221 | Building Toys for Boys & Girls, Ages 9+, STEM Lea",
+   "prix_affiche": 60.78
+  },
+  {
    "asin": "B088B4SN1C",
    "titre": "Hasbro Nerf Elite 2.0 50-Dart Refill Pack - 50 Official Nerf Elite 2.0 Foam Darts - Compatible with All Nerf Blasters",
    "prix_affiche": 12.97
@@ -1617,6 +1577,11 @@
    "prix_affiche": 26.48
   },
   {
+   "asin": "B0CXTNLKJ3",
+   "titre": "Yupik Yupik Jukebox Mix, 185 g, Kosher, Chocolatey Sweet Snacks, Elvis Sandwich Inspired Flavors, Retro Snack, Blend",
+   "prix_affiche": 5.31
+  },
+  {
    "asin": "B0CXTL4Q7Q",
    "titre": "Yupik Yupik Tuxedo Mix, 185 g, Chocolatey Bites, Tuxedo Cake Flavor, Blend of Chocolates, Cookies & Cream, Brownie B",
    "prix_affiche": 6.07
@@ -1627,9 +1592,9 @@
    "prix_affiche": 12.15
   },
   {
-   "asin": "B0CXTNLKJ3",
-   "titre": "Yupik Yupik Jukebox Mix, 185 g, Kosher, Chocolatey Sweet Snacks, Elvis Sandwich Inspired Flavors, Retro Snack, Blend",
-   "prix_affiche": 5.31
+   "asin": "B06XTJ76X2",
+   "titre": "Melissa & Doug Melissa & Doug Wooden Beauty Salon Play Set, 18-Piece Vanity with Pretend Play Toys, Makeup, Mirror, Accessori",
+   "prix_affiche": 69.62
   },
   {
    "asin": "B0GJ6Z9M4D",
@@ -1652,11 +1617,6 @@
    "prix_affiche": 17.98
   },
   {
-   "asin": "B0G3BC4NXD",
-   "titre": "CeraVe CeraVe Skin Renewing Vitamin C Eye Cream with Caffeine, 15mL | Brighten & De-Puff Under Eyes, Hydrating Anti-A",
-   "prix_affiche": 28.6
-  },
-  {
    "asin": "B0B3D4JXX7",
    "titre": "Cetaphil Cetaphil Cream to Foam Hydrating Cleanser 473ml, Derm Recommended Face Wash | Gentle foaming cleanser, sensiti",
    "prix_affiche": 13.99
@@ -1670,11 +1630,6 @@
    "asin": "B00N75PA7S",
    "titre": "Yupik Yupik Raw Whole Cashews, 1 kg, Gluten-Free, Kosher, Vegan, Crunchy Nuts, Unsalted, Unroasted, Oil-Free, Source",
    "prix_affiche": 19.99
-  },
-  {
-   "asin": "B0DRW5M6XK",
-   "titre": "LEGO LEGO Botanicals Hibiscus Flower Building Set - Artificial Plant & Flower Building Blocks for Women & Men, Ages",
-   "prix_affiche": 71.0
   },
   {
    "asin": "B0G5QDCFZQ",
@@ -1712,14 +1667,14 @@
    "prix_affiche": 35.98
   },
   {
-   "asin": "B0FMS6XW8W",
-   "titre": "LEGO LEGO City Tractor 60498 | Building Toys for Boys & Girls, Ages 6+, Pretend Play Tractor Toy, Farmer Minifigure",
-   "prix_affiche": 19.98
-  },
-  {
    "asin": "B0G2T2Q1RH",
    "titre": "LEGO LEGO Festive Gingerbread House 40809 | Christmas Craft & Decoration, Building Toy, Girls & Boys, Ages 10+, San",
    "prix_affiche": 39.98
+  },
+  {
+   "asin": "B0FMS6XW8W",
+   "titre": "LEGO LEGO City Tractor 60498 | Building Toys for Boys & Girls, Ages 6+, Pretend Play Tractor Toy, Farmer Minifigure",
+   "prix_affiche": 19.98
   },
   {
    "asin": "B0DRW6C2RF",
@@ -1782,14 +1737,14 @@
    "prix_affiche": 34.98
   },
   {
+   "asin": "B0DHLJ6TR9",
+   "titre": "LEGO LEGO Botanicals Pretty Pink Flower Bouquet Building Set for Adults for Women & Men - Artificial Flowers for De",
+   "prix_affiche": 64.98
+  },
+  {
    "asin": "B0BNNDTNTH",
    "titre": "LADVATKIN Wooden Puzzle Game Popular Board Games for Family Night, Pattern Matching Puzzle Game with Bell, Block Match P",
    "prix_affiche": 19.99
-  },
-  {
-   "asin": "B0GC4XP6S2",
-   "titre": "Hot Wheels ​Hot Wheels City Mega Loop Car Wash Playset & Color Shifters Vehicle | Track Set with 1:64 Scale Vehicle that",
-   "prix_affiche": 48.7
   },
   {
    "asin": "B08BHHRSPK",
@@ -1822,6 +1777,11 @@
    "prix_affiche": 149.98
   },
   {
+   "asin": "B0GC4XP6S2",
+   "titre": "Hot Wheels ​Hot Wheels City Mega Loop Car Wash Playset & Color Shifters Vehicle | Track Set with 1:64 Scale Vehicle that",
+   "prix_affiche": 48.7
+  },
+  {
    "asin": "B0CBNR2ML6",
    "titre": "Mattel Games Mattel Games UNO Show ‘Em No Mercy Card Game, Ages 7+, 2-6 Players | Includes Extra Cards, Special Rules & Tou",
    "prix_affiche": 12.38
@@ -1840,11 +1800,6 @@
    "asin": "B0G7LPPZFK",
    "titre": "Playmobil PLAYMOBIL Large Tractor with Potato Harvester",
    "prix_affiche": 79.45
-  },
-  {
-   "asin": "B0DLHBJ6JW",
-   "titre": "Fisher-Price Fisher-Price Wood Montessori Object Permanence Box Learning Activity | Wooden Box and 4 Shapes, Expert Play Ti",
-   "prix_affiche": 12.63
   },
   {
    "asin": "B00UB7P0XY",
@@ -1870,6 +1825,11 @@
    "asin": "B0CBQRXNVW",
    "titre": "Fisher-Price Fisher-Price Glow and Grow Kick & Play Piano Gym, Blue | Baby Playmat, 10 Linkable Toys, Removable Piano, Musi",
    "prix_affiche": 54.97
+  },
+  {
+   "asin": "B0DLHBJ6JW",
+   "titre": "Fisher-Price Fisher-Price Wood Montessori Object Permanence Box Learning Activity | Wooden Box and 4 Shapes, Expert Play Ti",
+   "prix_affiche": 12.63
   },
   {
    "asin": "B07ZJGKB57",
@@ -1900,6 +1860,66 @@
    "asin": "B0029NFRPO",
    "titre": "Spin Master Melissa & Doug Vehicles Sound Puzzle - Wooden Peg Puzzle With Sound Effects (8 pcs)",
    "prix_affiche": 13.98
+  },
+  {
+   "asin": "B000Z4SIBY",
+   "titre": "Clinique Clinique Clarifying Lotion 1.0, 1, 2, 3 & 4 | Exfoliating Face Toner with Witch Hazel | 5 Formulas for Every S",
+   "prix_affiche": 21.0
+  },
+  {
+   "asin": "B0GT8M7C12",
+   "titre": "WEDDINEN WEDDINEN Silver Bracelets for Women, Layered Dainty Silver Plated Bracelet Stack Beaded Paperclip Chain Bracel",
+   "prix_affiche": 8.99
+  },
+  {
+   "asin": "B089QGGQGK",
+   "titre": "Kristin Ess Kristin Ess Hair 2 Inch Titanium Soft Bend Curling Iron for Big Blowout Waves + Volume, Smooth, Shiny Curls, L",
+   "prix_affiche": 72.07
+  },
+  {
+   "asin": "B0C92T2JTY",
+   "titre": "Vaseline Vaseline Lip Therapy Tube - Rosy Lips - 10 g | Moisturizing Lip Balm, Hydrates for instantly smooth and nouris",
+   "prix_affiche": 4.49
+  },
+  {
+   "asin": "B07PX3XGH2",
+   "titre": "ZWILLING ZWILLING Contemporary Steak Cutlery Set 8 Piece, Stainless Steel | High Carbon Stainless Steel, Forged Serrate",
+   "prix_affiche": 110.49
+  },
+  {
+   "asin": "B0D6SZKGT4",
+   "titre": "Amazon Amazon Echo Dot Max (newest model), Alexa speaker with room-filling sound and nearly 2x bass, Great for living",
+   "prix_affiche": 84.99
+  },
+  {
+   "asin": "B0HL1YFTD3",
+   "titre": "Amazon Amazon Fire TV Stick 4K (newest model) bundle with USB-C Power Cable (1.5m) and 5W Power Adapter",
+   "prix_affiche": 63.97
+  },
+  {
+   "asin": "B0FMYXQVSQ",
+   "titre": "LEGO LEGO Pokémon Eevee 72151 | Building Sets for Adults, Ages 18+, Collectible Model for Display, Bedroom & Book S",
+   "prix_affiche": 49.99
+  },
+  {
+   "asin": "B0GHYKY79N",
+   "titre": "JBL JBL Go 5 - Ultra-Portable Waterproof & Drop-Proof Speaker with JBL Legendary Sound & Ambient Edge Lighting, Ai",
+   "prix_affiche": 49.98
+  },
+  {
+   "asin": "B0GHYH9DN9",
+   "titre": "JBL JBL Xtreme 5 - Portable Waterproof Speaker with Massive Legendary JBL Sound, Ambient Edge Lighting, and a Conv",
+   "prix_affiche": 299.99
+  },
+  {
+   "asin": "B0G3BC4NXD",
+   "titre": "CeraVe CeraVe Skin Renewing Vitamin C Eye Cream with Caffeine, 15mL | Brighten & De-Puff Under Eyes, Hydrating Anti-A",
+   "prix_affiche": 28.6
+  },
+  {
+   "asin": "B0DRW5M6XK",
+   "titre": "LEGO LEGO Botanicals Hibiscus Flower Building Set - Artificial Plant & Flower Building Blocks for Women & Men, Ages",
+   "prix_affiche": 71.0
   },
   {
    "asin": "B0CKM2SSK3",
@@ -7032,11 +7052,6 @@
    "prix_affiche": 157.17
   },
   {
-   "asin": "B0G3KCK3R9",
-   "titre": "UGG UGG W LOWMEL, Dusted Cocoa, 08",
-   "prix_affiche": 148.74
-  },
-  {
    "asin": "B0G3KZFVXC",
    "titre": "UGG UGG W TASMAN II, DARK WINTERBERRY, 08",
    "prix_affiche": 127.34
@@ -7985,11 +8000,6 @@
    "asin": "B0GNWFQV1T",
    "titre": "Blink Blink Battery Doorbell 2K+ (new model) and Outdoor 2K+ (new model) — Wireless smart security, 2K video, enhanc",
    "prix_affiche": 209.98
-  },
-  {
-   "asin": "B0FD46BDLN",
-   "titre": "Amazon Amazon Echo Dot Kids (5th gen), Designed for kids, with parental controls, Designed for Alexa+, Rainbow Swirl",
-   "prix_affiche": 44.99
   },
   {
    "asin": "B0H1J68CMX",
@@ -14577,11 +14587,6 @@
    "prix_affiche": 14.99
   },
   {
-   "asin": "B0FMS8BW3K",
-   "titre": "LEGO LEGO Technic NASA Artemis Space Launch System Rocket 42221 | Building Toys for Boys & Girls, Ages 9+, STEM Lea",
-   "prix_affiche": 60.78
-  },
-  {
    "asin": "B0FMS7HXQ6",
    "titre": "LEGO LEGO City Rides – Construction Loader 60483 | Building Toys for Boys & Girls, Ages 5+, Construction Toy for Pr",
    "prix_affiche": 9.86
@@ -16805,11 +16810,6 @@
    "asin": "B0GK7JW5WZ",
    "titre": "fixwink Fixwink Smart Watch for Men Women (Answer/Make Call), 1.83\" HD Fitness Tracker with Heart Rate/SpO2/Sleep Moni",
    "prix_affiche": 39.99
-  },
-  {
-   "asin": "B0DHLJ6TR9",
-   "titre": "LEGO LEGO Botanicals Pretty Pink Flower Bouquet Building Set for Adults for Women & Men - Artificial Flowers for De",
-   "prix_affiche": 64.98
   },
   {
    "asin": "B0FNRYHWF4",
