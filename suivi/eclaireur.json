@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26T12:41-04:00",
+ "date": "2026-12-26T13:00-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -329,7 +329,7 @@
    "price": 699.99,
    "was": null,
    "votes": 8,
-   "posts": 9,
+   "posts": 10,
    "time": "2026-12-25T12:08:58+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-tcl-65-inch-qm64l-mini-led-tv-699-99-2837943/",
    "asin": "B0GBYPHJPP",
@@ -450,6 +450,24 @@
    "img": "/img/p/B0GYQJ4FHH.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-adidas-moves-him-giftset-eau-de-toilette-50ml-body-fragrance-9-99-50-off-2838057/",
+   "title": "adidas Moves for Him Giftset - Eau de Toilette (50ml) and Body Fragrance -$9.99 (50% off)",
+   "price": 9.99,
+   "was": 19.98,
+   "votes": 4,
+   "posts": 0,
+   "time": "2026-12-26T15:30:12+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-adidas-moves-him-giftset-eau-de-toilette-50ml-body-fragrance-9-99-50-off-2838057/",
+   "asin": "B0GV1T7WT3",
+   "pct": 50,
+   "cat": "beaute",
+   "link": "https://www.amazon.ca/dp/B0GV1T7WT3?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": null
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-knipex-cobra-plier-250mm-10-2837785/",
    "title": "Knipex Cobra Plier 250mm (10\")",
    "price": 44.95,
@@ -466,24 +484,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B000X4J2H0.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-adidas-moves-him-giftset-eau-de-toilette-50ml-body-fragrance-9-99-50-off-2838057/",
-   "title": "adidas Moves for Him Giftset - Eau de Toilette (50ml) and Body Fragrance -$9.99 (50% off)",
-   "price": 9.99,
-   "was": 19.98,
-   "votes": 3,
-   "posts": 0,
-   "time": "2026-12-26T15:30:12+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-adidas-moves-him-giftset-eau-de-toilette-50ml-body-fragrance-9-99-50-off-2838057/",
-   "asin": "B0GV1T7WT3",
-   "pct": 50,
-   "cat": "beaute",
-   "link": "https://www.amazon.ca/dp/B0GV1T7WT3?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": null
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-thrive-reusable-ice-packs-4-pack-11-99-40-2837832/",
