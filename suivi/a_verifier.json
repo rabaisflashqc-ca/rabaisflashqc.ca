@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-26T02:17+00:00",
+ "genere": "2026-12-26T02:32+00:00",
  "produits": [
   {
    "asin": "B00STAYV6C",
@@ -72,13 +72,18 @@
    "prix_affiche": 150.0
   },
   {
-   "asin": "B001SQLI9C",
-   "titre": "Fossil Fossil Men's Coachman Quartz Stainless Steel and Leather Chronograph Watch, Color: Silver, Brown (Model: CH256",
+   "asin": "B00E4NNCZO",
+   "titre": "Fossil Fossil Men's Grant Quartz Stainless Steel and Leather Chronograph Watch, Color: Rose Gold, Navy (Model: FS4835",
    "prix_affiche": 150.0
   },
   {
    "asin": "B00AFTTQ8I",
    "titre": "Fossil Fossil Men's FS4813 Grant Stainless Steel Watch with Leather Band",
+   "prix_affiche": 150.0
+  },
+  {
+   "asin": "B001SQLI9C",
+   "titre": "Fossil Fossil Men's Coachman Quartz Stainless Steel and Leather Chronograph Watch, Color: Silver, Brown (Model: CH256",
    "prix_affiche": 150.0
   },
   {
@@ -100,16 +105,6 @@
    "asin": "B0G3KTKJ72",
    "titre": "UGG UGG W COZY, DUSTY ORCHID, 06",
    "prix_affiche": 95.98
-  },
-  {
-   "asin": "B0FJLNLKSJ",
-   "titre": "d'alba Piedmont d'Alba White Truffle Intensive The Real Eye Patch (68 Patches), Under Eye Care, Hydrating, Revitalizing, De-pu",
-   "prix_affiche": 27.99
-  },
-  {
-   "asin": "B0DPJHBY4H",
-   "titre": "UGG W TASMAN II",
-   "prix_affiche": 99.99
   },
   {
    "asin": "B08BXBCNMQ",
@@ -297,11 +292,6 @@
    "prix_affiche": 72.07
   },
   {
-   "asin": "B00H2ZDX00",
-   "titre": "Fossil Fossil Men's FS4867 Dean Chronograph Stainless Steel Watch - Gold-Tone",
-   "prix_affiche": 199.35
-  },
-  {
    "asin": "B08Q7LYHSZ",
    "titre": "Pyunkang Yul Pyunkang Yul PKY Calming Moisture Barrier Cream Instantly Soothes Sensitive Skin, Hyaluronic Acid & Ceramide f",
    "prix_affiche": 14.99
@@ -347,9 +337,9 @@
    "prix_affiche": 449.99
   },
   {
-   "asin": "B0DMXJPM4T",
-   "titre": "Dyson Dyson Supersonic Nural | Dyson Nural hair dryer with intelligent sensor technology in Ceramic pink",
-   "prix_affiche": 449.99
+   "asin": "B0HDVVDGZW",
+   "titre": "Dyson Limited edition Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Plum and Copper",
+   "prix_affiche": 599.99
   },
   {
    "asin": "B01IXL8GDK",
@@ -500,11 +490,6 @@
    "asin": "B0D9S3XNNK",
    "titre": "bebealy bebealy Genuine Suede Mini Snow Boots for women, Fuzzy Lined Ankle Boots | Warm Winter Boots with Cushioned, L",
    "prix_affiche": 55.99
-  },
-  {
-   "asin": "B0G3KXNDP7",
-   "titre": "UGG UGG W DISQUETTE HERITAGE, CHESTNUT, 08",
-   "prix_affiche": 139.99
   },
   {
    "asin": "B0DNWC2PXY",
@@ -1157,6 +1142,11 @@
    "prix_affiche": 69.98
   },
   {
+   "asin": "B0G2T39CMJ",
+   "titre": "LEGO LEGO Speed Champions BMW M3 (E30) 77263 | Building Toy for Boys & Girls, Ages 9+, Detailed Toy Car for Kids, P",
+   "prix_affiche": 29.98
+  },
+  {
    "asin": "B0DLGNF8WG",
    "titre": "Playmobil PLAYMOBIL Starter Pack Rabbit Family",
    "prix_affiche": 17.5
@@ -1337,11 +1327,6 @@
    "prix_affiche": 14.03
   },
   {
-   "asin": "B0FLQLG4TM",
-   "titre": "Ninja Ninja® Foodi® XL Air Fryer, 10 qt (9.5 L) DualZone, 6-in-1, Black, DZ302C | Smart Finish syncs 2 foods, Match",
-   "prix_affiche": 199.99
-  },
-  {
    "asin": "B0HFNDYY86",
    "titre": "Zemmio 90Mins Cordless Vacuum Cleaner,650W 65KPa Powerful Stick Vacuum Cleaner with 3 Suction Modes,Smart Display,Ant",
    "prix_affiche": 199.99
@@ -1435,11 +1420,6 @@
    "asin": "B0FMS8BW3K",
    "titre": "LEGO LEGO Technic NASA Artemis Space Launch System Rocket 42221 | Building Toys for Boys & Girls, Ages 9+, STEM Lea",
    "prix_affiche": 60.78
-  },
-  {
-   "asin": "B0G2T3S9RN",
-   "titre": "LEGO LEGO Creator 3 in 1 Music Decor Piano with Cat 31392 | Building Toys for Girls & Boys, Ages 9+, 3 Building Opt",
-   "prix_affiche": 53.17
   },
   {
    "asin": "B0BT8BKJX7",
@@ -1637,6 +1617,11 @@
    "prix_affiche": 24.39
   },
   {
+   "asin": "B0G1VH82W7",
+   "titre": "Hot Wheels ​Hot Wheels Monster Trucks All-Terrain Great Bite RC | Remote-Control Toy, Drives on Land & in Water, Stunt Wh",
+   "prix_affiche": 56.68
+  },
+  {
    "asin": "B0BNNDTNTH",
    "titre": "LADVATKIN Wooden Puzzle Game Popular Board Games for Family Night, Pattern Matching Puzzle Game with Bell, Block Match P",
    "prix_affiche": 19.99
@@ -1757,6 +1742,41 @@
    "prix_affiche": 7.48
   },
   {
+   "asin": "B0FJLNLKSJ",
+   "titre": "d'alba Piedmont d'Alba White Truffle Intensive The Real Eye Patch (68 Patches), Under Eye Care, Hydrating, Revitalizing, De-pu",
+   "prix_affiche": 27.99
+  },
+  {
+   "asin": "B0DPJHBY4H",
+   "titre": "UGG W TASMAN II",
+   "prix_affiche": 99.99
+  },
+  {
+   "asin": "B00H2ZDX00",
+   "titre": "Fossil Fossil Men's FS4867 Dean Chronograph Stainless Steel Watch - Gold-Tone",
+   "prix_affiche": 199.35
+  },
+  {
+   "asin": "B0DMXJPM4T",
+   "titre": "Dyson Dyson Supersonic Nural | Dyson Nural hair dryer with intelligent sensor technology in Ceramic pink",
+   "prix_affiche": 449.99
+  },
+  {
+   "asin": "B0G3KXNDP7",
+   "titre": "UGG UGG W DISQUETTE HERITAGE, CHESTNUT, 08",
+   "prix_affiche": 139.99
+  },
+  {
+   "asin": "B0FLQLG4TM",
+   "titre": "Ninja Ninja® Foodi® XL Air Fryer, 10 qt (9.5 L) DualZone, 6-in-1, Black, DZ302C | Smart Finish syncs 2 foods, Match",
+   "prix_affiche": 199.99
+  },
+  {
+   "asin": "B0G2T3S9RN",
+   "titre": "LEGO LEGO Creator 3 in 1 Music Decor Piano with Cat 31392 | Building Toys for Girls & Boys, Ages 9+, 3 Building Opt",
+   "prix_affiche": 53.17
+  },
+  {
    "asin": "B01JUUHMG0",
    "titre": "Uriage Uriage Bariéderm-CICA Repair Cream With Copper-Zinc & Hyaluronic Acid, 40ml | Multi-Purpose Cream For Marks, W",
    "prix_affiche": 11.03
@@ -1787,19 +1807,9 @@
    "prix_affiche": 19.99
   },
   {
-   "asin": "B0G2T39CMJ",
-   "titre": "LEGO LEGO Speed Champions BMW M3 (E30) 77263 | Building Toy for Boys & Girls, Ages 9+, Detailed Toy Car for Kids, P",
-   "prix_affiche": 29.98
-  },
-  {
    "asin": "B0B5HT5DLP",
    "titre": "Hot Wheels Hot Wheels City Transforming Race Tower & 1 Toy Car | 1:64 Scale Vehicle & Track Set & 2 Ways to Play​​, Singl",
    "prix_affiche": 34.65
-  },
-  {
-   "asin": "B00E4NNCZO",
-   "titre": "Fossil Fossil Men's Grant Quartz Stainless Steel and Leather Chronograph Watch, Color: Rose Gold, Navy (Model: FS4835",
-   "prix_affiche": 150.0
   },
   {
    "asin": "B01MRX9US8",
@@ -1815,11 +1825,6 @@
    "asin": "B0DJXWGRV2",
    "titre": "LEGO LEGO Botanicals Petite Sunny Bouquet Flower Set - DIY Floral Arrangement - Home Decor - Gift for Birthdays - B",
    "prix_affiche": 33.98
-  },
-  {
-   "asin": "B0HDVVDGZW",
-   "titre": "Dyson Limited edition Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Plum and Copper",
-   "prix_affiche": 599.99
   },
   {
    "asin": "B0GMBTH88B",
