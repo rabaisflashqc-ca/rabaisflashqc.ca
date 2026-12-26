@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-26T15:46+00:00",
+ "genere": "2026-12-26T16:37+00:00",
  "produits": [
   {
    "asin": "B0GV1T7WT3",
@@ -107,6 +107,11 @@
    "prix_affiche": 99.98
   },
   {
+   "asin": "B08BXBCNMQ",
+   "titre": "Samsonite Samsonite Omni 2 Spinner Large, Model Number - 138454-7722, Arctic Silver",
+   "prix_affiche": 180.34
+  },
+  {
    "asin": "B000Z4SIBY",
    "titre": "Clinique Clinique Clarifying Lotion 1.0, 1, 2, 3 & 4 | Exfoliating Face Toner with Witch Hazel | 5 Formulas for Every S",
    "prix_affiche": 21.0
@@ -130,6 +135,16 @@
    "asin": "B0CMS2CBX6",
    "titre": "Sorel Sorel Women's Tivoli V Waterproof Winter Boot | Snow Boots",
    "prix_affiche": 135.9
+  },
+  {
+   "asin": "B07ZL93X8S",
+   "titre": "Conair Conair Curling Iron, Double-Ceramic, Clamp-Free, 1\", White/Rose Gold | Hair curler curling wand with instant h",
+   "prix_affiche": 17.31
+  },
+  {
+   "asin": "B0GT8M7C12",
+   "titre": "WEDDINEN WEDDINEN Silver Bracelets for Women, Layered Dainty Silver Plated Bracelet Stack Beaded Paperclip Chain Bracel",
+   "prix_affiche": 8.99
   },
   {
    "asin": "B0B5VHKY71",
@@ -237,6 +252,11 @@
    "prix_affiche": 184.95
   },
   {
+   "asin": "B0765J8NR9",
+   "titre": "Samsonite Samsonite Baseboost Spinner Medium Exp., Model Number - 79201-1726, Red",
+   "prix_affiche": 159.95
+  },
+  {
    "asin": "B0FP59B3V9",
    "titre": "KIMUSE KIMUSE 6 Pack Tinted Lip Gloss Set, Hydrating Butter Balm, Non-Sticky | Korean Lip Care Gifts for Women, Stock",
    "prix_affiche": 19.99
@@ -265,6 +285,11 @@
    "asin": "B07Y6TJ4Z1",
    "titre": "Amazon Basics Amazon Basics Enameled Cast Iron Round Dutch Oven with Lid and Dual Handles, Heavy-Duty, 6-Quart, Matte Navy",
    "prix_affiche": 68.64
+  },
+  {
+   "asin": "B089QGGQGK",
+   "titre": "Kristin Ess Kristin Ess Hair 2 Inch Titanium Soft Bend Curling Iron for Big Blowout Waves + Volume, Smooth, Shiny Curls, L",
+   "prix_affiche": 72.07
   },
   {
    "asin": "B01M4R7D9A",
@@ -527,11 +552,6 @@
    "prix_affiche": 15.12
   },
   {
-   "asin": "B0CKM2SSK3",
-   "titre": "RASASI RASASI Hawas Ice for Men Eau de Parfum, 100ml(3.4 Oz), Premium Arabian Fragrance",
-   "prix_affiche": 45.51
-  },
-  {
    "asin": "B0D5CP2YDB",
    "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
    "prix_affiche": 63.99
@@ -720,6 +740,11 @@
    "asin": "B0C1V7TJJ8",
    "titre": "KIMUSE KIMUSE Lip Mask 4-Pack, Overnight Lip Moisturizer for Dry & Chapped Lips | Lip Treatment with Shea Butter, 4 F",
    "prix_affiche": 16.99
+  },
+  {
+   "asin": "B0H6ZR44T9",
+   "titre": "Casavok 2 Inch Large Barrel Curling Iron for Long Hair, Dual Voltage 100-240V | With EU/UK Adapter, Ceramic Tourmaline",
+   "prix_affiche": 42.74
   },
   {
    "asin": "B0CX4LG6P4",
@@ -937,12 +962,12 @@
    "prix_affiche": 104.98
   },
   {
-   "asin": "B0G67DQ238",
+   "asin": "B0G67P75H3",
    "titre": "Amazon Echo Dot Max with Evolux Smart Bulb",
    "prix_affiche": 104.98
   },
   {
-   "asin": "B0G67P75H3",
+   "asin": "B0G67DQ238",
    "titre": "Amazon Echo Dot Max with Evolux Smart Bulb",
    "prix_affiche": 104.98
   },
@@ -1027,11 +1052,6 @@
    "prix_affiche": 29.99
   },
   {
-   "asin": "B0D88SMLS2",
-   "titre": "Ninja Ninja SLUSHi Professional Frozen Drink Maker, Black, FS301C | RapidChill Technology for smooth frozen drinks,",
-   "prix_affiche": 279.99
-  },
-  {
    "asin": "B07SCGY2H6",
    "titre": "Ninja Ninja® Foodi Digital Air Fry Oven, 8-in-1, Stainless, SP101C | Digital Crisp Control Technology, 1800-watt pow",
    "prix_affiche": 159.98
@@ -1082,9 +1102,9 @@
    "prix_affiche": 179.99
   },
   {
-   "asin": "B0DJ19FVRD",
-   "titre": "LEGO LEGO City Holiday Adventure Camper Van Building Toy Set - Vacation Toy for Kids, Boys and Girls, Ages 6+ - Inc",
-   "prix_affiche": 26.04
+   "asin": "B0GHYH9DN9",
+   "titre": "JBL JBL Xtreme 5 - Portable Waterproof Speaker with Massive Legendary JBL Sound, Ambient Edge Lighting, and a Conv",
+   "prix_affiche": 299.99
   },
   {
    "asin": "B019HPS6XQ",
@@ -1115,6 +1135,11 @@
    "asin": "B0FSR8BP92",
    "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Amethyst and Made for Amazon Wall Mou",
    "prix_affiche": 116.98
+  },
+  {
+   "asin": "B0G44VR6QG",
+   "titre": "Ninja Ninja® French Door Premier Air Fryer Oven, 5 qt (4.7 L), FO101C | Largest French door capacity, 5 qt (4.7 L) b",
+   "prix_affiche": 249.98
   },
   {
    "asin": "B073ZFR8XC",
@@ -1247,6 +1272,11 @@
    "prix_affiche": 17.5
   },
   {
+   "asin": "B0D1XZPTQD",
+   "titre": "Playmobil PLAYMOBIL Bedroom with Baby Corner",
+   "prix_affiche": 35.0
+  },
+  {
    "asin": "B08GX3YB5V",
    "titre": "PIIOSER 4Pcs Construction Monster Truck Toys, Monster Trucks Friction Powered Car | Excavator, Mixer, Crane, Dump Truc",
    "prix_affiche": 20.88
@@ -1255,6 +1285,11 @@
    "asin": "B08C7ZW4BM",
    "titre": "Refresh Sports Toy Rocket Launcher for Kids: Outdoor Toys Slingshot - Best Gifts for Boys - Fun Gifts for 8 9 10 11 12 13 14",
    "prix_affiche": 24.97
+  },
+  {
+   "asin": "B06XTJ76X2",
+   "titre": "Melissa & Doug Melissa & Doug Wooden Beauty Salon Play Set, 18-Piece Vanity with Pretend Play Toys, Makeup, Mirror, Accessori",
+   "prix_affiche": 63.95
   },
   {
    "asin": "B00CMM6L9S",
@@ -1362,6 +1397,11 @@
    "prix_affiche": 18.03
   },
   {
+   "asin": "B00CPHX6YI",
+   "titre": "Melissa & Doug Melissa & Doug Stainless Steel Pots & Pans, 8 Piece Play Kitchen Set, Premium Play Kitchen Accessories & Cooki",
+   "prix_affiche": 35.9
+  },
+  {
    "asin": "B01DC6XTYC",
    "titre": "KLEEM Kleem Organics Retinol Face Moisturizer - Anti Aging Face Cream for Women | Anti Wrinkle Night Cream with Hyal",
    "prix_affiche": 25.91
@@ -1370,6 +1410,11 @@
    "asin": "B08H46YXYH",
    "titre": "Maybelline Maybelline New York Maybelline Lash Sensational Waterproof Sky high Mascara, Very Black",
    "prix_affiche": 12.96
+  },
+  {
+   "asin": "B0D88SMLS2",
+   "titre": "Ninja Ninja SLUSHi Professional Frozen Drink Maker, Black, FS301C | RapidChill Technology for smooth frozen drinks,",
+   "prix_affiche": 279.99
   },
   {
    "asin": "B00NAU43KU",
@@ -1385,6 +1430,16 @@
    "asin": "B0FJZ2FVM4",
    "titre": "Fisher-Price Fisher-Price Wood Stacking Train, Baby and Toddler Toy | Push-Along Train with 4 Wooden Blocks and 4 Silicone",
    "prix_affiche": 9.39
+  },
+  {
+   "asin": "B00146K0I6",
+   "titre": "Melissa & Doug Melissa & Doug Slice & Bake Cookie Set Wooden Pretend Play Food Toys | 28 Pieces, 12 Sliceable Cookies, Toppin",
+   "prix_affiche": 28.47
+  },
+  {
+   "asin": "B00DEF8Y06",
+   "titre": "Melissa & Doug Melissa & Doug Puffy Sticker Play Set – Princess, 67 Reusable Stickers with 2 Fold-Out Scenes, Restickable Fas",
+   "prix_affiche": 7.97
   },
   {
    "asin": "B0FY6X2XXY",
@@ -1435,6 +1490,11 @@
    "asin": "B00NAU5PN4",
    "titre": "Yupik Yupik Dark Chocolate Covered Blueberries, 60% Cacao, 1 kg, Kosher, Whole Dried Blueberries Dipped in Rich Dark",
    "prix_affiche": 32.83
+  },
+  {
+   "asin": "B0FMSBTFR6",
+   "titre": "LEGO LEGO City Cement Mixer 60478 | Building Toys for Boys & Girls, Ages 7+, Construction Toy Truck for Pretend Pla",
+   "prix_affiche": 37.49
   },
   {
    "asin": "B0FMS9GZ4P",
@@ -1489,7 +1549,7 @@
   {
    "asin": "B083Q1S2NV",
    "titre": "Starbucks STARBUCKS By Nespresso Pike Place Roast Coffee Capsules, 5 Boxes, 265 g",
-   "prix_affiche": 37.45
+   "prix_affiche": 37.35
   },
   {
    "asin": "B083PTTL8C",
@@ -1547,14 +1607,14 @@
    "prix_affiche": 12.97
   },
   {
+   "asin": "B07G5M36V7",
+   "titre": "Melissa & Doug Melissa & Doug Deluxe Letters and Numbers Wooden Stamp Set ABCs 123s with Activity Book, 4-Color Stamp Pad - F",
+   "prix_affiche": 16.46
+  },
+  {
    "asin": "B07JDLL4LP",
    "titre": "Uriage Uriage Xémose Anti-Itch Soothing Oil Balm - Intensive Face & Body Moisturizer For Very Dry, Sensitive Skin Pro",
    "prix_affiche": 26.48
-  },
-  {
-   "asin": "B0CXTNLKJ3",
-   "titre": "Yupik Yupik Jukebox Mix, 185 g, Kosher, Chocolatey Sweet Snacks, Elvis Sandwich Inspired Flavors, Retro Snack, Blend",
-   "prix_affiche": 5.31
   },
   {
    "asin": "B0CXTL4Q7Q",
@@ -1565,6 +1625,11 @@
    "asin": "B00NAU59HQ",
    "titre": "Yupik Yupik Compound Chocolate Chips, 1 kg, Gluten-Free, Kosher, Salt-Free, Regular Size, Made with Cocoa Powder, Ch",
    "prix_affiche": 12.15
+  },
+  {
+   "asin": "B0CXTNLKJ3",
+   "titre": "Yupik Yupik Jukebox Mix, 185 g, Kosher, Chocolatey Sweet Snacks, Elvis Sandwich Inspired Flavors, Retro Snack, Blend",
+   "prix_affiche": 5.31
   },
   {
    "asin": "B0GJ6Z9M4D",
@@ -1652,14 +1717,14 @@
    "prix_affiche": 19.98
   },
   {
-   "asin": "B0DRW6C2RF",
-   "titre": "LEGO LEGO Botanicals Happy Plants Building Toy for Kids, Girls, and Boys 9+ - Playroom Decor for Desk or Shelf - Gi",
-   "prix_affiche": 19.98
-  },
-  {
    "asin": "B0G2T2Q1RH",
    "titre": "LEGO LEGO Festive Gingerbread House 40809 | Christmas Craft & Decoration, Building Toy, Girls & Boys, Ages 10+, San",
    "prix_affiche": 39.98
+  },
+  {
+   "asin": "B0DRW6C2RF",
+   "titre": "LEGO LEGO Botanicals Happy Plants Building Toy for Kids, Girls, and Boys 9+ - Playroom Decor for Desk or Shelf - Gi",
+   "prix_affiche": 19.98
   },
   {
    "asin": "B0DRW6KZKF",
@@ -1714,7 +1779,7 @@
   {
    "asin": "B0G2T3JF5X",
    "titre": "LEGO LEGO Speed Champions Ken Block's '65 Ford Mustang Hoonicorn V1 77262 | Building Toy for Boys & Girls, Ages 9+,",
-   "prix_affiche": 34.99
+   "prix_affiche": 34.98
   },
   {
    "asin": "B0BNNDTNTH",
@@ -1730,6 +1795,11 @@
    "asin": "B08BHHRSPK",
    "titre": "Hasbro Gaming The Game of Life, 2-4 Players, Ages 8 and Up",
    "prix_affiche": 27.98
+  },
+  {
+   "asin": "B0G4XLT29N",
+   "titre": "Melissa & Doug Melissa & Doug Build-A-House Wooden Toolbox Pretend Play Construction | 51 Pieces, House-Shaped Toolbox, 4 Kid",
+   "prix_affiche": 34.83
   },
   {
    "asin": "B0H3ZNQTZN",
@@ -1777,6 +1847,11 @@
    "prix_affiche": 12.63
   },
   {
+   "asin": "B00UB7P0XY",
+   "titre": "Gamewright Gamewright Outfoxed! A Cooperative Whodunit Board Game for Kids 5+",
+   "prix_affiche": 24.28
+  },
+  {
    "asin": "B07FN1PKRX",
    "titre": "Crayola Crayola 04-5176 Colour Chemistry Lab Set, STEAM, Holiday Toys, DIY, Science Projects, Gift for Boys and Girls,",
    "prix_affiche": 20.97
@@ -1817,39 +1892,29 @@
    "prix_affiche": 33.0
   },
   {
-   "asin": "B08BXBCNMQ",
-   "titre": "Samsonite Samsonite Omni 2 Spinner Large, Model Number - 138454-7722, Arctic Silver",
-   "prix_affiche": 180.34
+   "asin": "B0CGFF2G5V",
+   "titre": "Melissa & Doug Melissa & Doug Sticker Wow!™ 24-Page Activity Pad and Sticker Stamper, 300 Stickers, Arts and Crafts Fidget To",
+   "prix_affiche": 14.43
   },
   {
-   "asin": "B07ZL93X8S",
-   "titre": "Conair Conair Curling Iron, Double-Ceramic, Clamp-Free, 1\", White/Rose Gold | Hair curler curling wand with instant h",
-   "prix_affiche": 17.31
+   "asin": "B0029NFRPO",
+   "titre": "Spin Master Melissa & Doug Vehicles Sound Puzzle - Wooden Peg Puzzle With Sound Effects (8 pcs)",
+   "prix_affiche": 13.98
   },
   {
-   "asin": "B0765J8NR9",
-   "titre": "Samsonite Samsonite Baseboost Spinner Medium Exp., Model Number - 79201-1726, Red",
-   "prix_affiche": 159.95
+   "asin": "B0CKM2SSK3",
+   "titre": "RASASI RASASI Hawas Ice for Men Eau de Parfum, 100ml(3.4 Oz), Premium Arabian Fragrance",
+   "prix_affiche": 45.51
   },
   {
-   "asin": "B089QGGQGK",
-   "titre": "Kristin Ess Kristin Ess Hair 2 Inch Titanium Soft Bend Curling Iron for Big Blowout Waves + Volume, Smooth, Shiny Curls, L",
-   "prix_affiche": 72.07
+   "asin": "B0DJ19FVRD",
+   "titre": "LEGO LEGO City Holiday Adventure Camper Van Building Toy Set - Vacation Toy for Kids, Boys and Girls, Ages 6+ - Inc",
+   "prix_affiche": 26.04
   },
   {
    "asin": "B0C4G16NBX",
    "titre": "grace & stella grace & stella Award Winning Under Eye Mask - Travel Essentials - Birthday Gifts for Women - Gel Eye Patches f",
    "prix_affiche": 11.16
-  },
-  {
-   "asin": "B0H6ZR44T9",
-   "titre": "Casavok 2 Inch Large Barrel Curling Iron for Long Hair, Dual Voltage 100-240V | With EU/UK Adapter, Ceramic Tourmaline",
-   "prix_affiche": 42.74
-  },
-  {
-   "asin": "B00UB7P0XY",
-   "titre": "Gamewright Gamewright Outfoxed! A Cooperative Whodunit Board Game for Kids 5+",
-   "prix_affiche": 24.28
   },
   {
    "asin": "B0CK2QCMYZ",
@@ -10612,11 +10677,6 @@
    "prix_affiche": 260.0
   },
   {
-   "asin": "B0G44VR6QG",
-   "titre": "Ninja Ninja® French Door Premier Air Fryer Oven, 5 qt (4.7 L), FO101C | Largest French door capacity, 5 qt (4.7 L) b",
-   "prix_affiche": 249.98
-  },
-  {
    "asin": "B00004OCKR",
    "titre": "OXO OXO Salad Spinner, 1 EA",
    "prix_affiche": 25.79
@@ -12532,11 +12592,6 @@
    "prix_affiche": 49.86
   },
   {
-   "asin": "B00CPHX6YI",
-   "titre": "Melissa & Doug Melissa & Doug Stainless Steel Pots & Pans, 8 Piece Play Kitchen Set, Premium Play Kitchen Accessories & Cooki",
-   "prix_affiche": 35.9
-  },
-  {
    "asin": "B01N4EGQB8",
    "titre": "Neutrogena Neutrogena Acne Moisturizer, Pink Grapefruit Salicylic Acid Acne Treatment, 118 mL",
    "prix_affiche": 9.87
@@ -13275,16 +13330,6 @@
    "asin": "B0FXLG18L9",
    "titre": "KIBFLE Smart Watch for Men Women, Bluetooth Call Smartwatch with AI Voice, 1.85\" HD DIY Dial Fitness Watch, Heart Rat",
    "prix_affiche": 35.99
-  },
-  {
-   "asin": "B00146K0I6",
-   "titre": "Melissa & Doug Melissa & Doug Slice & Bake Cookie Set Wooden Pretend Play Food Toys | 28 Pieces, 12 Sliceable Cookies, Toppin",
-   "prix_affiche": 28.47
-  },
-  {
-   "asin": "B00DEF8Y06",
-   "titre": "Melissa & Doug Melissa & Doug Puffy Sticker Play Set – Princess, 67 Reusable Stickers with 2 Fold-Out Scenes, Restickable Fas",
-   "prix_affiche": 7.97
   },
   {
    "asin": "B0HD3P8B2L",
@@ -14047,11 +14092,6 @@
    "prix_affiche": 14.99
   },
   {
-   "asin": "B0FMSBTFR6",
-   "titre": "LEGO LEGO City Cement Mixer 60478 | Building Toys for Boys & Girls, Ages 7+, Construction Toy Truck for Pretend Pla",
-   "prix_affiche": 37.49
-  },
-  {
    "asin": "B0GC16PT1Q",
    "titre": "Little People COLLECTOR Little People Collector KPop Demon Hunters: Saja Boys Set | Jinu, Abby, Baby, Romance, Mystery, Collectable Fi",
    "prix_affiche": 32.02
@@ -14570,11 +14610,6 @@
    "asin": "B0G2SZYPWJ",
    "titre": "LEGO LEGO ONE PIECE Garp's Marine Battleship 75646 | Building Toys for Boys & Girls, Ages 9+, Gift for Christmas, 8",
    "prix_affiche": 189.98
-  },
-  {
-   "asin": "B07G5M36V7",
-   "titre": "Melissa & Doug Melissa & Doug Deluxe Letters and Numbers Wooden Stamp Set ABCs 123s with Activity Book, 4-Color Stamp Pad - F",
-   "prix_affiche": 16.46
   },
   {
    "asin": "B00ET03D92",
@@ -16792,11 +16827,6 @@
    "prix_affiche": 40.46
   },
   {
-   "asin": "B0G4XLT29N",
-   "titre": "Melissa & Doug Melissa & Doug Build-A-House Wooden Toolbox Pretend Play Construction | 51 Pieces, House-Shaped Toolbox, 4 Kid",
-   "prix_affiche": 34.62
-  },
-  {
    "asin": "0156724006",
    "titre": "Ecco A Poetry Handbook: A Prose Guide to Understanding and Writing Poetry",
    "prix_affiche": 16.99
@@ -16860,16 +16890,6 @@
    "asin": "B0DRW4M2TC",
    "titre": "LEGO LEGO Star Wars: The Clone Wars V-19 Torrent Starfighter Building Toy - Pretend Play Set for Boys & Girls, Ages",
    "prix_affiche": 71.88
-  },
-  {
-   "asin": "B0029NFRPO",
-   "titre": "Spin Master Melissa & Doug Vehicles Sound Puzzle - Wooden Peg Puzzle With Sound Effects (8 pcs)",
-   "prix_affiche": 13.98
-  },
-  {
-   "asin": "B0CGFF2G5V",
-   "titre": "Melissa & Doug Melissa & Doug Sticker Wow!™ 24-Page Activity Pad and Sticker Stamper, 300 Stickers, Arts and Crafts Fidget To",
-   "prix_affiche": 14.43
   },
   {
    "asin": "3948324360",
