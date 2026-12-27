@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-27T14:56+00:00",
+ "genere": "2026-12-27T15:49+00:00",
  "produits": [
   {
    "asin": "B0HFK1JRDQ",
@@ -97,6 +97,11 @@
    "prix_affiche": 6.18
   },
   {
+   "asin": "B0GLSK2LRC",
+   "titre": "Conair Conair InfinitiPRO 1 1/4\" Curl Secret Auto Curling Iron, Dual Voltage, Blue | 3 curl directions, Medium to Lon",
+   "prix_affiche": 62.99
+  },
+  {
    "asin": "B0G3KTKJ72",
    "titre": "UGG UGG W COZY, DUSTY ORCHID, 06",
    "prix_affiche": 95.98
@@ -105,11 +110,6 @@
    "asin": "B01ASCJDS4",
    "titre": "Kate Spade New York kate spade new york Crown Point Gold 5x7 Picture Frame | gold-plated gilt metal | holds a 5x7 photo | 7.75 x 9",
    "prix_affiche": 70.43
-  },
-  {
-   "asin": "B0CLQTKMQ6",
-   "titre": "Columbia Columbia Men's Powder Lite II Hooded Jacket, Black, Medium",
-   "prix_affiche": 119.99
   },
   {
    "asin": "B0FJSNWNLW",
@@ -257,6 +257,11 @@
    "prix_affiche": 19.95
   },
   {
+   "asin": "B089QGGQGK",
+   "titre": "Kristin Ess Kristin Ess Hair 2 Inch Titanium Soft Bend Curling Iron for Big Blowout Waves + Volume, Smooth, Shiny Curls, L",
+   "prix_affiche": 72.07
+  },
+  {
    "asin": "B0DPJHBY4H",
    "titre": "UGG W TASMAN II",
    "prix_affiche": 109.09
@@ -337,11 +342,6 @@
    "prix_affiche": 97.49
   },
   {
-   "asin": "B0DQVKSHGN",
-   "titre": "Dyson Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Ceramic pink and rose gold",
-   "prix_affiche": 599.99
-  },
-  {
    "asin": "B0HDVVDGZW",
    "titre": "Dyson Limited edition Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Plum and Copper",
    "prix_affiche": 599.99
@@ -390,6 +390,11 @@
    "asin": "B0CKK5RC8W",
    "titre": "Samsonite Samsonite Freeform Spinner Large Exp., Model Number - 88384-1598, Navy Blue",
    "prix_affiche": 230.39
+  },
+  {
+   "asin": "B0HDW41TZ7",
+   "titre": "Dyson Limited edition Dyson Airstrait™ straightener in Plum and Copper | Hair Straightener",
+   "prix_affiche": 549.99
   },
   {
    "asin": "B08WJ8TDW2",
@@ -602,11 +607,6 @@
    "prix_affiche": 292.49
   },
   {
-   "asin": "B08VVRG88M",
-   "titre": "Saturday Skin Saturday Skin Vitamin C Brightening Overnight Jelly Face Mask, 1.69 fl oz | Retinol & Niacinamide help smooth",
-   "prix_affiche": 21.24
-  },
-  {
    "asin": "B09YH2F5HN",
    "titre": "KÉRASTASE Kérastase Genesis Fortifying Shampoo 500ml | Large anti-hair fall shampoo for fine or oily weakened hair Stops",
    "prix_affiche": 75.65
@@ -700,6 +700,11 @@
    "asin": "B0C1V7TJJ8",
    "titre": "KIMUSE KIMUSE Lip Mask 4-Pack, Overnight Lip Moisturizer for Dry & Chapped Lips | Lip Treatment with Shea Butter, 4 F",
    "prix_affiche": 16.99
+  },
+  {
+   "asin": "B0H6ZR44T9",
+   "titre": "Casavok 2 Inch Large Barrel Curling Iron for Long Hair, Dual Voltage 100-240V | With EU/UK Adapter, Ceramic Tourmaline",
+   "prix_affiche": 42.74
   },
   {
    "asin": "B0CX4LG6P4",
@@ -830,11 +835,6 @@
    "asin": "B0DD4X45YD",
    "titre": "Ninja Ninja® Blast Max Portable Blender, Twist & Go, 22oz/650mL, Grey, BC251CGY | Cordless ice crushing power, trave",
    "prix_affiche": 69.99
-  },
-  {
-   "asin": "B0HL1YFTD3",
-   "titre": "Amazon Amazon Fire TV Stick 4K (newest model) bundle with USB-C Power Cable (1.5m) and 5W Power Adapter",
-   "prix_affiche": 63.97
   },
   {
    "asin": "B09B2SBHQK",
@@ -1222,11 +1222,6 @@
    "prix_affiche": 20.88
   },
   {
-   "asin": "B06XTJ76X2",
-   "titre": "Melissa & Doug Melissa & Doug Wooden Beauty Salon Play Set, 18-Piece Vanity with Pretend Play Toys, Makeup, Mirror, Accessori",
-   "prix_affiche": 63.88
-  },
-  {
    "asin": "B00CMM6L9S",
    "titre": "Crayola Crayola 10 59ml Paint Jars Assorted Classic Colours Arts & Crafts",
    "prix_affiche": 6.27
@@ -1497,6 +1492,11 @@
    "prix_affiche": 30.38
   },
   {
+   "asin": "B0FMS7PPHV",
+   "titre": "LEGO LEGO Creator 3 in 1 Turtle with a Water Lily Flower 31377 | Building Toys for Girls & Boys, Ages 7+, 3 Buildin",
+   "prix_affiche": 9.86
+  },
+  {
    "asin": "B0G2T3S9RN",
    "titre": "LEGO LEGO Creator 3 in 1 Music Decor Piano with Cat 31392 | Building Toys for Girls & Boys, Ages 9+, 3 Building Opt",
    "prix_affiche": 53.17
@@ -1512,14 +1512,14 @@
    "prix_affiche": 16.46
   },
   {
-   "asin": "B0CXTL4Q7Q",
-   "titre": "Yupik Yupik Tuxedo Mix, 185 g, Chocolatey Bites, Tuxedo Cake Flavor, Blend of Chocolates, Cookies & Cream, Brownie B",
-   "prix_affiche": 6.07
-  },
-  {
    "asin": "B0CXTNLKJ3",
    "titre": "Yupik Yupik Jukebox Mix, 185 g, Kosher, Chocolatey Sweet Snacks, Elvis Sandwich Inspired Flavors, Retro Snack, Blend",
    "prix_affiche": 5.31
+  },
+  {
+   "asin": "B0CXTL4Q7Q",
+   "titre": "Yupik Yupik Tuxedo Mix, 185 g, Chocolatey Bites, Tuxedo Cake Flavor, Blend of Chocolates, Cookies & Cream, Brownie B",
+   "prix_affiche": 6.07
   },
   {
    "asin": "B00NAU59HQ",
@@ -1602,14 +1602,14 @@
    "prix_affiche": 31.98
   },
   {
-   "asin": "B0CV2HGKDQ",
-   "titre": "LEGO LEGO Icons Plum Blossom Building Sets for Adults - Artificial Flower for Dinner Table Centerpiece, Living Room",
-   "prix_affiche": 31.98
-  },
-  {
    "asin": "B0DRW6KZKF",
    "titre": "LEGO LEGO Technic Ferrari FXX K Kids Toy Car - Building Toy for Girls & Boys - Ferrari Car Toy for Ages 10+ - Makes",
    "prix_affiche": 63.98
+  },
+  {
+   "asin": "B0CV2HGKDQ",
+   "titre": "LEGO LEGO Icons Plum Blossom Building Sets for Adults - Artificial Flower for Dinner Table Centerpiece, Living Room",
+   "prix_affiche": 31.98
   },
   {
    "asin": "B0FMS6SQ4M",
@@ -1770,6 +1770,31 @@
    "asin": "B0029NFRPO",
    "titre": "Spin Master Melissa & Doug Vehicles Sound Puzzle - Wooden Peg Puzzle With Sound Effects (8 pcs)",
    "prix_affiche": 13.98
+  },
+  {
+   "asin": "B0CLQTKMQ6",
+   "titre": "Columbia Columbia Men's Powder Lite II Hooded Jacket, Black, Medium",
+   "prix_affiche": 119.99
+  },
+  {
+   "asin": "B0DQVKSHGN",
+   "titre": "Dyson Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Ceramic pink and rose gold",
+   "prix_affiche": 599.99
+  },
+  {
+   "asin": "B08VVRG88M",
+   "titre": "Saturday Skin Saturday Skin Vitamin C Brightening Overnight Jelly Face Mask, 1.69 fl oz | Retinol & Niacinamide help smooth",
+   "prix_affiche": 21.24
+  },
+  {
+   "asin": "B0HL1YFTD3",
+   "titre": "Amazon Amazon Fire TV Stick 4K (newest model) bundle with USB-C Power Cable (1.5m) and 5W Power Adapter",
+   "prix_affiche": 63.97
+  },
+  {
+   "asin": "B06XTJ76X2",
+   "titre": "Melissa & Doug Melissa & Doug Wooden Beauty Salon Play Set, 18-Piece Vanity with Pretend Play Toys, Makeup, Mirror, Accessori",
+   "prix_affiche": 63.88
   },
   {
    "asin": "B0HK33C87C",
@@ -2405,11 +2430,6 @@
    "asin": "B0FJLNLKSJ",
    "titre": "d'alba Piedmont d'Alba White Truffle Intensive The Real Eye Patch (68 Patches), Under Eye Care, Hydrating, Revitalizing, De-pu",
    "prix_affiche": 26.43
-  },
-  {
-   "asin": "B0GLSK2LRC",
-   "titre": "Conair Conair InfinitiPRO 1 1/4\" Curl Secret Auto Curling Iron, Dual Voltage, Blue | 3 curl directions, Medium to Lon",
-   "prix_affiche": 62.99
   },
   {
    "asin": "B08ZKVXV65",
@@ -3795,11 +3815,6 @@
    "asin": "B0GFGJ38D7",
    "titre": "caraseoul caraseoul Heartleaf Cica Calming Grinding Cleansing Balm | Makeup Remover with, Vegan, Non-Greasy Texture, Cle",
    "prix_affiche": 18.99
-  },
-  {
-   "asin": "B089QGGQGK",
-   "titre": "Kristin Ess Kristin Ess Hair 2 Inch Titanium Soft Bend Curling Iron for Big Blowout Waves + Volume, Smooth, Shiny Curls, L",
-   "prix_affiche": 72.07
   },
   {
    "asin": "B08BXPR52K",
@@ -5430,11 +5445,6 @@
    "asin": "B0F9KFZ49K",
    "titre": "Saturday Skin Saturday Skin Yuzu Vitamin C Brightening Serum: Glass Skin Face Care, 30ml | Yuzu micro-capsules with peptides",
    "prix_affiche": 19.04
-  },
-  {
-   "asin": "B0HDW41TZ7",
-   "titre": "Dyson Limited edition Dyson Airstrait™ straightener in Plum and Copper | Hair Straightener",
-   "prix_affiche": 549.99
   },
   {
    "asin": "B0HHC5W1F6",
