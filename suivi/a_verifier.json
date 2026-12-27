@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-27T16:22+00:00",
+ "genere": "2026-12-27T16:48+00:00",
  "produits": [
   {
    "asin": "B0HFK1JRDQ",
@@ -12,8 +12,8 @@
    "prix_affiche": 97.5
   },
   {
-   "asin": "B0G3KB4X9W",
-   "titre": "UGG UGG W LOWMEL, Dusted Cocoa, 07 | Leisure shoes",
+   "asin": "B0G3KCK3R9",
+   "titre": "UGG UGG W LOWMEL, Dusted Cocoa, 08",
    "prix_affiche": 92.75
   },
   {
@@ -132,11 +132,6 @@
    "prix_affiche": 135.9
   },
   {
-   "asin": "B07ZL93X8S",
-   "titre": "Conair Conair Curling Iron, Double-Ceramic, Clamp-Free, 1\", White/Rose Gold | Hair curler curling wand with instant h",
-   "prix_affiche": 17.31
-  },
-  {
    "asin": "B0GT8M7C12",
    "titre": "WEDDINEN WEDDINEN Silver Bracelets for Women, Layered Dainty Silver Plated Bracelet Stack Beaded Paperclip Chain Bracel",
    "prix_affiche": 8.99
@@ -247,11 +242,6 @@
    "prix_affiche": 195.78
   },
   {
-   "asin": "B0HDVRZ1ZB",
-   "titre": "Dyson Dyson Airwrap™ Multi-styler and dryer Complete Long with Travel bag and Diffuser (Bundle)",
-   "prix_affiche": 599.99
-  },
-  {
    "asin": "B01DZ7C502",
    "titre": "grace & stella grace & stella Award Winning Under Eye Mask - Gifts for Her - Birthday Gifts for Women - Gel Eye Patches for D",
    "prix_affiche": 19.95
@@ -352,6 +342,11 @@
    "prix_affiche": 449.99
   },
   {
+   "asin": "B0DQVKSHGN",
+   "titre": "Dyson Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Ceramic pink and rose gold",
+   "prix_affiche": 599.99
+  },
+  {
    "asin": "B0FV13BPYQ",
    "titre": "Clinique Clinique Gift Set Full Face Forward: Simply Radiant Makeup Set",
    "prix_affiche": 59.0
@@ -407,14 +402,14 @@
    "prix_affiche": 39.2
   },
   {
-   "asin": "B0B5VMF3Q5",
-   "titre": "CLARINS Clarins Super Restorative Night Cream | Anti-Aging Moisturizer For Mature Skin Weakened By Hormonal Changes |",
-   "prix_affiche": 132.0
-  },
-  {
    "asin": "B0CRYPN9KP",
    "titre": "CLARINS Clarins Body Fit Active Gel-Cream | Targets Cellulite | Visibly Lifts, Tightens & Tones | Smoothes Skin | Inst",
    "prix_affiche": 72.8
+  },
+  {
+   "asin": "B0B5VMF3Q5",
+   "titre": "CLARINS Clarins Super Restorative Night Cream | Anti-Aging Moisturizer For Mature Skin Weakened By Hormonal Changes |",
+   "prix_affiche": 132.0
   },
   {
    "asin": "B0DQYQNV4P",
@@ -527,11 +522,6 @@
    "prix_affiche": 86.39
   },
   {
-   "asin": "B0D9S3XNNK",
-   "titre": "bebealy bebealy Genuine Suede Mini Snow Boots for women, Fuzzy Lined Ankle Boots | Warm Winter Boots with Cushioned, L",
-   "prix_affiche": 55.99
-  },
-  {
    "asin": "B0DNWC2PXY",
    "titre": "Sorel Sorel Women's Whitney III Mid Waterproof | Snow Boots",
    "prix_affiche": 127.98
@@ -605,6 +595,11 @@
    "asin": "B07YST59CJ",
    "titre": "STAUB STAUB La Cocotte 5.25 L Enameled Cast Iron Dutch Oven, White Truffle, Round | Made in France, Self-Basting Lid",
    "prix_affiche": 292.49
+  },
+  {
+   "asin": "B08VVRG88M",
+   "titre": "Saturday Skin Saturday Skin Vitamin C Brightening Overnight Jelly Face Mask, 1.69 fl oz | Retinol & Niacinamide help smooth",
+   "prix_affiche": 21.24
   },
   {
    "asin": "B09YH2F5HN",
@@ -992,6 +987,11 @@
    "prix_affiche": 10.0
   },
   {
+   "asin": "B093KFZ92B",
+   "titre": "Ninja Ninja NC301C, CREAMi Ice Cream, Gelato, Milkshake, Sorbet, Smoothie Bowl, and Lite Ice Cream Maker, 7 One-Touc",
+   "prix_affiche": 169.99
+  },
+  {
    "asin": "B089X2NKFV",
    "titre": "Shark Shark® Anti-Allergen Cordless Stick Vacuum, 40-Minute Runtime, IZ362H | HyperVelocity suction, pet hair remove",
    "prix_affiche": 229.99
@@ -1107,11 +1107,6 @@
    "prix_affiche": 119.99
   },
   {
-   "asin": "B0CFZN4LK9",
-   "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz. Vessel, Personal Blender for Shakes & Smoothies, BPA Free, Leakp",
-   "prix_affiche": 59.98
-  },
-  {
    "asin": "B0FQQTN6L7",
    "titre": "Keurig Keurig K-Mini Go Single Serve K-Cup Pod Coffee Maker, 1.24 L removable reservoir, Gray",
    "prix_affiche": 79.99
@@ -1120,6 +1115,11 @@
    "asin": "B0GQ574FMD",
    "titre": "Keurig Keurig K-Mini Go Single Serve K-Cup Pod Coffee Maker, Warmstone",
    "prix_affiche": 79.99
+  },
+  {
+   "asin": "B00FOT9W5Q",
+   "titre": "Keurig Keurig Brewer Cleaner Includes 14 oz. Descaling Solution, Compatible Classic/1.0 & 2.0 K-Cup Pod Coffee Makers",
+   "prix_affiche": 9.98
   },
   {
    "asin": "B0GGLVWNWL",
@@ -1182,6 +1182,11 @@
    "prix_affiche": 58.97
   },
   {
+   "asin": "B0G2T3J4M3",
+   "titre": "LEGO LEGO Marvel The Fantastic Four H.E.R.B.I.E. 76339 | Building Toy for Boys & Girls, Ages 10+, Display as Bedroo",
+   "prix_affiche": 75.98
+  },
+  {
    "asin": "B0BQ4GX864",
    "titre": "Neutrogena Neutrogena Hydro Boost Hydrating Gel Face Wash, Fragrance Free, 473 mL | Gentle, Hydrating Facial Cleanser wit",
    "prix_affiche": 12.33
@@ -1220,6 +1225,11 @@
    "asin": "B08GX3YB5V",
    "titre": "PIIOSER 4Pcs Construction Monster Truck Toys, Monster Trucks Friction Powered Car | Excavator, Mixer, Crane, Dump Truc",
    "prix_affiche": 20.88
+  },
+  {
+   "asin": "B06XTJ76X2",
+   "titre": "Melissa & Doug Melissa & Doug Wooden Beauty Salon Play Set, 18-Piece Vanity with Pretend Play Toys, Makeup, Mirror, Accessori",
+   "prix_affiche": 63.88
   },
   {
    "asin": "B00CMM6L9S",
@@ -1447,11 +1457,6 @@
    "prix_affiche": 37.35
   },
   {
-   "asin": "B0C2WYC529",
-   "titre": "Starbucks Starbucks by Nespresso Blonde Espresso Roast Nespresso Coffee Capsules, Original Line Compatible, 10 Nespresso",
-   "prix_affiche": 7.47
-  },
-  {
    "asin": "B08DJ8Z3WH",
    "titre": "Shark Shark Navigator Swivel Pro Complete Upright Vacuum, Red, NV150C | HEPA filter, Anti-Allergen Seal, crevice/uph",
    "prix_affiche": 149.99
@@ -1540,6 +1545,11 @@
    "asin": "B0GXWXV7N5",
    "titre": "CeraVe CeraVe Intensive Moisturizing Balm, with 5% Hydro-Urea & Shea Butter, 8oz | For Very Dry Skin, 72H Hydration,",
    "prix_affiche": 19.97
+  },
+  {
+   "asin": "B0FMS9FNVR",
+   "titre": "LEGO LEGO Botanicals Flowering Cactus 11509 | Building Toys for Girls & Boys, Ages 9+, Artificial Cactus Craft Kit,",
+   "prix_affiche": 35.0
   },
   {
    "asin": "B0D87PKYYK",
@@ -1632,11 +1642,6 @@
    "prix_affiche": 76.79
   },
   {
-   "asin": "B0H4NMV8N6",
-   "titre": "Square Enix KINGDOM HEARTS Collection [I–III] - Nintendo Switch 2",
-   "prix_affiche": 79.96
-  },
-  {
    "asin": "B08PR1MXCF",
    "titre": "Aveeno Aveeno Calm + Restore Oat Gel Facial Cleanser for Sensitive Skin, 232mL | With nourishing oat & feverfew, for",
    "prix_affiche": 10.44
@@ -1657,14 +1662,14 @@
    "prix_affiche": 35.99
   },
   {
-   "asin": "B0G2T3JF5X",
-   "titre": "LEGO LEGO Speed Champions Ken Block's '65 Ford Mustang Hoonicorn V1 77262 | Building Toy for Boys & Girls, Ages 9+,",
-   "prix_affiche": 34.98
-  },
-  {
    "asin": "B0DRW5DH6Q",
    "titre": "LEGO LEGO Botanicals Japanese Red Maple Bonsai Tree Building Kit for Adults 18+ - Unique Home Decor DIY for Room or",
    "prix_affiche": 64.98
+  },
+  {
+   "asin": "B0G2T3JF5X",
+   "titre": "LEGO LEGO Speed Champions Ken Block's '65 Ford Mustang Hoonicorn V1 77262 | Building Toy for Boys & Girls, Ages 9+,",
+   "prix_affiche": 34.98
   },
   {
    "asin": "B0BNNDTNTH",
@@ -1772,29 +1777,49 @@
    "prix_affiche": 13.98
   },
   {
+   "asin": "B0G3KB4X9W",
+   "titre": "UGG UGG W LOWMEL, Dusted Cocoa, 07 | Leisure shoes",
+   "prix_affiche": 92.75
+  },
+  {
+   "asin": "B07ZL93X8S",
+   "titre": "Conair Conair Curling Iron, Double-Ceramic, Clamp-Free, 1\", White/Rose Gold | Hair curler curling wand with instant h",
+   "prix_affiche": 17.31
+  },
+  {
+   "asin": "B0HDVRZ1ZB",
+   "titre": "Dyson Dyson Airwrap™ Multi-styler and dryer Complete Long with Travel bag and Diffuser (Bundle)",
+   "prix_affiche": 599.99
+  },
+  {
+   "asin": "B0D9S3XNNK",
+   "titre": "bebealy bebealy Genuine Suede Mini Snow Boots for women, Fuzzy Lined Ankle Boots | Warm Winter Boots with Cushioned, L",
+   "prix_affiche": 55.99
+  },
+  {
+   "asin": "B0CFZN4LK9",
+   "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz. Vessel, Personal Blender for Shakes & Smoothies, BPA Free, Leakp",
+   "prix_affiche": 59.98
+  },
+  {
+   "asin": "B0C2WYC529",
+   "titre": "Starbucks Starbucks by Nespresso Blonde Espresso Roast Nespresso Coffee Capsules, Original Line Compatible, 10 Nespresso",
+   "prix_affiche": 7.47
+  },
+  {
+   "asin": "B0H4NMV8N6",
+   "titre": "Square Enix KINGDOM HEARTS Collection [I–III] - Nintendo Switch 2",
+   "prix_affiche": 79.96
+  },
+  {
    "asin": "B0CLQTKMQ6",
    "titre": "Columbia Columbia Men's Powder Lite II Hooded Jacket, Black, Medium",
    "prix_affiche": 119.99
   },
   {
-   "asin": "B0DQVKSHGN",
-   "titre": "Dyson Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Ceramic pink and rose gold",
-   "prix_affiche": 599.99
-  },
-  {
-   "asin": "B08VVRG88M",
-   "titre": "Saturday Skin Saturday Skin Vitamin C Brightening Overnight Jelly Face Mask, 1.69 fl oz | Retinol & Niacinamide help smooth",
-   "prix_affiche": 21.24
-  },
-  {
    "asin": "B0HL1YFTD3",
    "titre": "Amazon Amazon Fire TV Stick 4K (newest model) bundle with USB-C Power Cable (1.5m) and 5W Power Adapter",
    "prix_affiche": 63.97
-  },
-  {
-   "asin": "B06XTJ76X2",
-   "titre": "Melissa & Doug Melissa & Doug Wooden Beauty Salon Play Set, 18-Piece Vanity with Pretend Play Toys, Makeup, Mirror, Accessori",
-   "prix_affiche": 63.88
   },
   {
    "asin": "B0HK33C87C",
@@ -6857,11 +6882,6 @@
    "prix_affiche": 148.67
   },
   {
-   "asin": "B0G3KCK3R9",
-   "titre": "UGG UGG W LOWMEL, Dusted Cocoa, 08",
-   "prix_affiche": 148.74
-  },
-  {
    "asin": "B082HJ9XHK",
    "titre": "UGG UGG Women's Slipper, Black/Grey, 8 B (M)",
    "prix_affiche": 106.24
@@ -10547,11 +10567,6 @@
    "prix_affiche": 349.99
   },
   {
-   "asin": "B00FOT9W5Q",
-   "titre": "Keurig Keurig Brewer Cleaner Includes 14 oz. Descaling Solution, Compatible Classic/1.0 & 2.0 K-Cup Pod Coffee Makers",
-   "prix_affiche": 9.98
-  },
-  {
    "asin": "B01CYB6SPI",
    "titre": "Hamilton Beach Hamilton Beach Digital Programmable Rice Cooker & Food Steamer, 14 Cups Cooked (7 Cups Uncooked), Stainless St",
    "prix_affiche": 39.99
@@ -11180,11 +11195,6 @@
    "asin": "B0C9M7HXLS",
    "titre": "TACVASEN TACVASEN Golf Quarter Zip Pullover Men Sweatershirt Stand Collar Casual Golf Midweight Winter Warm Fleece Work",
    "prix_affiche": 26.99
-  },
-  {
-   "asin": "B0G2T3J4M3",
-   "titre": "LEGO LEGO Marvel The Fantastic Four H.E.R.B.I.E. 76339 | Building Toy for Boys & Girls, Ages 10+, Display as Bedroo",
-   "prix_affiche": 75.98
   },
   {
    "asin": "B0FMYYFBQ2",
@@ -15005,11 +15015,6 @@
    "asin": "B07FTFWX8H",
    "titre": "NORTIV 8 NORTIV 8 Men's Waterproof Hiking Winter Snow Boots,Black,10 | Wide Fit,Non-Slip,Insulated,Warm,Comfortable,Dur",
    "prix_affiche": 65.99
-  },
-  {
-   "asin": "B0FMS9FNVR",
-   "titre": "LEGO LEGO Botanicals Flowering Cactus 11509 | Building Toys for Girls & Boys, Ages 9+, Artificial Cactus Craft Kit,",
-   "prix_affiche": 35.0
   },
   {
    "asin": "B0FMPN7YP1",
