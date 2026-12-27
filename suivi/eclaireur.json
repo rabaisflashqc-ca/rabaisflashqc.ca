@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27T15:08-04:00",
+ "date": "2026-12-27T16:39-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -14,79 +14,79 @@
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   16,
-   16,
+   18,
+   18,
    [
     "2026-12-21T18:05:26+00:00",
     "2026-12-22T03:54:56+00:00"
    ],
    [
-    "2026-12-27T07:39:25+00:00",
-    "2026-12-27T07:53:23+00:00"
+    "2026-12-27T19:12:38+00:00",
+    "2026-12-27T19:33:51+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   14,
+   17,
    [
-    "2026-12-22T21:47:58+00:00",
-    "2026-12-22T21:59:43+00:00"
+    "2026-12-22T22:05:26+00:00",
+    "2026-12-23T02:31:01+00:00"
    ],
    [
-    "2026-12-27T14:51:12+00:00",
-    "2026-12-27T15:10:38+00:00"
+    "2026-12-27T19:12:38+00:00",
+    "2026-12-27T19:33:51+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   34,
+   32,
    [
-    "2026-12-17T14:15:50+00:00",
-    "2026-12-17T15:35:23+00:00"
+    "2026-12-17T15:56:46+00:00",
+    "2026-12-17T15:58:03+00:00"
    ],
    [
-    "2026-12-22T15:50:47+00:00",
-    "2026-12-22T16:16:32+00:00"
+    "2026-12-22T21:47:58+00:00",
+    "2026-12-22T21:59:43+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-13T11:07:18+00:00",
-    "2026-12-13T14:47:43+00:00"
+    "2026-12-13T14:55:10+00:00",
+    "2026-12-13T16:45:29+00:00"
    ],
    [
-    "2026-12-17T09:24:46+00:00",
-    "2026-12-17T12:53:50+00:00"
+    "2026-12-17T14:15:50+00:00",
+    "2026-12-17T15:35:23+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-08T04:33:32+00:00",
-    "2026-12-08T12:46:17+00:00"
+    "2026-12-08T13:21:24+00:00",
+    "2026-12-08T14:45:10+00:00"
    ],
    [
-    "2026-12-13T04:13:20+00:00",
-    "2026-12-13T04:41:38+00:00"
+    "2026-12-13T11:07:18+00:00",
+    "2026-12-13T14:47:43+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-11-30T00:57:18+00:00",
-    "2026-11-30T01:22:42+00:00"
+    "2026-11-30T23:12:30+00:00",
+    "2026-12-01T01:30:24+00:00"
    ],
    [
-    "2026-12-07T23:08:27+00:00",
-    "2026-12-08T03:35:55+00:00"
+    "2026-12-08T04:33:32+00:00",
+    "2026-12-08T12:46:17+00:00"
    ]
   ],
-  "avant_filtre_date": 134,
-  "apres_filtre_date": 40
+  "avant_filtre_date": 132,
+  "apres_filtre_date": 39
  },
  "items": [
   {
@@ -166,7 +166,7 @@
    "title": "Free Kindle Books",
    "price": null,
    "was": null,
-   "votes": 24,
+   "votes": 25,
    "posts": 6,
    "time": "2026-12-27T04:04:19+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-free-kindle-books-2838155/",
@@ -311,7 +311,7 @@
    "price": 9.99,
    "was": 19.98,
    "votes": 10,
-   "posts": 0,
+   "posts": 1,
    "time": "2026-12-26T15:30:12+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-adidas-moves-him-giftset-eau-de-toilette-50ml-body-fragrance-9-99-50-off-2838057/",
    "asin": "B0GV1T7WT3",
@@ -319,8 +319,8 @@
    "cat": "beaute",
    "link": "https://www.amazon.ca/dp/B0GV1T7WT3?tag=coupdecoeurqc-20",
    "deja": false,
-   "morts": 0,
-   "doute": false,
+   "morts": 1,
+   "doute": true,
    "img": "/img/p/B0GV1T7WT3.jpg"
   },
   {
@@ -432,6 +432,24 @@
    "img": "/img/p/B014WU03LE.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-listerine-antiseptic-mouthwash-1l-many-flavours-sale-5-47-25-off-2838183/",
+   "title": "Listerine Antiseptic Mouthwash 1L (Many flavours on sale) - $5.47 (25% off)",
+   "price": 5.47,
+   "was": 7.29,
+   "votes": 7,
+   "posts": 5,
+   "time": "2026-12-27T14:51:12+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-listerine-antiseptic-mouthwash-1l-many-flavours-sale-5-47-25-off-2838183/",
+   "asin": "B0H7Z2LFLL",
+   "pct": 25,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0H7Z2LFLL?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0H7Z2LFLL.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-north-face-womens-thermoball-traction-mule-v-65-98-reg-95-2837863/",
    "title": "The North Face Women's ThermoBall Traction Mule V - $65.98+ (Reg. $95)",
    "price": 66.5,
@@ -455,7 +473,7 @@
    "price": 399.2,
    "was": 499.0,
    "votes": 5,
-   "posts": 11,
+   "posts": 16,
    "time": "2026-12-26T21:08:16+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-fellow-aiden-coffee-maker-fellow-ode-grinder-399-20-each-2838112/",
    "asin": "B0BLRMCM9Y",
@@ -466,24 +484,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0BLRMCM9Y.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-listerine-antiseptic-mouthwash-1l-many-flavours-sale-5-47-25-off-2838183/",
-   "title": "Listerine Antiseptic Mouthwash 1L (Many flavours on sale) - $5.47 (25% off)",
-   "price": 5.47,
-   "was": 7.29,
-   "votes": 5,
-   "posts": 3,
-   "time": "2026-12-27T14:51:12+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-listerine-antiseptic-mouthwash-1l-many-flavours-sale-5-47-25-off-2838183/",
-   "asin": "B0H7Z2LFLL",
-   "pct": 25,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0H7Z2LFLL?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0H7Z2LFLL.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-samsung-40-viewfinity-s8-s85th-5k2k-144hz-hrm-monitor-w-thunderbolt-5-hub-799-99-2837516/",
@@ -520,24 +520,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B000X4J2H0.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-knipex-tools-9k-00-80-158-us-3-pc-electrical-set-159-99-2838186/",
-   "title": "KNIPEX Tools 9K 00 80 158 US 3 Pc Electrical Set - $159.99",
-   "price": 159.99,
-   "was": null,
-   "votes": 3,
-   "posts": 1,
-   "time": "2026-12-27T15:10:38+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-knipex-tools-9k-00-80-158-us-3-pc-electrical-set-159-99-2838186/",
-   "asin": "B0CB74RTYH",
-   "pct": null,
-   "cat": "plein-air",
-   "link": "https://www.amazon.ca/dp/B0CB74RTYH?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0CB74RTYH.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-thrive-reusable-ice-packs-4-pack-11-99-40-2837832/",
@@ -648,6 +630,24 @@
    "img": "/img/p/B0GQ33SWXZ.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-knipex-tools-9k-00-80-158-us-3-pc-electrical-set-159-99-2838186/",
+   "title": "KNIPEX Tools 9K 00 80 158 US 3 Pc Electrical Set - $159.99",
+   "price": 159.99,
+   "was": null,
+   "votes": 1,
+   "posts": 1,
+   "time": "2026-12-27T15:10:38+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-knipex-tools-9k-00-80-158-us-3-pc-electrical-set-159-99-2838186/",
+   "asin": "B0CB74RTYH",
+   "pct": null,
+   "cat": "plein-air",
+   "link": "https://www.amazon.ca/dp/B0CB74RTYH?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0CB74RTYH.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-oral-b-io-kids-rechargeable-electric-powered-toothbrush-46-94-48-off-2837681/",
    "title": "Oral-B iO Kids Rechargeable Electric Powered Toothbrush - $46.94 (48% off)",
    "price": 46.94,
@@ -718,24 +718,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0F1P4RZMK.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-lego-speed-champions-ferrari-499p-77261-more-29-98-30-off-2838181/",
-   "title": "LEGO Speed Champions Ferrari 499P 77261 + MORE - $29.98 (30% off)",
-   "price": 29.98,
-   "was": 42.99,
-   "votes": 0,
-   "posts": 2,
-   "time": "2026-12-27T14:44:27+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-lego-speed-champions-ferrari-499p-77261-more-29-98-30-off-2838181/",
-   "asin": "B0DRW6C2RF",
-   "pct": 30,
-   "cat": "enfants",
-   "link": "https://www.amazon.ca/dp/B0DRW6C2RF?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0DRW6C2RF.jpg"
   }
  ]
 }
