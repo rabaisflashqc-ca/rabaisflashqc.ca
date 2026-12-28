@@ -343,7 +343,7 @@ PAGES = [
    "Tout pour être prêt le 31 octobre : costumes pour enfants et adultes, décorations, maquillage et bonbons en vrac, livrés vite avec Prime. Commande tôt, les tailles populaires partent vite!",
    lambda d: d["cat"] == "halloween" or d.get("hw"), [("Déguisements","halloween déguisement"),("Déco d'Halloween","halloween decor"),("Bonbons d'Halloween","halloween bonbons"),("Maquillage d'Halloween","halloween maquillage")]),
 ]
-NAV = [("", "Accueil"), ("sport","Sport et remise en forme"), ("offres-du-jour","Offres du jour"), ("recherche","🔎 Chercher"), ("rabais","🏷️ Marques et produits"), ("idees-cadeaux","Cadeaux"), ("beaute","Beauté"), ("mode","Mode"), ("jouets","🧸 Jouets"), ("enfants","Enfants"), ("epicerie","Épicerie"), ("maison","Maison"), ("plein-air","Plein air"), ("tech","Tech"), ("gaming","Gaming"), ("animaux","Animaux")]
+NAV = [("", "Accueil"), ("sport","Sport"), ("sport/musculation-fitness","Appareils de musculation"), ("offres-du-jour","Offres du jour"), ("recherche","🔎 Chercher"), ("rabais","🏷️ Marques et produits"), ("idees-cadeaux","Cadeaux"), ("beaute","Beauté"), ("mode","Mode"), ("jouets","🧸 Jouets"), ("enfants","Enfants"), ("epicerie","Épicerie"), ("maison","Maison"), ("plein-air","Plein air"), ("tech","Tech"), ("gaming","Gaming"), ("animaux","Animaux")]
 
 CSS = """
 :root{--red:#C1121F;--deep:#8E0B16;--yel:#FFC72C;--ink:#1A1A1A;--muted:#5C5C5C;--line:#ECD7D9;--paper:#fff}
@@ -957,6 +957,13 @@ def page(slug, title, h1, intro, items, extra="", after="", brands=(), *, cards=
     ld = {"@context":"https://schema.org","@type":"WebPage","name":title,"url":url,"inLanguage":"fr-CA",
           "isPartOf":{"@type":"WebSite","name":"Rabais Flash QC","url":DOMAIN+"/"},
           "publisher":{"@type":"Organization","name":"Rabais Flash QC","url":DOMAIN+"/","sameAs":[FB,IG,TT]}}
+    if slug in ("sport", "sport/musculation-fitness"):
+        crumbs = [("Accueil","/"), ("Sport et remise en forme","/sport/")]
+        if slug != "sport":
+            crumbs.append((h1,"/"+slug+"/"))
+        extra = '<p class="small">' + ' › '.join(f'<a href="{path}">{e(label)}</a>' for label,path in crumbs[:-1]) + ' › ' + e(crumbs[-1][0]) + '</p>' + extra
+        ld["@type"] = "CollectionPage"
+        ld["breadcrumb"] = {"@type":"BreadcrumbList", "itemListElement":[{"@type":"ListItem","position":i,"name":label,"item":DOMAIN+path} for i,(label,path) in enumerate(crumbs,1)]}
     bud = BUDGET if sum(1 for d in items if d.get("price")) >= 4 else ""
     hero = hero_accueil() if slug == "" else ""
     if hero:
@@ -979,12 +986,13 @@ def page(slug, title, h1, intro, items, extra="", after="", brands=(), *, cards=
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Semi+Condensed:wght@500;700&display=swap">
 <style>{CSS}{boxing.CSS if hero else ""}</style>
+<link rel="stylesheet" href="/style-qc.css?v=20261228">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head>
 <body{" class=\"hw\"" if slug == "halloween" else ""}><header{" class=\"home\"" if slug == "" else ""}>{HWFLOAT if slug == "halloween" else ""}{hero[2] if hero else ""}<div class="wrap" style="position:relative"><a class="logo" href="/">{BOLT} RABAIS <b>FLASH</b> QC</a>
 {hero[0] if hero else ""}<h1>{e(h1).replace("clic?", "<b class=\"hl\">clic?</b>", 1) if hero else e(h1)}</h1>{hero[1] if hero else '<p class="intro">' + e(intro) + "</p>"}<p class="upd">Mis à jour le {TODAY}</p>{HWCOUNT if slug == "halloween" else ""}</div></header>
 <main class="wrap"><nav aria-label="Thèmes">{nav}</nav>
 {banner}
-{"" if slug in ("", "recherche") or "id=\"recherche\"" in extra else RECHERCHE.replace("RQV", NOW.strftime("%Y%m%d%H%M"))}
+{"" if slug in ("", "recherche", "sport", "sport/musculation-fitness") or "id=\"recherche\"" in extra else RECHERCHE.replace("RQV", NOW.strftime("%Y%m%d%H%M"))}
 {extra}
 {bud}
 <p class="note">⚡ Y'a une raison si on s'appelle <b>Flash</b> : certains rabais durent très peu de temps. Amazon et les marques peuvent les modifier ou y mettre fin à tout moment, et on ne peut pas le garantir. Si le prix a bougé quand tu arrives, c'est que l'offre a changé. Clique vite quand un deal te tente!</p>
@@ -1016,7 +1024,7 @@ def article(a):
             live = _LIVE.get(asin)
             pct = f'<span class="cd">-{live["pct"]} % au moment de notre vérification</span>' if live and live.get("live") and live.get("pct") else ""
             cards += (f'<li class="deal"><div><p class="brand">{e(d["brand"])}</p><h3>{e(d["name"])}</h3>{pct}<p>{e(txt)}</p>'
-                      f'<a class="go" href="{e(link(d))}" target="_blank" rel="sponsored nofollow noopener">Voir le deal 👉</a></div></li>')
+                      f'<a class="go" href="{e(link(d))}" target="_blank" rel="sponsored nofollow noopener">Voir sur Amazon</a></div></li>')
         cards += '</ol>'
     intro = "".join(f"<p>{e(x)}</p>" for x in a["intro"])
     tips = '<h2>Nos conseils avant de commander</h2><ul>' + "".join(f"<li>{e(t)}</li>" for t in a["tips"]) + '</ul>'
@@ -1154,7 +1162,7 @@ def rfd_card(x, stats='🔥 Deal du moment'):
               f'{"<em>Tu économises " + _eco_txt(_eco(x)) + "</em>" if _eco(x) >= 1 else ""}<small>prix vérifié le {when}</small></p>')
     return (f'<li class="deal" data-asin="{e(x["asin"])}"{(" data-price=" + chr(34) + str(x["price"]) + chr(34)) if x.get("price") else ""}>{tag}<div><p class="badges">{badge}</p>'
             f'<h3>{e(x["title"])}</h3>{px}'
-            f'<a class="go" href="https://www.amazon.ca/dp/{e(x["asin"])}?tag={TAG}" target="_blank" rel="sponsored nofollow noopener">Voir le deal 👉</a></div></li>')
+            f'<a class="go" href="https://www.amazon.ca/dp/{e(x["asin"])}?tag={TAG}" target="_blank" rel="sponsored nofollow noopener">Voir sur Amazon</a></div></li>')
 
 HORS_AUDIENCE = re.compile(r"gpu|graphics card|ssd|nvme|motherboard|mouse pad|dry erase|server|nas\b|raspberry|soldering|oscilloscope", re.I)
 
@@ -1673,7 +1681,11 @@ def main():
     write("sport", page("sport","Sport et remise en forme en rabais sur Amazon.ca | Rabais Flash QC",
           "Sport et remise en forme","Compare les rabais sur la course à pied, le fitness et la musculation. Notre sélection au Québec change avec les offres disponibles.",
           [], extra=sport_body, cards="<!-- produits regroupés par activité -->"))
-    urls = ["sport"]
+    gym = "sport/musculation-fitness"
+    write(gym, page(gym,"Appareils de musculation et fitness sur Amazon.ca | Rabais Flash QC",
+          "Appareils de musculation et fitness","Équipe ton espace à la maison. Compare les stations de musculation, les haltères, les tapis roulants et les vélos stationnaires.",
+          [], extra=sport.equipment_page(sys.modules[__name__]), cards="<!-- équipement -->"))
+    urls = ["sport",gym]
     for old,target in {"vendredi-fou":"offres-du-jour","rabais/boxing-day":"offres-du-jour","rabais/noel-derniere-minute":"idees-cadeaux","idees-cadeaux/bas-de-noel":"idees-cadeaux/moins-de-25","guides/cadeaux-noel-pour-elle":"idees-cadeaux/pour-elle","halloween":"offres-du-jour"}.items():
         folder = OUT / old
         folder.mkdir(parents=True,exist_ok=True)
@@ -1710,6 +1722,8 @@ def main():
         if slug == "halloween":
             extra = '<h2>🎃 Choisis ton univers</h2><div class="hwgrid">' + "".join(f'<a href="{e(u)}" target="_blank" rel="sponsored nofollow noopener"><b>{i}</b><span>{e(t)}</span><small>{e(sub)}</small></a>' for i,t,sub,u in HWTILES) + '</div><p>⏰ Conseil : commande tôt, les tailles populaires partent vite!</p><h2>👻 Nos trouvailles épeurantes</h2>'
             after = ""
+        if slug == "plein-air":
+            extra = '<a class="equiplink" href="/sport/musculation-fitness/">Appareils de musculation et fitness <span>→</span></a>' + extra
         if slug == "":
             pills = "".join(f'<a href="{e(STORES[b])}" target="_blank" rel="sponsored nofollow noopener">{e(b)}</a>' for b in HOME_STORES if b in STORES)
             hw = sorted([x for x in DEALS if x["cat"] == "halloween" and id(x) not in tids and x.get("live") and x.get("pct") and x.get("why")], key=lambda x: -x["pct"])[:4]

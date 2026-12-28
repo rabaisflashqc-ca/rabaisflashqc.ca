@@ -1,0 +1,70 @@
+/* Thème commun de Rabais Flash Québec */
+:root{--marine:#0c1d34;--soleil:#ffda24;--bord:#dce4ee;--brume:#f6f8fc;--muted:#495b72;--line:#dce4ee;--deep:#153456}
+body{background:var(--brume);color:var(--marine);font-family:Arial,"Helvetica Neue",sans-serif;font-size:16px;line-height:1.5}
+body header:not(.home){background:linear-gradient(110deg,#081324,#122e50);color:white;padding:20px 0 22px}
+header:not(.home) .wrap{padding-left:152px;min-height:110px;display:flex;flex-direction:column;justify-content:center}
+header:not(.home) a.logo{font:bold italic 18px/1.3 Arial,sans-serif;letter-spacing:-.4px;gap:5px;width:fit-content}
+header:not(.home) a.logo b{color:var(--soleil)}
+header:not(.home) a.logo svg{height:21px;width:14px}
+header:not(.home) a.logo:before{content:"";position:absolute;left:18px;top:50%;transform:translateY(-50%);width:108px;aspect-ratio:1;border-radius:50%;background:url('/lea-rabais-flash.jpg') 9% 40% / 365% auto no-repeat;border:3px solid var(--soleil)}
+header:not(.home) h1{font:800 clamp(25px,3vw,36px)/1.12 Arial,sans-serif;letter-spacing:-.9px;color:white;margin:7px 0;overflow-wrap:anywhere}
+header:not(.home) .intro{font:16px/1.45 Arial,sans-serif;max-width:78ch;color:#e1eaf8}
+header:not(.home) .upd{display:block;color:#cbd9eb;margin:5px 0 0;opacity:1;font-size:13px}
+main.wrap nav{background:var(--brume);border-bottom:1px solid var(--bord);padding:10px 0;gap:6px;scrollbar-width:thin;align-items:center;justify-content:flex-start}
+main.wrap nav a,main.wrap .more a,.rq .rq-ch button,main.wrap .bud button,main.wrap .fch button{background:white;color:#162b46;border:1px solid #d6dfeb;border-radius:30px;font:600 14px/1.25 Arial,sans-serif;padding:10px 13px;text-decoration:none}
+main.wrap nav a[aria-current],main.wrap .bud button[aria-pressed=true],main.wrap .fch button.on{background:var(--soleil);border-color:var(--soleil);color:var(--marine)}
+main.wrap nav a:hover,main.wrap .more a:hover,.rq .rq-ch button:hover{border-color:#728aa9;background:#edf3fa;color:#081324}
+main.wrap .rq{box-shadow:0 3px 14px #1028470c;border:1px solid var(--bord);border-radius:18px;background:white;color:var(--marine)}
+.rq .rq-t b,main.wrap .brand,.topbox .topsub,main.wrap .small,main.wrap .fd,main.wrap .px small{color:#465970}
+main.wrap #rq-f button,main.wrap .fpb{background:#ce0c25;color:white;box-shadow:none;border-radius:22px}
+main.wrap #fq,main.wrap #rq-q{border:1px solid #cbd6e4;font-size:16px}
+main.wrap h2,main.wrap .topbox h2{font:800 clamp(21px,2.6vw,28px)/1.18 Arial,sans-serif;letter-spacing:-.65px;color:var(--marine);text-transform:none}
+main.wrap .topbox{padding:0;margin:22px 0;scroll-margin-top:120px}
+main.wrap .topbox h2:before{content:"";display:inline-block;width:.36em;height:.76em;transform:skew(-14deg);background:#d1001b;margin-right:.38em}
+main.wrap .topbox h2{margin:12px 0}
+main.wrap .deals .deal,main.wrap .fl li>a,main.wrap .btg .bt,main.wrap .idg a,main.wrap .rbx a,main.wrap .tgs .tg{background:white;color:var(--marine);border:1px solid var(--bord);border-radius:16px;box-shadow:0 2px 6px #0b234605;min-width:0;overflow-wrap:anywhere}
+main.wrap .deal .pic b,main.wrap .fi b{background:#ce0c25;color:white;font:700 15px/1.4 Arial,sans-serif;border-radius:20px;box-shadow:none;padding:3px 9px}
+main.wrap .deals .deal h3,main.wrap .fl h3{font:700 clamp(15px,1.45vw,17px)/1.32 Arial,sans-serif;letter-spacing:-.2px;color:var(--marine);overflow-wrap:anywhere}
+main.wrap .deal .px b,main.wrap .fl .fpx strong{background:#ffe155;color:#101b30;border-radius:6px;font:800 clamp(18px,2vw,21px)/1.35 Arial,sans-serif;padding:1px 5px;white-space:nowrap}
+main.wrap .deal .px s,main.wrap .fpx s{color:#51627a;font-size:14px}
+main.wrap .deals .deal .go,main.wrap .fl .fb{border-radius:24px;background:#c90a22;color:white;box-shadow:none;border:0;padding:12px 5px;font:700 14px/1.3 Arial,sans-serif;min-height:43px}
+main.wrap .deals .deal .go:hover,main.wrap .fl li>a:hover .fb{background:#a4091d}
+main.wrap .brands,main.wrap .tri,main.wrap .club,main.wrap .gang,main.wrap .note{background:#edf3fa;color:#213851;border:1px solid #d5e1ef;box-shadow:none;border-radius:16px}
+main.wrap .nl{background:#102745;color:white;box-shadow:none;border:0}
+main.wrap .nl h2{color:#ffde40}
+main.wrap .club h2,main.wrap .brands h2,main.wrap .tri h2{color:#102442}
+main.wrap .nl a.nlb,main.wrap a.nlb{background:#ffdb29;color:#101b30}
+main.wrap .club button{background:#112f52}
+body .tabbar{border-color:var(--bord);background:white}
+body .tabbar a{color:#152a45}
+main.wrap a:focus-visible,button:focus-visible,header a:focus-visible{outline:3px solid #2473be;outline-offset:3px}
+.gymnav{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0 18px}
+.gymnav a,.equiplink{display:flex;justify-content:space-between;align-items:center;gap:10px;border-radius:13px;background:white;border:1px solid #ccd9e9;color:#102745;font-weight:700;line-height:1.3;text-decoration:none;padding:13px 16px}
+.gymnav a{flex:1 1 180px}
+.gymnav a:first-child,.equiplink{background:#fff6cd;border-color:#f3d14b}
+.gymnav a:hover,.equiplink:hover{border-color:#344e6e}
+.equiplink{margin:10px 0}
+.equiplink span,.gymnav a span{color:#a40820}
+.equipment{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,276px),1fr));gap:15px;margin:20px 0}
+.equipment section{padding:18px;background:white;border:1px solid var(--bord);border-radius:16px}
+main.wrap .equipment h2{font-size:21px;margin:0 0 6px}
+.equipment p{color:#44566c;font-size:15px;margin:6px 0 14px}
+.equipment a{display:flex;justify-content:space-between;gap:6px;align-items:center;border-top:1px solid #e4e9f1;color:#102745;padding:12px 0;font-size:15px;font-weight:bold;text-decoration:none}
+.equipment a:hover{text-decoration:underline}
+.equipment a span{color:#b20620}
+@media(max-width:699px){
+ header:not(.home) .wrap{padding:0 12px 0 88px;min-height:76px}
+ body header:not(.home){padding:14px 0}
+ header:not(.home) a.logo:before{left:11px;width:62px;border-width:2px}
+ header:not(.home) a.logo{font-size:14px}
+ header:not(.home) h1{font-size:22px!important;letter-spacing:-.55px;margin:5px 0 3px}
+ header:not(.home) .upd{font-size:12px}
+ main.wrap{padding:0 10px}main.wrap nav{margin:0 -10px;padding:9px 10px}
+ main.wrap .rq #rq-f{flex-wrap:nowrap;gap:5px}main.wrap .rq #rq-q{flex:1;padding:10px 7px}
+ main.wrap .rq #rq-f button{width:auto;font-size:14px;padding:11px 12px}
+ main.wrap .deals .deal{padding:9px;gap:6px}
+ .gymnav a{flex-basis:100%}
+ main.wrap .topbox{scroll-margin-top:70px}
+ .equiplink{font-size:15px;padding:12px}
+}
+@media(max-width:355px){main.wrap .deals .deal .px b{font-size:16px}main.wrap .deals .deal .go{font-size:13px}}
