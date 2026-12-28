@@ -947,7 +947,19 @@ def index_recherche():
     return len(out)
 
 def lea_scene(slug):
-    if slug.startswith("idees-cadeaux"): return 6
+    if slug.startswith("idees-cadeaux"):
+        cadeaux = {
+            "ado": 23,
+            "enfants": 24,
+            "pour-elle": 25,
+            "pour-lui": 26,
+            "homme-qui-a-tout": 27,
+            "moins-de-25": 28,
+            "moins-de-50": 29,
+            "de-50-a-150": 30,
+            "gros-cadeaux": 31,
+        }
+        return cadeaux.get(slug.split("/")[-1], 6)
     if slug == "sport/musculation-fitness": return 2
     topic = slug.split("/")[-1]
     specific = {"aspirateurs":14,"shark":14,"outils":15,"friteuses-a-air":16,"ninja":16,"valises":17,"tele-et-son":18,"oral-b":19,"philips":19,"bottes":20,"ugg":20,"sacs-a-main":21,"parfums":22,"dyson":4}
@@ -1006,7 +1018,7 @@ def page(slug, title, h1, intro, items, extra="", after="", brands=(), *, cards=
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Semi+Condensed:wght@500;700&display=swap">
 <style>{CSS}{boxing.CSS if hero else ""}</style>
-<link rel="stylesheet" href="/style-qc.css?v=20261228c">
+<link rel="stylesheet" href="/style-qc.css?v=20261228d">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head>
 <body{" class=\"hw\"" if slug == "halloween" else ""}><header{" class=\"home\"" if slug == "" else ""}>{HWFLOAT if slug == "halloween" else ""}{hero[2] if hero else ""}<div class="wrap" style="position:relative"><a class="logo" href="/">{BOLT} RABAIS <b>FLASH</b> QC</a>
 {brand_banner}<h1>{e(h1).replace("clic?", "<b class=\"hl\">clic?</b>", 1) if hero else e(h1)}</h1>{"" if hero else origin}{hero[1] if hero else '<p class="intro">' + e(intro) + "</p>"}<p class="upd">Mis à jour le {TODAY}</p>{HWCOUNT if slug == "halloween" else ""}</div></header>

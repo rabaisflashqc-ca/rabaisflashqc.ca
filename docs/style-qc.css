@@ -87,10 +87,10 @@ body header:not(.home) a.logo{display:flex;gap:5px;align-items:center;margin:14p
 body header:not(.home) .logo b{color:#ffda15}
 body header:not(.home) .logo svg{width:14px;height:21px}
 body header:not(.home) .wrap a.scene{grid-column:1;grid-row:1 / 6;align-self:center;display:block;aspect-ratio:1;width:100%;background-repeat:no-repeat;position:relative;overflow:hidden;border-radius:0 30px 30px 0}
-.scene:before{content:"";position:absolute;inset:0;background:url('/lea-scenes.webp') no-repeat;background-size:300% 300%;transform:scale(1.055);background-position:var(--x,0%) var(--y,0%)}
+.scene:before{content:"";position:absolute;inset:0;background:url('/lea-scenes.webp?v=2') no-repeat;background-size:300% 300%;transform:scale(1.055);background-position:var(--x,0%) var(--y,0%)}
 .lea2,.lea5,.lea8{--x:50%}.lea3,.lea6,.lea9,.lea11,.lea13{--x:100%}
 .lea4,.lea5,.lea6{--y:50%}.lea7,.lea8,.lea9,.lea12,.lea13{--y:100%}
-.lea10:before,.lea11:before,.lea12:before,.lea13:before{background-image:url('/lea-quotidien.webp');background-size:200% 200%}
+.lea10:before,.lea11:before,.lea12:before,.lea13:before{background-image:url('/lea-quotidien.webp?v=2');background-size:200% 200%}
 body header:not(.home) h1{font-weight:850;line-height:1.1;margin:7px 0 6px;letter-spacing:-.8px}
 body header:not(.home) .intro{margin:0;padding:0;font-size:15px;line-height:1.42;max-width:75ch}
 body header:not(.home) .qc-origin{padding:0;margin:0 0 8px;text-align:left;font-size:15px}
@@ -104,7 +104,7 @@ body header:not(.home) .upd{margin:6px 0 15px;color:#bdd1e7}
  body header:not(.home) .wrap .qc-origin{grid-column:1/-1;grid-row:4;text-align:center;font-size:13px;padding:10px 2px 0;margin:0}
  body header:not(.home) .intro{display:none}
 }
-.lea14:before,.lea15:before,.lea16:before,.lea17:before,.lea18:before,.lea19:before,.lea20:before,.lea21:before,.lea22:before{background-image:url('/lea-produits.webp')}
+.lea14:before,.lea15:before,.lea16:before,.lea17:before,.lea18:before,.lea19:before,.lea20:before,.lea21:before,.lea22:before{background-image:url('/lea-produits.webp?v=2')}
 .lea15,.lea18,.lea21{--x:50%}.lea16,.lea19,.lea22{--x:100%}
 .lea17,.lea18,.lea19{--y:50%}.lea20,.lea21,.lea22{--y:100%}
 body header:has(.qc-feature){position:relative}
@@ -122,3 +122,8 @@ body header:has(.qc-feature) .wrap{padding-right:182px}
 .gymguide{max-width:760px;margin:28px auto;line-height:1.6}
 .gymguide h3{margin:22px 0 6px}
 .gymguide p{margin:6px 0 12px}
+
+/* Guides cadeaux : une scène par destinataire ou tranche de prix. */
+.lea23:before,.lea24:before,.lea25:before,.lea26:before,.lea27:before,.lea28:before,.lea29:before,.lea30:before,.lea31:before{background-image:url('/lea-cadeaux.webp')}
+.lea24,.lea27,.lea30{--x:50%}.lea25,.lea28,.lea31{--x:100%}
+.lea26,.lea27,.lea28{--y:50%}.lea29,.lea30,.lea31{--y:100%}
