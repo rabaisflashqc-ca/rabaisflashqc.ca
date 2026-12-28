@@ -630,7 +630,7 @@ def deal_html(d):
     until = f' data-until="{d["until"]}"' if d.get("until") else ""
     if d.get("price"): until += f' data-price="{d["price"]}"'
     return (f'<li class="deal"{until}>{tag}<div>{b}<p class="brand">{e(d["brand"])}</p><h3>{e(d["name"])}</h3>{why}'
-            f'<a class="go" href="{e(link(d))}" target="_blank" rel="sponsored nofollow noopener">{"Voir le deal 👉" if prix else "Voir le prix actuel 👉"}</a></div></li>')
+            f'<a class="go" href="{e(link(d))}" target="_blank" rel="sponsored nofollow noopener">{"Voir sur Amazon" if prix else "Voir le prix actuel 👉"}</a></div></li>')
 
 IG = "https://www.instagram.com/rabaisflashqc/"
 TT = "https://www.tiktok.com/@rabais.flash.qc"
@@ -946,6 +946,24 @@ def index_recherche():
     (OUT / "fouille.js").write_text((ROOT / "site_fouille.js").read_text())
     return len(out)
 
+def lea_scene(slug):
+    if slug.startswith("idees-cadeaux"): return 6
+    if slug == "sport/musculation-fitness": return 2
+    topic = slug.split("/")[-1]
+    specific = {"aspirateurs":14,"shark":14,"outils":15,"friteuses-a-air":16,"ninja":16,"valises":17,"tele-et-son":18,"oral-b":19,"philips":19,"bottes":20,"ugg":20,"sacs-a-main":21,"parfums":22,"dyson":4}
+    if topic in specific: return specific[topic]
+    families = (
+        "sport garmin adidas under-armour skechers new-balance montres-intelligentes",
+        "",
+        "maison cuisine keurig nespresso machines-a-cafe ninja friteuses-a-air",
+        "beaute soins-peau loreal oral-b maquillage parfums",
+        "mode levis tommy-hilfiger calvin-klein carhartt ugg crocs bottes manteaux-vestes pantoufles chandails-cotons-ouates jeans tuques-mitaines sacs-a-main",
+        "cadeaux",
+        "tech philips jbl bose sony samsung anker amazon-echo-kindle ecouteurs-casques tele-et-son",
+        "enfants jouets lego playmobil hot-wheels barbie melissa-doug",
+        "animaux", "epicerie","plein-air columbia valises","gaming")
+    return next((i for i,names in enumerate(families,1) if topic in names.split()),13)
+
 def page(slug, title, h1, intro, items, extra="", after="", brands=(), *, cards=""):
     url = f"{DOMAIN}/{slug + '/' if slug else ''}"
     nav = "".join(f'<a href="/{s + "/" if s else ""}"{" class=\"vf\"" if s == "vendredi-fou" else ""}{" aria-current=\"page\"" if s == slug or (s == "rabais" and slug.startswith("rabais/")) else ""}>{"🔥 " if s == "vendredi-fou" else ""}{e(n)}</a>' for s, n in NAV)
@@ -966,6 +984,8 @@ def page(slug, title, h1, intro, items, extra="", after="", brands=(), *, cards=
         ld["breadcrumb"] = {"@type":"BreadcrumbList", "itemListElement":[{"@type":"ListItem","position":i,"name":label,"item":DOMAIN+path} for i,(label,path) in enumerate(crumbs,1)]}
     bud = BUDGET if sum(1 for d in items if d.get("price")) >= 4 else ""
     hero = hero_accueil() if slug == "" else ""
+    origin = '<p class="qc-origin"><a href="/a-propos/">Entreprise québécoise qui sélectionne et partage les rabais d’Amazon.ca</a></p>'
+    brand_banner = hero[0] + origin if hero else f'<a href="/" class="scene lea{lea_scene(slug)}" aria-label="Léa — Retour à l’accueil"></a>'
     if hero:
         h1 = hero[3]
         title = "Rabais Amazon.ca au Québec et offres du jour | Rabais Flash QC"
@@ -981,15 +1001,15 @@ def page(slug, title, h1, intro, items, extra="", after="", brands=(), *, cards=
 <link rel="canonical" href="{url}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(intro[:155])}">
 <meta property="og:url" content="{url}"><meta property="og:type" content="website"><meta property="og:locale" content="fr_CA">
-<meta property="og:image" content="{DOMAIN}/lea-rabais-flash.jpg"><meta property="og:image:width" content="2172"><meta property="og:image:height" content="724"><meta property="og:site_name" content="Rabais Flash QC"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#C1121F">
+<meta property="og:image" content="{DOMAIN}/lea-rabais-flash.jpg"><meta property="og:image:width" content="2172"><meta property="og:image:height" content="724"><meta property="og:site_name" content="Rabais Flash QC"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#081324">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 160'%3E%3Cpath d='M62 0 L8 92 L44 92 L28 160 L94 58 L58 58 L78 0 Z' fill='%23C1121F'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Semi+Condensed:wght@500;700&display=swap">
 <style>{CSS}{boxing.CSS if hero else ""}</style>
-<link rel="stylesheet" href="/style-qc.css?v=20261228">
+<link rel="stylesheet" href="/style-qc.css?v=20261228c">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head>
 <body{" class=\"hw\"" if slug == "halloween" else ""}><header{" class=\"home\"" if slug == "" else ""}>{HWFLOAT if slug == "halloween" else ""}{hero[2] if hero else ""}<div class="wrap" style="position:relative"><a class="logo" href="/">{BOLT} RABAIS <b>FLASH</b> QC</a>
-{hero[0] if hero else ""}<h1>{e(h1).replace("clic?", "<b class=\"hl\">clic?</b>", 1) if hero else e(h1)}</h1>{hero[1] if hero else '<p class="intro">' + e(intro) + "</p>"}<p class="upd">Mis à jour le {TODAY}</p>{HWCOUNT if slug == "halloween" else ""}</div></header>
+{brand_banner}<h1>{e(h1).replace("clic?", "<b class=\"hl\">clic?</b>", 1) if hero else e(h1)}</h1>{"" if hero else origin}{hero[1] if hero else '<p class="intro">' + e(intro) + "</p>"}<p class="upd">Mis à jour le {TODAY}</p>{HWCOUNT if slug == "halloween" else ""}</div></header>
 <main class="wrap"><nav aria-label="Thèmes">{nav}</nav>
 {banner}
 {"" if slug in ("", "recherche", "sport", "sport/musculation-fitness") or "id=\"recherche\"" in extra else RECHERCHE.replace("RQV", NOW.strftime("%Y%m%d%H%M"))}

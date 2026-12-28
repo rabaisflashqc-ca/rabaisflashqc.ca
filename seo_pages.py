@@ -95,9 +95,25 @@ def generer(b):
     for slug, nom, rx, q, intro, conseil in MARQUES + PRODUITS:
         r = re.compile(rx, re.I)
         kind = "marque" if (slug, nom, rx, q, intro, conseil) in MARQUES else "produit"
-        P = tri([x for x in scan if r.search(x["title"])])[:48]
+        def matches(name,cat):
+            name = name.replace("’","'")
+            if not r.search(name): return False
+            if kind == "marque":
+                if slug in ("shark","samsung","sony","garmin","ninja","dyson","anker","philips","nespresso","keurig","oral-b"):
+                    return bool(r.search(name.strip()[:20])) and cat != "jouets"
+                return True
+            if slug == "animaux": return cat == "animaux"
+            if slug == "outils": return cat in ("maison","plein-air","tech") and not re.search(r'toy|makeup|nail drill|dentist',name,re.I)
+            if slug == "aspirateurs": return cat in ("maison","plein-air") and not re.search(r'sealer|insulated|storage|thermos|bottle|vacuum bags|mug|tumbler|flask|replacement|food saver|trimmer',name,re.I)
+            if slug == "tele-et-son": return cat == "tech" and not re.search(r'mount|stand|remote control|cable|adapter',name,re.I)
+            if slug in ("tuques-mitaines","bottes","manteaux-vestes","chandails-cotons-ouates","pantoufles","jeans","sacs-a-main"): return cat in ("homme","femme","enfants","plein-air")
+            if slug in ("soins-peau","parfums","maquillage"): return cat=="beaute"
+            if slug in ("cuisine","friteuses-a-air","machines-a-cafe"): return cat=="maison"
+            if slug == "montres-intelligentes": return cat=="tech" and not re.search(r'protector|strap|replacement|band for|charger|chronograph',name,re.I)
+            return True
+        P = tri([x for x in scan if matches(x["title"],x.get("cat"))])[:48]
         vus = {x["asin"] for x in P}
-        A = b.order([d for d in deals if r.search(f'{d.get("brand", "")} {d.get("name", "")}') and d.get("asin") not in vus])[:24]
+        A = b.order([d for d in deals if matches(f'{d.get("brand", "")} {d.get("name", "")}',d.get("cat")) and d.get("asin") not in vus])[:24]
         sujets.append((slug, kind, nom, P, A, {"q": q, "intro": intro, "conseil": conseil}))
     for slug, nom, title, h1, intro, cats in SAISONS:
         P = tri([x for x in scan if not cats or x.get("cat") in cats])[:60]
@@ -184,6 +200,15 @@ def generer(b):
 
         html = b.page(f"rabais/{slug}", title, h1, desc, [], extra=body)
         html = html.replace('<ul class="deals"><li class="empty">On est en train de dénicher les prochains deals pour cette section. Reviens bientôt!</li></ul>', "")
+        for x in P:
+            if not x.get("img_url"): continue
+            # La vignette est un lien affilié distinct du portrait éditorial.
+            tile = (f'<a class="qc-feature" href="https://www.amazon.ca/dp/{b.e(x["asin"])}?tag={b.TAG}" target="_blank" rel="sponsored nofollow noopener">'
+                    f'<img alt="{b.e(x["title"][:100])}" src="{b.e(x["img_url"])}" width="104" height="104" onerror="this.parentElement.hidden=true">'
+                    f'<span>−{int(x["pct"])} % · Amazon ↗</span></a>')
+            html = html.replace("</header>",tile+"</header>",1)
+            break
+        html = re.sub(r'<li class="deal" data-asin="([A-Z0-9]+)"',r'<li class="deal" id="\1" data-asin="\1"',html)
         ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "description": desc, "url": url, "inLanguage": "fr-CA",
                "dateModified": str(b.NOW.date()),
                "mainEntity": {"@type": "ItemList", "numberOfItems": len(P) + len(A),

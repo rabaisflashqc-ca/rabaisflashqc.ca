@@ -1,14 +1,18 @@
 /* Thème commun de Rabais Flash Québec */
 :root{--marine:#0c1d34;--soleil:#ffda24;--bord:#dce4ee;--brume:#f6f8fc;--muted:#495b72;--line:#dce4ee;--deep:#153456}
 body{background:var(--brume);color:var(--marine);font-family:Arial,"Helvetica Neue",sans-serif;font-size:16px;line-height:1.5}
-body header:not(.home){background:linear-gradient(110deg,#081324,#122e50);color:white;padding:20px 0 22px}
-header:not(.home) .wrap{padding-left:152px;min-height:110px;display:flex;flex-direction:column;justify-content:center}
-header:not(.home) a.logo{font:bold italic 18px/1.3 Arial,sans-serif;letter-spacing:-.4px;gap:5px;width:fit-content}
-header:not(.home) a.logo b{color:var(--soleil)}
-header:not(.home) a.logo svg{height:21px;width:14px}
-header:not(.home) a.logo:before{content:"";position:absolute;left:18px;top:50%;transform:translateY(-50%);width:108px;aspect-ratio:1;border-radius:50%;background:url('/lea-rabais-flash.jpg') 9% 40% / 365% auto no-repeat;border:3px solid var(--soleil)}
+body header:not(.home){background:#081324;color:white;padding:0 0 16px;text-align:center}
+header:not(.home) .wrap{padding:0}
+header:not(.home) a.logo{display:none}
+header:not(.home) .leaqc,header:not(.home) .leaqc img{display:block;width:100%;height:auto;max-width:600px;margin:auto}
+body header .qc-origin{display:block;margin:0 auto;padding:9px 12px 3px;font:600 clamp(13px,1.6vw,16px)/1.4 Arial,sans-serif;color:#ffde40;text-align:center;text-wrap:balance}
+body header .qc-origin a{color:inherit;text-decoration:none}
+body header .qc-origin a:hover{text-decoration:underline}
+body header.home{box-shadow:none}
+body header.home .proof{color:white;font-weight:500;margin:3px 0 8px}
+body header.home .upd{font-size:13px;color:#d0ddee;font-weight:400}
 header:not(.home) h1{font:800 clamp(25px,3vw,36px)/1.12 Arial,sans-serif;letter-spacing:-.9px;color:white;margin:7px 0;overflow-wrap:anywhere}
-header:not(.home) .intro{font:16px/1.45 Arial,sans-serif;max-width:78ch;color:#e1eaf8}
+header:not(.home) .intro{font:16px/1.45 Arial,sans-serif;max-width:78ch;margin:0 auto;padding:0 12px;color:#e1eaf8}
 header:not(.home) .upd{display:block;color:#cbd9eb;margin:5px 0 0;opacity:1;font-size:13px}
 main.wrap nav{background:var(--brume);border-bottom:1px solid var(--bord);padding:10px 0;gap:6px;scrollbar-width:thin;align-items:center;justify-content:flex-start}
 main.wrap nav a,main.wrap .more a,.rq .rq-ch button,main.wrap .bud button,main.wrap .fch button{background:white;color:#162b46;border:1px solid #d6dfeb;border-radius:30px;font:600 14px/1.25 Arial,sans-serif;padding:10px 13px;text-decoration:none}
@@ -53,11 +57,8 @@ main.wrap .equipment h2{font-size:21px;margin:0 0 6px}
 .equipment a:hover{text-decoration:underline}
 .equipment a span{color:#b20620}
 @media(max-width:699px){
- header:not(.home) .wrap{padding:0 12px 0 88px;min-height:76px}
- body header:not(.home){padding:14px 0}
- header:not(.home) a.logo:before{left:11px;width:62px;border-width:2px}
- header:not(.home) a.logo{font-size:14px}
- header:not(.home) h1{font-size:22px!important;letter-spacing:-.55px;margin:5px 0 3px}
+ body header:not(.home){padding:0 0 12px}
+ header:not(.home) h1{font-size:22px!important;letter-spacing:-.55px;margin:7px 12px 3px}
  header:not(.home) .upd{font-size:12px}
  main.wrap{padding:0 10px}main.wrap nav{margin:0 -10px;padding:9px 10px}
  main.wrap .rq #rq-f{flex-wrap:nowrap;gap:5px}main.wrap .rq #rq-q{flex:1;padding:10px 7px}
@@ -68,3 +69,56 @@ main.wrap .equipment h2{font-size:21px;margin:0 0 6px}
  .equiplink{font-size:15px;padding:12px}
 }
 @media(max-width:355px){main.wrap .deals .deal .px b{font-size:16px}main.wrap .deals .deal .go{font-size:13px}}
+
+main.wrap .brands .bt,main.wrap .btg .bt,main.wrap .idg a,main.wrap .tg,main.wrap .rbx a{color:#102442;background:#fff;border-color:#d8e0eb}
+main.wrap .brands .bt small,main.wrap .idg a small,main.wrap .rbx a small{color:#40526b}
+main.wrap .badges span.v,main.wrap .badges span{background:#eaf1fa;color:#163457}
+main.wrap .badges span.v.hot{background:#ffdf48;color:#102442}
+main.wrap .rq .rq-ch span{color:#465970}
+main.wrap .nl .nlk{color:#102442;background:#ffda24}
+main.wrap .topbox h2,.pickhead h2{font-style:italic}
+@media(min-width:1000px){body main.wrap nav{flex-wrap:wrap;justify-content:center;gap:6px}body main.wrap nav a{font-size:13px;padding:8px 12px}}
+@media(max-width:999px){body main.wrap nav{flex-wrap:nowrap;justify-content:flex-start;overflow:auto}}
+/* Portraits de Léa par univers */
+body header:not(.home){padding:0;background:#081324;text-align:left}
+body header:not(.home) .wrap{display:grid;grid-template-columns:clamp(190px,21vw,235px) minmax(0,1fr);align-content:center;column-gap:clamp(20px,3vw,42px);padding:0 18px;min-height:clamp(190px,21vw,235px)}
+body header:not(.home) .wrap>*{grid-column:2;min-width:0}
+body header:not(.home) a.logo{display:flex;gap:5px;align-items:center;margin:14px 0 0;color:white;font:italic 900 17px/1.3 Arial,sans-serif;letter-spacing:-.4px;width:fit-content}
+body header:not(.home) .logo b{color:#ffda15}
+body header:not(.home) .logo svg{width:14px;height:21px}
+body header:not(.home) .wrap a.scene{grid-column:1;grid-row:1 / 6;align-self:center;display:block;aspect-ratio:1;width:100%;background-repeat:no-repeat;position:relative;overflow:hidden;border-radius:0 30px 30px 0}
+.scene:before{content:"";position:absolute;inset:0;background:url('/lea-scenes.webp') no-repeat;background-size:300% 300%;transform:scale(1.055);background-position:var(--x,0%) var(--y,0%)}
+.lea2,.lea5,.lea8{--x:50%}.lea3,.lea6,.lea9,.lea11,.lea13{--x:100%}
+.lea4,.lea5,.lea6{--y:50%}.lea7,.lea8,.lea9,.lea12,.lea13{--y:100%}
+.lea10:before,.lea11:before,.lea12:before,.lea13:before{background-image:url('/lea-quotidien.webp');background-size:200% 200%}
+body header:not(.home) h1{font-weight:850;line-height:1.1;margin:7px 0 6px;letter-spacing:-.8px}
+body header:not(.home) .intro{margin:0;padding:0;font-size:15px;line-height:1.42;max-width:75ch}
+body header:not(.home) .qc-origin{padding:0;margin:0 0 8px;text-align:left;font-size:15px}
+body header:not(.home) .upd{margin:6px 0 15px;color:#bdd1e7}
+@media(max-width:699px){
+ body header:not(.home) .wrap{grid-template-columns:clamp(97px,30vw,152px) minmax(0,1fr);padding:10px;gap:0 12px;min-height:0}
+ body header:not(.home) .wrap a.scene{border-radius:14px;grid-row:1/4}
+ body header:not(.home) a.logo{font-size:13px;margin:0;gap:3px}
+ body header:not(.home) h1{font-size:clamp(19px,5.3vw,25px)!important;line-height:1.12;align-self:center;margin:4px 0;letter-spacing:-.4px}
+ body header:not(.home) .upd{margin:0 0 2px;font-size:12px;grid-row:3}
+ body header:not(.home) .wrap .qc-origin{grid-column:1/-1;grid-row:4;text-align:center;font-size:13px;padding:10px 2px 0;margin:0}
+ body header:not(.home) .intro{display:none}
+}
+.lea14:before,.lea15:before,.lea16:before,.lea17:before,.lea18:before,.lea19:before,.lea20:before,.lea21:before,.lea22:before{background-image:url('/lea-produits.webp')}
+.lea15,.lea18,.lea21{--x:50%}.lea16,.lea19,.lea22{--x:100%}
+.lea17,.lea18,.lea19{--y:50%}.lea20,.lea21,.lea22{--y:100%}
+body header:has(.qc-feature){position:relative}
+body header:has(.qc-feature) .wrap{padding-right:182px}
+.qc-feature{display:flex;flex-direction:column;align-items:center;gap:6px;position:absolute;right:max(20px,calc(50% - 540px));top:50%;transform:translateY(-50%);width:144px;padding:10px;background:#fff;border-radius:16px;color:#9e061d;text-decoration:none;font-size:13px;font-weight:bold}
+.qc-feature img{object-fit:contain}
+.qc-feature:hover{outline:3px solid #ffda15}
+@media(max-width:850px){body header:has(.qc-feature) .wrap{padding-right:136px}.qc-feature{width:115px;right:10px;font-size:11px;padding:6px}.qc-feature img{width:88px;height:88px}}
+@media(max-width:699px){
+ body header:has(.qc-feature) .wrap{padding-right:10px}
+ body header:has(.qc-feature){padding-bottom:7px}
+ .qc-feature{position:static;transform:none;margin:auto;flex-direction:row;justify-content:center;width:fit-content;font-size:13px;padding:3px 14px;border-radius:12px}
+ .qc-feature img{width:40px;height:40px}
+}
+.gymguide{max-width:760px;margin:28px auto;line-height:1.6}
+.gymguide h3{margin:22px 0 6px}
+.gymguide p{margin:6px 0 12px}
