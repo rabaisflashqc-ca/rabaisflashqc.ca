@@ -308,8 +308,8 @@ PAGES = [
    "Vendredi fou 2026 : les meilleurs deals d'Amazon.ca",
    "Le Vendredi fou tombe le 27 novembre 2026, et les premières offres d'Amazon.ca commencent souvent quelques jours avant. On trie les vrais rabais pour toi : cadeaux de Noël, beauté, maison, jouets, tech. Abonne-toi à notre page Facebook pour être averti dès que les deals sortent.",
    lambda d: d.get("live") and d.get("badge") == "gift", [("Offres du jour Amazon.ca","offres du jour")]),
-  ("idees-cadeaux", "Idées cadeaux de Noël 2026 en rabais sur Amazon.ca | Rabais Flash QC",
-   "Idées cadeaux de Noël 2026, à prix réduit",
+  ("idees-cadeaux", "Idées cadeaux en rabais sur Amazon.ca | Rabais Flash QC",
+   "Des idées cadeaux pour tous les budgets",
    "Pour elle, pour lui, pour les enfants ou pour quelqu'un qui a déjà tout : nos idées cadeaux préférées, en rabais sur Amazon.ca. On choisit des marques connues, avec de bons avis, faciles à offrir.",
    lambda d: d.get("badge") == "gift", [("Cadeaux pour elle","cadeau pour femme"),("Cadeaux pour lui","cadeau pour homme"),("Cadeaux pour enfants","cadeau enfant")]),
   ("beaute", "Rabais beauté et beauté de luxe sur Amazon.ca | Rabais Flash QC",
@@ -893,7 +893,8 @@ def garmin_block(n=6):
 def hero_accueil():
     """Bannière et moteur de recherche de la page d’accueil."""
     search = re.sub(r'<div class="rq-ch"><span>En un clic :</span>.*?</div>\n', '', RECHERCHE, count=1, flags=re.S).replace("RQV", NOW.strftime("%Y%m%d%H%M")).replace('<span id="rq-mk"></span>', '<span id="rq-mk"><button type="button" data-q="Apple">Apple</button><button type="button" data-q="Samsung">Samsung</button><button type="button" data-q="LEGO">LEGO</button><button type="button" data-q="Dyson">Dyson</button><button type="button" data-q="Ninja">Ninja</button><button type="button" data-q="Shark">Shark</button><button type="button" data-q="Adidas">Adidas</button><button type="button" data-q="Levi\'s">Levi\'s</button><button type="button" data-q="Columbia">Columbia</button><button type="button" data-q="Garmin">Garmin</button><button type="button" data-q="Keurig">Keurig</button><button type="button" data-q="Philips">Philips</button></span>')
-    return boxing.hero(search, n_verifies(), NOW.astimezone(ZoneInfo("America/Toronto")).date())
+    art, proof, extra, _ = boxing.hero(search, n_verifies(), NOW.astimezone(ZoneInfo("America/Toronto")).date())
+    return art, proof.replace("rabais vérifiés et triés pour toi", "rabais Amazon triés au Québec"), extra, "AUBAINES"
 
 
 
@@ -949,7 +950,7 @@ def index_recherche():
     (OUT / "fouille.js").write_text((ROOT / "site_fouille.js").read_text())
     return len(out)
 
-def page(slug, title, h1, intro, items, extra="", after="", brands=()):
+def page(slug, title, h1, intro, items, extra="", after="", brands=(), *, cards=""):
     url = f"{DOMAIN}/{slug + '/' if slug else ''}"
     nav = "".join(f'<a href="/{s + "/" if s else ""}"{" class=\"vf\"" if s == "vendredi-fou" else ""}{" aria-current=\"page\"" if s == slug or (s == "rabais" and slug.startswith("rabais/")) else ""}>{"🔥 " if s == "vendredi-fou" else ""}{e(n)}</a>' for s, n in NAV)
     nlbox = inscr() + clubbar()
@@ -964,14 +965,14 @@ def page(slug, title, h1, intro, items, extra="", after="", brands=()):
     hero = hero_accueil() if slug == "" else ""
     if hero:
         h1 = hero[3]
-        title = f"{h1} · Rabais vérifiés et triés | Rabais Flash QC"
+        title = "Rabais Amazon.ca au Québec et offres du jour | Rabais Flash QC"
         ld["name"] = title
-        intro = "Découvre les rabais Amazon.ca vérifiés et triés pour toi au Québec. Filtre les aubaines par prix ou par réduction."
+        intro = "Des aubaines Amazon triées au Québec pour offrir ou te gâter. Trouve un produit par marque, par budget ou par rabais."
         banner = ""
-        nav = nav.replace(">Accueil<", f">{h1.title()}<", 1)
+        nav = nav.replace(">Accueil</a>", '>Accueil</a><a href="/offres-du-jour/">Offres du jour</a>', 1)
         tabbar = tabbar.replace('href="/idees-cadeaux/"><b>🎁</b>Cadeaux', 'href="/"><b>⚡</b>Accueil', 1).replace('Top 5','Aubaines')
         bud = bud.replace('ul.deals>li','main > ul.deals>li')
-    lst = mix(items, [b for b in brands if b in STORES]) or '<li class="empty">On est en train de dénicher les prochains deals pour cette section. Reviens bientôt!</li>'
+    lst = cards or mix(items, [b for b in brands if b in STORES]) or '<li class="empty">On est en train de dénicher les prochains deals pour cette section. Reviens bientôt!</li>'
     return f"""<!doctype html>
 <html lang="fr-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(intro[:155])}">
@@ -1538,7 +1539,25 @@ def offres_du_jour_page():
                 f'<p class="eco">Tu économises {_money(eco)}</p><span class="go">Voir le deal 👉</span>'
                 f'<small>prix vérifié le {when(x)}</small></div></a></li>')
     if not L:
-        return page("offres-du-jour", "Les offres du jour | Rabais Flash QC", "Les offres du jour", "Les deals du jour arrivent bientôt. Reviens dans quelques heures!", [], "")
+        # Même instantané que le chercheur. Varier les catégories et les budgets.
+        pool = sorted(catalogue_public(), key=lambda x: (x.get("verifie") or x.get("posted") or x.get("seen") or "", x["pct"]), reverse=True)
+        groups = {}
+        for x in pool:
+            key = (x.get("cat"), x["price"] < 50)
+            groups.setdefault(key, []).append(x)
+        picks = []
+        for i in range(60):
+            batch = [group[i] for group in groups.values() if len(group) > i]
+            if not batch:
+                break
+            picks.extend(batch)
+            if len(picks) >= 60:
+                break
+        cards = "".join(rfd_card(x) for x in picks[:60])
+        return page("offres-du-jour", "Offres du jour sur Amazon.ca au Québec | Rabais Flash QC",
+                    "Les offres du jour", "Des rabais Amazon.ca pour offrir ou te gâter. Vérifie la date du prix sur chaque offre.",
+                    [], extra='<p><a href="/recherche/">Voir tous les rabais</a> · <a href="/idees-cadeaux/">Idées cadeaux</a></p>',
+                    cards=cards or '<li class="empty"><a href="/recherche/">Chercher un produit ou une marque</a></li>')
     pris, chips, rows = set(), [], []
     vedette = next((x for x in L if x.get("img_url")), L[0]); pris.add(vedette["asin"])
     for key, lab, f in OJ_THEMES:
