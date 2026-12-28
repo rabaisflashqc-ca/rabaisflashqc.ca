@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28T16:11-04:00",
+ "date": "2026-12-28T17:11-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -14,15 +14,15 @@
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   21,
-   21,
+   43,
+   23,
    [
     "2026-12-22T03:54:56+00:00",
     "2026-12-22T05:00:34+00:00"
    ],
    [
-    "2026-12-28T07:38:18+00:00",
-    "2026-12-28T14:11:14+00:00"
+    "2026-12-28T15:58:21+00:00",
+    "2026-12-28T16:17:09+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
@@ -130,7 +130,7 @@
    "title": "Classic Monopoly Board Game - $9.97 (50% off)",
    "price": 9.97,
    "was": 19.94,
-   "votes": 42,
+   "votes": 43,
    "posts": 15,
    "time": "2026-12-27T22:24:27+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-classic-monopoly-board-game-9-97-50-off-2838216/",
@@ -252,6 +252,24 @@
    "img": "/img/p/B0F5BH3HDV.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-operation-electronic-board-game-all-one-carrying-case-hasbro-games-9-97-2838290/",
+   "title": "Operation Electronic Board Game with All-in-One Carrying Case (Hasbro Games) $9.97",
+   "price": 9.97,
+   "was": 24.98,
+   "votes": 12,
+   "posts": 3,
+   "time": "2026-12-28T18:49:39+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-operation-electronic-board-game-all-one-carrying-case-hasbro-games-9-97-2838290/",
+   "asin": "B0CFZQFD3T",
+   "pct": 60,
+   "cat": "enfants",
+   "link": "https://www.amazon.ca/dp/B0CFZQFD3T?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0CFZQFD3T.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-monopoly-super-mario-galaxy-movie-edition-19-00-37-off-2837642/",
    "title": "Monopoly: The Super Mario Galaxy Movie Edition - $19.00 - 37% off",
    "price": 19.0,
@@ -340,24 +358,6 @@
    "morts": 1,
    "doute": true,
    "img": "/img/p/B0GV1T7WT3.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-operation-electronic-board-game-all-one-carrying-case-hasbro-games-9-97-2838290/",
-   "title": "Operation Electronic Board Game with All-in-One Carrying Case (Hasbro Games) $9.97",
-   "price": 9.97,
-   "was": 24.98,
-   "votes": 10,
-   "posts": 2,
-   "time": "2026-12-28T18:49:39+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-operation-electronic-board-game-all-one-carrying-case-hasbro-games-9-97-2838290/",
-   "asin": "B0CFZQFD3T",
-   "pct": 60,
-   "cat": "enfants",
-   "link": "https://www.amazon.ca/dp/B0CFZQFD3T?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0CFZQFD3T.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-youtheory-collagen-powder-vitamin-c-biotin-231g-10-54-45-off-2837793/",
@@ -473,7 +473,7 @@
    "price": 2.24,
    "was": 3.97,
    "votes": 7,
-   "posts": 6,
+   "posts": 7,
    "time": "2026-12-27T23:53:10+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-madegood-foods-chocolate-chip-mornings-bars-2-24-5-off-s-s-2838222/",
    "asin": "B0B64H3G1F",
@@ -481,7 +481,7 @@
    "cat": "epicerie",
    "link": "https://www.amazon.ca/dp/B0B64H3G1F?tag=coupdecoeurqc-20",
    "deja": false,
-   "morts": 2,
+   "morts": 1,
    "doute": true,
    "img": "/img/p/B0B64H3G1F.jpg"
   },
