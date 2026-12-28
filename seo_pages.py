@@ -23,7 +23,7 @@ MARQUES = [
     ("new-balance", "New Balance", r"new balance", "New Balance", "Espadrilles de course et de marche New Balance, pour homme, femme et enfants, régulièrement en rabais sur Amazon.ca.", "New Balance offre plusieurs largeurs (D, 2E, 4E) : pratique si tu as le pied large."),
     ("carhartt", "Carhartt", r"\bcarhartt\b", "Carhartt", "Tuques, cotons ouatés, vestes de travail et salopettes Carhartt : solides, chauds et très populaires au Québec, souvent en rabais sur Amazon.ca.", "Carhartt taille souvent grand : plusieurs acheteurs prennent une taille de moins."),
     ("ugg", "UGG", r"\bugg\b", "UGG", "Bottes, pantoufles et sandales UGG : un cadeau qui fait plaisir, et dont le prix baisse parfois beaucoup sur Amazon.ca.", "Achète de préférence quand le vendeur est Amazon ou UGG, pour éviter les imitations."),
-    ("philips", "Philips", r"\bphilips\b", "Philips", "Rasoirs, tondeuses, brosses à dents Sonicare, friteuses à air et ampoules Hue : Philips a des rabais sur Amazon.ca toute l'année, et encore plus pendant les Fêtes.", "Pour les brosses Sonicare et les rasoirs, regarde aussi le prix des têtes de remplacement."),
+    ("philips", "Philips", r"\bphilips\b", "Philips", "Rasoirs, tondeuses, brosses à dents Sonicare, friteuses à air et ampoules Hue : Philips a des rabais sur Amazon.ca toute l'année.", "Pour les brosses Sonicare et les rasoirs, regarde aussi le prix des têtes de remplacement."),
     ("garmin", "Garmin", r"\bgarmin\b", "Garmin", "Montres GPS, montres intelligentes et accessoires Garmin pour la course, le vélo et le plein air, souvent en rabais sur Amazon.ca.", "Compare l'autonomie de la pile et la présence du GPS intégré, ce sont les deux grosses différences entre les modèles."),
     ("jbl", "JBL", r"\bjbl\b", "JBL", "Haut-parleurs Bluetooth, écouteurs et barres de son JBL : un cadeau tech populaire qui tombe souvent en rabais sur Amazon.ca.", "Pour un haut-parleur qui va dehors, vérifie la cote d'étanchéité (IP67 = résiste à l'eau et à la poussière)."),
     ("bose", "Bose", r"\bbose\b", "Bose", "Casques à réduction de bruit, écouteurs et haut-parleurs Bose : des produits chers qui valent la peine d'être achetés en rabais sur Amazon.ca.", "Sur un produit Bose, quelques pourcents de rabais représentent souvent plusieurs dizaines de dollars."),
@@ -33,9 +33,9 @@ MARQUES = [
     ("shark", "Shark", r"\bshark\b", "Shark", "Aspirateurs balais, robots aspirateurs et sèche-cheveux Shark : des rabais intéressants passent souvent sur Amazon.ca.", "Pour un aspirateur robot, vérifie s'il inclut la base de vidage automatique : ça change le prix et la vie."),
     ("keurig", "Keurig", r"\bkeurig\b", "Keurig", "Machines à café Keurig et capsules K-Cup : on suit les baisses de prix sur Amazon.ca pour ton café du matin.", "Compte aussi le prix des capsules : c'est là que la vraie dépense se fait sur un an."),
     ("nespresso", "Nespresso", r"\bnespresso\b", "Nespresso", "Machines Vertuo et Original, mousseurs à lait Aeroccino : les machines Nespresso font un super cadeau, encore mieux en rabais sur Amazon.ca.", "Vertuo et Original n'utilisent pas les mêmes capsules : choisis selon le café que tu bois."),
-    ("playmobil", "Playmobil", r"\bplaymobil\b", "Playmobil", "Ensembles Playmobil pour les 4 à 10 ans : des jouets durables qui passent souvent en rabais sur Amazon.ca avant les Fêtes.", "Vérifie l'âge conseillé : certains ensembles ont de très petites pièces."),
+    ("playmobil", "Playmobil", r"\bplaymobil\b", "Playmobil", "Ensembles Playmobil pour les 4 à 10 ans : des jouets durables qui passent souvent en rabais sur Amazon.ca.", "Vérifie l'âge conseillé : certains ensembles ont de très petites pièces."),
     ("hot-wheels", "Hot Wheels", r"hot wheels", "Hot Wheels", "Pistes, garages et paquets de petites autos Hot Wheels : des cadeaux qui font toujours plaisir aux enfants, souvent en rabais sur Amazon.ca.", "Les gros ensembles de pistes sont souvent les plus réduits en pourcentage."),
-    ("barbie", "Barbie", r"\bbarbie\b", "Barbie", "Poupées, maisons de rêve, véhicules et accessoires Barbie : on suit les rabais sur Amazon.ca pour les grands classiques comme pour les nouveautés.", "La maison de rêve Barbie change de prix souvent : c'est un des gros rabais à surveiller avant Noël."),
+    ("barbie", "Barbie", r"\bbarbie\b", "Barbie", "Poupées, maisons de rêve, véhicules et accessoires Barbie : on suit les rabais sur Amazon.ca pour les grands classiques comme pour les nouveautés.", "La maison de rêve Barbie change de prix souvent : c'est un des gros rabais à surveiller."),
     ("melissa-doug", "Melissa & Doug", r"melissa ?& ?doug", "Melissa & Doug", "Jouets en bois, casse-têtes et jeux d'imitation Melissa & Doug pour les tout-petits, régulièrement en rabais sur Amazon.ca.", "Ces jouets sont pensés par tranche d'âge : la boîte indique clairement pour quel âge ils sont faits."),
     ("anker", "Anker et Soundcore", r"\banker\b|soundcore", "Anker", "Chargeurs, batteries portatives, câbles et écouteurs Soundcore d'Anker : des accessoires tech pratiques, souvent en rabais sur Amazon.ca.", "Pour une batterie portative, la capacité en mAh et la puissance de charge (en W) sont les deux chiffres à comparer."),
     ("amazon-echo-kindle", "Echo, Kindle et Fire TV", r"\becho\b|kindle|fire tv|\bblink\b", "Echo Kindle Fire TV", "Haut-parleurs Echo, liseuses Kindle, clés Fire TV et caméras Blink : les appareils d'Amazon ont souvent leurs plus bas prix pendant les grandes périodes de soldes.", "Les appareils Amazon changent de génération souvent : vérifie l'année du modèle."),
@@ -53,30 +53,22 @@ PRODUITS = [
     ("montres-intelligentes", "montres intelligentes", r"smartwatch|montre intelligente|fitness tracker|\bwatch\b|garmin|fitbit", "montre intelligente", "Montres intelligentes, montres GPS et bracelets d'activité Garmin, Samsung, Fitbit et autres : les rabais d'Amazon.ca triés pour toi.", "Vérifie la compatibilité avec ton cellulaire (iPhone ou Android) avant d'acheter."),
     ("bottes", "bottes", r"\bbottes?\b|\bboots?\b", "bottes d'hiver", "Bottes d'hiver, bottes de pluie, bottes de travail : les bottes en rabais sur Amazon.ca pour homme, femme et enfants.", "Pour l'hiver québécois, cherche une température de confort et une semelle antidérapante."),
     ("manteaux-vestes", "manteaux et vestes", r"manteau|parka|jacket|veste|\bcoat\b|doudoune", "manteau d'hiver", "Manteaux d'hiver, parkas, vestes polaires et coquilles : les rabais d'Amazon.ca sur les vêtements chauds pour toute la famille.", "Regarde le tableau des tailles de la marque, elles varient beaucoup d'une marque à l'autre."),
-    ("pantoufles", "pantoufles", r"pantoufle|slipper", "pantoufles", "Pantoufles chaudes pour homme, femme et enfants : un petit cadeau de Noël qui fait toujours plaisir, souvent en rabais sur Amazon.ca.", "Une semelle rigide est pratique si tu sors souvent sur la galerie ou dans le garage."),
+    ("pantoufles", "pantoufles", r"pantoufle|slipper", "pantoufles", "Pantoufles chaudes pour homme, femme et enfants : un petit cadeau qui fait toujours plaisir, souvent en rabais sur Amazon.ca.", "Une semelle rigide est pratique si tu sors souvent sur la galerie ou dans le garage."),
     ("chandails-cotons-ouates", "chandails et cotons ouatés", r"hoodie|sweatshirt|chandail|\bpull\b|sweater|cardigan", "coton ouaté", "Cotons ouatés, chandails en tricot et cardigans pour homme, femme et ados : les rabais du moment sur Amazon.ca.", "Les tailles américaines sont souvent plus grandes : vérifie le tableau des tailles."),
     ("jeans", "jeans", r"\bjeans?\b", "jeans", "Jeans Levi's, Wrangler, Lee et autres marques connues, pour homme, femme et enfants, en rabais sur Amazon.ca.", "Note la coupe (droite, ajustée, évasée) en plus de la taille : c'est elle qui fait la différence."),
     ("tuques-mitaines", "tuques, mitaines et foulards", r"tuque|beanie|mitaine|\bgants?\b|gloves|mittens|foulard|scarf", "tuque", "Tuques, mitaines, gants et foulards pour passer l'hiver au chaud : de petits prix et de bons rabais sur Amazon.ca.", "Les mitaines gardent les doigts plus au chaud que les gants pour les grands froids."),
-    ("parfums", "parfums", r"parfum|perfume|eau de toilette|cologne|fragrance", "parfum", "Parfums et eaux de toilette pour elle et pour lui : un cadeau classique des Fêtes, souvent en rabais sur Amazon.ca.", "Achète de préférence quand le vendeur est Amazon, pour être sûr de l'authenticité."),
+    ("parfums", "parfums", r"parfum|perfume|eau de toilette|cologne|fragrance", "parfum", "Parfums et eaux de toilette pour elle et pour lui : un cadeau classique, souvent en rabais sur Amazon.ca.", "Achète de préférence quand le vendeur est Amazon, pour être sûr de l'authenticité."),
     ("maquillage", "maquillage", r"mascara|lipstick|rouge à lèvres|fond de teint|foundation|eyeliner|maquillage|makeup", "maquillage", "Mascara, rouges à lèvres, fonds de teint et palettes : les rabais beauté du moment sur Amazon.ca.", "Pour un fond de teint, garde le même numéro de teinte que d'habitude pour ne pas être déçue."),
     ("soins-peau", "soins de la peau", r"sérum|serum|crème|cream|moisturizer|hydratant|skincare|nettoyant", "soins de la peau", "Sérums, crèmes hydratantes et nettoyants de marques connues : les rabais soins de la peau sur Amazon.ca, triés pour toi.", "Les formats doubles reviennent souvent moins cher au millilitre."),
-    ("cuisine", "articles de cuisine", r"couteau|knife|knives|poêle|frying pan|casserole|cookware|batterie de cuisine", "batterie de cuisine", "Poêles, casseroles, batteries de cuisine et couteaux : les rabais d'Amazon.ca pour cuisiner mieux pendant les Fêtes.", "Vérifie que la poêle est compatible avec ta cuisinière, surtout si elle est à induction."),
+    ("cuisine", "articles de cuisine", r"couteau|knife|knives|poêle|frying pan|casserole|cookware|batterie de cuisine", "batterie de cuisine", "Poêles, casseroles, batteries de cuisine et couteaux : les rabais d'Amazon.ca pour cuisiner mieux.", "Vérifie que la poêle est compatible avec ta cuisinière, surtout si elle est à induction."),
     ("outils", "outils", r"drill|perceuse|tournevis|screwdriver|tool set|coffret d'outils|dewalt|milwaukee|makita|ryobi", "outils", "Perceuses, coffrets d'outils, DeWalt, Milwaukee, Makita, Ryobi : les rabais d'outils sur Amazon.ca, une idée cadeau sûre pour lui (ou pour elle).", "Pour les outils sans fil, reste dans la même marque de piles : c'est là qu'on économise le plus."),
     ("animaux", "chiens et chats", r"\bdog\b|chien|\bcat\b|\bchat\b|litter|litière|pet\b", "chien chat", "Jouets, lits, griffoirs, litières et accessoires pour chiens et chats : les rabais d'Amazon.ca pour gâter tes animaux.", "Pour la nourriture, garde la même formule : un changement brusque peut déranger l'estomac de ton animal."),
-    ("tele-et-son", "téléviseurs et son", r"\btv\b|télévision|television|projecteur|projector|soundbar|barre de son", "téléviseur", "Téléviseurs, barres de son et projecteurs : les rabais d'Amazon.ca pour le salon, juste à temps pour les films des Fêtes.", "Mesure ton meuble avant d'acheter un téléviseur : la taille annoncée est la diagonale de l'écran."),
-    ("valises", "valises et sacs de voyage", r"valise|luggage|carry-on|suitcase", "valise", "Valises cabine, valises rigides et sacs de voyage : les rabais d'Amazon.ca pour tes voyages du temps des Fêtes et de la relâche.", "Vérifie les dimensions acceptées en cabine par ta compagnie aérienne avant d'acheter."),
+    ("tele-et-son", "téléviseurs et son", r"\btv\b|télévision|television|projecteur|projector|soundbar|barre de son", "téléviseur", "Téléviseurs, barres de son et projecteurs : les rabais d'Amazon.ca pour le salon, juste à temps pour les soirées cinéma.", "Mesure ton meuble avant d'acheter un téléviseur : la taille annoncée est la diagonale de l'écran."),
+    ("valises", "valises et sacs de voyage", r"valise|luggage|carry-on|suitcase", "valise", "Valises cabine, valises rigides et sacs de voyage : les rabais d'Amazon.ca pour tes voyages de la relâche.", "Vérifie les dimensions acceptées en cabine par ta compagnie aérienne avant d'acheter."),
     ("sacs-a-main", "sacs à main", r"sac à main|handbag|purse|crossbody|tote", "sac à main", "Sacs à main, sacs bandoulière et fourre-tout de marques connues : un cadeau pour elle qui fait toujours plaisir, en rabais sur Amazon.ca.", "Regarde les photos des clients pour voir la vraie taille du sac."),
 ]
 
 SAISONS = [
-    ("boxing-day", "Boxing Day", "Boxing Day {an} sur Amazon.ca : les rabais à surveiller",
-     "Boxing Day {an} sur Amazon.ca : les vrais rabais",
-     "Amazon.ca lance habituellement ses soldes du Boxing Day autour du 26 décembre, parfois quelques jours avant. On ne te promet pas de date : on met cette page à jour plusieurs fois par jour avec les rabais qui passent notre tri, au fur et à mesure qu'ils arrivent.",
-     None),
-    ("noel-derniere-minute", "Noël dernière minute", "Cadeaux de Noël de dernière minute en rabais sur Amazon.ca",
-     "Cadeaux de Noël de dernière minute, en rabais",
-     "Il te manque encore des cadeaux? Voici les rabais du moment sur Amazon.ca qui font de bons cadeaux : jouets, beauté, tech, mode, maison. Vérifie toujours la date de livraison affichée sur Amazon avant de commander, elle dépend de ton adresse et du vendeur.",
-     {"jouets", "enfants", "beaute", "tech", "femme", "homme", "gaming", "maison"}),
     ("amazon-quebec", "Amazon au Québec", "Rabais Amazon au Québec : les vrais deals de la semaine",
      "Rabais Amazon au Québec : les deals de la semaine",
      "Rabais Flash QC, c'est une petite équipe du Québec qui trie chaque jour des milliers de rabais d'Amazon.ca. On garde ceux qui valent le clic : vrais prix vérifiés, gros pourcentages, marques connues. Ici, les meilleurs de la semaine, toutes catégories confondues.",
@@ -92,7 +84,7 @@ def generer(b):
     hors = b.HORS_SAISON(now)
     an = b.NOW.year
     mois = f"{b.MOIS[b.NOW.month - 1]} {an}"
-    scan = [x for x in b.load_scan() if b.rfd_ok(x, now, hors) and not b._JUNK.search(x["title"])]
+    scan = [x for x in b.catalogue_public() if not b._JUNK.search(x["title"])]
     deals = [d for d in b.DEALS if not b._JUNK.search(f'{d.get("brand", "")} {d.get("name", "")}') and d.get("cat") != "halloween"]
 
     def tri(L):
@@ -135,9 +127,6 @@ def generer(b):
                   "On lit le prix de chaque deal sur un outil de suivi des prix d'Amazon et on affiche la date de vérification sur chaque carte. Après 72 heures sans nouvelle vérification, le prix disparaît du site."))
         F.append(("Est-ce que je paie plus cher en passant par Rabais Flash QC?",
                   "Non. Tu paies exactement le prix d'Amazon.ca. Si tu achètes après avoir cliqué un de nos liens, Amazon nous verse une petite commission, sans frais pour toi."))
-        if kind == "saison" and "boxing" in nom.lower():
-            F.insert(1, ("Quand commence le Boxing Day sur Amazon.ca?",
-                         "Amazon.ca lance habituellement ses soldes du Boxing Day autour du 26 décembre, parfois quelques jours avant. La date exacte est annoncée par Amazon; cette page se met à jour dès que les rabais arrivent."))
         return F
 
     out_dir = b.OUT / "rabais"
@@ -219,8 +208,8 @@ def generer(b):
     css = ('<style>.rbx{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:10px 0 20px}@media (min-width:700px){.rbx{grid-template-columns:repeat(4,1fr)}}'
            '.rbx a{display:flex;flex-direction:column;gap:2px;padding:12px;border-radius:14px;text-decoration:none;color:#2A0508;background:#FFF8E1;border:2px solid #FFC21A}'
            '.rbx b{font-size:17px}.rbx small{color:#5C5C5C;font-size:14px}</style>')
-    hub = (css + '<p>Choisis une marque, un produit ou une période de soldes : chaque page regroupe les rabais d\'Amazon.ca qui passent notre tri, avec le prix vérifié et la date de vérification.</p>'
-           '<h2>📅 Les grandes périodes de soldes</h2><div class="rbx">' + grille("saison") + '</div>'
+    hub = (css + '<p>Choisis une marque ou un type de produit : chaque page regroupe les rabais d\'Amazon.ca qui passent notre tri, avec le prix vérifié et la date de vérification.</p>'
+           '<h2>Les aubaines de la semaine</h2><div class="rbx">' + grille("saison") + '</div>'
            '<h2>🏷️ Par marque</h2><div class="rbx">' + grille("marque") + '</div>'
            '<h2>🛍️ Par produit</h2><div class="rbx">' + grille("produit") + '</div>')
     hub_html = b.simple("rabais", f"Rabais Amazon.ca par marque et par produit ({mois}) | Rabais Flash QC", "Rabais par marque et par produit", hub)
@@ -235,4 +224,4 @@ def liens_accueil(b):
     return ('<h2>🏷️ Rabais par marque et par produit</h2><p class="more">'
             + "".join(f'<a href="/rabais/{s}/">{b.e(n)}</a>' for s, n, *_ in MARQUES[:12])
             + "".join(f'<a href="/rabais/{s}/">{b.e(n[0].upper() + n[1:])}</a>' for s, n, *_ in PRODUITS[:8])
-            + '<a href="/rabais/boxing-day/">Boxing Day</a><a href="/rabais/">Tout voir →</a></p>')
+            + '<a href="/sport/">Sport et remise en forme</a><a href="/rabais/">Tout voir →</a></p>')

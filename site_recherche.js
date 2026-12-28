@@ -7,7 +7,8 @@ var f=$("rq-f"),q=$("rq-q"),r=$("rq-r"),m=$("rq-m"),l=$("rq-l"),b=$("rq-b"),t=$(
 if(!f)return;
 function n(s){return(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[’']/g," ")}
 function racine(w){return w.length>4?w.replace(/(aux|eaux)$/,"al").replace(/[sx]$/,""):w}
-var SYN={casque:["casque","headphone","ecouteur"],ecouteur:["ecouteur","buds","earbud","casque"],aspirateur:["aspirateur","vacuum","nettoyeur","balai"],
+function sportQuery(s){return s.replace(/tapis (?:roulant|de course|de marche)/g,"tapisroulant").replace(/velo (?:stationnaire|d.appartement)/g,"velostationnaire").replace(/course a pied/g,"course").replace(/appareils? (?:de )?musculation/g,"musculation").replace(/remise en forme/g,"fitness")}
+var SYN={"course": ["running", "jogging", "course à pied"], "chaussure": ["shoe", "chaussure", "sneaker"], "musculation": ["dumbbell", "barbell", "kettlebell", "power rack", "home gym", "weight bench", "musculation", "resistance band", "haltère"], "haltere": ["dumbbell", "haltere"], "cardio": ["treadmill", "walking pad", "elliptical", "exercise bike", "rowing machine", "tapis roulant"], "fitness": ["fitness", "yoga", "pilates", "running shoe", "sports bra", "resistance band", "exercise mat", "dumbbell", "workout", "treadmill", "walking pad"], "sport": ["running shoe", "sports bra", "fitness", "legging", "yoga", "dumbbell", "treadmill", "pilates", "kettlebell", "workout", "exercise bike", "walking pad", "resistance band"], "tapisroulant": ["treadmill", "walking pad", "tapis roulant", "tapis de marche", "tapis de course"], "velostationnaire": ["stationary bike", "exercise bike", "velo stationnaire"], "rameur": ["rameur", "rowing machine"], "fitnes": ["fitness", "yoga", "pilates", "running shoe", "sports bra", "resistance band", "exercise mat", "dumbbell", "workout", "treadmill", "walking pad"],casque:["casque","headphone","ecouteur"],ecouteur:["ecouteur","buds","earbud","casque"],aspirateur:["aspirateur","vacuum","nettoyeur","balai"],
 friteuse:["friteuse","air fryer","airfryer"],cafe:["cafe","expresso","espresso","nespresso","keurig","cafetiere"],expresso:["expresso","espresso","cafe"],
 montre:["montre","watch"],tele:["televiseur","tv","tele"],televiseur:["televiseur","tv"],tv:["televiseur","tv"],tablette:["tablette","tab ","ipad"],
 parfum:["parfum","eau de toilette","eau de parfum"],enceinte:["enceinte","haut-parleur","speaker"],"haut-parleur":["haut-parleur","enceinte","speaker"],
@@ -26,7 +27,7 @@ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;
 function marques(){if(!mk)return;var c=MARQUES.map(function(b){var k=n(b),re=new RegExp("(^|[^a-z])"+k.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"([^a-z]|$)");return[b,D.filter(function(x){return re.test(x.n)}).length]}).filter(function(x){return x[1]>0}).slice(0,18);
 if(!c.length){mk.parentNode.hidden=true;return}mk.innerHTML=c.map(function(x){return'<button type="button" data-q="'+esc(x[0])+'">'+esc(x[0])+' <small>'+x[1]+'</small></button>'}).join("");
 [].forEach.call(mk.querySelectorAll("button"),function(x){x.addEventListener("click",function(){q.value=x.getAttribute("data-q");go(true)})})}
-function analyse(v){var s=n(v),o={max:null,min:null,cats:null,hot:false,mots:[]},x;
+function analyse(v){var s=sportQuery(n(v)),o={max:null,min:null,cats:null,hot:false,mots:[]},x;
 if(x=s.match(/(?:sous|moins de|max(?:imum)?|<|en bas de|pas plus de)\s*(\d+)/)){o.max=+x[1];s=s.replace(x[0]," ")}
 if(x=s.match(/(\d+)\s*\$?\s*(?:et moins|ou moins|max)/)){o.max=+x[1];s=s.replace(x[0]," ")}
 if(x=s.match(/(?:plus de|au-dessus de|>)\s*(\d+)/)){o.min=+x[1];s=s.replace(x[0]," ")}
@@ -56,7 +57,7 @@ if(!TOUT.length&&o.mots.length>1){for(var ii=0;ii<o.mots.length&&!TOUT.length;ii
 r.hidden=false;var k=TOUT.length;
 if(k){var h=TOUT.filter(function(x){return x.h}).length;m.innerHTML="🎉 <b>"+k+(k>1?" deals vérifiés":" deal vérifié")+"</b> pour « "+esc(corr||v)+" »"+(h?" · dont "+h+" 🔥 Ça vaut le clic":"");b.textContent="Encore plus de rabais sur « "+v+" » 👉"}
 else{TOUT=top(o);m.innerHTML="Pas de deal exact pour « "+esc(v)+" ». Voici les <b>meilleurs rabais vérifiés</b> en ce moment 👇";b.textContent="Chercher « "+v+" » directement sur Amazon 👉"}
-montre(12);var az_q=(o.mots.join(" ")||v);b.href=az(az_q,MIN);t.textContent="🔥 Seulement les gros rabais (30 % et plus)";t.href=az(az_q,30);var t5=$("rq-t50");if(!t5){t5=document.createElement("a");t5.id="rq-t50";t5.className=t.className;t5.target=t.target;t5.rel=t.rel;t.parentNode.insertBefore(t5,t.nextSibling)}t5.textContent="💥 Les méga rabais (50 % et plus) sur « "+az_q+" »";t5.href=az(az_q,50);
+montre(12);var az_q=v;b.href=az(az_q,MIN);t.textContent="🔥 Seulement les gros rabais (30 % et plus)";t.href=az(az_q,30);var t5=$("rq-t50");if(!t5){t5=document.createElement("a");t5.id="rq-t50";t5.className=t.className;t5.target=t.target;t5.rel=t.rel;t.parentNode.insertBefore(t5,t.nextSibling)}t5.textContent="💥 Les méga rabais (50 % et plus) sur « "+az_q+" »";t5.href=az(az_q,50);
 if(scroll&&window.innerWidth<700)setTimeout(function(){m.scrollIntoView({behavior:"smooth",block:"start"})},60)})}
 var tm;q.addEventListener("input",function(){clearTimeout(tm);tm=setTimeout(function(){go(false)},180)});
 q.addEventListener("focus",function(){vedette()},{once:true});

@@ -1,14 +1,9 @@
-"""Accueil de Rabais Flash QC. Le catalogue et les URL restent gérés par build."""
-from datetime import date
-
-def campaign(day):
-    return date(2026,12,21) <= day <= date(2026,12,31)
-
+"""Accueil de Rabais Flash QC."""
 def hero(search, count, day):
-    title = "BOXING DAY" if campaign(day) else "RABAIS FLASH"
-    lead = f'{count:,}'.replace(',', ' ') + ' rabais vérifiés et triés pour toi'
+    lead = f'{count:,}'.replace(',', ' ') + ' rabais triés au Québec'
+    art = '<a class="leaqc" href="/offres-du-jour/"><img fetchpriority="high" src="/lea-rabais-flash.jpg" width="2172" height="724" alt="Léa de Rabais Flash Québec — Pour offrir ou te gâter. Voir les offres du jour"></a>'
     search = search.replace('Trouve-moi un deal','Rechercher').replace('Ex. : casque Sony, LEGO sous 50 $, cadeau pour elle','Produit, marque ou budget…')
-    return (ART, f'<a class="proof" href="#top5"><span>✓</span> {lead}</a>' + search, "", title)
+    return (art, f'<a class="proof" href="#top5">✓ {lead}</a>' + search, "", "Des aubaines Amazon triées au Québec")
 
 def selection(products, card, clearance_url):
     items = ''.join(card(x).replace('Voir le deal 👉','Voir sur Amazon').replace('<li ',f'<li data-off="{int(x.get("pct") or 0)}" ',1) for x in products)
@@ -74,21 +69,6 @@ FILTER = """<script>
  bar.hidden=false;refresh();
 })();
 </script>"""
-
-ART = """<svg class="parcels" viewBox="0 0 1080 144" aria-hidden="true">
-<defs>
-<linearGradient id="scarlet" x2="0.85" y2="1"><stop stop-color="#ff5338"/><stop offset=".5" stop-color="#ed1224"/><stop offset="1" stop-color="#93001e"/></linearGradient>
-<linearGradient id="gold"><stop stop-color="#ff9900"/><stop offset=".48" stop-color="#fff28a"/><stop offset="1" stop-color="#ffae00"/></linearGradient>
-<g id="gift"><path d="M0 0H134V108H0Z" fill="url(#scarlet)"/><path d="M134 0l36 -14v106l-36 16" fill="#90001d"/>
-<path d="M0 24h134v7H0" fill="#93001e" opacity=".48"/><path d="M-5 -3h144v27H-5" fill="#ff2734"/><path d="M139 -3l37 -14v27l-37 14" fill="#bb0020"/>
-<path d="M52 -3h27v111H52zM-5 48h139v19H-5" fill="url(#gold)"/>
-<path d="M66 0C-40 -16 34 -83 66 0C91 -84 167 -20 66 0Z" fill="none" stroke="url(#gold)" stroke-width="11"/></g>
-<path id="star" d="M0 -13Q1 -1 11 0Q1 1 0 13Q-1 1 -11 0Q-1 -1 0 -13" fill="#ffe483"/>
-</defs>
-<use href="#gift" transform="translate(40 64) rotate(-12)"/><use href="#gift" transform="translate(901 33) rotate(10) scale(.93)"/>
-<use href="#gift" transform="translate(818 92) rotate(-9) scale(.65)"/>
-<use href="#star" x="250" y="52"/><use href="#star" x="842" y="31"/><use href="#star" x="40" y="28"/><use href="#star" x="1030" y="95"/>
-</svg>"""
 
 CSS = """
 body{background:#f7f9fc;color:#111b2e}
@@ -193,4 +173,20 @@ CSS += """
 #carousel-controls button:hover{background:#ffda15}
 @media(max-width:999px){#picks{grid-auto-columns:calc((100% - 20px)/3)}}
 @media(max-width:699px){#picks{grid-auto-columns:calc((100% - 8px)/2)}}
+"""
+
+CSS += """
+body header.home .wrap{padding:0 0 8px!important;background:#081324;max-width:1080px}
+body header.home .logo{display:none!important}
+body header.home h1{position:absolute!important;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;padding:0!important}
+.home .leaqc,.home .leaqc img{display:block;width:100%;height:auto;margin:0 auto}
+.home .leaqc{max-width:870px}
+body header.home .proof,body header.home .upd{position:static;display:inline-block!important;color:white;background:none;font:600 clamp(11px,1.5vw,15px)/1.3 Arial,sans-serif;transform:none;margin:7px 4px;padding:0}
+body header.home .proof{color:#ffda15}
+body header.home .rq{width:calc(100% - 18px);box-sizing:border-box}
+.sportlead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0;background:linear-gradient(115deg,#07182e,#153b64);border-left:6px solid #ffda15;border-radius:12px;padding:13px 18px;text-decoration:none;color:white!important;font:italic 900 clamp(18px,3vw,28px)/1.12 Arial,sans-serif}
+.sportlead small{display:block;color:#ffdf48;font:700 13px/1.5 Arial,sans-serif}
+.sportlead strong{background:#d50920;color:white;font:700 clamp(13px,2vw,18px)/1.2 Arial,sans-serif;border-radius:30px;padding:10px 14px;white-space:nowrap}
+.sportlead:hover strong{background:#ffda15;color:#081324}
+@media(max-width:520px){.sportlead{padding:9px}.sportlead strong{padding:9px}.home .upd{font-size:10px!important}}
 """

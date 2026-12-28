@@ -5,7 +5,7 @@ import re, json, html, os, sys, datetime, pathlib, urllib.parse
 from functools import lru_cache
 from catalogue import classify, acceptable
 import seo_pages
-import boxing
+import boxing, sport
 
 ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "docs"
@@ -17,8 +17,11 @@ FORM = "https://docs.google.com/forms/d/e/1FAIpQLSflLZ8uNV-v-UzYztAYJg_UUUuve1J1
 NEWSLETTER_ACTION = ""  # URL du formulaire MailerLite, à remplir
 DISCLOSURE = "En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises."
 
+OLD_PROMO = re.compile(r"no[eë]l|christmas|xmas|halloween|black friday|vendredi fou|boxing (day|week)|cyber monday|advent calendar|calendrier de l. ?avent|stocking stuffer|temps des fêtes|sapin de|🎄", re.I)
+def current(d):
+    return d.get("cat") != "halloween" and not OLD_PROMO.search(str(d.get("name") or "") + " " + str(d.get("title") or ""))
 data = json.loads((ROOT / "data.json").read_text())
-data["deals"] = [x for d in data["deals"] if (x := classify(d))]
+data["deals"] = [x for d in data["deals"] if (x := classify(d)) and current(x)]
 DEALS, STORES, LUXE = data["deals"], data["stores"], set(data["luxe"])
 STORE_CAT = data.get("store_cat", {})
 HOME_STORES = ["Clarins","Lancôme","Kérastase","Ninja","Nespresso","Shark","Apple","Sony","Bose","LEGO","Yupik","La Roche-Posay"]
@@ -72,7 +75,7 @@ def _keepa_frais():
             except Exception: pass
     except Exception: pass
     return out
-KEEPA_FRAIS = _keepa_frais()
+KEEPA_FRAIS = {k:v for k,v in _keepa_frais().items() if current(v)}
 def _sans_prix(d):
     return {k: v for k, v in d.items() if k not in ("price", "was", "pct", "amzPct", "live", "flag", "vsAvg", "verifie")}
 def _appliquer_keepa(d):
@@ -129,7 +132,7 @@ def sp(q, hi=None, lo=None):
 
 # Guides cadeaux : (slug, <title>, H1, intro, tuiles [(emoji, idée, pourquoi, recherche, prix max)], filtre deals, marques)
 GUIDES = [
- ("pour-elle", "Idées cadeaux pour elle 2026 : femme, maman, amie | Rabais Flash QC",
+ ("pour-elle", "Idées cadeaux pour elle : femme, maman, amie | Rabais Flash QC",
   "Idées cadeaux pour elle",
   "Pour ta blonde, ta mère, ta sœur ou une amie : des idées qui font plaisir à coup sûr, de la petite attention à 25 $ au cadeau qui impressionne. Des marques connues, livrées vite avec Prime.",
   [("💄","Coffret beauté de luxe","Clarins, Lancôme, Kiehl's : déjà emballé","coffret cadeau beauté luxe",None),
@@ -142,7 +145,7 @@ GUIDES = [
    ("🧖‍♀️","Soirée spa à la maison","Masques, sels de bain, peignoir","coffret spa femme",50)],
   lambda d: d["cat"] in ("beaute","femme") and (d.get("badge") == "gift" or d["brand"] in LUXE),
   ["Clarins","Lancôme","Kiehl's","Estée Lauder","Michael Kors","Coach","Kate Spade","UGG"]),
- ("pour-lui", "Idées cadeaux pour lui 2026 : homme, papa, chum | Rabais Flash QC",
+ ("pour-lui", "Idées cadeaux pour lui : homme, papa, chum | Rabais Flash QC",
   "Idées cadeaux pour lui",
   "Pour ton chum, ton père, ton frère ou un collègue : des cadeaux pratiques et des valeurs sûres, du gadget à 30 $ à la montre qui fait de l'effet.",
   [("⌚","Montre","Fossil, Timex, Casio","montre homme Fossil",None),
@@ -155,7 +158,7 @@ GUIDES = [
    ("🎮","Pour le gamer","Manettes, casques, cartes-cadeaux jeux","accessoires gamer cadeau",None)],
   lambda d: d["cat"] in ("homme","tech","plein-air") or d.get("for") == "lui",
   ["Sony","Bose","Apple","Samsung","Columbia","Fossil","adidas"]),
- ("ado", "Idées cadeaux pour ado 2026 : 12 à 17 ans, gars et filles | Rabais Flash QC",
+ ("ado", "Idées cadeaux pour ado : 12 à 17 ans, gars et filles | Rabais Flash QC",
   "Idées cadeaux pour ado (12 à 17 ans)",
   "Trouver un cadeau pour un ado, c'est un sport extrême. Voici les valeurs sûres de cette année : tech, soins de la peau, sport et déco de chambre.",
   [("🎧","Écouteurs sans fil","Le cadeau qu'ils réclament tous","écouteurs sans fil ado",None),
@@ -168,7 +171,7 @@ GUIDES = [
    ("🧸","Squishmallows","Même les grands en veulent","Squishmallows",40)],
   lambda d: d["cat"] == "tech" or d["brand"] in ("CeraVe","Stanley","JBL","Squishmallows"),
   ["Apple","JBL","Sony","CeraVe","La Roche-Posay","Stanley","Squishmallows","Skullcandy"]),
- ("enfants", "Idées cadeaux pour enfants 2026 : jouets par âge | Rabais Flash QC",
+ ("enfants", "Idées cadeaux pour enfants : jouets par âge | Rabais Flash QC",
   "Idées cadeaux pour enfants",
   "Des jouets qui vont servir plus que deux jours : LEGO, jeux de société, bricolage et jouets éducatifs, classés pour te simplifier la vie.",
   [("🧱","LEGO","Le cadeau qui ne se démode pas","LEGO",None),
@@ -181,7 +184,7 @@ GUIDES = [
    ("🛷","Jouer dehors l'hiver","Traîneaux, jeux de neige","traîneau enfant",None)],
   lambda d: d["cat"] in ("enfants","jouets"),
   ["LEGO","Squishmallows"]),
- ("moins-de-25", "Cadeaux à moins de 25 $ sur Amazon.ca : 2026 | Rabais Flash QC",
+ ("moins-de-25", "Cadeaux à moins de 25 $ sur Amazon.ca | Rabais Flash QC",
   "Cadeaux à moins de 25 $",
   "Échange de cadeaux au bureau, voisin, prof, cadeau de dernière minute : de bonnes idées à moins de 25 $, qui ont l'air d'en valoir le double.",
   [("🕯️","Bougies","Petit prix, gros effet","bougie parfumée",25),
@@ -194,7 +197,7 @@ GUIDES = [
    ("🧸","Jouet","Pour les petits","jouet enfant",25)],
   lambda d: d.get("price") and d["price"] <= 25,
   ["Yupik","NIVEA","e.l.f.","Maybelline"]),
- ("moins-de-50", "Cadeaux à moins de 50 $ sur Amazon.ca : 2026 | Rabais Flash QC",
+ ("moins-de-50", "Cadeaux à moins de 50 $ sur Amazon.ca | Rabais Flash QC",
   "Cadeaux à moins de 50 $",
   "Le budget parfait pour faire plaisir sans se ruiner : beauté, cuisine, tech et jouets, des marques connues entre 25 $ et 50 $.",
   [("💄","Coffret beauté","Des marques connues","coffret beauté",50),
@@ -207,20 +210,7 @@ GUIDES = [
    ("🐾","Pour l'animal","Jouets et gâteries","jouet chien",50)],
   lambda d: d.get("price") and 25 < d["price"] <= 50,
   ["La Roche-Posay","CeraVe","Stanley","LEGO","JBL"]),
- ("bas-de-noel", "Idées pour le bas de Noël 2026 : petits cadeaux | Rabais Flash QC",
-  "Idées pour le bas de Noël",
-  "Les petites surprises qui remplissent le bas de Noël, pour les enfants comme pour les grands, presque toutes à moins de 15 $.",
-  [("🍬","Bonbons et chocolats","L'incontournable","bonbons Noël",15),
-   ("💋","Baume à lèvres et petits soins","Burt's Bees, Nivea","baume à lèvres coffret",15),
-   ("🧦","Bas et mitaines","Doux et pratiques","bas Noël",15),
-   ("🔋","Piles!","Pour que les jouets marchent le matin de Noël","piles AA",20),
-   ("🎨","Petits bricolages","Autocollants, crayons","autocollants enfant",15),
-   ("🧸","Mini peluches","Squishmallows format bas","Squishmallows mini",15),
-   ("🔑","Porte-clés et gadgets","Le petit fun","porte-clés drôle",15),
-   ("🎴","Cartes Pokémon","Les jeunes adorent","cartes Pokémon",20)],
-  lambda d: d.get("price") and d["price"] <= 15,
-  ["Yupik","NIVEA","Squishmallows"]),
- ("homme-qui-a-tout", "Cadeau pour un homme qui a tout : 2026 | Rabais Flash QC",
+ ("homme-qui-a-tout", "Cadeau pour un homme qui a tout | Rabais Flash QC",
   "Cadeau pour quelqu'un qui a déjà tout",
   "Ton père, ton beau-frère, ton patron : il a déjà tout et ne veut rien. Voici des idées originales qui vont quand même le surprendre.",
   [("🧊","Pierres à whisky","Le petit luxe utile","pierres à whisky",50),
@@ -233,9 +223,9 @@ GUIDES = [
    ("📷","Cadre photo numérique","Les photos de la famille","cadre photo numérique",None)],
   lambda d: d["cat"] in ("homme","maison","tech","plein-air") and d.get("badge") == "gift",
   ["Dyson","Ninja","Bose","Sony","Samsonite"]),
- ("de-50-a-150", "Cadeaux de 50 à 150 $ en rabais : idées Noël 2026 | Rabais Flash QC",
+ ("de-50-a-150", "Cadeaux de 50 à 150 $ en rabais | Rabais Flash QC",
   "Cadeaux de 50 à 150 $",
-  "Le vrai beau cadeau, celui qui fait dire wow sous le sapin, sans vider le compte. Friteuses à air, casques antibruit, brosses à dents électriques, coffrets de luxe : des grandes marques en vrai rabais.",
+  "Le vrai beau cadeau, celui qui fait dire wow, sans vider le compte. Friteuses à air, casques antibruit, brosses à dents électriques, coffrets de luxe : des grandes marques en vrai rabais.",
   [("🍟","Friteuse à air","Ninja, Philips, Instant","friteuse à air Ninja",150),
    ("🎧","Casque antibruit","JBL, Sony, Soundcore","casque antibruit sans fil",150),
    ("🪥","Brosse à dents électrique","Oral-B iO, Philips Sonicare","brosse à dents électrique Oral-B iO",150),
@@ -246,7 +236,7 @@ GUIDES = [
    ("⌚","Montre intelligente","Sport et santé","montre intelligente",150)],
   lambda d: d.get("price") and 50 < d["price"] <= 150,
   ["Ninja","JBL","Oral-B","Philips","Shark","eufy","Anker","Lancôme"]),
- ("gros-cadeaux", "Gros cadeaux de Noël 2026 en rabais : 150 $ et plus | Rabais Flash QC",
+ ("gros-cadeaux", "Gros cadeaux en rabais : 150 $ et plus | Rabais Flash QC",
   "Gros cadeaux de 150 $ et plus",
   "Le cadeau de l'année, celui que toute la famille va utiliser. Aspirateurs robots, machines à espresso, gros électros : c'est là que le rabais fait la plus grosse différence en dollars.",
   [("🤖","Aspirateur robot","Shark, eufy, il fait le ménage tout seul","aspirateur robot Shark",None),
@@ -279,9 +269,9 @@ def club():
                 '<label class="ok"><input type="checkbox" name="consent" required> J\'accepte de recevoir les courriels de Rabais Flash QC. Je peux me désabonner en tout temps.</label></form>')
     else:
         form = f'<p><a class="nlb" href="{FORM}" target="_blank" rel="noopener">📬 Reçois les deals par courriel, c\'est gratuit 👉</a></p>'
-    return ('<section class="club" aria-label="Rejoins la gang"><h2>🔔 Ne paie plus jamais le gros prix</h2>'
-            '<p>Rejoins la gang et reçois <b>gratuitement</b> les meilleures aubaines avant tout le monde :</p>'
-            '<ul><li>🎄 Les <b>rabais de Noël</b> en primeur</li><li>🎁 Le <b>Guide cadeaux</b> de Noël par budget</li><li>⚡ Les offres éclair avant qu\'elles disparaissent</li></ul>'
+    return ('<section class="club" aria-label="Rejoins la gang"><h2>🔔 Reçois les aubaines par courriel</h2>'
+            '<p>Rejoins la gang et reçois <b>gratuitement</b> notre sélection du jour.</p>'
+            '<ul><li>🏷️ Les <b>rabais du jour</b> triés au Québec</li><li>🎁 Le <b>Guide cadeaux</b> par budget</li><li>⚡ Les offres éclair avant qu\'elles disparaissent</li></ul>'
             + form + SPAM_NOTE +
             f'<div class="social"><a href="{FB}" target="_blank" rel="noopener"><b>👍</b>Aime la page</a>'
             f'<a href="{FB}" target="_blank" rel="noopener"><b>🔔</b>Active les notifs</a>'
@@ -308,8 +298,8 @@ PAGES = [
    "Vendredi fou 2026 : les meilleurs deals d'Amazon.ca",
    "Le Vendredi fou tombe le 27 novembre 2026, et les premières offres d'Amazon.ca commencent souvent quelques jours avant. On trie les vrais rabais pour toi : cadeaux de Noël, beauté, maison, jouets, tech. Abonne-toi à notre page Facebook pour être averti dès que les deals sortent.",
    lambda d: d.get("live") and d.get("badge") == "gift", [("Offres du jour Amazon.ca","offres du jour")]),
-  ("idees-cadeaux", "Idées cadeaux de Noël 2026 en rabais sur Amazon.ca | Rabais Flash QC",
-   "Idées cadeaux de Noël 2026, à prix réduit",
+  ("idees-cadeaux", "Idées cadeaux en rabais sur Amazon.ca | Rabais Flash QC",
+   "Des idées cadeaux pour tous les budgets",
    "Pour elle, pour lui, pour les enfants ou pour quelqu'un qui a déjà tout : nos idées cadeaux préférées, en rabais sur Amazon.ca. On choisit des marques connues, avec de bons avis, faciles à offrir.",
    lambda d: d.get("badge") == "gift", [("Cadeaux pour elle","cadeau pour femme"),("Cadeaux pour lui","cadeau pour homme"),("Cadeaux pour enfants","cadeau enfant")]),
   ("beaute", "Rabais beauté et beauté de luxe sur Amazon.ca | Rabais Flash QC",
@@ -322,7 +312,7 @@ PAGES = [
    lambda d: d["cat"] in ("femme","homme"), [("Mode femme","vêtements femme"),("Mode homme","vêtements homme")]),
   ("enfants", "Rabais jouets, LEGO et articles pour enfants sur Amazon.ca | Rabais Flash QC",
    "Rabais jouets et articles pour enfants",
-   "LEGO, jeux, jouets et essentiels pour les enfants, en rabais sur Amazon.ca. Parfait pour préparer Noël et les anniversaires sans faire exploser le budget.",
+   "LEGO, jeux, jouets et essentiels pour les enfants, en rabais sur Amazon.ca. Parfait pour préparer les anniversaires sans faire exploser le budget.",
    lambda d: d["cat"] in ("enfants","jouets"), [("Meilleures ventes jouets","jouets")]),
   ("epicerie", "Rabais épicerie et essentiels sur Amazon.ca | Rabais Flash QC",
    "Épicerie et essentiels en rabais",
@@ -353,7 +343,7 @@ PAGES = [
    "Tout pour être prêt le 31 octobre : costumes pour enfants et adultes, décorations, maquillage et bonbons en vrac, livrés vite avec Prime. Commande tôt, les tailles populaires partent vite!",
    lambda d: d["cat"] == "halloween" or d.get("hw"), [("Déguisements","halloween déguisement"),("Déco d'Halloween","halloween decor"),("Bonbons d'Halloween","halloween bonbons"),("Maquillage d'Halloween","halloween maquillage")]),
 ]
-NAV = [("", "Accueil"), ("recherche","🔎 Chercher"), ("rabais","🏷️ Marques et produits"), ("idees-cadeaux","Cadeaux"), ("beaute","Beauté"), ("mode","Mode"), ("jouets","🧸 Jouets"), ("enfants","Enfants"), ("epicerie","Épicerie"), ("maison","Maison"), ("plein-air","Plein air"), ("tech","Tech"), ("gaming","Gaming"), ("animaux","Animaux")]
+NAV = [("", "Accueil"), ("sport","Sport et remise en forme"), ("offres-du-jour","Offres du jour"), ("recherche","🔎 Chercher"), ("rabais","🏷️ Marques et produits"), ("idees-cadeaux","Cadeaux"), ("beaute","Beauté"), ("mode","Mode"), ("jouets","🧸 Jouets"), ("enfants","Enfants"), ("epicerie","Épicerie"), ("maison","Maison"), ("plein-air","Plein air"), ("tech","Tech"), ("gaming","Gaming"), ("animaux","Animaux")]
 
 CSS = """
 :root{--red:#C1121F;--deep:#8E0B16;--yel:#FFC72C;--ink:#1A1A1A;--muted:#5C5C5C;--line:#ECD7D9;--paper:#fff}
@@ -658,7 +648,7 @@ def inscr():
     return ('<section class="nl" aria-label="Reçois les deals par courriel"><p class="nlk">📬 GRATUIT · 1 à 2 courriels par jour</p>'
             '<p class="nlh">Les rabais qui valent le clic,<br>direct dans ta boîte courriel</p>'
             '<p class="nls">On fouille des milliers de rabais chaque jour. Toi, tu reçois juste ceux qui passent notre tri : <b>vrais prix, gros %, marques connues.</b></p>'
-            '<ul><li>⚡ Les offres éclair <b>avant qu\'elles disparaissent</b></li><li>🎄 Les <b>rabais de Noël</b> en primeur</li><li>🎁 Des idées cadeaux pour toute la famille</li></ul>'
+            '<ul><li>⚡ Les offres éclair <b>avant qu\'elles disparaissent</b></li><li>🏷️ Les <b>rabais du jour</b> triés au Québec</li><li>🎁 Des idées cadeaux pour toute la famille</li></ul>'
             f'<a class="nlb" href="{FORM}" target="_blank" rel="noopener">Je m\'inscris gratuitement 👉</a>' + SPAM_NOTE +
             '<p class="nlp">Ton courriel sert seulement à t\'envoyer nos aubaines. Zéro pourriel. Tu peux te désabonner en tout temps.</p></section>')
 
@@ -744,6 +734,13 @@ def _reviews(x): return _num(r"\(([\d\s ]+) avis\)", x.get("why"))
 def top5():
     fp = fresh_strip(30)
     if fp:
+        groups = sport.selection(catalogue_public())
+        featured = [max(groups[k],key=lambda x:x["pct"]) for k in ("course","montres","fitness","musculation","cardio") if groups[k]]
+        seen = {x["asin"] for x in featured}
+        fp = [x for x in fp if x["asin"] not in seen]
+        for i,x in enumerate(featured):
+            fp.insert(i*3,x)
+        fp = fp[:30]
         TOP_ASINS.clear(); TOP_ASINS.update(x["asin"] for x in fp)
         return [], boxing.selection(fp, rfd_card, e(search("liquidation de stocks")))
     return _top5_catalogue()
@@ -949,11 +946,11 @@ def index_recherche():
     (OUT / "fouille.js").write_text((ROOT / "site_fouille.js").read_text())
     return len(out)
 
-def page(slug, title, h1, intro, items, extra="", after="", brands=()):
+def page(slug, title, h1, intro, items, extra="", after="", brands=(), *, cards=""):
     url = f"{DOMAIN}/{slug + '/' if slug else ''}"
     nav = "".join(f'<a href="/{s + "/" if s else ""}"{" class=\"vf\"" if s == "vendredi-fou" else ""}{" aria-current=\"page\"" if s == slug or (s == "rabais" and slug.startswith("rabais/")) else ""}>{"🔥 " if s == "vendredi-fou" else ""}{e(n)}</a>' for s, n in NAV)
     nlbox = inscr() + clubbar()
-    banner = (xmas_strip() or vf_strip()) if slug not in ("vendredi-fou", "halloween", "courriel") else ""
+    banner = ""
     if "<!--NL-->" in extra: extra, nlbox = extra.replace("<!--NL-->", nlbox, 1), ""
     tabbar = ('<div class="tabbar" role="navigation" aria-label="Raccourcis"><a class="vf" href="/idees-cadeaux/"><b>🎁</b>Cadeaux</a><a href="/#top5"><b>⭐</b>Top 5</a><a href="/recherche/"><b>🔎</b>Chercher</a>'
               '<a href="/idees-cadeaux/"><b>🎁</b>Cadeaux</a><a href="/courriel/"><b>📬</b>Alertes</a></div>')
@@ -964,21 +961,20 @@ def page(slug, title, h1, intro, items, extra="", after="", brands=()):
     hero = hero_accueil() if slug == "" else ""
     if hero:
         h1 = hero[3]
-        title = f"{h1} · Rabais vérifiés et triés | Rabais Flash QC"
+        title = "Rabais Amazon.ca au Québec et offres du jour | Rabais Flash QC"
         ld["name"] = title
-        intro = "Découvre les rabais Amazon.ca vérifiés et triés pour toi au Québec. Filtre les aubaines par prix ou par réduction."
+        intro = "Des aubaines Amazon triées au Québec pour offrir ou te gâter. Trouve un produit par marque, par budget ou par rabais."
         banner = ""
-        nav = nav.replace(">Accueil<", f">{h1.title()}<", 1)
         tabbar = tabbar.replace('href="/idees-cadeaux/"><b>🎁</b>Cadeaux', 'href="/"><b>⚡</b>Accueil', 1).replace('Top 5','Aubaines')
         bud = bud.replace('ul.deals>li','main > ul.deals>li')
-    lst = mix(items, [b for b in brands if b in STORES]) or '<li class="empty">On est en train de dénicher les prochains deals pour cette section. Reviens bientôt!</li>'
+    lst = cards or mix(items, [b for b in brands if b in STORES]) or '<li class="empty">On est en train de dénicher les prochains deals pour cette section. Reviens bientôt!</li>'
     return f"""<!doctype html>
 <html lang="fr-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(intro[:155])}">
 <link rel="canonical" href="{url}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(intro[:155])}">
 <meta property="og:url" content="{url}"><meta property="og:type" content="website"><meta property="og:locale" content="fr_CA">
-<meta property="og:image" content="{DOMAIN}/partage-noel.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Rabais Flash QC"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#C1121F">
+<meta property="og:image" content="{DOMAIN}/lea-rabais-flash.jpg"><meta property="og:image:width" content="2172"><meta property="og:image:height" content="724"><meta property="og:site_name" content="Rabais Flash QC"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#C1121F">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 160'%3E%3Cpath d='M62 0 L8 92 L44 92 L28 160 L94 58 L58 58 L78 0 Z' fill='%23C1121F'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Semi+Condensed:wght@500;700&display=swap">
@@ -1002,9 +998,10 @@ def page(slug, title, h1, intro, items, extra="", after="", brands=()):
 </main>{tabbar}<script>(function(){{function t(){{document.querySelectorAll('[data-until]').forEach(function(li){{var m=Date.parse(li.dataset.until)-Date.now();if(m<=0){{li.remove();return;}}var c=li.querySelector('.cd');if(!c){{c=document.createElement('p');c.className='cd';var h=li.querySelector('h3');h.parentNode.insertBefore(c,h);}}var hh=Math.floor(m/36e5),mm=Math.floor(m%36e5/6e4);c.textContent='⏳ Offre éclair : finit dans '+(hh?hh+' h ':'')+mm+' min';}});}}t();setInterval(t,30000);var a=location.hash.slice(1);if(/^[A-Z0-9]{{10}}$/.test(a)){{var d=document.querySelector('li[data-asin="'+a+'"]');if(d){{d.style.outline='3px solid #ffc629';d.style.outlineOffset='2px';setTimeout(function(){{d.scrollIntoView({{block:'center'}});}},150);}}}}}})();</script></body></html>"""
 
 def simple(slug, title, h1, body):
-    return page(slug, title, h1, "", [], extra=body).replace('<ul class="deals"><li class="empty">On est en train de dénicher les prochains deals pour cette section. Reviens bientôt!</li></ul>', "").replace('<p class="intro"></p>', "")
+    desc = {"recherche":"Cherche les aubaines Amazon.ca par marque, produit ou budget parmi les rabais triés au Québec.", "a-propos":"Découvre comment Rabais Flash QC sélectionne les aubaines et évalue les baisses de prix sur Amazon.ca.", "confidentialite":"Consulte les pratiques de Rabais Flash QC concernant les témoins, les liens affiliés et les inscriptions par courriel.", "courriel":"Reçois gratuitement les aubaines Amazon.ca sélectionnées au Québec et des idées cadeaux pour tous les budgets."}.get(slug,"")
+    return page(slug, title, h1, desc, [], extra=body).replace('<ul class="deals"><li class="empty">On est en train de dénicher les prochains deals pour cette section. Reviens bientôt!</li></ul>', "").replace('<p class="intro"></p>', "")
 
-from articles import ARTICLES
+ARTICLES = []
 _ALL = {x.get("asin"): x for x in data["deals"] if x.get("asin")}
 _LIVE = {x.get("asin"): x for x in DEALS if x.get("asin")}
 
@@ -1405,7 +1402,7 @@ def rfd_prix_block(lo, hi, n=60):
     """Guides par budget : les deals du scan dans la fourchette, les plus payants et récents d'abord (28 nov. : plan 500 $/mois, valeur par clic)."""
     now = datetime.datetime.now(datetime.timezone.utc)
     hors = HORS_SAISON(now)
-    L = [x for x in load_scan() if x.get("price") and lo < x["price"] <= hi and rfd_ok(x, now, hors) and not hors.search(x["title"])]
+    L = [x for x in catalogue_public() if lo < x["price"] <= hi and not hors.search(x["title"])]
     if not L: return ""
     L = sorted(L, key=lambda x: -(_score(x, now) * (1 + _comm(x))))
     L = _varier(L)[:n]
@@ -1415,10 +1412,10 @@ def rfd_prix_block(lo, hi, n=60):
 
 def tri_block():
     """Accueil (16 nov. 2026) : pourquoi passer par ici avant d'acheter. Court, après les premiers deals."""
-    return ('<section class="tri" aria-label="Comment on trie"><h2>Pas besoin de fouiller Amazon pendant des heures.</h2>'
+    return ('<section class="tri" aria-label="Comment on trie"><h2>Des aubaines triées ici, au Québec</h2>'
             '<p class="trs">Un gros pourcentage ne veut pas toujours dire une bonne affaire. On fait le tri pour que tu repères vite ce qui vaut le clic.</p>'
             '<ul><li><b>🔎 On repère</b><span>Les baisses de prix qui ressortent, chaque jour.</span></li>'
-            '<li><b>⚡ On trie</b><span>Chaque deal reçoit un verdict. Ce qui ne passe pas ne se rend pas ici.</span></li>'
+            '<li><b>⚡ On trie</b><span>On compare le pourcentage de rabais et le montant économisé.</span></li>'
             '<li><b>💰 Tu économises</b><span>Tu trouves ton deal et tu finalises ton achat sur Amazon.</span></li></ul>'
             '<p class="trl"><a href="/a-propos/#choix">Comment on rend nos verdicts →</a></p></section>')
 
@@ -1507,101 +1504,26 @@ def prevf_block(n=None):
             '<p class="topsub">Des rabais de 30 % et plus sur des marques connues, en vigueur maintenant. Prix vérifiés, datés sur chaque carte.</p>'
             f'<ul class="deals">{"".join(rfd_card(x, "🔥 Gros rabais") for x in (L[:n] if n else L))}</ul>{more}</section>')
 
-OJ_THEMES = [("pre-vendredi-fou", "🔥 Les plus gros rabais du moment", lambda x: x.get("vf") and "Noël" not in x["title"]),
-             ("tech", "🎧 Tech et son", lambda x: x["cat"] == "tech"),
-             ("maison", "🏠 Maison et cuisine", lambda x: x["cat"] == "maison" and "Noël" not in x["title"]),
-             ("noel", "🎄 Sapins et décos de Noël", lambda x: "Noël" in x["title"]),
-             ("beaute", "💄 Beauté et coiffure", lambda x: x["cat"] == "beaute"),
-             ("enfants", "🧸 Enfants et jouets", lambda x: x["cat"] in ("jouets", "enfants")),
-             ("mode", "👕 Mode pour elle et lui", lambda x: x["cat"] in ("homme", "femme")),
-             ("animaux", "🐾 Animaux et plein air", lambda x: x["cat"] in ("animaux", "plein-air"))]
-
 def offres_du_jour_page():
-    """Page /offres-du-jour/ (10 nov., demande d'Alex : « plus wow que le site ») : page d'arrivée de l'infolettre, mise en page à part.
-    Tous les deals lus il y a moins de 72 h, par thème, grandes photos, filtres de prix, compte à rebours réel vers le 27 nov."""
-    now = datetime.datetime.now(datetime.timezone.utc); hors = HORS_SAISON(now)
-    L = [x for x in KEEPA_FRAIS.values() if x["asin"] not in RETIRES and x.get("price") and 15 <= (x.get("pct") or 0) <= 85
-         and not hors.search(x["title"]) and not HORS_AUDIENCE.search(x["title"])]
-    L.sort(key=lambda x: (-datetime.datetime.fromisoformat(x["seen"]).timestamp(), 0 if x.get("img_url") else 1, -(x.get("pct") or 0)))
-    EMO = {"tech": "🎧", "maison": "🏠", "beaute": "💄", "jouets": "🧸", "enfants": "🧸", "homme": "👕", "femme": "👗", "animaux": "🐾", "plein-air": "🏃"}
-    def when(x):
-        d = datetime.datetime.fromisoformat(x["seen"]).astimezone(ZoneInfo("America/Toronto"))
-        return f'{"1er" if d.day == 1 else d.day} {_MOC[d.month-1]}'
-    def card(x, big=False):
-        u = f'https://www.amazon.ca/dp/{e(x["asin"])}?tag={TAG}'
-        pic = (f'<img src="{e(x["img_url"])}" alt="{e(x["title"][:80])}" loading="lazy" width="300" height="300" onerror="this.outerHTML=\'<span class=emo>🔥</span>\'">' if x.get("img_url")
-               else f'<span class="emo" aria-hidden="true">{EMO.get(x["cat"], "🔥")}</span>')
-        eco = float(x["was"]) - float(x["price"])
-        return (f'<li class="c{" big" if big else ""}" data-asin="{e(x["asin"])}" data-price="{x["price"]}" data-pct="{x["pct"]}"><a href="{u}" target="_blank" rel="sponsored nofollow noopener">'
-                f'<div class="ph">{pic}<b class="pc">-{x["pct"]}&nbsp;%</b></div><div class="tx">{REC_BADGE if x.get("record") else (VB.format(verdict(x)[0]) if verdict(x)[0] else "")}<h3>{e(x["title"])}</h3>'
-                f'<p class="px"><s>{_money(float(x["was"]))}</s><strong>{_money(float(x["price"]))}</strong></p>'
-                f'<p class="eco">Tu économises {_money(eco)}</p><span class="go">Voir le deal 👉</span>'
-                f'<small>prix vérifié le {when(x)}</small></div></a></li>')
-    if not L:
-        return page("offres-du-jour", "Les offres du jour | Rabais Flash QC", "Les offres du jour", "Les deals du jour arrivent bientôt. Reviens dans quelques heures!", [], "")
-    pris, chips, rows = set(), [], []
-    vedette = next((x for x in L if x.get("img_url")), L[0]); pris.add(vedette["asin"])
-    for key, lab, f in OJ_THEMES:
-        xs = [x for x in L if x["asin"] not in pris and f(x)]
-        if not xs: continue
-        pris.update(x["asin"] for x in xs)
-        chips.append(f'<a href="#{key}">{lab}</a>')
-        rows.append(f'<section id="{key}"><h2>{lab} <em>{len(xs)}</em></h2><ul class="g">' + "".join(card(x) for x in xs) + '</ul></section>')
-    n = len(pris); mx = max(x["pct"] for x in L); title = "Les offres du jour sur Amazon.ca, triées par thème | Rabais Flash QC"
-    desc = f"{n_verifies()} deals vérifiés, jusqu'à -{mx} % : marques connues, vrais rabais, photos et prix datés, classés par thème."
-    css = """*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#12060a;color:#1d1d1f}
-a{color:inherit}.hero{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 50% 0,#e01e2f 0,#a50d1c 45%,#4a0610 100%);color:#fff;text-align:center;padding:26px 16px 30px}
-.hero:before,.hero:after{content:"";position:absolute;inset:-50%;background-image:radial-gradient(#ffd45a 1.2px,transparent 1.6px),radial-gradient(#fff 1px,transparent 1.4px);background-size:90px 90px,140px 140px;background-position:0 0,40px 60px;opacity:.35;animation:nei 26s linear infinite}
-.hero:after{animation-duration:40s;opacity:.2;background-size:170px 170px,110px 110px}@keyframes nei{to{transform:translateY(140px)}}
-.hero>*{position:relative;z-index:1}.logo{display:inline-block;letter-spacing:.18em;font-size:.82rem;text-decoration:none;color:#fff;opacity:.95}.logo b{color:#ffc629}
-.hero h1{margin:.5rem auto .3rem;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;font-weight:900;max-width:14ch;text-wrap:balance}
-.hero h1 span{color:#ffc629;display:block}.hero p{margin:.4rem auto 0;max-width:34rem;font-size:1.02rem;line-height:1.45}
-.cd{display:inline-flex;gap:8px;margin-top:16px;align-items:center;flex-wrap:wrap;justify-content:center}.cd i{font-style:normal;font-size:.85rem;opacity:.9;width:100%}
-.cd b{background:#12060a;color:#ffc629;border-radius:10px;padding:8px 10px;min-width:58px;font-size:1.5rem;font-variant-numeric:tabular-nums;line-height:1;box-shadow:0 4px 14px rgba(0,0,0,.35)}
-.cd b small{display:block;font-size:.6rem;color:#fff;font-weight:600;letter-spacing:.08em;margin-top:4px}
-.bar{position:sticky;top:0;z-index:5;background:#12060a;padding:10px 12px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;box-shadow:0 6px 16px rgba(0,0,0,.4)}
-.bar::-webkit-scrollbar{display:none}.bar a,.fl button{flex:none;white-space:nowrap;text-decoration:none;font:600 .88rem system-ui,sans-serif;padding:8px 13px;border-radius:99px;background:#2a1217;color:#fff;border:1px solid #4d2029;cursor:pointer}
-.bar a:hover{background:#c1121f}main{background:#fff7ec;padding:16px 12px 30px}.w{max-width:1120px;margin:0 auto}
-.fl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:4px 0 6px}.fl span{font-size:.88rem;font-weight:700;color:#5b3a3f}
-.fl button{background:#fff;color:#7a1220;border-color:#e3c9b6}.fl button[aria-pressed=true]{background:#c1121f;color:#fff;border-color:#c1121f}
-section{scroll-margin-top:64px}h2{font-size:1.45rem;margin:26px 2px 12px;color:#7a0c18}h2 em{font-style:normal;font-size:.8rem;background:#ffc629;color:#3a2a00;border-radius:99px;padding:2px 9px;vertical-align:middle}
-.g{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}@media(min-width:700px){.g{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(min-width:980px){.g{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.c{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 10px rgba(90,20,30,.1);transition:transform .18s,box-shadow .18s}.c:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(90,20,30,.22)}
-.c a{display:flex;flex-direction:column;height:100%;text-decoration:none}.ph{position:relative;aspect-ratio:1;background:#fff;display:flex;align-items:center;justify-content:center;padding:12px}
-.ph img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}.emo{font-size:4.2rem}
-.pc{position:absolute;top:10px;left:10px;background:#c1121f;color:#fff;font-size:1.02rem;font-weight:900;padding:5px 10px;border-radius:99px;box-shadow:0 3px 8px rgba(193,18,31,.4)}
-.tx{padding:4px 12px 12px;display:flex;flex-direction:column;flex:1}.c h3{font-size:.92rem;line-height:1.3;margin:0 0 6px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.px{margin:auto 0 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px}.px s{color:#8a7b74;font-size:.85rem}.px strong{color:#c1121f;font-size:1.35rem;font-weight:900}
-.eco{margin:2px 0 8px;font-size:.78rem;font-weight:700;color:#0f7a3d}.go{display:block;text-align:center;background:#ffc629;color:#2b2000;font-weight:800;border-radius:99px;padding:10px 8px;font-size:.92rem}
-.c:hover .go{background:#c1121f;color:#fff}.c small{display:block;text-align:center;color:#8a7b74;font-size:.7rem;margin-top:6px}
-.big{max-width:760px;margin:4px auto 0;list-style:none;border:3px solid #ffc629}.big a{flex-direction:row;align-items:center}.big .ph{flex:0 0 42%}.big h3{font-size:1.15rem;-webkit-line-clamp:4}.big .px strong{font-size:2rem}
-.kick{display:block;text-align:center;font-weight:900;letter-spacing:.1em;font-size:.8rem;color:#c1121f;margin:8px 0}
-.c.hi{outline:4px solid #ffc629;outline-offset:2px}.none{display:none;text-align:center;color:#5b3a3f;padding:8px}
-.cta{background:#12060a;color:#fff;text-align:center;padding:28px 16px}.cta h2{color:#ffc629;margin:0 0 8px}.cta p{margin:0 auto 14px;max-width:32rem}
-.cta a.b{display:inline-block;margin:4px;background:#ffc629;color:#2b2000;font-weight:800;text-decoration:none;border-radius:99px;padding:12px 20px}.cta a.b.r{background:#c1121f;color:#fff}
-footer{background:#12060a;color:#c9b6b9;font-size:.78rem;line-height:1.5;text-align:center;padding:6px 16px 30px}footer a{color:#fff}
-@media(prefers-reduced-motion:reduce){.hero:before,.hero:after{animation:none}.c{transition:none}html{scroll-behavior:auto}}"""
-    js = """(function(){var t=Date.parse("2026-11-27T05:00:00Z"),el=document.getElementById("cd");function f(){var ms=t-Date.now();if(ms<=0){el.innerHTML="<i>C'est le Vendredi fou! 🔥</i>";return}
-var d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4),s=Math.floor(ms%6e4/1e3);
-el.innerHTML="<i>Le Vendredi fou commence dans</i><b>"+d+"<small>JOURS</small></b><b>"+h+"<small>HEURES</small></b><b>"+m+"<small>MIN</small></b><b>"+s+"<small>SEC</small></b>"}f();setInterval(f,1000);
-var bs=document.querySelectorAll(".fl button");bs.forEach(function(b){b.addEventListener("click",function(){bs.forEach(function(x){x.setAttribute("aria-pressed",x===b)});var mx=+b.dataset.max||1e9,mp=+b.dataset.pct||0;
-document.querySelectorAll("section").forEach(function(sec){var n=0;sec.querySelectorAll(".c").forEach(function(c){var ok=+c.dataset.price<=mx&&+c.dataset.pct>=mp;c.style.display=ok?"":"none";if(ok)n++});sec.style.display=n?"":"none"})})});
-var a=location.hash.slice(1);if(/^[A-Z0-9]{10}$/.test(a)){var d=document.querySelector('[data-asin="'+a+'"]');if(d){d.classList.add("hi");setTimeout(function(){d.scrollIntoView({block:"center"})},200)}}})();"""
-    return (f'<!doctype html><html lang="fr-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)}</title>'
-            f'<meta name="description" content="{e(desc)}"><link rel="canonical" href="{DOMAIN}/offres-du-jour/"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">'
-            f'<meta property="og:image" content="{DOMAIN}/partage-noel.jpg"><meta name="theme-color" content="#a50d1c"><style>{css}</style></head><body>'
-            f'<header class="hero"><a class="logo" href="/">⚡ RABAIS <b>FLASH</b> QC</a><h1>Les offres du jour<span>jusqu\'à -{mx}&nbsp;%</span></h1>'
-            f'<p><b>Les rabais qui valent vraiment le clic.</b> {n_verifies()} deals vérifiés, triés pour les familles du Québec, avec notre verdict sur chaque carte. Voici les {n} offres du jour par thème.</p><div class="cd" id="cd" aria-live="off"></div></header>'
-            f'<nav class="bar" aria-label="Thèmes">{"".join(chips)}</nav><main><div class="w">'
-            f'<span class="kick">⭐ LE COUP DE CŒUR DU JOUR</span><ul style="margin:0;padding:0">{card(vedette, True)}</ul>'
-            '<div class="fl" style="margin-top:20px"><span>Mon budget :</span><button aria-pressed="true">Tout voir</button><button aria-pressed="false" data-max="25">Moins de 25 $</button>'
-            '<button aria-pressed="false" data-max="50">Moins de 50 $</button><button aria-pressed="false" data-max="100">Moins de 100 $</button><button aria-pressed="false" data-pct="40">-40 % et plus</button></div>'
-            + "".join(rows) + '</div></main>'
-            f'<div class="cta"><h2>Ne manque pas le prochain deal</h2><p>Les meilleures offres partent en quelques heures. Suis-nous pour être averti en premier, c\'est gratuit.</p>'
-            f'<a class="b" href="/courriel/">📬 Les deals par courriel</a><a class="b r" href="{FB}" target="_blank" rel="noopener">Suivre sur Facebook</a><a class="b r" href="/">Voir tout le site</a></div>'
-            '<footer><p>Les prix et la disponibilité changent vite : vérifie le prix final sur Amazon avant d\'acheter.<br>En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.</p>'
-            '<p><a href="/a-propos/">À propos</a> · <a href="/confidentialite/">Confidentialité</a></p></footer>'
-            f'<script>{js}</script></body></html>')
+    # Même instantané que le chercheur. Varier les catégories et les budgets.
+    pool = sorted(catalogue_public(), key=lambda x: (x.get("verifie") or x.get("posted") or x.get("seen") or "", x["pct"]), reverse=True)
+    groups = {}
+    for x in pool:
+        key = (x.get("cat"), x["price"] < 50)
+        groups.setdefault(key, []).append(x)
+    picks = []
+    for i in range(60):
+        batch = [group[i] for group in groups.values() if len(group) > i]
+        if not batch:
+            break
+        picks.extend(batch)
+        if len(picks) >= 60:
+            break
+    cards = "".join(rfd_card(x) for x in picks[:60])
+    return page("offres-du-jour", "Offres du jour sur Amazon.ca au Québec | Rabais Flash QC",
+                "Les offres du jour", "Des rabais Amazon.ca pour offrir ou te gâter. Vérifie la date du prix sur chaque offre.",
+                [], extra='<p><a href="/recherche/">Voir tous les rabais</a> · <a href="/idees-cadeaux/">Idées cadeaux</a></p>',
+                cards=cards or '<li class="empty"><a href="/recherche/">Chercher un produit ou une marque</a></li>')
 
 def vf_block():
     """Page Vendredi fou : meilleurs deals Keepa vérifiés dans les dernières 72 h + compte à rebours vers le 27 nov. 2026."""
@@ -1747,11 +1669,17 @@ def main():
     catalogue_public.cache_clear()
     OUT.mkdir(exist_ok=True)
     a_verifier()
-    urls = []
+    promo, sport_body = sport.sections(sys.modules[__name__])
+    write("sport", page("sport","Sport et remise en forme en rabais sur Amazon.ca | Rabais Flash QC",
+          "Sport et remise en forme","Compare les rabais sur la course à pied, le fitness et la musculation. Notre sélection au Québec change avec les offres disponibles.",
+          [], extra=sport_body, cards="<!-- produits regroupés par activité -->"))
+    urls = ["sport"]
+    for old,target in {"vendredi-fou":"offres-du-jour","rabais/boxing-day":"offres-du-jour","rabais/noel-derniere-minute":"idees-cadeaux","idees-cadeaux/bas-de-noel":"idees-cadeaux/moins-de-25","guides/cadeaux-noel-pour-elle":"idees-cadeaux/pour-elle","halloween":"offres-du-jour"}.items():
+        folder = OUT / old
+        folder.mkdir(parents=True,exist_ok=True)
+        (folder/"index.html").write_text(f'<!doctype html><html lang="fr-CA"><head><meta charset="utf-8"><title>Rabais Flash QC</title><meta name="robots" content="noindex"><link rel="canonical" href="{DOMAIN}/{target}/"><meta http-equiv="refresh" content="0;url=/{target}/"></head><body><a href="/{target}/">Voir la sélection actuelle</a></body></html>')
     for slug, title, h1, intro, f, more in PAGES:
-        if slug == "vendredi-fou":
-            (OUT / slug).mkdir(exist_ok=True)
-            (OUT / slug / "index.html").write_text('<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Rabais Flash QC</title><meta name="robots" content="noindex"><link rel="canonical" href="' + DOMAIN + '/"><meta http-equiv="refresh" content="0;url=/"></head><body><a href="/">Rabais Flash QC</a></body></html>')
+        if slug in ("vendredi-fou","halloween"):
             continue
         items = order([d for d in DEALS if d["cat"] not in ("livres", "medias") and f(d)])
         extra = after = ""
@@ -1776,7 +1704,7 @@ def main():
             extra = '<h2>🛒 Les rabais épicerie du moment</h2><p class="more"><a href="' + e(_u) + '" target="_blank" rel="sponsored nofollow noopener">Voir tous les deals épicerie de 20 % à 40 %</a></p>' + extra
         if slug == "idees-cadeaux":
             extra = ('<h2>🎁 Trouve le cadeau parfait</h2><div class="idg">' + "".join(f'<a href="/idees-cadeaux/{x[0]}/"><b>{x[4][0][0]}</b><span>{e(x[2])}</span><small>{len(x[4])} idées + les rabais du moment</small></a>' for x in GUIDES)
-                     + '</div><h2>📖 Nos guides d\'achat</h2><p class="more">' + "".join(f'<a href="/{a["slug"]}/">{e(a["h1"])}</a>' for a in ARTICLES) + '</p><h2>Par budget, directement sur Amazon.ca</h2><div class="tgs">'
+                     + '</div><h2>Par budget, directement sur Amazon.ca</h2><div class="tgs">' 
                      + "".join(tile_block(f"budget|{k}", i, t, "Des idées vues sur Amazon.ca, livraison Prime.", sp("cadeau", hi, lo)) for k,(i,t,lo,hi) in enumerate([("💵","Moins de 25 $",None,25),("💰","25 $ à 50 $",25,50),("💎","50 $ à 100 $",50,100),("👑","100 $ et plus",100,None)]))
                      + '</div>' + extra)
         if slug == "halloween":
@@ -1789,10 +1717,10 @@ def main():
             if False:
                 hwblock = ('<h2>🎃 Halloween : les meilleurs rabais du moment</h2><ul class="deals">' + "".join(deal_html(x) for x in hw) + '</ul>'
                            '<p class="more"><a href="/halloween/">Voir tous les rabais Halloween →</a></p>')
-            extra = (topblock + garmin_block() + prevf_block(12) + tri_block() + "<!--NL-->" + famille_block() + gift_chips() + rfd_block() + brand_block() + dealcat_block() + hwblock + '<h2>Plus de deals</h2>')
+            extra = (promo + topblock + tri_block() + "<!--NL-->" + gift_chips() + rfd_block() + brand_block() + dealcat_block() + hwblock + '<h2>Plus de deals</h2>')
             items = [x for x in items if x["cat"] != "halloween"][:12]
             after = ('<h2>Les offres de tes marques préférées</h2><p class="more">' + pills + '</p>'
-                     '<h2>📖 Nos guides d\'achat</h2><p class="more">' + "".join(f'<a href="/{a["slug"]}/">{e(a["h1"])}</a>' for a in ARTICLES) + '</p>'
+                     '<h2>Pour offrir ou te gâter</h2><p class="more"><a href="/sport/">Sport et remise en forme</a><a href="/idees-cadeaux/moins-de-25/">Moins de 25 $</a><a href="/idees-cadeaux/moins-de-50/">Moins de 50 $</a></p>'
                      + seo_pages.liens_accueil(sys.modules[__name__]) +
                      '<h2>Voir tous les deals par thème</h2><p class="more">' + "".join(f'<a href="/{sl}/">{e(n)}</a>' for sl, n in NAV if sl and sl not in ("vendredi-fou",)) + '</p>')
         write(slug, page(slug, title, h1, intro, items, extra, after, [] if slug == "" else STORE_CAT.get(slug, []))); urls.append(slug)
@@ -1804,7 +1732,8 @@ def main():
                  + '<h2>Les autres guides</h2><p class="more">' + "".join(f'<a href="/idees-cadeaux/{x[0]}/">{e(x[2])}</a>' for x in GUIDES if x[0] != g) + '</p><h2>Les rabais du moment pour ce guide</h2>')
         items = order([d for d in DEALS if d["cat"] not in ("livres", "medias") and f(d)])
         if g in GUIDE_PRIX: extra = rfd_prix_block(*GUIDE_PRIX[g]) + extra
-        write(slug, page(slug, title, h1, intro, items, extra, "", brands)); urls.append(slug)
+        shown = set(re.findall('data-asin="([^"]+)"',extra))
+        write(slug, page(slug, title, h1, intro, [d for d in items if d.get("asin") not in shown], extra, "", brands)); urls.append(slug)
     _je = jouets_extra()
     _pj = page("jouets", "Rabais jouets pour tous les âges sur Amazon.ca | Rabais Flash QC", "Jouets en rabais, pour tous les âges",
                "LEGO, Hot Wheels, Playmobil, casse-tête, jeux de société : les vrais rabais jouets d'Amazon.ca, du bébé à l'ado. Choisis l'âge et fonce. Tu veux autre chose? Les thèmes sont juste en dessous.", [], _je, "", [])

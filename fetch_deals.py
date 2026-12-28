@@ -6,6 +6,7 @@ AMZ_CLIENT_SECRET (Secrets GitHub). Ne touche pas aux deals ajoutés à la main 
 seuls les deals marqués "source": "api" sont remplacés à chaque passage.
 """
 from catalogue import classify
+from sport import queries as sport_queries
 import json, os, sys, time, datetime, pathlib, urllib.request, urllib.error
 
 ROOT = pathlib.Path(__file__).parent
@@ -96,7 +97,9 @@ def _extra():
 def searches(month):
     vus, out = set(), []
     complet = os.environ.get("AMZ_COMPLET") == "1"
-    for s in BASE + SEASON.get(month, []) + (_extra() if complet else []):
+    sports = [("volume", "plein-air", k, 20, "") for k in sport_queries(complet)] if complet or month in (12, 1, 2) else []
+    seasonal = [] if month == 12 and datetime.date.today().day > 25 else SEASON.get(month, [])
+    for s in BASE + seasonal + sports + (_extra() if complet else []):
         cle = (s[2].lower(), s[5] if len(s) > 5 else "kw", s[6] if len(s) > 6 else "")
         if cle not in vus:
             vus.add(cle); out.append(s)
