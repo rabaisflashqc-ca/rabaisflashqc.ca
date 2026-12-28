@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28T17:44-04:00",
+ "date": "2026-12-28T19:58-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -9,84 +9,84 @@
     "2026-12-22T05:51:19+00:00"
    ],
    [
-    "2026-12-28T16:17:09+00:00",
-    "2026-12-28T18:49:39+00:00"
+    "2026-12-28T18:49:39+00:00",
+    "2026-12-28T23:14:48+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   43,
-   23,
+   22,
+   22,
    [
     "2026-12-22T03:54:56+00:00",
     "2026-12-22T05:00:34+00:00"
    ],
    [
-    "2026-12-28T15:58:21+00:00",
-    "2026-12-28T16:17:09+00:00"
+    "2026-12-28T12:42:24+00:00",
+    "2026-12-28T14:11:14+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
    16,
    [
-    "2026-12-24T03:16:50+00:00",
-    "2026-12-24T14:37:30+00:00"
+    "2026-12-24T14:37:30+00:00",
+    "2026-12-24T15:05:28+00:00"
    ],
    [
-    "2026-12-28T16:17:09+00:00",
-    "2026-12-28T18:49:39+00:00"
+    "2026-12-28T18:49:39+00:00",
+    "2026-12-28T23:14:48+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   30,
+   29,
    [
-    "2026-12-18T13:21:04+00:00",
-    "2026-12-18T14:41:07+00:00"
+    "2026-12-18T14:41:07+00:00",
+    "2026-12-18T16:37:48+00:00"
    ],
    [
-    "2026-12-24T02:04:21+00:00",
-    "2026-12-24T02:58:59+00:00"
+    "2026-12-24T02:58:59+00:00",
+    "2026-12-24T03:16:50+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-14T13:12:58+00:00",
-    "2026-12-14T14:45:50+00:00"
+    "2026-12-14T14:45:50+00:00",
+    "2026-12-14T17:25:06+00:00"
    ],
    [
-    "2026-12-17T18:23:12+00:00",
-    "2026-12-17T18:31:17+00:00"
+    "2026-12-17T18:31:17+00:00",
+    "2026-12-18T13:21:04+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-09T03:11:33+00:00",
-    "2026-12-09T14:15:44+00:00"
+    "2026-12-09T14:15:44+00:00",
+    "2026-12-09T14:24:43+00:00"
    ],
    [
-    "2026-12-14T12:39:34+00:00",
-    "2026-12-14T13:08:59+00:00"
+    "2026-12-14T13:08:59+00:00",
+    "2026-12-14T13:12:58+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-02T12:18:23+00:00",
-    "2026-12-02T15:18:13+00:00"
+    "2026-12-02T15:18:13+00:00",
+    "2026-12-02T15:29:09+00:00"
    ],
    [
-    "2026-12-08T19:25:47+00:00",
-    "2026-12-08T21:51:21+00:00"
+    "2026-12-08T21:51:21+00:00",
+    "2026-12-09T03:11:33+00:00"
    ]
   ],
   "avant_filtre_date": 134,
-  "apres_filtre_date": 42
+  "apres_filtre_date": 43
  },
  "items": [
   {
@@ -144,6 +144,24 @@
    "img": "/img/p/B0GPM6DT3Y.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-free-kindle-books-2838155/",
+   "title": "Free Kindle Books",
+   "price": null,
+   "was": null,
+   "votes": 30,
+   "posts": 7,
+   "time": "2026-12-27T04:04:19+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-free-kindle-books-2838155/",
+   "asin": "B0D9L1855D",
+   "pct": null,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0D9L1855D?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": null
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-ps5-elden-ring-29-96-2837679/",
    "title": "(PS5) Elden Ring - $29.96",
    "price": 29.96,
@@ -162,22 +180,22 @@
    "img": "/img/p/B09743F8P6.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-free-kindle-books-2838155/",
-   "title": "Free Kindle Books",
-   "price": null,
-   "was": null,
-   "votes": 29,
-   "posts": 7,
-   "time": "2026-12-27T04:04:19+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-free-kindle-books-2838155/",
-   "asin": "B0D9L1855D",
-   "pct": null,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0D9L1855D?tag=coupdecoeurqc-20",
+   "url": "https://forums.redflagdeals.com/amazon-ca-jamieson-ultra-strength-omega-3-900-mg-75-count-more-14-89-26-off-2837831/",
+   "title": "Jamieson Ultra-Strength Omega-3 900 mg, 75 Count + MORE- $14.89 (26% off)",
+   "price": 14.89,
+   "was": 20.12,
+   "votes": 24,
+   "posts": 8,
+   "time": "2026-12-24T15:05:28+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-jamieson-ultra-strength-omega-3-900-mg-75-count-more-14-89-26-off-2837831/",
+   "asin": "B0D2G4VZB9",
+   "pct": 26,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0D2G4VZB9?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": null
+   "img": "/img/p/B0D2G4VZB9.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-monopoly-deal-card-game-6-36-lightning-deal-2838221/",
@@ -198,24 +216,6 @@
    "img": "/img/p/B0CFZFXSL5.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-jamieson-ultra-strength-omega-3-900-mg-75-count-more-14-89-26-off-2837831/",
-   "title": "Jamieson Ultra-Strength Omega-3 900 mg, 75 Count + MORE- $14.89 (26% off)",
-   "price": 14.89,
-   "was": 20.12,
-   "votes": 23,
-   "posts": 7,
-   "time": "2026-12-24T15:05:28+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-jamieson-ultra-strength-omega-3-900-mg-75-count-more-14-89-26-off-2837831/",
-   "asin": "B0D2G4VZB9",
-   "pct": 26,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0D2G4VZB9?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0D2G4VZB9.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-30-cuisinart-14-pre-seasoned-flat-bottom-carbon-steel-wok-pan-2837634/",
    "title": "$30 Cuisinart 14\" Pre-Seasoned flat bottom Carbon Steel Wok Pan",
    "price": 30.0,
@@ -234,6 +234,24 @@
    "img": "/img/p/B0DBJTB4P6.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-operation-electronic-board-game-all-one-carrying-case-hasbro-games-9-97-2838290/",
+   "title": "Operation Electronic Board Game with All-in-One Carrying Case (Hasbro Games) $9.97",
+   "price": 9.97,
+   "was": 24.98,
+   "votes": 17,
+   "posts": 7,
+   "time": "2026-12-28T18:49:39+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-operation-electronic-board-game-all-one-carrying-case-hasbro-games-9-97-2838290/",
+   "asin": "B0CFZQFD3T",
+   "pct": 60,
+   "cat": "enfants",
+   "link": "https://www.amazon.ca/dp/B0CFZQFD3T?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0CFZQFD3T.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-tapo-smart-door-lock-dl100-69-99-2837795/",
    "title": "Tapo Smart Door Lock DL100 $69.99",
    "price": 69.99,
@@ -250,24 +268,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0F5BH3HDV.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-operation-electronic-board-game-all-one-carrying-case-hasbro-games-9-97-2838290/",
-   "title": "Operation Electronic Board Game with All-in-One Carrying Case (Hasbro Games) $9.97",
-   "price": 9.97,
-   "was": 24.98,
-   "votes": 13,
-   "posts": 3,
-   "time": "2026-12-28T18:49:39+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-operation-electronic-board-game-all-one-carrying-case-hasbro-games-9-97-2838290/",
-   "asin": "B0CFZQFD3T",
-   "pct": 60,
-   "cat": "enfants",
-   "link": "https://www.amazon.ca/dp/B0CFZQFD3T?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0CFZQFD3T.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-monopoly-super-mario-galaxy-movie-edition-19-00-37-off-2837642/",
@@ -490,7 +490,7 @@
    "title": "iSpring F19K75 NSF Certified 2-Year Replacement Filter Set for 6-Stage Reverse Osmosis Systems",
    "price": 149.99,
    "was": 208.0,
-   "votes": 7,
+   "votes": 6,
    "posts": 6,
    "time": "2026-12-28T15:48:02+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-ispring-f19k75-nsf-certified-2-year-replacement-filter-set-6-stage-reverse-osmosis-systems-2838272/",
@@ -574,6 +574,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B000X4J2H0.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-amazon-ca-blink-outdoor-xr-wireless-security-system-4-cameras-144-99-489-99-70-off-2838273/",
+   "title": "[Amazon.ca] Blink Outdoor XR+ Wireless Security System (4 Cameras) - $144.99 (was $489.99, 70% off)",
+   "price": 144.99,
+   "was": 489.99,
+   "votes": 3,
+   "posts": 1,
+   "time": "2026-12-28T15:58:21+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-ca-blink-outdoor-xr-wireless-security-system-4-cameras-144-99-489-99-70-off-2838273/",
+   "asin": "B0GGDN4CYC",
+   "pct": 70,
+   "cat": "plein-air",
+   "link": "https://www.amazon.ca/dp/B0GGDN4CYC?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": null
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-thrive-reusable-ice-packs-4-pack-11-99-40-2837832/",
@@ -666,24 +684,6 @@
    "img": "/img/p/B0GQ33SWXZ.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-amazon-ca-blink-outdoor-xr-wireless-security-system-4-cameras-144-99-489-99-70-off-2838273/",
-   "title": "[Amazon.ca] Blink Outdoor XR+ Wireless Security System (4 Cameras) - $144.99 (was $489.99, 70% off)",
-   "price": 144.99,
-   "was": 489.99,
-   "votes": 1,
-   "posts": 0,
-   "time": "2026-12-28T15:58:21+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-ca-blink-outdoor-xr-wireless-security-system-4-cameras-144-99-489-99-70-off-2838273/",
-   "asin": "B0GGDN4CYC",
-   "pct": 70,
-   "cat": "plein-air",
-   "link": "https://www.amazon.ca/dp/B0GGDN4CYC?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": null
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-oral-b-io-kids-rechargeable-electric-powered-toothbrush-46-94-48-off-2837681/",
    "title": "Oral-B iO Kids Rechargeable Electric Powered Toothbrush - $46.94 (48% off)",
    "price": 46.94,
@@ -756,22 +756,40 @@
    "img": "/img/p/B0F1P4RZMK.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-ugreen-finetrack-2-tracker-tag-ios-13-85-2838259/",
-   "title": "UGREEN FineTrack 2 Tracker Tag for iOS - $13.85",
-   "price": 13.85,
-   "was": null,
+   "url": "https://forums.redflagdeals.com/amazon-ca-hole-punch-30-sheet-capacity-semi-adjustable-2-3-holes-2838275/",
+   "title": "Hole Punch, 30 Sheet Capacity, semi-adjustable (2 or 3 holes)",
+   "price": 20.74,
+   "was": 30.56,
    "votes": 0,
-   "posts": 8,
-   "time": "2026-12-28T12:42:24+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-ugreen-finetrack-2-tracker-tag-ios-13-85-2838259/",
-   "asin": "B0FRLWSGPW",
-   "pct": null,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0FRLWSGPW?tag=coupdecoeurqc-20",
+   "posts": 3,
+   "time": "2026-12-28T16:17:09+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-hole-punch-30-sheet-capacity-semi-adjustable-2-3-holes-2838275/",
+   "asin": "B08DT7Y6C7",
+   "pct": 32,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B08DT7Y6C7?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B0FRLWSGPW.jpg"
+   "img": "/img/p/B08DT7Y6C7.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-jamieson-vitamin-c-1000mg-timed-release-100ct-6-89-w-s-s-2838314/",
+   "title": "Jamieson Vitamin C 1000mg Timed Release 100ct $6.89 w S&S",
+   "price": 6.89,
+   "was": 13.51,
+   "votes": 0,
+   "posts": 0,
+   "time": "2026-12-28T23:14:48+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-jamieson-vitamin-c-1000mg-timed-release-100ct-6-89-w-s-s-2838314/",
+   "asin": "B003M5FPY6",
+   "pct": 49,
+   "cat": "beaute",
+   "link": "https://www.amazon.ca/dp/B003M5FPY6?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B003M5FPY6.jpg"
   }
  ]
 }
