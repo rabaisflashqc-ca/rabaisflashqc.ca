@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29T00:13-04:00",
+ "date": "2026-12-29T00:38-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -576,6 +576,24 @@
    "img": "/img/p/B0BLRMCM9Y.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-acer-aspire-14-ai-core-ultra-5-226v-16gb-1tb-916-2838331/",
+   "title": "Acer Aspire 14 AI - Core Ultra 5 226V - 16gb/1Tb - $916",
+   "price": 916.0,
+   "was": 1200.0,
+   "votes": 4,
+   "posts": 5,
+   "time": "2026-12-29T01:18:05+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-acer-aspire-14-ai-core-ultra-5-226v-16gb-1tb-916-2838331/",
+   "asin": "B0FGJ14KRX",
+   "pct": 24,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0FGJ14KRX?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FGJ14KRX.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-knipex-cobra-plier-250mm-10-2837785/",
    "title": "Knipex Cobra Plier 250mm (10\")",
    "price": 44.95,
@@ -648,24 +666,6 @@
    "img": "/img/p/B0FXBS5FWY.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-acer-aspire-14-ai-core-ultra-5-226v-16gb-1tb-916-2838331/",
-   "title": "Acer Aspire 14 AI - Core Ultra 5 226V - 16gb/1Tb - $916",
-   "price": 916.0,
-   "was": 1200.0,
-   "votes": 2,
-   "posts": 5,
-   "time": "2026-12-29T01:18:05+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-acer-aspire-14-ai-core-ultra-5-226v-16gb-1tb-916-2838331/",
-   "asin": "B0FGJ14KRX",
-   "pct": 24,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0FGJ14KRX?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FGJ14KRX.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-philips-google-tv-50-4k-gaming-uhd-144hz-google-tv-hdr10-50pug7674-f6-sale-449-549-2837620/",
    "title": "Philips Google TV 50\" 4K Gaming UHD 144Hz, Google TV, HDR10 (50PUG7674/F6) on sale $449($549)",
    "price": 449.0,
@@ -718,6 +718,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0GQ33SWXZ.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-oral-b-professional-clean-5000-x-electric-toothbrush-twin-pack-95-99-plus-blue-reward-points-2838336/",
+   "title": "Oral-B Professional Clean 5000 X Electric Toothbrush Twin Pack $95.99 plus Blue Reward Points",
+   "price": 95.99,
+   "was": null,
+   "votes": 1,
+   "posts": 4,
+   "time": "2026-12-29T03:04:23+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-oral-b-professional-clean-5000-x-electric-toothbrush-twin-pack-95-99-plus-blue-reward-points-2838336/",
+   "asin": "B0B917QFPD",
+   "pct": null,
+   "cat": "beaute",
+   "link": "https://www.amazon.ca/dp/B0B917QFPD?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0B917QFPD.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-oral-b-io-kids-rechargeable-electric-powered-toothbrush-46-94-48-off-2837681/",
@@ -808,24 +826,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B08DT7Y6C7.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-oral-b-professional-clean-5000-x-electric-toothbrush-twin-pack-95-99-plus-blue-reward-points-2838336/",
-   "title": "Oral-B Professional Clean 5000 X Electric Toothbrush Twin Pack $95.99 plus Blue Reward Points",
-   "price": 95.99,
-   "was": null,
-   "votes": 0,
-   "posts": 3,
-   "time": "2026-12-29T03:04:23+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-oral-b-professional-clean-5000-x-electric-toothbrush-twin-pack-95-99-plus-blue-reward-points-2838336/",
-   "asin": "B0B917QFPD",
-   "pct": null,
-   "cat": "beaute",
-   "link": "https://www.amazon.ca/dp/B0B917QFPD?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0B917QFPD.jpg"
   }
  ]
 }
