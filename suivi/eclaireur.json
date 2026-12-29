@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28T19:58-04:00",
+ "date": "2026-12-28T20:38-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -14,23 +14,23 @@
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   22,
+   42,
    22,
    [
     "2026-12-22T03:54:56+00:00",
     "2026-12-22T05:00:34+00:00"
    ],
    [
-    "2026-12-28T12:42:24+00:00",
-    "2026-12-28T14:11:14+00:00"
+    "2026-12-28T16:17:09+00:00",
+    "2026-12-28T23:14:48+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   16,
+   15,
    [
-    "2026-12-24T14:37:30+00:00",
-    "2026-12-24T15:05:28+00:00"
+    "2026-12-24T03:16:50+00:00",
+    "2026-12-24T14:37:30+00:00"
    ],
    [
     "2026-12-28T18:49:39+00:00",
@@ -39,54 +39,54 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   29,
+   31,
    [
-    "2026-12-18T14:41:07+00:00",
-    "2026-12-18T16:37:48+00:00"
+    "2026-12-17T18:31:17+00:00",
+    "2026-12-18T13:21:04+00:00"
    ],
    [
-    "2026-12-24T02:58:59+00:00",
-    "2026-12-24T03:16:50+00:00"
+    "2026-12-24T02:04:21+00:00",
+    "2026-12-24T02:58:59+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-14T14:45:50+00:00",
-    "2026-12-14T17:25:06+00:00"
+    "2026-12-14T13:08:59+00:00",
+    "2026-12-14T13:12:58+00:00"
    ],
    [
-    "2026-12-17T18:31:17+00:00",
-    "2026-12-18T13:21:04+00:00"
+    "2026-12-17T17:19:33+00:00",
+    "2026-12-17T18:23:12+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-09T14:15:44+00:00",
-    "2026-12-09T14:24:43+00:00"
+    "2026-12-08T21:51:21+00:00",
+    "2026-12-09T03:11:33+00:00"
    ],
    [
-    "2026-12-14T13:08:59+00:00",
-    "2026-12-14T13:12:58+00:00"
+    "2026-12-14T02:52:01+00:00",
+    "2026-12-14T12:39:34+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-02T15:18:13+00:00",
-    "2026-12-02T15:29:09+00:00"
+    "2026-12-02T05:48:45+00:00",
+    "2026-12-02T12:18:23+00:00"
    ],
    [
-    "2026-12-08T21:51:21+00:00",
-    "2026-12-09T03:11:33+00:00"
+    "2026-12-08T18:55:41+00:00",
+    "2026-12-08T19:25:47+00:00"
    ]
   ],
   "avant_filtre_date": 134,
-  "apres_filtre_date": 43
+  "apres_filtre_date": 42
  },
  "items": [
   {
@@ -112,7 +112,7 @@
    "title": "38\" Medieval Sword - $111.01 - 365 day low",
    "price": 111.01,
    "was": 158.59,
-   "votes": 53,
+   "votes": 54,
    "posts": 69,
    "time": "2026-12-24T21:21:26+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-38-medieval-sword-111-01-365-day-low-2837871/",
@@ -238,7 +238,7 @@
    "title": "Operation Electronic Board Game with All-in-One Carrying Case (Hasbro Games) $9.97",
    "price": 9.97,
    "was": 24.98,
-   "votes": 17,
+   "votes": 18,
    "posts": 7,
    "time": "2026-12-28T18:49:39+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-operation-electronic-board-game-all-one-carrying-case-hasbro-games-9-97-2838290/",
@@ -268,6 +268,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0F5BH3HDV.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-listerine-antiseptic-mouthwash-1l-many-flavours-sale-5-47-25-off-2838183/",
+   "title": "Listerine Antiseptic Mouthwash 1L (Many flavours on sale) - $5.47 (25% off)",
+   "price": 5.47,
+   "was": 7.29,
+   "votes": 12,
+   "posts": 6,
+   "time": "2026-12-27T14:51:12+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-listerine-antiseptic-mouthwash-1l-many-flavours-sale-5-47-25-off-2838183/",
+   "asin": "B0H7Z2LFLL",
+   "pct": 25,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0H7Z2LFLL?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0H7Z2LFLL.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-monopoly-super-mario-galaxy-movie-edition-19-00-37-off-2837642/",
@@ -322,24 +340,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B01AFU1JU4.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-listerine-antiseptic-mouthwash-1l-many-flavours-sale-5-47-25-off-2838183/",
-   "title": "Listerine Antiseptic Mouthwash 1L (Many flavours on sale) - $5.47 (25% off)",
-   "price": 5.47,
-   "was": 7.29,
-   "votes": 11,
-   "posts": 6,
-   "time": "2026-12-27T14:51:12+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-listerine-antiseptic-mouthwash-1l-many-flavours-sale-5-47-25-off-2838183/",
-   "asin": "B0H7Z2LFLL",
-   "pct": 25,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0H7Z2LFLL?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0H7Z2LFLL.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-adidas-moves-him-giftset-eau-de-toilette-50ml-body-fragrance-9-99-50-off-2838057/",
@@ -558,6 +558,24 @@
    "img": "/img/p/B0BLRMCM9Y.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-amazon-ca-blink-outdoor-xr-wireless-security-system-4-cameras-144-99-489-99-70-off-2838273/",
+   "title": "[Amazon.ca] Blink Outdoor XR+ Wireless Security System (4 Cameras) - $144.99 (was $489.99, 70% off)",
+   "price": 144.99,
+   "was": 489.99,
+   "votes": 4,
+   "posts": 1,
+   "time": "2026-12-28T15:58:21+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-ca-blink-outdoor-xr-wireless-security-system-4-cameras-144-99-489-99-70-off-2838273/",
+   "asin": "B0GGDN4CYC",
+   "pct": 70,
+   "cat": "plein-air",
+   "link": "https://www.amazon.ca/dp/B0GGDN4CYC?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": null
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-knipex-cobra-plier-250mm-10-2837785/",
    "title": "Knipex Cobra Plier 250mm (10\")",
    "price": 44.95,
@@ -574,24 +592,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B000X4J2H0.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-amazon-ca-blink-outdoor-xr-wireless-security-system-4-cameras-144-99-489-99-70-off-2838273/",
-   "title": "[Amazon.ca] Blink Outdoor XR+ Wireless Security System (4 Cameras) - $144.99 (was $489.99, 70% off)",
-   "price": 144.99,
-   "was": 489.99,
-   "votes": 3,
-   "posts": 1,
-   "time": "2026-12-28T15:58:21+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-ca-blink-outdoor-xr-wireless-security-system-4-cameras-144-99-489-99-70-off-2838273/",
-   "asin": "B0GGDN4CYC",
-   "pct": 70,
-   "cat": "plein-air",
-   "link": "https://www.amazon.ca/dp/B0GGDN4CYC?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": null
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-thrive-reusable-ice-packs-4-pack-11-99-40-2837832/",
