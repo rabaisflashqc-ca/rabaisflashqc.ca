@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-29T02:37+00:00",
+ "genere": "2026-12-29T03:08+00:00",
  "produits": [
   {
    "asin": "B00NVAWTLY",
@@ -80,6 +80,11 @@
    "asin": "B0GLSK2LRC",
    "titre": "Conair Conair InfinitiPRO 1 1/4\" Curl Secret Auto Curling Iron, Dual Voltage, Blue | 3 curl directions, Medium to Lon",
    "prix_affiche": 62.99
+  },
+  {
+   "asin": "B0DPJHBY4H",
+   "titre": "UGG W TASMAN II",
+   "prix_affiche": 99.99
   },
   {
    "asin": "B0FJSNWNLW",
@@ -207,11 +212,6 @@
    "prix_affiche": 72.06
   },
   {
-   "asin": "B0DPJHBY4H",
-   "titre": "UGG W TASMAN II",
-   "prix_affiche": 109.09
-  },
-  {
    "asin": "B0GFPP3378",
    "titre": "Vaseline Vaseline Lip Therapy Sugar Plum Pink Tubes 2x10g",
    "prix_affiche": 8.24
@@ -257,19 +257,14 @@
    "prix_affiche": 89.99
   },
   {
-   "asin": "B0CNC4F4FP",
-   "titre": "THE NORTH FACE THE NORTH FACE Men's Antora Jacket (S&B), TNF Black-NPF, L | Waterproof & Windproof, Adjustable Hood & Hem, Al",
-   "prix_affiche": 104.98
-  },
-  {
    "asin": "B0DJYXCJ36",
    "titre": "Columbia Columbia Men's Marquam Peak Fusion Ii Parka, Black, Medium",
    "prix_affiche": 224.99
   },
   {
-   "asin": "B0CLQWMDTN",
-   "titre": "Columbia Columbia Men's Powder Lite Ii Hooded Jacket, Collegiate Navy, Medium",
-   "prix_affiche": 134.99
+   "asin": "B0CNC4F4FP",
+   "titre": "THE NORTH FACE THE NORTH FACE Men's Antora Jacket (S&B), TNF Black-NPF, L | Waterproof & Windproof, Adjustable Hood & Hem, Al",
+   "prix_affiche": 104.98
   },
   {
    "asin": "B0HDVVDGZW",
@@ -472,14 +467,9 @@
    "prix_affiche": 17.59
   },
   {
-   "asin": "B0D9S3XNNK",
-   "titre": "bebealy bebealy Genuine Suede Mini Snow Boots for women, Fuzzy Lined Ankle Boots | Warm Winter Boots with Cushioned, L",
-   "prix_affiche": 55.99
-  },
-  {
-   "asin": "B0DNWC2PXY",
-   "titre": "Sorel Sorel Women's Whitney III Mid Waterproof | Snow Boots",
-   "prix_affiche": 127.98
+   "asin": "B0B5FLLSJ8",
+   "titre": "UGG UGG Women's Goldenstar Clog Sneaker, Black, 8",
+   "prix_affiche": 131.99
   },
   {
    "asin": "B0DNWB97F9",
@@ -515,11 +505,6 @@
    "asin": "B01N6HXS8L",
    "titre": "Neutrogena Neutrogena Rapid Clear Stubborn Acne Spot Gel – 5% Benzoyl Peroxide, 28g | Maximum Strength 5% Benzoyl peroxid",
    "prix_affiche": 9.87
-  },
-  {
-   "asin": "B0DY11V1TV",
-   "titre": "MEDIHEAL MEDIHEAL Collagen Essential Face Sheet Mask, Skin Firming (10ea) | with Peptide, Ceramide for Skin Nourishment",
-   "prix_affiche": 22.85
   },
   {
    "asin": "B01M72UU6B",
@@ -752,11 +737,6 @@
    "prix_affiche": 94.49
   },
   {
-   "asin": "B0D712DKKD",
-   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Black & Gold | By Breville. Stylish compact one-tou",
-   "prix_affiche": 93.99
-  },
-  {
    "asin": "B0D6SX8VLQ",
    "titre": "Amazon Amazon Echo Dot Max (newest model), Alexa speaker with room-filling sound and nearly 2x bass, Great for living",
    "prix_affiche": 84.99
@@ -902,11 +882,6 @@
    "prix_affiche": 149.99
   },
   {
-   "asin": "B0H6R4N7H3",
-   "titre": "MERACH Merach V33 Pro Vibration Plate Exercise Machine with Touchscreen 150W Motor | Resistance Bands, Bluetooth, Vib",
-   "prix_affiche": 99.99
-  },
-  {
    "asin": "B0FML4FZSF",
    "titre": "Oral-B Oral-B iO Series 9 Rechargeable Electric Toothbrush (Limited Ultimate Clean), Signature with 3D Teeth Tracking",
    "prix_affiche": 299.99
@@ -952,12 +927,12 @@
    "prix_affiche": 169.99
   },
   {
-   "asin": "B0DPKRC84P",
-   "titre": "Anker Anker Nano 45W USB C Charger Block with Cable, Fast Phone Charger | Includes 6FT USB-C Cable and Foldable Plug",
-   "prix_affiche": 29.99
+   "asin": "B0CG82GX6S",
+   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Charcoal + Evolux Smart B",
+   "prix_affiche": 94.98
   },
   {
-   "asin": "B0DZ6RWT1W",
+   "asin": "B0DPKRC84P",
    "titre": "Anker Anker Nano 45W USB C Charger Block with Cable, Fast Phone Charger | Includes 6FT USB-C Cable and Foldable Plug",
    "prix_affiche": 29.99
   },
@@ -1022,14 +997,9 @@
    "prix_affiche": 69.99
   },
   {
-   "asin": "B0HD92WV1L",
-   "titre": "Shark Shark® PowerDetect Speed™ Cordless Vacuum, 60-Minute Runtime, IA1241C | PowerDetect Intelligence senses dirt &",
-   "prix_affiche": 349.99
-  },
-  {
-   "asin": "B0GHYH9DN9",
-   "titre": "JBL JBL Xtreme 5 - Portable Waterproof Speaker with Massive Legendary JBL Sound, Ambient Edge Lighting, and a Conv",
-   "prix_affiche": 299.98
+   "asin": "B00PQKRRXC",
+   "titre": "Lavazza Lavazza Classico Ground Coffee Blend, Medium Roast, 340g Bag - Rich Flavour with Notes of Dried Fruit",
+   "prix_affiche": 8.97
   },
   {
    "asin": "B0BS1T9J4Y",
@@ -1065,11 +1035,6 @@
    "asin": "B08TT4YHG1",
    "titre": "Shark Shark Navigator Lift-Away Vacuum, Self-Cleaning, HEPA, Teal, ZU503AMZ | Self-Cleaning brushroll for pet Hair,",
    "prix_affiche": 229.99
-  },
-  {
-   "asin": "B0GZ2HX911",
-   "titre": "COPINK 50000mAh Power Bank, 95W Fast-Charging Portable Charger, 4 Built-in Cables | 50000mAh, 95W Fast Charge, Digita",
-   "prix_affiche": 52.96
   },
   {
    "asin": "B00NAU3X38",
@@ -1132,6 +1097,11 @@
    "prix_affiche": 19.99
   },
   {
+   "asin": "B0F43Z2PGP",
+   "titre": "BYAWAY BYAWAY High Impact Sports Bra for Women - Criss-Cross Back, Molded Cups, Hook and Eye Closure - High Support R",
+   "prix_affiche": 19.99
+  },
+  {
    "asin": "B0G7LK1YSB",
    "titre": "Playmobil PLAYMOBIL Offroad Buggy",
    "prix_affiche": 17.0
@@ -1145,11 +1115,6 @@
    "asin": "B089KN8G5D",
    "titre": "Keurig Keurig K-Slim Single Serve K-Cup Pod Coffee Maker, Featuring Simple Push Button Controls And MultiStream Techn",
    "prix_affiche": 94.98
-  },
-  {
-   "asin": "B0F75LXJ2Q",
-   "titre": "Amazon Amazon Ember 32\" 2-Series with Fire TV (newest model), HD smart TV with Alexa Remote, fast streaming, Dolby Au",
-   "prix_affiche": 169.99
   },
   {
    "asin": "B0CF56WHV4",
@@ -1202,19 +1167,9 @@
    "prix_affiche": 35.0
   },
   {
-   "asin": "B06XTJ76X2",
-   "titre": "Melissa & Doug Melissa & Doug Wooden Beauty Salon Play Set, 18-Piece Vanity with Pretend Play Toys, Makeup, Mirror, Accessori",
-   "prix_affiche": 63.88
-  },
-  {
    "asin": "B00CMM6L9S",
    "titre": "Crayola Crayola 10 59ml Paint Jars Assorted Classic Colours Arts & Crafts",
    "prix_affiche": 6.27
-  },
-  {
-   "asin": "B0HTBVJZ1M",
-   "titre": "Koepluoo Replacement Stick Remote Control Compatible with All TV FireStick 4K/Lite/4K Max/TV Cube, Fire Remote for Insi",
-   "prix_affiche": 13.99
   },
   {
    "asin": "B0DFCH3C4W",
@@ -1295,6 +1250,11 @@
    "asin": "B0H1YB7K3Q",
    "titre": "Shark Shark® PowerLite Cordless Stick Vacuum, BU1621C | Lightweight, Powerful Suction, FloorDetect, Self-Cleaning Br",
    "prix_affiche": 249.99
+  },
+  {
+   "asin": "B0H6R4N7H3",
+   "titre": "MERACH Merach V33 Pro Vibration Plate Exercise Machine with Touchscreen 150W Motor | Resistance Bands, Bluetooth, Vib",
+   "prix_affiche": 119.99
   },
   {
    "asin": "B0CGY3FHDR",
@@ -1410,11 +1370,6 @@
    "asin": "B0HFNDYY86",
    "titre": "Zemmio 90Mins Cordless Vacuum Cleaner,650W 65KPa Powerful Stick Vacuum Cleaner with 3 Suction Modes,Smart Display,Ant",
    "prix_affiche": 199.99
-  },
-  {
-   "asin": "B09D14YFR9",
-   "titre": "ZUOLACO Dot 4th Generation Table Holder, ZUOLACO Desktop Stand Mount for Dot 4th Gen, Base Bracket with Light Guide, D",
-   "prix_affiche": 22.99
   },
   {
    "asin": "B00NAU47MO",
@@ -1555,6 +1510,11 @@
    "asin": "B0FMS7YJFM",
    "titre": "LEGO LEGO Creator 3 in 1 Wild Animals: Colorful Hummingbird 31384 | Building Toys for Girls & Boys, Ages 8+, 3 Buil",
    "prix_affiche": 30.38
+  },
+  {
+   "asin": "B088B4SN1C",
+   "titre": "Hasbro Nerf Elite 2.0 50-Dart Refill Pack - 50 Official Nerf Elite 2.0 Foam Darts - Compatible with All Nerf Blasters",
+   "prix_affiche": 12.97
   },
   {
    "asin": "B00NAU59HQ",
@@ -1735,11 +1695,6 @@
    "asin": "B09F9XMRG5",
    "titre": "Ransom Notes Ransom Notes - The Ridiculous Word Magnet Party Game, 3+ Players | Easy to Learn in 1 Minute for Hilarious Gam",
    "prix_affiche": 39.5
-  },
-  {
-   "asin": "B0H6C5PWZN",
-   "titre": "Nerf Nerf Rebel Ops Doom Cannon Blaster, 60 Nerf Darts & 5 Supershells",
-   "prix_affiche": 39.99
   },
   {
    "asin": "B01M9A7Z5G",
@@ -1962,6 +1917,76 @@
    "prix_affiche": 13.98
   },
   {
+   "asin": "B0CLQWMDTN",
+   "titre": "Columbia Columbia Men's Powder Lite Ii Hooded Jacket, Collegiate Navy, Medium",
+   "prix_affiche": 134.99
+  },
+  {
+   "asin": "B0D9S3XNNK",
+   "titre": "bebealy bebealy Genuine Suede Mini Snow Boots for women, Fuzzy Lined Ankle Boots | Warm Winter Boots with Cushioned, L",
+   "prix_affiche": 55.99
+  },
+  {
+   "asin": "B0DNWC2PXY",
+   "titre": "Sorel Sorel Women's Whitney III Mid Waterproof | Snow Boots",
+   "prix_affiche": 127.98
+  },
+  {
+   "asin": "B0DY11V1TV",
+   "titre": "MEDIHEAL MEDIHEAL Collagen Essential Face Sheet Mask, Skin Firming (10ea) | with Peptide, Ceramide for Skin Nourishment",
+   "prix_affiche": 22.85
+  },
+  {
+   "asin": "B0D712DKKD",
+   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Black & Gold | By Breville. Stylish compact one-tou",
+   "prix_affiche": 93.99
+  },
+  {
+   "asin": "B0DZ6RWT1W",
+   "titre": "Anker Anker Nano 45W USB C Charger Block with Cable, Fast Phone Charger | Includes 6FT USB-C Cable and Foldable Plug",
+   "prix_affiche": 29.99
+  },
+  {
+   "asin": "B0HD92WV1L",
+   "titre": "Shark Shark® PowerDetect Speed™ Cordless Vacuum, 60-Minute Runtime, IA1241C | PowerDetect Intelligence senses dirt &",
+   "prix_affiche": 349.99
+  },
+  {
+   "asin": "B0GHYH9DN9",
+   "titre": "JBL JBL Xtreme 5 - Portable Waterproof Speaker with Massive Legendary JBL Sound, Ambient Edge Lighting, and a Conv",
+   "prix_affiche": 299.98
+  },
+  {
+   "asin": "B0GZ2HX911",
+   "titre": "COPINK 50000mAh Power Bank, 95W Fast-Charging Portable Charger, 4 Built-in Cables | 50000mAh, 95W Fast Charge, Digita",
+   "prix_affiche": 52.96
+  },
+  {
+   "asin": "B0F75LXJ2Q",
+   "titre": "Amazon Amazon Ember 32\" 2-Series with Fire TV (newest model), HD smart TV with Alexa Remote, fast streaming, Dolby Au",
+   "prix_affiche": 169.99
+  },
+  {
+   "asin": "B06XTJ76X2",
+   "titre": "Melissa & Doug Melissa & Doug Wooden Beauty Salon Play Set, 18-Piece Vanity with Pretend Play Toys, Makeup, Mirror, Accessori",
+   "prix_affiche": 63.88
+  },
+  {
+   "asin": "B0HTBVJZ1M",
+   "titre": "Koepluoo Replacement Stick Remote Control Compatible with All TV FireStick 4K/Lite/4K Max/TV Cube, Fire Remote for Insi",
+   "prix_affiche": 13.99
+  },
+  {
+   "asin": "B09D14YFR9",
+   "titre": "ZUOLACO Dot 4th Generation Table Holder, ZUOLACO Desktop Stand Mount for Dot 4th Gen, Base Bracket with Light Guide, D",
+   "prix_affiche": 22.99
+  },
+  {
+   "asin": "B0H6C5PWZN",
+   "titre": "Nerf Nerf Rebel Ops Doom Cannon Blaster, 60 Nerf Darts & 5 Supershells",
+   "prix_affiche": 39.99
+  },
+  {
    "asin": "B00AFTTQQ0",
    "titre": "Fossil Fossil Men's FS4812 Grant Analog Display Quartz Black Watch",
    "prix_affiche": 144.93
@@ -1995,16 +2020,6 @@
    "asin": "B0D6SZKGT4",
    "titre": "Amazon Amazon Echo Dot Max (newest model), Alexa speaker with room-filling sound and nearly 2x bass, Great for living",
    "prix_affiche": 84.99
-  },
-  {
-   "asin": "B0CG82GX6S",
-   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Charcoal + Evolux Smart B",
-   "prix_affiche": 94.98
-  },
-  {
-   "asin": "B0F43Z2PGP",
-   "titre": "BYAWAY BYAWAY High Impact Sports Bra for Women - Criss-Cross Back, Molded Cups, Hook and Eye Closure - High Support R",
-   "prix_affiche": 19.99
   },
   {
    "asin": "B0G2T43599",
@@ -2165,11 +2180,6 @@
    "asin": "B0CLR9F8TF",
    "titre": "Columbia Columbia Men's Landroamer Ii Parka, Black, Large",
    "prix_affiche": 224.99
-  },
-  {
-   "asin": "B0B5FLLSJ8",
-   "titre": "UGG UGG Women's Goldenstar Clog Sneaker, Black, 8",
-   "prix_affiche": 131.99
   },
   {
    "asin": "B00B05G6H0",
@@ -2435,11 +2445,6 @@
    "asin": "B0FMS7PPHV",
    "titre": "LEGO LEGO Creator 3 in 1 Turtle with a Water Lily Flower 31377 | Building Toys for Girls & Boys, Ages 7+, 3 Buildin",
    "prix_affiche": 9.86
-  },
-  {
-   "asin": "B088B4SN1C",
-   "titre": "Hasbro Nerf Elite 2.0 50-Dart Refill Pack - 50 Official Nerf Elite 2.0 Foam Darts - Compatible with All Nerf Blasters",
-   "prix_affiche": 12.97
   },
   {
    "asin": "B0FMS6SQ4M",
@@ -10480,11 +10485,6 @@
    "asin": "B0DJWFHVFB",
    "titre": "Chicco Chicco KeyFit 30 ClearTex Infant Car Seat and Base, Rear-Facing Seat for 4-30 lbs., Includes Head and Body Sup",
    "prix_affiche": 254.99
-  },
-  {
-   "asin": "B00PQKRRXC",
-   "titre": "Lavazza Lavazza Classico Ground Coffee Blend, Medium Roast, 340g Bag - Rich Flavour with Notes of Dried Fruit",
-   "prix_affiche": 8.97
   },
   {
    "asin": "B09CQFR9T6",
