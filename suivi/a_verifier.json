@@ -1,15 +1,10 @@
 {
- "genere": "2026-12-29T16:04+00:00",
+ "genere": "2026-12-29T16:55+00:00",
  "produits": [
   {
    "asin": "B00NVAWTLY",
    "titre": "Fossil Fossil Men's Nate Quartz Stainless Steel and Leather Chronograph Watch, Color: Black, Dark Brown (Model: JR148",
    "prix_affiche": 129.67
-  },
-  {
-   "asin": "B0HF969S9R",
-   "titre": "grace & stella grace & stella Lip Balm Butter Trio, 3 Lip Balms & Moisturizers in 1 Set | 3 Flavors, Vanilla Ice Cream, Toffe",
-   "prix_affiche": 29.95
   },
   {
    "asin": "B0CC2HZ8WL",
@@ -35,6 +30,11 @@
    "asin": "B01M4MCUAF",
    "titre": "TruSkin TruSkin Vitamin C Serum For Face – Anti Aging Formula with Vitamin C, Hyaluronic Acid, Vitamin E – Brightening",
    "prix_affiche": 19.99
+  },
+  {
+   "asin": "B0FP927ZKQ",
+   "titre": "Thunaraz Thunaraz 3 Pcs Bracelets for Women 925 Sterling Silver Plated Bracelet CZ | Silver Tone Bracelet for Women Dai",
+   "prix_affiche": 13.99
   },
   {
    "asin": "B00AFTTQQ0",
@@ -152,11 +152,6 @@
    "prix_affiche": 83.99
   },
   {
-   "asin": "B0CLR8QXKW",
-   "titre": "Columbia Columbia Men's Glennaker Lake II Rain Jacket, Black/City Grey, Large",
-   "prix_affiche": 62.99
-  },
-  {
    "asin": "B0765J9WVH",
    "titre": "Samsonite Samsonite Baseboost Spinner Large Exp., Model Number - 79202-1041, Black",
    "prix_affiche": 184.95
@@ -255,21 +250,6 @@
    "asin": "B0CLRBXSPG",
    "titre": "Columbia Columbia Men's Watertight II Waterproof Rain Jacket, City Grey, Large",
    "prix_affiche": 89.99
-  },
-  {
-   "asin": "B0CNC4F4FP",
-   "titre": "THE NORTH FACE THE NORTH FACE Men's Antora Jacket (S&B), TNF Black-NPF, L | Waterproof & Windproof, Adjustable Hood & Hem, Al",
-   "prix_affiche": 104.98
-  },
-  {
-   "asin": "B0DJYXCJ36",
-   "titre": "Columbia Columbia Men's Marquam Peak Fusion Ii Parka, Black, Medium",
-   "prix_affiche": 224.99
-  },
-  {
-   "asin": "B0CLQWMDTN",
-   "titre": "Columbia Columbia Men's Powder Lite Ii Hooded Jacket, Collegiate Navy, Medium",
-   "prix_affiche": 134.99
   },
   {
    "asin": "B0HDVVDGZW",
@@ -432,9 +412,24 @@
    "prix_affiche": 11.16
   },
   {
+   "asin": "B0GYZSSY9H",
+   "titre": "grace & stella grace & stella Luscious Lip Balm Butter (Caramel Latte) - 15 ml/0.5 fl oz | Hydrating Lip Gloss for Soft Lips",
+   "prix_affiche": 11.16
+  },
+  {
    "asin": "B0GL22N4GY",
    "titre": "Dr.Reju-All Dr.Reju-All Advanced PDRN Rejuvenating Lip Serum 10ml | Hydrating Lip Balm, Lipozip PDRN for Glowy, Dewy Lips,",
    "prix_affiche": 15.12
+  },
+  {
+   "asin": "B09P24GP9M",
+   "titre": "ATTITUDE ATTITUDE Hydrating Lip Balm for Dry Lips, Unscented, EWG Verified, 0.3 Oz | 100% Natural Origin, Non-Waxy Glid",
+   "prix_affiche": 4.79
+  },
+  {
+   "asin": "B0D5CP2YDB",
+   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
+   "prix_affiche": 63.99
   },
   {
    "asin": "B0CCSS9J87",
@@ -460,11 +455,6 @@
    "asin": "B000GI0NGW",
    "titre": "Clinique Clinique All About Clean Liquid Facial Soap Extra Mild | Gentle Face Cleanser For Dry Skin | Type 1 Face Wash",
    "prix_affiche": 32.0
-  },
-  {
-   "asin": "B0DY11V1TV",
-   "titre": "MEDIHEAL MEDIHEAL Collagen Essential Face Sheet Mask, Skin Firming (10ea) | with Peptide, Ceramide for Skin Nourishment",
-   "prix_affiche": 22.85
   },
   {
    "asin": "B01N6HXS8L",
@@ -517,13 +507,13 @@
    "prix_affiche": 75.65
   },
   {
-   "asin": "B0DCBSC26M",
-   "titre": "KÉRASTASE Kérastase Densifique Bain Densité Shampoo for Thinning Hair, 500 mL | Strengthening and thickening formula wit",
+   "asin": "B0FNPC5H4P",
+   "titre": "KÉRASTASE Kérastase Specifique Balancing Shampoo Refill for Oily Scalps, 500 mL | Purifying shampoo that gently cleanses",
    "prix_affiche": 75.65
   },
   {
-   "asin": "B0FNPC5H4P",
-   "titre": "KÉRASTASE Kérastase Specifique Balancing Shampoo Refill for Oily Scalps, 500 mL | Purifying shampoo that gently cleanses",
+   "asin": "B0DCBSC26M",
+   "titre": "KÉRASTASE Kérastase Densifique Bain Densité Shampoo for Thinning Hair, 500 mL | Strengthening and thickening formula wit",
    "prix_affiche": 75.65
   },
   {
@@ -590,11 +580,6 @@
    "asin": "B07X6J43HS",
    "titre": "STAUB STAUB Premium Silicone Multipurpose Serving Spoon for Cookware - Kitchen Utensil, Non-Stick Gadget, Black",
    "prix_affiche": 15.29
-  },
-  {
-   "asin": "B01EZAA0PU",
-   "titre": "STAUB STAUB Cast Iron 10-inch Frying Pan Double Handle, Cherry Red | Made in France, Enamel Coating, 2.8L, All Stove",
-   "prix_affiche": 169.99
   },
   {
    "asin": "B00B05G6H0",
@@ -687,11 +672,6 @@
    "prix_affiche": 93.99
   },
   {
-   "asin": "B0H96FFSY6",
-   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine White Gold | By De'Longhi. Stylish compact one-touc",
-   "prix_affiche": 94.49
-  },
-  {
    "asin": "B08KYF47JC",
    "titre": "Nespresso Nespresso Vertuo Next Pod Coffee & Espresso Machine Matte Black | By Breville. Centrifusion technology, full r",
    "prix_affiche": 113.98
@@ -740,6 +720,11 @@
    "asin": "B0B5HR8HX8",
    "titre": "Oral-B Oral-B iO Series 5 Limited Electric Toothbrush with (3) Brush Head, Rechargeable, White",
    "prix_affiche": 130.0
+  },
+  {
+   "asin": "B0CB6M9J9F",
+   "titre": "Hot Wheels Hot Wheels City Downtown Ice Cream Swirl Playset and Toy Car",
+   "prix_affiche": 9.0
   },
   {
    "asin": "B0DD4X45YD",
@@ -827,6 +812,11 @@
    "prix_affiche": 16.98
   },
   {
+   "asin": "B0H7K7GMCD",
+   "titre": "Shark Shark® Cordless Pet Stick Vacuum, Self-Cleaning Brushroll, IY143HC | Powerful pet Hair Pickup, 40-Minute runti",
+   "prix_affiche": 219.99
+  },
+  {
    "asin": "B0BZXT6R57",
    "titre": "Amazon Amazon Echo Show 5 (newest model) with Adjustable Stand with USB-C Charging Port, Charcoal, with Alexa+ Early",
    "prix_affiche": 101.98
@@ -840,6 +830,11 @@
    "asin": "B08QW6RBBX",
    "titre": "Shark Shark® Rocket® Corded Stick Vacuum, Self-Clean, Blue/Silver, HV343AMZ | No Hair wrap, pet Hair Pickup, Lightwe",
    "prix_affiche": 149.99
+  },
+  {
+   "asin": "B0DRW6GDXN",
+   "titre": "LEGO LEGO Wicked Emerald City & Kiamo Ko Castle Building Toy - Elphaba & Glinda Toy Figures, 2 Buildable Playsets,",
+   "prix_affiche": 59.96
   },
   {
    "asin": "B095L32HHF",
@@ -912,11 +907,6 @@
    "prix_affiche": 19.0
   },
   {
-   "asin": "B0F1H9CTPQ",
-   "titre": "JBL JBL Boombox 4 - Most Powerful Portable Waterproof with Massive Pro Sound, Up to 34 Hours of Playtime, & Multi-",
-   "prix_affiche": 399.98
-  },
-  {
    "asin": "B0815Q8HSW",
    "titre": "Melissa & Doug Melissa & Doug Slice & Stack Wooden Sandwich Counter with Deli Slicer (56 Pcs) Pretend Play Food Wooden Food T",
    "prix_affiche": 56.1
@@ -972,24 +962,19 @@
    "prix_affiche": 116.98
   },
   {
-   "asin": "B0FSR8BP92",
-   "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Amethyst and Made for Amazon Wall Mou",
+   "asin": "B0FSR8WPZ3",
+   "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Glacier White and Made for Amazon Wal",
    "prix_affiche": 116.98
   },
   {
-   "asin": "B0FSR8WPZ3",
-   "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Glacier White and Made for Amazon Wal",
+   "asin": "B0FSR8BP92",
+   "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Amethyst and Made for Amazon Wall Mou",
    "prix_affiche": 116.98
   },
   {
    "asin": "B08TT4YHG1",
    "titre": "Shark Shark Navigator Lift-Away Vacuum, Self-Cleaning, HEPA, Teal, ZU503AMZ | Self-Cleaning brushroll for pet Hair,",
    "prix_affiche": 229.99
-  },
-  {
-   "asin": "B07TSPB7L6",
-   "titre": "Shark Shark® Rocket Pro Cordless Stick Vacuum, IZ140C | Lightweight , Self-Cleaning Brushroll, Green",
-   "prix_affiche": 198.99
   },
   {
    "asin": "B0CYTGLCXH",
@@ -1287,14 +1272,14 @@
    "prix_affiche": 69.0
   },
   {
-   "asin": "B0HD3P8B2L",
-   "titre": "Trailmark Games Warrior Cats Clan of the Forest Feral Edition - Nintendo Switch",
-   "prix_affiche": 39.96
-  },
-  {
    "asin": "B0D6JKTRHP",
    "titre": "SEGA Sonic X Shadow Generations - Nintendo Switch",
    "prix_affiche": 47.6
+  },
+  {
+   "asin": "B0HD3P8B2L",
+   "titre": "Trailmark Games Warrior Cats Clan of the Forest Feral Edition - Nintendo Switch",
+   "prix_affiche": 39.96
   },
   {
    "asin": "B0D5PMB9MZ",
@@ -1529,7 +1514,7 @@
   {
    "asin": "B0FPX274H3",
    "titre": "VRPEFIT Smart Watch for Men Women with Bluetooth Call, Alexa Built-in, Heart Rate & Sleep Monitor, 1.83\" DIY Dial Fitn",
-   "prix_affiche": 38.99
+   "prix_affiche": 38.98
   },
   {
    "asin": "B003FW0YZG",
@@ -1617,11 +1602,6 @@
    "prix_affiche": 37.73
   },
   {
-   "asin": "B0H4NMV8N6",
-   "titre": "Square Enix KINGDOM HEARTS Collection [I–III] - Nintendo Switch 2",
-   "prix_affiche": 79.96
-  },
-  {
    "asin": "B0HH3QC6HH",
    "titre": "TODO TODO Magnetic Elliptical Machine for Home, Elliptical Trainer with Swing Arm, 2-in-1 Cross Trainer with App Su",
    "prix_affiche": 399.99
@@ -1665,11 +1645,6 @@
    "asin": "B005JXC7C2",
    "titre": "Physio Logic Physio Logic Blood Pressure Monitor, 2 User Memory, Wide Cuff 22–42 cm | Hypertension Canada Recommended, 120",
    "prix_affiche": 36.79
-  },
-  {
-   "asin": "B0H1FBRQD9",
-   "titre": "Garmin Garmin Forerunner® 70, Easy-to-Use GPS Running Smartwatch, Advanced Training Metrics and Recovery Insights, Up",
-   "prix_affiche": 279.99
   },
   {
    "asin": "B0GK7JW5WZ",
@@ -1797,6 +1772,66 @@
    "prix_affiche": 13.98
   },
   {
+   "asin": "B0HF969S9R",
+   "titre": "grace & stella grace & stella Lip Balm Butter Trio, 3 Lip Balms & Moisturizers in 1 Set | 3 Flavors, Vanilla Ice Cream, Toffe",
+   "prix_affiche": 29.95
+  },
+  {
+   "asin": "B0CLR8QXKW",
+   "titre": "Columbia Columbia Men's Glennaker Lake II Rain Jacket, Black/City Grey, Large",
+   "prix_affiche": 62.99
+  },
+  {
+   "asin": "B0CNC4F4FP",
+   "titre": "THE NORTH FACE THE NORTH FACE Men's Antora Jacket (S&B), TNF Black-NPF, L | Waterproof & Windproof, Adjustable Hood & Hem, Al",
+   "prix_affiche": 104.98
+  },
+  {
+   "asin": "B0DJYXCJ36",
+   "titre": "Columbia Columbia Men's Marquam Peak Fusion Ii Parka, Black, Medium",
+   "prix_affiche": 224.99
+  },
+  {
+   "asin": "B0CLQWMDTN",
+   "titre": "Columbia Columbia Men's Powder Lite Ii Hooded Jacket, Collegiate Navy, Medium",
+   "prix_affiche": 134.99
+  },
+  {
+   "asin": "B0DY11V1TV",
+   "titre": "MEDIHEAL MEDIHEAL Collagen Essential Face Sheet Mask, Skin Firming (10ea) | with Peptide, Ceramide for Skin Nourishment",
+   "prix_affiche": 22.85
+  },
+  {
+   "asin": "B01EZAA0PU",
+   "titre": "STAUB STAUB Cast Iron 10-inch Frying Pan Double Handle, Cherry Red | Made in France, Enamel Coating, 2.8L, All Stove",
+   "prix_affiche": 169.99
+  },
+  {
+   "asin": "B0H96FFSY6",
+   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine White Gold | By De'Longhi. Stylish compact one-touc",
+   "prix_affiche": 94.49
+  },
+  {
+   "asin": "B0F1H9CTPQ",
+   "titre": "JBL JBL Boombox 4 - Most Powerful Portable Waterproof with Massive Pro Sound, Up to 34 Hours of Playtime, & Multi-",
+   "prix_affiche": 399.98
+  },
+  {
+   "asin": "B07TSPB7L6",
+   "titre": "Shark Shark® Rocket Pro Cordless Stick Vacuum, IZ140C | Lightweight , Self-Cleaning Brushroll, Green",
+   "prix_affiche": 198.99
+  },
+  {
+   "asin": "B0H4NMV8N6",
+   "titre": "Square Enix KINGDOM HEARTS Collection [I–III] - Nintendo Switch 2",
+   "prix_affiche": 79.96
+  },
+  {
+   "asin": "B0H1FBRQD9",
+   "titre": "Garmin Garmin Forerunner® 70, Easy-to-Use GPS Running Smartwatch, Advanced Training Metrics and Recovery Insights, Up",
+   "prix_affiche": 279.99
+  },
+  {
    "asin": "B0C9VHWMNM",
    "titre": "UGG UGG Women's Classic Ultra Mini Platform Fashion Boot, Sand,9 | Casual boots",
    "prix_affiche": 97.5
@@ -1805,11 +1840,6 @@
    "asin": "B00STAYV6C",
    "titre": "Fossil Fossil Men's Grant Quartz Stainless Steel and Leather Chronograph Watch, Color: Black, Navy (Model: FS5061)",
    "prix_affiche": 125.0
-  },
-  {
-   "asin": "B0FP927ZKQ",
-   "titre": "Thunaraz Thunaraz 3 Pcs Bracelets for Women 925 Sterling Silver Plated Bracelet CZ | Silver Tone Bracelet for Women Dai",
-   "prix_affiche": 13.99
   },
   {
    "asin": "B089QGGQGK",
@@ -1825,11 +1855,6 @@
    "asin": "B0GJRVYSSV",
    "titre": "TOSOWOONG TOSOWOONG Vitamin C Brightening Cream | Vitamin E, Ferulic Acid, Glutathione, Peptides, Korean Skincare, 1.69",
    "prix_affiche": 26.64
-  },
-  {
-   "asin": "B0D5CP2YDB",
-   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
-   "prix_affiche": 63.99
   },
   {
    "asin": "B000BRJBXY",
@@ -6037,16 +6062,6 @@
    "prix_affiche": 15.99
   },
   {
-   "asin": "B0GYZSSY9H",
-   "titre": "grace & stella grace & stella Luscious Lip Balm Butter (Caramel Latte) - 15 ml/0.5 fl oz | Hydrating Lip Gloss for Soft Lips",
-   "prix_affiche": 11.16
-  },
-  {
-   "asin": "B09P24GP9M",
-   "titre": "ATTITUDE ATTITUDE Hydrating Lip Balm for Dry Lips, Unscented, EWG Verified, 0.3 Oz | 100% Natural Origin, Non-Waxy Glid",
-   "prix_affiche": 4.79
-  },
-  {
    "asin": "B0D7X5X3QF",
    "titre": "Kitsch Kitsch Exfoliating Gloves – Exfoliating Mitt - 2pc Black & Terracotta | Korean Exfoliating Mit & Deep Exfoliat",
    "prix_affiche": 14.39
@@ -8932,11 +8947,6 @@
    "prix_affiche": 48.0
   },
   {
-   "asin": "B0CB6M9J9F",
-   "titre": "Hot Wheels Hot Wheels City Downtown Ice Cream Swirl Playset and Toy Car",
-   "prix_affiche": 9.0
-  },
-  {
    "asin": "B01FVS6V9Y",
    "titre": "VTech VTech Touch & Learn Activity Desk Deluxe (Frustration Free Packaging - English Version)",
    "prix_affiche": 47.28
@@ -9440,11 +9450,6 @@
    "asin": "B0DT3DNK6Z",
    "titre": "MINIWAN 1000 Piece Puzzle for Adults with Letters on Back - Mountain Lake Landscape | Scenic Kayak View with Sunset Ch",
    "prix_affiche": 15.29
-  },
-  {
-   "asin": "B0DRW6GDXN",
-   "titre": "LEGO LEGO Wicked Emerald City & Kiamo Ko Castle Building Toy - Elphaba & Glinda Toy Figures, 2 Buildable Playsets,",
-   "prix_affiche": 59.96
   },
   {
    "asin": "B0B38KRTV6",
