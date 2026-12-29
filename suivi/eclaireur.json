@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29T13:25-04:00",
+ "date": "2026-12-29T14:20-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -27,7 +27,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   18,
+   17,
    [
     "2026-12-25T00:38:28+00:00",
     "2026-12-25T01:04:46+00:00"
@@ -85,8 +85,8 @@
     "2026-12-10T02:32:33+00:00"
    ]
   ],
-  "avant_filtre_date": 130,
-  "apres_filtre_date": 38
+  "avant_filtre_date": 131,
+  "apres_filtre_date": 39
  },
  "items": [
   {
@@ -180,6 +180,24 @@
    "img": "/img/p/B09743F8P6.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-scotties-supreme-3-ply-soft-strong-facial-tissue-x-24-boxes-81-tissues-box-20-2838401/",
+   "title": "Scotties Supreme 3 Ply Soft & Strong Facial Tissue x 24 Boxes, 81 Tissues/Box - $20",
+   "price": 20.0,
+   "was": 38.99,
+   "votes": 28,
+   "posts": 9,
+   "time": "2026-12-29T16:41:14+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-scotties-supreme-3-ply-soft-strong-facial-tissue-x-24-boxes-81-tissues-box-20-2838401/",
+   "asin": "B0BWFPWV7H",
+   "pct": 49,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0BWFPWV7H?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0BWFPWV7H.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-operation-electronic-board-game-all-one-carrying-case-hasbro-games-9-97-2838290/",
    "title": "Operation Electronic Board Game with All-in-One Carrying Case (Hasbro Games) $9.97",
    "price": 9.97,
@@ -214,24 +232,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0D2G4VZB9.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-scotties-supreme-3-ply-soft-strong-facial-tissue-x-24-boxes-81-tissues-box-20-2838401/",
-   "title": "Scotties Supreme 3 Ply Soft & Strong Facial Tissue x 24 Boxes, 81 Tissues/Box - $20",
-   "price": 20.0,
-   "was": 38.99,
-   "votes": 18,
-   "posts": 7,
-   "time": "2026-12-29T16:41:14+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-scotties-supreme-3-ply-soft-strong-facial-tissue-x-24-boxes-81-tissues-box-20-2838401/",
-   "asin": "B0BWFPWV7H",
-   "pct": 49,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0BWFPWV7H?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0BWFPWV7H.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-listerine-antiseptic-mouthwash-1l-many-flavours-sale-5-47-25-off-2838183/",
@@ -383,7 +383,7 @@
    "price": 144.99,
    "was": 489.99,
    "votes": 7,
-   "posts": 7,
+   "posts": 8,
    "time": "2026-12-28T15:58:21+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-amazon-ca-blink-outdoor-xr-wireless-security-system-4-cameras-144-99-489-99-70-off-2838273/",
    "asin": "B0GGDN4CYC",
@@ -486,6 +486,24 @@
    "img": "/img/p/B0CB74RTYH.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-greenworks-8-amp-12-inch-electric-corded-snow-shovel-sale-99-99-169-atl-2838402/",
+   "title": "Greenworks 8 Amp 12-Inch Electric Corded Snow Shovel sale $99.99($169) ATL",
+   "price": 99.99,
+   "was": 169.0,
+   "votes": 5,
+   "posts": 3,
+   "time": "2026-12-29T16:41:36+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-greenworks-8-amp-12-inch-electric-corded-snow-shovel-sale-99-99-169-atl-2838402/",
+   "asin": "B00YYPQPDI",
+   "pct": 41,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B00YYPQPDI?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B00YYPQPDI.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-fellow-aiden-coffee-maker-fellow-ode-grinder-399-20-each-2838112/",
    "title": "Fellow Aiden Coffee Maker and Fellow Ode Grinder - $399.20 EACH",
    "price": 399.2,
@@ -581,7 +599,7 @@
    "price": 95.99,
    "was": null,
    "votes": 2,
-   "posts": 4,
+   "posts": 5,
    "time": "2026-12-29T03:04:23+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-oral-b-professional-clean-5000-x-electric-toothbrush-twin-pack-95-99-plus-blue-reward-points-2838336/",
    "asin": "B0B917QFPD",
@@ -702,22 +720,22 @@
    "img": "/img/p/B08DT7Y6C7.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-greenworks-8-amp-12-inch-electric-corded-snow-shovel-sale-99-99-169-atl-2838402/",
-   "title": "Greenworks 8 Amp 12-Inch Electric Corded Snow Shovel sale $99.99($169) ATL",
-   "price": 99.99,
-   "was": 169.0,
+   "url": "https://forums.redflagdeals.com/amazon-ca-viewsonic-xg2536-25-inch-1080p-ips-gaming-monitor-280hz-143-99-322-00-55-off-2838396/",
+   "title": "ViewSonic XG2536 25 Inch 1080p IPS Gaming Monitor, 280Hz - $143.99 (was $322.00, 55% off)",
+   "price": 143.99,
+   "was": 322.0,
    "votes": 0,
    "posts": 1,
-   "time": "2026-12-29T16:41:36+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-greenworks-8-amp-12-inch-electric-corded-snow-shovel-sale-99-99-169-atl-2838402/",
-   "asin": "B00YYPQPDI",
-   "pct": 41,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B00YYPQPDI?tag=coupdecoeurqc-20",
-   "deja": true,
+   "time": "2026-12-29T15:54:41+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-viewsonic-xg2536-25-inch-1080p-ips-gaming-monitor-280hz-143-99-322-00-55-off-2838396/",
+   "asin": "B0CZ3QJH8M",
+   "pct": 55,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0CZ3QJH8M?tag=coupdecoeurqc-20",
+   "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B00YYPQPDI.jpg"
+   "img": null
   }
  ]
 }
