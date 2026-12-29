@@ -1,10 +1,15 @@
 {
- "genere": "2026-12-29T00:38+00:00",
+ "genere": "2026-12-29T00:46+00:00",
  "produits": [
   {
    "asin": "B00NVAWTLY",
    "titre": "Fossil Fossil Men's Nate Quartz Stainless Steel and Leather Chronograph Watch, Color: Black, Dark Brown (Model: JR148",
    "prix_affiche": 129.67
+  },
+  {
+   "asin": "B0C9VHWMNM",
+   "titre": "UGG UGG Women's Classic Ultra Mini Platform Fashion Boot, Sand,9 | Casual boots",
+   "prix_affiche": 97.5
   },
   {
    "asin": "B0CC2HZ8WL",
@@ -25,6 +30,11 @@
    "asin": "B01M4MCUAF",
    "titre": "TruSkin TruSkin Vitamin C Serum For Face – Anti Aging Formula with Vitamin C, Hyaluronic Acid, Vitamin E – Brightening",
    "prix_affiche": 19.99
+  },
+  {
+   "asin": "B0FP927ZKQ",
+   "titre": "Thunaraz Thunaraz 3 Pcs Bracelets for Women 925 Sterling Silver Plated Bracelet CZ | Silver Tone Bracelet for Women Dai",
+   "prix_affiche": 13.99
   },
   {
    "asin": "B00AFTTQQ0",
@@ -92,6 +102,11 @@
    "prix_affiche": 135.9
   },
   {
+   "asin": "B005H05SXM",
+   "titre": "Cuisinart Cuisinart Chef's Classic 11-Piece Stainless Pots and Pans Set | 77-11GC, Stainless Steel cookware with Even-He",
+   "prix_affiche": 168.0
+  },
+  {
    "asin": "B0BQ4GX864",
    "titre": "Neutrogena Neutrogena Hydro Boost Hydrating Gel Face Wash, Fragrance Free, 473 mL | Gentle, Hydrating Facial Cleanser wit",
    "prix_affiche": 12.33
@@ -100,6 +115,11 @@
    "asin": "B07ZL93X8S",
    "titre": "Conair Conair Curling Iron, Double-Ceramic, Clamp-Free, 1\", White/Rose Gold | Hair curler curling wand with instant h",
    "prix_affiche": 17.31
+  },
+  {
+   "asin": "B07N9K3YZB",
+   "titre": "THE NORTH FACE THE NORTH FACE Thermoball Traction Mule V Winter Shoe, Blk/Blk, 6 | Insulated & Water Repellent, Rubber Outsol",
+   "prix_affiche": 65.98
   },
   {
    "asin": "B0GT8M7C12",
@@ -227,11 +247,6 @@
    "prix_affiche": 85.79
   },
   {
-   "asin": "B0G3KTKJ72",
-   "titre": "UGG UGG W COZY, DUSTY ORCHID, 06",
-   "prix_affiche": 112.49
-  },
-  {
    "asin": "B0DNNZYY7G",
    "titre": "Sorel Sorel Women's Joan Rhapsody Chelsea Wedge Boot",
    "prix_affiche": 142.49
@@ -260,6 +275,11 @@
    "asin": "B0DJYXCJ36",
    "titre": "Columbia Columbia Men's Marquam Peak Fusion Ii Parka, Black, Medium",
    "prix_affiche": 224.99
+  },
+  {
+   "asin": "B0CLQWMDTN",
+   "titre": "Columbia Columbia Men's Powder Lite Ii Hooded Jacket, Collegiate Navy, Medium",
+   "prix_affiche": 134.99
   },
   {
    "asin": "B0HDVVDGZW",
@@ -327,11 +347,6 @@
    "prix_affiche": 31.2
   },
   {
-   "asin": "B07YF4VPFJ",
-   "titre": "CLARINS Clarins Instant Smooth Perfecting Touch | Face Primer & Pore Minimizer | Blurs Wrinkles and Imperfections | Al",
-   "prix_affiche": 39.2
-  },
-  {
    "asin": "B0B5VMF3Q5",
    "titre": "CLARINS Clarins Super Restorative Night Cream | Anti-Aging Moisturizer For Mature Skin Weakened By Hormonal Changes |",
    "prix_affiche": 132.0
@@ -345,6 +360,21 @@
    "asin": "B0CRYH42MM",
    "titre": "CLARINS Clarins One-Step Gentle Exfoliating Cleanser | 3-in-1: Cleanses, Removes Makeup and Polishes | Boosts Radiance",
    "prix_affiche": 39.2
+  },
+  {
+   "asin": "B0DQYQNV4P",
+   "titre": "CLARINS Clarins Water Lip Stain | Buildable Matte Finish | Kiss & Transfer Resistant, Lightweight and Long Lasting | C",
+   "prix_affiche": 33.6
+  },
+  {
+   "asin": "B07YF4VPFJ",
+   "titre": "CLARINS Clarins Instant Smooth Perfecting Touch | Face Primer & Pore Minimizer | Blurs Wrinkles and Imperfections | Al",
+   "prix_affiche": 39.2
+  },
+  {
+   "asin": "B0DQYM3DYM",
+   "titre": "CLARINS Clarins Water Lip Stain | Buildable Matte Finish | Kiss Proof, Transfer-Proof, Lightweight and Long Lasting |",
+   "prix_affiche": 33.6
   },
   {
    "asin": "B0F1ZC1WGZ",
@@ -372,14 +402,14 @@
    "prix_affiche": 29.52
   },
   {
-   "asin": "B07CYYSNVV",
-   "titre": "Saturday Skin Saturday Skin Face Peeling Gel - Fruit Enzyme Exfoliating Scrub, 2.53 fl oz | 1-minute peeling gel facial scru",
-   "prix_affiche": 24.04
-  },
-  {
    "asin": "B0FPDWZ5X2",
    "titre": "Dr.Reju-All Dr.Reju-All Advanced LC-Ceramide Barrier Cream 50ml | Patented Long Chain Ceramide Cream for Deep Hydration, L",
    "prix_affiche": 28.72
+  },
+  {
+   "asin": "B07CYYSNVV",
+   "titre": "Saturday Skin Saturday Skin Face Peeling Gel - Fruit Enzyme Exfoliating Scrub, 2.53 fl oz | 1-minute peeling gel facial scru",
+   "prix_affiche": 24.04
   },
   {
    "asin": "B0DRBQCT71",
@@ -422,6 +452,11 @@
    "prix_affiche": 30.65
   },
   {
+   "asin": "B0GJRVYSSV",
+   "titre": "TOSOWOONG TOSOWOONG Vitamin C Brightening Cream | Vitamin E, Ferulic Acid, Glutathione, Peptides, Korean Skincare, 1.69",
+   "prix_affiche": 26.64
+  },
+  {
    "asin": "B0FB9DNJ9T",
    "titre": "grace & stella grace & stella Lip Balm Butter (Vanilla Ice Cream) - 15 ml/0.5 fl oz | Hydrating Lip Gloss for Soft Lips - Wit",
    "prix_affiche": 11.16
@@ -437,9 +472,9 @@
    "prix_affiche": 11.16
   },
   {
-   "asin": "B0GGYGFHKD",
-   "titre": "Sacheu Sacheu Low Key, Lip Liner STAY-N Peel Off Lip Stain, Longwear | Transfer-Proof and Smudge-Proof Matte Tint, Wa",
-   "prix_affiche": 14.39
+   "asin": "B07ZZV27PJ",
+   "titre": "Buxom BUXOM Power-Full Plumping Lip Balm, Dolly Fever | pH-Reactive Moisturizing Treatment, Softens & Smooths Lips,",
+   "prix_affiche": 21.7
   },
   {
    "asin": "B0D5CP2YDB",
@@ -450,11 +485,6 @@
    "asin": "B0CCSS9J87",
    "titre": "Kitsch Kitsch Satin Heatless Curler Set, No Heat Damage Styling - Micro Dot | Heatless Curls Overnight w/34\" Hair Wav",
    "prix_affiche": 17.59
-  },
-  {
-   "asin": "B0D9S3XNNK",
-   "titre": "bebealy bebealy Genuine Suede Mini Snow Boots for women, Fuzzy Lined Ankle Boots | Warm Winter Boots with Cushioned, L",
-   "prix_affiche": 55.99
   },
   {
    "asin": "B0DNWC2PXY",
@@ -472,9 +502,9 @@
    "prix_affiche": 119.98
   },
   {
-   "asin": "B000EMW7GO",
-   "titre": "Sorel Sorel Women's CARIBOU Boot, Black/Stone, 9 Regular US",
-   "prix_affiche": 160.0
+   "asin": "B000BRJBXY",
+   "titre": "Sorel Sorel Women's CARIBOU Boot, Buff, 8 M US",
+   "prix_affiche": 177.82
   },
   {
    "asin": "B08PR1MWBV",
@@ -495,6 +525,11 @@
    "asin": "B01N6HXS8L",
    "titre": "Neutrogena Neutrogena Rapid Clear Stubborn Acne Spot Gel – 5% Benzoyl Peroxide, 28g | Maximum Strength 5% Benzoyl peroxid",
    "prix_affiche": 9.87
+  },
+  {
+   "asin": "B0DY11V1TV",
+   "titre": "MEDIHEAL MEDIHEAL Collagen Essential Face Sheet Mask, Skin Firming (10ea) | with Peptide, Ceramide for Skin Nourishment",
+   "prix_affiche": 22.85
   },
   {
    "asin": "B01M72UU6B",
@@ -552,13 +587,13 @@
    "prix_affiche": 75.65
   },
   {
-   "asin": "B0FNPC5H4P",
-   "titre": "KÉRASTASE Kérastase Specifique Balancing Shampoo Refill for Oily Scalps, 500 mL | Purifying shampoo that gently cleanses",
+   "asin": "B0DCBSC26M",
+   "titre": "KÉRASTASE Kérastase Densifique Bain Densité Shampoo for Thinning Hair, 500 mL | Strengthening and thickening formula wit",
    "prix_affiche": 75.65
   },
   {
-   "asin": "B0DCBSC26M",
-   "titre": "KÉRASTASE Kérastase Densifique Bain Densité Shampoo for Thinning Hair, 500 mL | Strengthening and thickening formula wit",
+   "asin": "B0FNPC5H4P",
+   "titre": "KÉRASTASE Kérastase Specifique Balancing Shampoo Refill for Oily Scalps, 500 mL | Purifying shampoo that gently cleanses",
    "prix_affiche": 75.65
   },
   {
@@ -572,13 +607,18 @@
    "prix_affiche": 75.65
   },
   {
+   "asin": "B09YH5MRBW",
+   "titre": "KÉRASTASE Kérastase Resistance Force Architecte Refill, 500 mL | Strengthening shampoo refill rebuilds weakened, damaged",
+   "prix_affiche": 75.65
+  },
+  {
    "asin": "B0B1MN8YWV",
    "titre": "KÉRASTASE Kérastase Chroma Absolu Shampoo Riche Refill, 500 mL | Nourishing shampoo with Lactic Acid protects medium to",
    "prix_affiche": 75.65
   },
   {
-   "asin": "B09YH5MRBW",
-   "titre": "KÉRASTASE Kérastase Resistance Force Architecte Refill, 500 mL | Strengthening shampoo refill rebuilds weakened, damaged",
+   "asin": "B0G81GVTGJ",
+   "titre": "KÉRASTASE Kérastase Gloss Absolu Hydra-Glaze Pouch | Hydrating, sulfate-free shampoo refill pouch for thick frizzy hair",
    "prix_affiche": 75.65
   },
   {
@@ -590,11 +630,6 @@
    "asin": "B0D5J38NK7",
    "titre": "KÉRASTASE Kérastase Chronologiste Huile de Parfum Hair Oil Refill, 75 mL | Nourishing, fragrant hair oil with Hyaluronic",
    "prix_affiche": 66.3
-  },
-  {
-   "asin": "B0G81GVTGJ",
-   "titre": "KÉRASTASE Kérastase Gloss Absolu Hydra-Glaze Pouch | Hydrating, sulfate-free shampoo refill pouch for thick frizzy hair",
-   "prix_affiche": 75.65
   },
   {
    "asin": "B0D5J47SHB",
@@ -625,16 +660,6 @@
    "asin": "B07X6J43HS",
    "titre": "STAUB STAUB Premium Silicone Multipurpose Serving Spoon for Cookware - Kitchen Utensil, Non-Stick Gadget, Black",
    "prix_affiche": 15.29
-  },
-  {
-   "asin": "B0HGM46X8K",
-   "titre": "Mosdos Mosdos Foldable Pilates Reformer Machine, Multifunctional Pilates Board, Portable Pilates Equipment for Home W",
-   "prix_affiche": 89.99
-  },
-  {
-   "asin": "B0H9L5LP38",
-   "titre": "Mosdos Mosdos Foldable Pilates Reformer Machine, Multifunctional Pilates Board, Portable Pilates Equipment for Home W",
-   "prix_affiche": 89.99
   },
   {
    "asin": "B07S6CGNCY",
@@ -692,6 +717,11 @@
    "prix_affiche": 44.99
   },
   {
+   "asin": "B0CRRD2C8G",
+   "titre": "vvfxx vvfxx Mens Running Socks 6 Pairs- No Show ankle Summer Cotton Socks Size 6-9.5 (White, L)",
+   "prix_affiche": 7.99
+  },
+  {
    "asin": "B0F7Z43QKK",
    "titre": "Amazon Amazon Fire TV Stick 4K Plus (newest model), streaming device, hundreds of thousands of movies and TV episodes",
    "prix_affiche": 44.99
@@ -737,6 +767,16 @@
    "prix_affiche": 49.98
   },
   {
+   "asin": "B0DQP599ZJ",
+   "titre": "IRAMY Compression Ankle Support Running Socks Women Wicking 3 Pairs Quarter Athletic Cushioned Plantar Fasciitis Soc",
+   "prix_affiche": 13.99
+  },
+  {
+   "asin": "B082Y114TB",
+   "titre": "Wattne Muscle Massage Gun, Deep Tissue Percussion Massager for Body Relaxation | Portable Handheld Sport Massagers wi",
+   "prix_affiche": 69.99
+  },
+  {
    "asin": "B0DNNKKMYR",
    "titre": "Monopoly Monopoly Board Game | Classic Game with Storage Tray and Larger Tokens | Ages 8+ | 2 to 6 Players | Family Gam",
    "prix_affiche": 9.97
@@ -762,6 +802,16 @@
    "prix_affiche": 74.99
   },
   {
+   "asin": "B0HT4SG4WC",
+   "titre": "IMFIT IMFIT Rowing Machine with Dual Slide Rail, Quiet & Smooth Fitness Workout | Exercise Equipment for Home Gym, 1",
+   "prix_affiche": 299.95
+  },
+  {
+   "asin": "B0H9LG99NL",
+   "titre": "pandaplay Pandaplay Mens Thermal Socks, 5 Pairs Winter Work Socks, Multicolour, 9-12 | 85% Cotton, Breathable, Moisture-",
+   "prix_affiche": 26.99
+  },
+  {
    "asin": "B0GW9K31LY",
    "titre": "Bandai Namco Bluey's Happy Snaps: Deluxe Edition | AMAZON EXCLUSIVE - Nintendo Switch",
    "prix_affiche": 29.99
@@ -785,6 +835,11 @@
    "asin": "B0CTBCDD6D",
    "titre": "JBL JBL Tune 720BT - Wireless Over-Ear Headphones with JBL Pure Bass Sound, Bluetooth 5.3, Up to 76H Battery Life",
    "prix_affiche": 59.98
+  },
+  {
+   "asin": "B0D6JKTRHP",
+   "titre": "SEGA Sonic X Shadow Generations - Nintendo Switch",
+   "prix_affiche": 36.42
   },
   {
    "asin": "B0H7CSMXT9",
@@ -842,6 +897,11 @@
    "prix_affiche": 149.99
   },
   {
+   "asin": "B0H6R4N7H3",
+   "titre": "MERACH Merach V33 Pro Vibration Plate Exercise Machine with Touchscreen 150W Motor | Resistance Bands, Bluetooth, Vib",
+   "prix_affiche": 99.99
+  },
+  {
    "asin": "B0FML4FZSF",
    "titre": "Oral-B Oral-B iO Series 9 Rechargeable Electric Toothbrush (Limited Ultimate Clean), Signature with 3D Teeth Tracking",
    "prix_affiche": 299.99
@@ -865,6 +925,16 @@
    "asin": "B0DC96PPZK",
    "titre": "Amazon Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewing area and spatial audio, Desi",
    "prix_affiche": 214.99
+  },
+  {
+   "asin": "B0GTZ8NW49",
+   "titre": "Jojolemon JOJOLEMON Pickleball Paddles, T700 3K Raw Carbon Fiber Rackets with 16mm Power Polymer Core, Pickleball Paddle",
+   "prix_affiche": 89.99
+  },
+  {
+   "asin": "B0DYJRHJ79",
+   "titre": "JELUTAR JELUTAR Drawstring Backpack Gym Bag with Shoes Compartment for Hiking, Soccer, Basketball, Swim, Water-Resista",
+   "prix_affiche": 17.99
   },
   {
    "asin": "B08QX4Y1QG",
@@ -902,11 +972,6 @@
    "prix_affiche": 49.98
   },
   {
-   "asin": "B07GYXF65S",
-   "titre": "FF Finer Form Finer Form Multi-Functional Adjustable Workout Bench with Roman Chair | 8 Back Extension Levels, Chest Press,",
-   "prix_affiche": 149.99
-  },
-  {
    "asin": "B0FJB9SWR6",
    "titre": "Hasbro Gaming Monopoly: The Super Mario Galaxy Movie Edition Board Game I Fun Family Games for Kids, Teens, Adults | 2 to 6",
    "prix_affiche": 19.0
@@ -917,9 +982,9 @@
    "prix_affiche": 399.98
   },
   {
-   "asin": "B0C4FPFNPV",
-   "titre": "Happy Jump Happy Jump Kids Backyard Soccer Nets 7x5 & 5x3.6 FT, Portable Outdoor Play | for Kids Ages 6-14 Backyard Play,",
-   "prix_affiche": 62.69
+   "asin": "B0G2T2742B",
+   "titre": "LEGO LEGO Disney Moana Kakamora 43293 | Building Toys for Girls & Boys, Ages 9+, Moana Displayable Toy for Bedroom",
+   "prix_affiche": 34.99
   },
   {
    "asin": "B0815Q8HSW",
@@ -957,24 +1022,19 @@
    "prix_affiche": 419.98
   },
   {
-   "asin": "B0040EKZDY",
-   "titre": "TRIGGERPOINT TriggerPoint Grid Foam Roller with Free Online Instructional Videos, Original (13-inch), Orange",
-   "prix_affiche": 28.97
-  },
-  {
    "asin": "B01BD1BP7G",
    "titre": "Shark Shark Rocket Lightweight Corded Stick Vacuum, 2-in-1 Handheld, Blue HV300C | Ultra-lightweight under 9 lbs (4.",
-   "prix_affiche": 129.99
-  },
-  {
-   "asin": "B0BLS3Y632",
-   "titre": "Amazon Amazon Echo Show 8 (3rd gen, 2024 release), with Spatial Audio, Smart Home Hub, Designed for Alexa+, Charcoal",
    "prix_affiche": 129.99
   },
   {
    "asin": "B0FSR4W3TW",
    "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Graphite and Made for Amazon Wall Mou",
    "prix_affiche": 116.98
+  },
+  {
+   "asin": "B0BLS3Y632",
+   "titre": "Amazon Amazon Echo Show 8 (3rd gen, 2024 release), with Spatial Audio, Smart Home Hub, Designed for Alexa+, Charcoal",
+   "prix_affiche": 129.99
   },
   {
    "asin": "B0FSR8WPZ3",
@@ -997,6 +1057,16 @@
    "prix_affiche": 23.74
   },
   {
+   "asin": "B0CYTGLCXH",
+   "titre": "adidas Adidas Unisex-Adult Defender 5 Small Duffel Bag, Team Navy, One Size Fits All",
+   "prix_affiche": 33.0
+  },
+  {
+   "asin": "B09NR8TBL8",
+   "titre": "Nike Nike Brasilia Swoosh Training 15.8gal Duffle Bag (One Size) (Black/White)",
+   "prix_affiche": 39.55
+  },
+  {
    "asin": "B0G7LFGPNG",
    "titre": "Playmobil PLAYMOBIL Offroad Quad",
    "prix_affiche": 10.0
@@ -1012,14 +1082,14 @@
    "prix_affiche": 99.99
   },
   {
-   "asin": "B0CFZN4LK9",
-   "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz. Vessel, Personal Blender for Shakes & Smoothies, BPA Free, Leakp",
-   "prix_affiche": 59.98
-  },
-  {
    "asin": "B0953DJ39N",
    "titre": "Ninja Ninja Single-Serve Combo Coffee Maker, K-Cup Pods & Grounds, Black, PB051C | Pods or grounds brewing for flexi",
    "prix_affiche": 119.99
+  },
+  {
+   "asin": "B0CFZN4LK9",
+   "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz. Vessel, Personal Blender for Shakes & Smoothies, BPA Free, Leakp",
+   "prix_affiche": 59.98
   },
   {
    "asin": "B0FQQTN6L7",
@@ -1035,6 +1105,16 @@
    "asin": "B0GGLVWNWL",
    "titre": "Amazon Amazon Kids Echo Time (all-new), kid-tuned Alexa, customizable clock face, 1 year of Kids+ included, parental",
    "prix_affiche": 199.99
+  },
+  {
+   "asin": "B0DPH7QSKR",
+   "titre": "Cirorld Cirorld Mens Ankle Running Socks, Athletic Cushioned Low Cut Moisture Wicking Cotton Short Sports Socks, 6 Pai",
+   "prix_affiche": 19.99
+  },
+  {
+   "asin": "B0F43Z2PGP",
+   "titre": "BYAWAY BYAWAY High Impact Sports Bra for Women - Criss-Cross Back, Molded Cups, Hook and Eye Closure - High Support R",
+   "prix_affiche": 19.99
   },
   {
    "asin": "B0G7LK1YSB",
@@ -1062,6 +1142,11 @@
    "prix_affiche": 94.99
   },
   {
+   "asin": "B0CVXM1Y75",
+   "titre": "Yvette Yvette Sports Bras for Women, Adjustable Criss-Cross Back High Impact for Running, Black, Large",
+   "prix_affiche": 39.89
+  },
+  {
    "asin": "B0DRW73TRY",
    "titre": "LEGO LEGO Ideas Disney Pixar Luxo Jr. - Room Decor and Building Set for Adults - Office and Desk Decor for Women an",
    "prix_affiche": 62.24
@@ -1082,9 +1167,19 @@
    "prix_affiche": 199.99
   },
   {
+   "asin": "B0C83TRH47",
+   "titre": "Sunny Health & Fitness Sunny Health & Fitness Smart Full Motion Rowing Machine | Full Motion Rowing, SunnyFit App, Bluetooth Connecti",
+   "prix_affiche": 182.02
+  },
+  {
    "asin": "B0FR5XN7CF",
    "titre": "LEGO LEGO Editions Lionel Messi – Soccer Legend 43015 | Building Toys for Boys & Girls, Ages 12+, Collectible Socce",
    "prix_affiche": 69.98
+  },
+  {
+   "asin": "B0G2T43599",
+   "titre": "LEGO LEGO Speed Champions Ferrari 499P 77261 | Building Toy for Boys & Girls, Ages 9+, Detailed Toy Car for Kids, P",
+   "prix_affiche": 29.98
   },
   {
    "asin": "B0DLGNF8WG",
@@ -1127,19 +1222,34 @@
    "prix_affiche": 69.99
   },
   {
-   "asin": "B0HGQ3VMVB",
-   "titre": "Anker Anker Nano Smart Display Charger, 45W Max Fast Charger USB C for iPhone 17 | 180° Foldable Plug,Smart Recognit",
+   "asin": "B0G1TC6D3N",
+   "titre": "Anker Anker Nano USB C Charger Block, 45W Max GaN Charger with Smart Display | 180° Foldable Plug,Smart Recognition,",
    "prix_affiche": 34.99
   },
   {
-   "asin": "B0G1TC6D3N",
-   "titre": "Anker Anker Nano USB C Charger Block, 45W Max GaN Charger with Smart Display | 180° Foldable Plug,Smart Recognition,",
+   "asin": "B0HGQ3VMVB",
+   "titre": "Anker Anker Nano Smart Display Charger, 45W Max Fast Charger USB C for iPhone 17 | 180° Foldable Plug,Smart Recognit",
    "prix_affiche": 34.99
   },
   {
    "asin": "B00NAUDGR6",
    "titre": "Yupik Yupik Organic Dark Chocolate Wafers, 70% Cacao, 1 kg, Vegan, Gluten-Free, GMO-Free, Kosher, Dairy-Free, Rich D",
    "prix_affiche": 31.3
+  },
+  {
+   "asin": "B0FG7Y65CP",
+   "titre": "aeac Smart Watch for Women Answer/Make Call 1.32'' AMOLED Screen（Pink Gold） | Fitness Tracker with Heart Rate/Sleep",
+   "prix_affiche": 69.99
+  },
+  {
+   "asin": "B0FWKCSK21",
+   "titre": "CIVO CIVO Digital Watch Women Green: Sport Waterproof Big Numbers LED Stopwatch with Alarm Week & Date - Ladies Wri",
+   "prix_affiche": 25.19
+  },
+  {
+   "asin": "B093LS5JN7",
+   "titre": "Under Armour Under Armour Unisex-Adult Undeniable 5.0 Duffle, Royal (400)/Metallic Silver, Medium (58L), Undeniable 5.0 Duf",
+   "prix_affiche": 37.78
   },
   {
    "asin": "B0CK2GPH95",
@@ -1207,19 +1317,29 @@
    "prix_affiche": 26.28
   },
   {
-   "asin": "B08NDFMSF6",
-   "titre": "GF Garren Fitness Maximiza Pull Up Bar for Doorway – Adjustable Width Screw-In Chin Up Bar | Fits standard 27-39 inch doors. 300",
-   "prix_affiche": 49.95
-  },
-  {
    "asin": "B0BS1XZY7T",
    "titre": "Garmin Garmin Forerunner® 965 Running Smartwatch, Colorful AMOLED Display, Training Metrics and Recovery Insights, Bl",
    "prix_affiche": 629.98
   },
   {
-   "asin": "B0DBCT57TY",
-   "titre": "YEOREO YEOREO Korestra Women Workout Cargo Leggings with Pockets | Hidden Scrunch, Butt Lifting, Gym, Yoga Pants, 25\"",
+   "asin": "B0FXLGDGJH",
+   "titre": "KIBFLE Smart Watch for Men Women, Bluetooth Call Smartwatch with AI Voice, 1.85\" HD DIY Dial Fitness Watch, Heart Rat",
    "prix_affiche": 35.99
+  },
+  {
+   "asin": "B0HBZTH1SX",
+   "titre": "PRO-SPIN PRO-SPIN Pickleball Paddles Set with Balls & Bag (Blue/Black) | USA Pickleball Approved, Boost Fiberglass Padd",
+   "prix_affiche": 57.59
+  },
+  {
+   "asin": "B0HBZXBFDJ",
+   "titre": "PRO-SPIN PRO-SPIN Pickleball Paddles Set with Balls & Bag (Cyan/Magenta) | USA Pickleball Approved, Boost Fiberglass Pa",
+   "prix_affiche": 57.59
+  },
+  {
+   "asin": "B08THK1QDJ",
+   "titre": "Yvette Yvette Women's High Impact Sports Bras Full Support Criss Cross Back Sexy Running Bra for Plus Size, Black, M(",
+   "prix_affiche": 32.29
   },
   {
    "asin": "B0DRW5TL43",
@@ -1247,11 +1367,6 @@
    "prix_affiche": 68.98
   },
   {
-   "asin": "B0D6JKTRHP",
-   "titre": "SEGA Sonic X Shadow Generations - Nintendo Switch",
-   "prix_affiche": 47.44
-  },
-  {
    "asin": "B0HD3P8B2L",
    "titre": "Trailmark Games Warrior Cats Clan of the Forest Feral Edition - Nintendo Switch",
    "prix_affiche": 39.96
@@ -1260,6 +1375,11 @@
    "asin": "B0D5PMB9MZ",
    "titre": "Keurig Keurig K-Express Single Serve K-Cup Pod Coffee Maker, Mint, With A Removable Reservoir And Strong Button Funct",
    "prix_affiche": 79.99
+  },
+  {
+   "asin": "B07G14HTBZ",
+   "titre": "Keurig Keurig K-Mini Single Serve K-Cup Pod Coffee Maker, Made from at Least 20% Recycled Plastic, Matte Black",
+   "prix_affiche": 79.79
   },
   {
    "asin": "B0DYVVZ4F6",
@@ -1275,11 +1395,6 @@
    "asin": "B0FLQLG4TM",
    "titre": "Ninja Ninja® Foodi® XL Air Fryer, 10 qt (9.5 L) DualZone, 6-in-1, Black, DZ302C | Smart Finish syncs 2 foods, Match",
    "prix_affiche": 199.99
-  },
-  {
-   "asin": "B0C5ZP2RR5",
-   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee Maker Titan with Milk Frother | By Breville. One-touch machine, Centri",
-   "prix_affiche": 139.0
   },
   {
    "asin": "B0HFNDYY86",
@@ -1302,6 +1417,26 @@
    "prix_affiche": 32.83
   },
   {
+   "asin": "B0CCL2X7T8",
+   "titre": "BULLIANT BULLIANT Men Cushioned Compression Crew Socks 6Pack For Running Gym Sports | Full Terry Sole | Arch Support |",
+   "prix_affiche": 19.99
+  },
+  {
+   "asin": "B000VDZAJ2",
+   "titre": "Gaiam Gaiam 05-52292 Cork Yoga Brick | Latex-Free EVA Foam | Beveled Edges | Non-Slip Grip Surface | 4\"x6\"x9\" Standa",
+   "prix_affiche": 13.73
+  },
+  {
+   "asin": "B0G4BQH7Q9",
+   "titre": "ZENVIVE Ab Roller, Ab Machines, Exercise Workout Equipment for Home, Multifunctional Disc Wheel Roller Trainer with Kn",
+   "prix_affiche": 16.99
+  },
+  {
+   "asin": "B0BJDL4HJN",
+   "titre": "OLsky OLsky Massage Gun Deep Tissue, Handheld Electric Muscle Massager, High Intensity Percussion Massage Device for",
+   "prix_affiche": 39.4
+  },
+  {
    "asin": "B0FMSBTFR6",
    "titre": "LEGO LEGO City Cement Mixer 60478 | Building Toys for Boys & Girls, Ages 7+, Construction Toy Truck for Pretend Pla",
    "prix_affiche": 37.49
@@ -1310,6 +1445,11 @@
    "asin": "B0CFZFXSL5",
    "titre": "Hasbro Monopoly Deal Card Game | Quick-Playing Card Game | Fun Games for Families and Kids | Ages 8 and Up | 2 to 5 P",
    "prix_affiche": 6.36
+  },
+  {
+   "asin": "B0GCJJQJMG",
+   "titre": "XSHOT XSHOT Insanity Blitz Hammer (48 Darts) By ZURU | 40-dart rotating barrel; rapid firing power; Air Pocket Techn",
+   "prix_affiche": 26.96
   },
   {
    "asin": "B08KJJFFY8",
@@ -1382,14 +1522,19 @@
    "prix_affiche": 17.97
   },
   {
-   "asin": "B0D1VBF4N5",
-   "titre": "Sportneer Sportneer Adjustable Weighted Vest for Women Men(Black, 2–18 lb) | 2-18LB/1-30LB/2-42LB Rucking Vest with Refl",
-   "prix_affiche": 41.99
+   "asin": "B0C2JXSHSK",
+   "titre": "adidas adidas Women's VL Court 3.0, White/Core Black/Grey One, 7.5 | Casual Shoes, Skateboarding-Inspired, Low-Cut, T",
+   "prix_affiche": 46.9
   },
   {
-   "asin": "B0DD64SSJS",
-   "titre": "Garmin Garmin fēnix® 8, Sapphire, 43mm, Fog Gray/Dark Sandstone | Premium Multisport Smartwatch, AMOLED Display, GPS,",
-   "prix_affiche": 1049.98
+   "asin": "B0GXW163TQ",
+   "titre": "Olakids OLAKIDS Kids Bike, 12 14 16 18 Inch Toddlers Bicycle for Boys Girls Age 3-8 Years with Training Wheels Safety",
+   "prix_affiche": 89.99
+  },
+  {
+   "asin": "B0FJ5293XD",
+   "titre": "Josmimic Dumbbell Rack 2-Tier 20 Inch Adjustable Spacing 400LB Capacity Weight Rack For Kettlebell Home Gym Dumbbells (",
+   "prix_affiche": 29.99
   },
   {
    "asin": "B0FMS8BW3K",
@@ -1417,6 +1562,21 @@
    "prix_affiche": 6.07
   },
   {
+   "asin": "B07ZYTXZ51",
+   "titre": "Feethit Feethit Mens Slip On Walking Shoes Non Slip Running Shoes Lightweight Tennis Shoes Breathable Workout Shoes Co",
+   "prix_affiche": 44.29
+  },
+  {
+   "asin": "B08NXMYHVH",
+   "titre": "OLANNY OLANNY Graphite Pickleball Paddles 4 Pack - Premium Rackets Fiber Face & Polymer Honeycomb Core Pickleball Set",
+   "prix_affiche": 54.13
+  },
+  {
+   "asin": "B0GY98XJ13",
+   "titre": "Olakids OLAKIDS Girls Bike, 12 14 16 18 20 Inch Kids Bike for Toddlers Age 3-8 Years with Training Wheels Rattan Baske",
+   "prix_affiche": 105.99
+  },
+  {
    "asin": "B0BT8BKJX7",
    "titre": "Playmobil Playmobil Tactical Unit - Rescue Aircraft",
    "prix_affiche": 100.06
@@ -1437,14 +1597,19 @@
    "prix_affiche": 19.97
   },
   {
+   "asin": "B07ZLD8BJ6",
+   "titre": "Gaiam Gaiam Yoga Block, EVA Foam for Balance & Stretch (Blue Shadow Point) | Latex-free EVA foam, beveled edges & no",
+   "prix_affiche": 14.08
+  },
+  {
    "asin": "B0B75RC9C3",
    "titre": "Fitbit Google Fitbit Inspire 3 - Health and Fitness Tracker - Midnight Zen / Black | Health and Fitness Tracker with",
    "prix_affiche": 99.93
   },
   {
-   "asin": "B00PPJSG4I",
-   "titre": "NIYIKOW NIYIKOW 2 Pack Hand Grip Strengthener, Grip Strength Trainer, Adjustable Resistance 22-132Lbs (10-60kg), Forea",
-   "prix_affiche": 16.99
+   "asin": "B0FMS9FNVR",
+   "titre": "LEGO LEGO Botanicals Flowering Cactus 11509 | Building Toys for Girls & Boys, Ages 9+, Artificial Cactus Craft Kit,",
+   "prix_affiche": 35.0
   },
   {
    "asin": "B0D87PKYYK",
@@ -1477,9 +1642,9 @@
    "prix_affiche": 19.99
   },
   {
-   "asin": "B0FFGRM2BF",
-   "titre": "we fleece we fleece Plus Size Leggings for Women XL-4XL-High Waisted Stretchy Yoga Pants Tummy Control Workout Sets Butt",
-   "prix_affiche": 17.99
+   "asin": "B0D6YNXSCB",
+   "titre": "Rudmox Sports Drawstring Backpack, Waterproof Swim Gym String Bag with Shoe Compartment Anti-thief Zipper Pocket for",
+   "prix_affiche": 15.19
   },
   {
    "asin": "B0DRW5M6XK",
@@ -1507,19 +1672,14 @@
    "prix_affiche": 227.85
   },
   {
-   "asin": "B0F38G9DLV",
-   "titre": "Garmin Garmin vívoactive® 6, Health and Fitness GPS Smartwatch, AMOLED Display, Up to 11 Days of Battery, Metallic Ja",
-   "prix_affiche": 329.98
+   "asin": "B0B5P75Z7Z",
+   "titre": "OLANNY OLANNY Graphite Pickleball Paddles 4 Pack - Premium Rackets Fiber Face & Polymer Honeycomb Core Pickleball Set",
+   "prix_affiche": 56.09
   },
   {
-   "asin": "B0148DA4J6",
-   "titre": "Yes4All Yes4All EPP Exercise Foam Roller – Extra Firm High Density Foam Roller – Best for Flexibility and Rehab Exerci",
-   "prix_affiche": 16.99
-  },
-  {
-   "asin": "B0HNMM3QD8",
-   "titre": "CURSOR FITNESS Under Desk Elliptical, Seated Pedal Exerciser While Sitting for Seniors | Electric Seated Pedal Exerciser Quie",
-   "prix_affiche": 109.99
+   "asin": "B0CYTY31MQ",
+   "titre": "adidas adidas Unisex-Adult Defender 5 Medium Duffel Bag, Black, 59L Medium",
+   "prix_affiche": 25.69
   },
   {
    "asin": "B0DJ19VGDD",
@@ -1532,24 +1692,19 @@
    "prix_affiche": 19.98
   },
   {
-   "asin": "B0CV2HGKDQ",
-   "titre": "LEGO LEGO Icons Plum Blossom Building Sets for Adults - Artificial Flower for Dinner Table Centerpiece, Living Room",
-   "prix_affiche": 31.98
-  },
-  {
    "asin": "B0FMS6XW8W",
    "titre": "LEGO LEGO City Tractor 60498 | Building Toys for Boys & Girls, Ages 6+, Pretend Play Tractor Toy, Farmer Minifigure",
-   "prix_affiche": 19.98
-  },
-  {
-   "asin": "B0FMS8X45Q",
-   "titre": "LEGO LEGO City Police Prisoner Transport Van 60479 | Building Toys for Boys & Girls, Ages 6+, Toy for Pretend Play,",
    "prix_affiche": 19.98
   },
   {
    "asin": "B0DX3RG8C5",
    "titre": "LEGO LEGO Ideas Mineral Collection Building Set for Adults, Ages 18+ - Bedroom or Office Decor with 3 Display Shelv",
    "prix_affiche": 63.72
+  },
+  {
+   "asin": "B0FMS8X45Q",
+   "titre": "LEGO LEGO City Police Prisoner Transport Van 60479 | Building Toys for Boys & Girls, Ages 6+, Toy for Pretend Play,",
+   "prix_affiche": 19.98
   },
   {
    "asin": "B0DRW6KZKF",
@@ -1597,9 +1752,44 @@
    "prix_affiche": 27.19
   },
   {
-   "asin": "B09QYD91RL",
-   "titre": "Kipika Kipika 36\" Heavy Duty Wall Mounted Doorway Pull Up Bar, Multifunctional Chin Up Bar, Portable Fitness Door Bar",
-   "prix_affiche": 50.39
+   "asin": "B0DYJDNLRZ",
+   "titre": "TOSOWOONG TOSOWOONG Hyaluronic Acid 9 Cream, Daily Face Moisturizer | 9 Hyaluronic Acids, Vitamin B5, Collagen, Niacinam",
+   "prix_affiche": 33.32
+  },
+  {
+   "asin": "B0HH3QC6HH",
+   "titre": "TODO TODO Magnetic Elliptical Machine for Home, Elliptical Trainer with Swing Arm, 2-in-1 Cross Trainer with App Su",
+   "prix_affiche": 399.99
+  },
+  {
+   "asin": "B093QK8S8R",
+   "titre": "New Balance New Balance womens 574 Core Sneaker, Nimbus Cloud/White, 7 US",
+   "prix_affiche": 103.99
+  },
+  {
+   "asin": "B07TBMC9KZ",
+   "titre": "DANISH ENDURANCE DANISH ENDURANCE Quarter Running Socks, 3 & 5-Pack, Black/Grey, Large | Quarter Running Socks for Men & Women:",
+   "prix_affiche": 38.36
+  },
+  {
+   "asin": "B0FGXTXFPP",
+   "titre": "findway Compression Running Socks 3 Pairs Anti-Blister Athletic Crew Socks with Cushion Support for Hiking, Daily Spor",
+   "prix_affiche": 19.99
+  },
+  {
+   "asin": "B0H5K1P79C",
+   "titre": "Josnown Josnown Womens Cushioned Quarter Ankle Socks 6 Pairs Combed Cotton | Mini Crew Athletic Socks for Running, Gym",
+   "prix_affiche": 19.99
+  },
+  {
+   "asin": "B0894WZKXY",
+   "titre": "CS CELERSPORT CS CELERSPORT 6 Pack Women's Ankle Running Socks Cushioned Low Cut Tab Athletic Sport Compression Socks, Black",
+   "prix_affiche": 19.99
+  },
+  {
+   "asin": "B005JXC7C2",
+   "titre": "Physio Logic Physio Logic Blood Pressure Monitor, 2 User Memory, Wide Cuff 22–42 cm | Hypertension Canada Recommended, 120",
+   "prix_affiche": 36.79
   },
   {
    "asin": "B0H1FBRQD9",
@@ -1607,34 +1797,34 @@
    "prix_affiche": 279.98
   },
   {
+   "asin": "B0H1F9VT52",
+   "titre": "Garmin Garmin Forerunner® 70, Easy-to-Use GPS Running Smartwatch, Advanced Training Metrics and Recovery Insights, Up",
+   "prix_affiche": 279.99
+  },
+  {
    "asin": "B0H1F8FJ7K",
    "titre": "Garmin Garmin Forerunner® 70, Easy-to-Use GPS Running Smartwatch, Advanced Training Metrics and Recovery Insights, Up",
    "prix_affiche": 279.99
   },
   {
-   "asin": "B0H1F6H8FN",
-   "titre": "Garmin Garmin Forerunner® 70, Easy-to-Use GPS Running Smartwatch, Advanced Training Metrics and Recovery Insights, Up",
-   "prix_affiche": 279.98
+   "asin": "B0GK7JW5WZ",
+   "titre": "fixwink Fixwink Smart Watch for Men Women (Answer/Make Call), 1.83\" HD Fitness Tracker with Heart Rate/SpO2/Sleep Moni",
+   "prix_affiche": 39.99
   },
   {
-   "asin": "B0CP9C4RKN",
-   "titre": "Garmin Garmin Lily 2, Small and Stylish Smartwatch, Hidden Display, Patterned Lens, Up to 5 Days Battery Life, Coconu",
-   "prix_affiche": 279.98
-  },
-  {
-   "asin": "B0DGWDRGP6",
-   "titre": "Garmin Garmin Lily® 2 Active, Small and Stylish Smartwatch, Built-in GPS, Hidden Display, Patterned Lens, Up to 9 Day",
+   "asin": "B0DSC8JF59",
+   "titre": "Garmin Garmin Instinct® 3 45mm, AMOLED Display, Rugged Outdoor GPS Smartwatch, Metal-Reinforced Bezel, Built-in Flash",
    "prix_affiche": 349.98
   },
   {
-   "asin": "B0D1BFDQ7Y",
-   "titre": "RENRANRING Jump Rope, 3LB Weighted Jump Rope for Fitness, 9.8ft Heavy Jumping Ropes for Exercise, Adult Workout Rope for",
-   "prix_affiche": 28.84
+   "asin": "B0DGXQVCMQ",
+   "titre": "Enzoflex Enzoflex Carbon Fiber Pickleball Paddles Set of 2 | USAPA Approved Pickle Ball Rackets 2 Pack, 14mm Polypropyl",
+   "prix_affiche": 47.99
   },
   {
-   "asin": "B0DCFLWLMW",
-   "titre": "Yagud Yagud Under Desk Machine, Electric Ellipse Leg Exerciser for Senior, 13 Adjustable Speeds Quiet and Portable S",
-   "prix_affiche": 87.09
+   "asin": "B0DHSXPDRX",
+   "titre": "adidas adidas Unisex Adult Stadium Sackpack, Black, One Size Fits All | Drawstring Closure, Lightweight, Durable Buil",
+   "prix_affiche": 19.19
   },
   {
    "asin": "B0G2T3JF5X",
@@ -1652,9 +1842,9 @@
    "prix_affiche": 24.25
   },
   {
-   "asin": "B0FMYXQVSQ",
-   "titre": "LEGO LEGO Pokémon Eevee 72151 | Building Sets for Adults, Ages 18+, Collectible Model for Display, Bedroom & Book S",
-   "prix_affiche": 69.86
+   "asin": "B0BNNDTNTH",
+   "titre": "LADVATKIN Wooden Puzzle Game Popular Board Games for Family Night, Pattern Matching Puzzle Game with Bell, Block Match P",
+   "prix_affiche": 19.99
   },
   {
    "asin": "B08BHHRSPK",
@@ -1742,6 +1932,141 @@
    "prix_affiche": 13.98
   },
   {
+   "asin": "B0G3KTKJ72",
+   "titre": "UGG UGG W COZY, DUSTY ORCHID, 06",
+   "prix_affiche": 112.49
+  },
+  {
+   "asin": "B0GGYGFHKD",
+   "titre": "Sacheu Sacheu Low Key, Lip Liner STAY-N Peel Off Lip Stain, Longwear | Transfer-Proof and Smudge-Proof Matte Tint, Wa",
+   "prix_affiche": 14.39
+  },
+  {
+   "asin": "B0D9S3XNNK",
+   "titre": "bebealy bebealy Genuine Suede Mini Snow Boots for women, Fuzzy Lined Ankle Boots | Warm Winter Boots with Cushioned, L",
+   "prix_affiche": 55.99
+  },
+  {
+   "asin": "B000EMW7GO",
+   "titre": "Sorel Sorel Women's CARIBOU Boot, Black/Stone, 9 Regular US",
+   "prix_affiche": 160.0
+  },
+  {
+   "asin": "B0HGM46X8K",
+   "titre": "Mosdos Mosdos Foldable Pilates Reformer Machine, Multifunctional Pilates Board, Portable Pilates Equipment for Home W",
+   "prix_affiche": 89.99
+  },
+  {
+   "asin": "B0H9L5LP38",
+   "titre": "Mosdos Mosdos Foldable Pilates Reformer Machine, Multifunctional Pilates Board, Portable Pilates Equipment for Home W",
+   "prix_affiche": 89.99
+  },
+  {
+   "asin": "B07GYXF65S",
+   "titre": "FF Finer Form Finer Form Multi-Functional Adjustable Workout Bench with Roman Chair | 8 Back Extension Levels, Chest Press,",
+   "prix_affiche": 149.99
+  },
+  {
+   "asin": "B0C4FPFNPV",
+   "titre": "Happy Jump Happy Jump Kids Backyard Soccer Nets 7x5 & 5x3.6 FT, Portable Outdoor Play | for Kids Ages 6-14 Backyard Play,",
+   "prix_affiche": 62.69
+  },
+  {
+   "asin": "B0040EKZDY",
+   "titre": "TRIGGERPOINT TriggerPoint Grid Foam Roller with Free Online Instructional Videos, Original (13-inch), Orange",
+   "prix_affiche": 28.97
+  },
+  {
+   "asin": "B08NDFMSF6",
+   "titre": "GF Garren Fitness Maximiza Pull Up Bar for Doorway – Adjustable Width Screw-In Chin Up Bar | Fits standard 27-39 inch doors. 300",
+   "prix_affiche": 49.95
+  },
+  {
+   "asin": "B0DBCT57TY",
+   "titre": "YEOREO YEOREO Korestra Women Workout Cargo Leggings with Pockets | Hidden Scrunch, Butt Lifting, Gym, Yoga Pants, 25\"",
+   "prix_affiche": 35.99
+  },
+  {
+   "asin": "B0C5ZP2RR5",
+   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee Maker Titan with Milk Frother | By Breville. One-touch machine, Centri",
+   "prix_affiche": 139.0
+  },
+  {
+   "asin": "B0D1VBF4N5",
+   "titre": "Sportneer Sportneer Adjustable Weighted Vest for Women Men(Black, 2–18 lb) | 2-18LB/1-30LB/2-42LB Rucking Vest with Refl",
+   "prix_affiche": 41.99
+  },
+  {
+   "asin": "B0DD64SSJS",
+   "titre": "Garmin Garmin fēnix® 8, Sapphire, 43mm, Fog Gray/Dark Sandstone | Premium Multisport Smartwatch, AMOLED Display, GPS,",
+   "prix_affiche": 1049.98
+  },
+  {
+   "asin": "B00PPJSG4I",
+   "titre": "NIYIKOW NIYIKOW 2 Pack Hand Grip Strengthener, Grip Strength Trainer, Adjustable Resistance 22-132Lbs (10-60kg), Forea",
+   "prix_affiche": 16.99
+  },
+  {
+   "asin": "B0FFGRM2BF",
+   "titre": "we fleece we fleece Plus Size Leggings for Women XL-4XL-High Waisted Stretchy Yoga Pants Tummy Control Workout Sets Butt",
+   "prix_affiche": 17.99
+  },
+  {
+   "asin": "B0F38G9DLV",
+   "titre": "Garmin Garmin vívoactive® 6, Health and Fitness GPS Smartwatch, AMOLED Display, Up to 11 Days of Battery, Metallic Ja",
+   "prix_affiche": 329.98
+  },
+  {
+   "asin": "B0148DA4J6",
+   "titre": "Yes4All Yes4All EPP Exercise Foam Roller – Extra Firm High Density Foam Roller – Best for Flexibility and Rehab Exerci",
+   "prix_affiche": 16.99
+  },
+  {
+   "asin": "B0HNMM3QD8",
+   "titre": "CURSOR FITNESS Under Desk Elliptical, Seated Pedal Exerciser While Sitting for Seniors | Electric Seated Pedal Exerciser Quie",
+   "prix_affiche": 109.99
+  },
+  {
+   "asin": "B0CV2HGKDQ",
+   "titre": "LEGO LEGO Icons Plum Blossom Building Sets for Adults - Artificial Flower for Dinner Table Centerpiece, Living Room",
+   "prix_affiche": 31.98
+  },
+  {
+   "asin": "B09QYD91RL",
+   "titre": "Kipika Kipika 36\" Heavy Duty Wall Mounted Doorway Pull Up Bar, Multifunctional Chin Up Bar, Portable Fitness Door Bar",
+   "prix_affiche": 50.39
+  },
+  {
+   "asin": "B0H1F6H8FN",
+   "titre": "Garmin Garmin Forerunner® 70, Easy-to-Use GPS Running Smartwatch, Advanced Training Metrics and Recovery Insights, Up",
+   "prix_affiche": 279.98
+  },
+  {
+   "asin": "B0CP9C4RKN",
+   "titre": "Garmin Garmin Lily 2, Small and Stylish Smartwatch, Hidden Display, Patterned Lens, Up to 5 Days Battery Life, Coconu",
+   "prix_affiche": 279.98
+  },
+  {
+   "asin": "B0DGWDRGP6",
+   "titre": "Garmin Garmin Lily® 2 Active, Small and Stylish Smartwatch, Built-in GPS, Hidden Display, Patterned Lens, Up to 9 Day",
+   "prix_affiche": 349.98
+  },
+  {
+   "asin": "B0D1BFDQ7Y",
+   "titre": "RENRANRING Jump Rope, 3LB Weighted Jump Rope for Fitness, 9.8ft Heavy Jumping Ropes for Exercise, Adult Workout Rope for",
+   "prix_affiche": 28.84
+  },
+  {
+   "asin": "B0DCFLWLMW",
+   "titre": "Yagud Yagud Under Desk Machine, Electric Ellipse Leg Exerciser for Senior, 13 Adjustable Speeds Quiet and Portable S",
+   "prix_affiche": 87.09
+  },
+  {
+   "asin": "B0FMYXQVSQ",
+   "titre": "LEGO LEGO Pokémon Eevee 72151 | Building Sets for Adults, Ages 18+, Collectible Model for Display, Bedroom & Book S",
+   "prix_affiche": 69.86
+  },
+  {
    "asin": "B0HFK1JRDQ",
    "titre": "The Body Shop The Body Shop Cranberry and Mint Body Butter | Rich, Creamy Moisturizer for Dry Skin | Frosted Cranberry Scent",
    "prix_affiche": 13.0
@@ -1750,11 +2075,6 @@
    "asin": "B00STAYV6C",
    "titre": "Fossil Fossil Men's Grant Quartz Stainless Steel and Leather Chronograph Watch, Color: Black, Navy (Model: FS5061)",
    "prix_affiche": 125.0
-  },
-  {
-   "asin": "B0FP927ZKQ",
-   "titre": "Thunaraz Thunaraz 3 Pcs Bracelets for Women 925 Sterling Silver Plated Bracelet CZ | Silver Tone Bracelet for Women Dai",
-   "prix_affiche": 13.99
   },
   {
    "asin": "B0DDZNHG6X",
@@ -1767,11 +2087,6 @@
    "prix_affiche": 99.99
   },
   {
-   "asin": "B005H05SXM",
-   "titre": "Cuisinart Cuisinart Chef's Classic 11-Piece Stainless Pots and Pans Set | 77-11GC, Stainless Steel cookware with Even-He",
-   "prix_affiche": 168.0
-  },
-  {
    "asin": "B0CLR9F8TF",
    "titre": "Columbia Columbia Men's Landroamer Ii Parka, Black, Large",
    "prix_affiche": 224.99
@@ -1780,11 +2095,6 @@
    "asin": "B0B5FLLSJ8",
    "titre": "UGG UGG Women's Goldenstar Clog Sneaker, Black, 8",
    "prix_affiche": 131.99
-  },
-  {
-   "asin": "B0DY11V1TV",
-   "titre": "MEDIHEAL MEDIHEAL Collagen Essential Face Sheet Mask, Skin Firming (10ea) | with Peptide, Ceramide for Skin Nourishment",
-   "prix_affiche": 22.85
   },
   {
    "asin": "B00B05G6H0",
@@ -1857,11 +2167,6 @@
    "prix_affiche": 39.95
   },
   {
-   "asin": "B0GCJJQJMG",
-   "titre": "XSHOT XSHOT Insanity Blitz Hammer (48 Darts) By ZURU | 40-dart rotating barrel; rapid firing power; Air Pocket Techn",
-   "prix_affiche": 26.96
-  },
-  {
    "asin": "B0F38GK1QZ",
    "titre": "Garmin Garmin vívoactive® 6, Health and Fitness GPS Smartwatch, AMOLED Display, Up to 11 Days of Battery, Slate with",
    "prix_affiche": 329.98
@@ -1870,11 +2175,6 @@
    "asin": "B09QSMQBZK",
    "titre": "Ravensburger Ravensburger Monster Minecraft",
    "prix_affiche": 16.96
-  },
-  {
-   "asin": "B0DYJDNLRZ",
-   "titre": "TOSOWOONG TOSOWOONG Hyaluronic Acid 9 Cream, Daily Face Moisturizer | 9 Hyaluronic Acids, Vitamin B5, Collagen, Niacinam",
-   "prix_affiche": 33.32
   },
   {
    "asin": "B07FN1PKRX",
@@ -1890,11 +2190,6 @@
    "asin": "B01ASCJDS4",
    "titre": "Kate Spade New York kate spade new york Crown Point Gold 5x7 Picture Frame | gold-plated gilt metal | holds a 5x7 photo | 7.75 x 9",
    "prix_affiche": 70.43
-  },
-  {
-   "asin": "B07N9K3YZB",
-   "titre": "THE NORTH FACE THE NORTH FACE Thermoball Traction Mule V Winter Shoe, Blk/Blk, 6 | Insulated & Water Repellent, Rubber Outsol",
-   "prix_affiche": 65.98
   },
   {
    "asin": "B09HN3L2DW",
@@ -1930,11 +2225,6 @@
    "asin": "B01EZAA0PU",
    "titre": "STAUB STAUB Cast Iron 10-inch Frying Pan Double Handle, Cherry Red | Made in France, Enamel Coating, 2.8L, All Stove",
    "prix_affiche": 169.99
-  },
-  {
-   "asin": "B0G2T2742B",
-   "titre": "LEGO LEGO Disney Moana Kakamora 43293 | Building Toys for Girls & Boys, Ages 9+, Moana Displayable Toy for Bedroom",
-   "prix_affiche": 34.99
   },
   {
    "asin": "B0D3VHR9WN",
@@ -1997,11 +2287,6 @@
    "prix_affiche": 28.46
   },
   {
-   "asin": "B0FMS9FNVR",
-   "titre": "LEGO LEGO Botanicals Flowering Cactus 11509 | Building Toys for Girls & Boys, Ages 9+, Artificial Cactus Craft Kit,",
-   "prix_affiche": 35.0
-  },
-  {
    "asin": "B0FKGV9W61",
    "titre": "TOSOWOONG TOSOWOONG Dark Spot 35 Fade Cream | Arbutin, Kojic Acid, Niacinamide, Korean Skincare, 1.69 fl oz",
    "prix_affiche": 35.99
@@ -2050,16 +2335,6 @@
    "asin": "B0FL9LTM56",
    "titre": "Dyson Dyson Hushjet™ Purifier Compact White/Silver",
    "prix_affiche": 339.99
-  },
-  {
-   "asin": "B0DQYQNV4P",
-   "titre": "CLARINS Clarins Water Lip Stain | Buildable Matte Finish | Kiss & Transfer Resistant, Lightweight and Long Lasting | C",
-   "prix_affiche": 33.6
-  },
-  {
-   "asin": "B0DQYM3DYM",
-   "titre": "CLARINS Clarins Water Lip Stain | Buildable Matte Finish | Kiss Proof, Transfer-Proof, Lightweight and Long Lasting |",
-   "prix_affiche": 33.6
   },
   {
    "asin": "B0BDT66J9Y",
@@ -2140,11 +2415,6 @@
    "asin": "B0BS4CJVK1",
    "titre": "Crayola Crayola Color Wonder Mess-Free Metallic Paper & Markers Kit, Spidey & Friends",
    "prix_affiche": 10.97
-  },
-  {
-   "asin": "B0BNNDTNTH",
-   "titre": "LADVATKIN Wooden Puzzle Game Popular Board Games for Family Night, Pattern Matching Puzzle Game with Bell, Block Match P",
-   "prix_affiche": 19.99
   },
   {
    "asin": "B076G76DWY",
@@ -2285,11 +2555,6 @@
    "asin": "B0BZQRR8Z1",
    "titre": "The Body Shop The Body Shop Vitamin E Bi-Phase Serum - Hydration - For All Skin -1 Fl Oz",
    "prix_affiche": 16.0
-  },
-  {
-   "asin": "B082Y114TB",
-   "titre": "Wattne Muscle Massage Gun, Deep Tissue Percussion Massager for Body Relaxation | Portable Handheld Sport Massagers wi",
-   "prix_affiche": 69.99
   },
   {
    "asin": "B0HNPYPJXV",
@@ -2920,11 +3185,6 @@
    "asin": "B00FGP3JAW",
    "titre": "Webber Naturals Webber Naturals Coenzyme Q10 (CoQ10) Supplement, 200 mg, 60 Softgels | Migraine Support, High Potency Antioxid",
    "prix_affiche": 19.65
-  },
-  {
-   "asin": "B09NR8TBL8",
-   "titre": "Nike Nike Brasilia Swoosh Training 15.8gal Duffle Bag (One Size) (Black/White)",
-   "prix_affiche": 39.55
   },
   {
    "asin": "B08BXBCNMQ",
@@ -4330,11 +4590,6 @@
    "asin": "B0FWV752X8",
    "titre": "TEREZ & HONOR Terez & Honor Korean Real Deep Bio-Collagen Face Mask Overnight - 4 x 33g Hydrogel Masks for Deep Hydration, G",
    "prix_affiche": 19.9
-  },
-  {
-   "asin": "B0BJDL4HJN",
-   "titre": "OLsky OLsky Massage Gun Deep Tissue, Handheld Electric Muscle Massager, High Intensity Percussion Massage Device for",
-   "prix_affiche": 39.4
   },
   {
    "asin": "B08LJTB2KC",
@@ -5977,11 +6232,6 @@
    "prix_affiche": 30.3
   },
   {
-   "asin": "B07ZZV27PJ",
-   "titre": "Buxom BUXOM Power-Full Plumping Lip Balm, Dolly Fever | pH-Reactive Moisturizing Treatment, Softens & Smooths Lips,",
-   "prix_affiche": 21.7
-  },
-  {
    "asin": "B0D7X5X3QF",
    "titre": "Kitsch Kitsch Exfoliating Gloves – Exfoliating Mitt - 2pc Black & Terracotta | Korean Exfoliating Mit & Deep Exfoliat",
    "prix_affiche": 14.39
@@ -6437,11 +6687,6 @@
    "prix_affiche": 19.99
   },
   {
-   "asin": "B0H5K1P79C",
-   "titre": "Josnown Josnown Womens Cushioned Quarter Ankle Socks 6 Pairs Combed Cotton | Mini Crew Athletic Socks for Running, Gym",
-   "prix_affiche": 19.99
-  },
-  {
    "asin": "B07VFZJ1H2",
    "titre": "OZERO OZERO Mens Mittens Women, Thinsulate Gifts for Winter Touch Screen | Gloves with Finger Flap for Walking Dog o",
    "prix_affiche": 19.96
@@ -6460,11 +6705,6 @@
    "asin": "B0CLWNZ983",
    "titre": "Columbia Columbia Women's Minx Shorty IV, Alpine Tundra/Kettle, 8",
    "prix_affiche": 111.87
-  },
-  {
-   "asin": "B093QK8S8R",
-   "titre": "New Balance New Balance womens 574 Core Sneaker, Nimbus Cloud/White, 7 US",
-   "prix_affiche": 103.99
   },
   {
    "asin": "B0H7GDZLTW",
@@ -8862,11 +9102,6 @@
    "prix_affiche": 17.69
   },
   {
-   "asin": "B0H9LG99NL",
-   "titre": "pandaplay Pandaplay Mens Thermal Socks, 5 Pairs Winter Work Socks, Multicolour, 9-12 | 85% Cotton, Breathable, Moisture-",
-   "prix_affiche": 26.99
-  },
-  {
    "asin": "B0H9LCKJ5C",
    "titre": "pandaplay Pandaplay Mens Thermal Socks, 5 Pairs Winter Work Socks, Black, 9-12 | 85% Cotton, Breathable, Moisture-wickin",
    "prix_affiche": 26.99
@@ -10917,11 +11152,6 @@
    "prix_affiche": 19.99
   },
   {
-   "asin": "B0DPH7QSKR",
-   "titre": "Cirorld Cirorld Mens Ankle Running Socks, Athletic Cushioned Low Cut Moisture Wicking Cotton Short Sports Socks, 6 Pai",
-   "prix_affiche": 19.99
-  },
-  {
    "asin": "B0H9K66KVG",
    "titre": "pandaplay pandaplay Merino Wool Hiking Socks, Winter Thermal Crew Socks Men & Women | 50% merino wool. Thick winter sock",
    "prix_affiche": 19.99
@@ -12027,11 +12257,6 @@
    "prix_affiche": 13.99
   },
   {
-   "asin": "B0FG7Y65CP",
-   "titre": "aeac Smart Watch for Women Answer/Make Call 1.32'' AMOLED Screen（Pink Gold） | Fitness Tracker with Heart Rate/Sleep",
-   "prix_affiche": 69.99
-  },
-  {
    "asin": "B0FWJVZJFX",
    "titre": "CIVO CIVO Digital Watch Men Black: Sport Waterproof Big Numbers LED Stopwatch with Alarm Week & Date - Wrist Watche",
    "prix_affiche": 25.19
@@ -12682,11 +12907,6 @@
    "prix_affiche": 17.99
   },
   {
-   "asin": "B0FXLGDGJH",
-   "titre": "KIBFLE Smart Watch for Men Women, Bluetooth Call Smartwatch with AI Voice, 1.85\" HD DIY Dial Fitness Watch, Heart Rat",
-   "prix_affiche": 35.99
-  },
-  {
    "asin": "B01N9XSZTQ",
    "titre": "Cuisinart Cuisinart Precision Master 5.5 Qt. 12-Speed Stand Mixer, SM-50BCC | 500 W. hands-free power, die-cast construc",
    "prix_affiche": 179.99
@@ -13075,11 +13295,6 @@
    "asin": "B092NFTV64",
    "titre": "Hanes Hanes Men’s X-Temp Short Sleeve Polo Shirt, Midweight Men's Shirt, Black, 4X-Large",
    "prix_affiche": 24.54
-  },
-  {
-   "asin": "B0CCL2X7T8",
-   "titre": "BULLIANT BULLIANT Men Cushioned Compression Crew Socks 6Pack For Running Gym Sports | Full Terry Sole | Arch Support |",
-   "prix_affiche": 19.99
   },
   {
    "asin": "B0H29F3NZB",
@@ -13767,11 +13982,6 @@
    "prix_affiche": 20.99
   },
   {
-   "asin": "B0GXW163TQ",
-   "titre": "Olakids OLAKIDS Kids Bike, 12 14 16 18 Inch Toddlers Bicycle for Boys Girls Age 3-8 Years with Training Wheels Safety",
-   "prix_affiche": 89.99
-  },
-  {
    "asin": "B0GQ3B19HT",
    "titre": "CACSPS CACSPS Inflatable Swimming Pools, 115\" X 65\" X 22\" Full-Size Inflatable Pool for Kids and Adults, Durable Fami",
    "prix_affiche": 74.99
@@ -14220,11 +14430,6 @@
    "asin": "B0D4991JDH",
    "titre": "JcBlaon JcBlaon Outlet Extender Surge Protector - 6 Outlet Splitter with 4 USB Ports (2 USB C), Multiple Plug Expander",
    "prix_affiche": 15.28
-  },
-  {
-   "asin": "B0GY98XJ13",
-   "titre": "Olakids OLAKIDS Girls Bike, 12 14 16 18 20 Inch Kids Bike for Toddlers Age 3-8 Years with Training Wheels Rattan Baske",
-   "prix_affiche": 105.99
   },
   {
    "asin": "B0CW318259",
@@ -15262,11 +15467,6 @@
    "prix_affiche": 56.99
   },
   {
-   "asin": "B0DSC8JF59",
-   "titre": "Garmin Garmin Instinct® 3 45mm, AMOLED Display, Rugged Outdoor GPS Smartwatch, Metal-Reinforced Bezel, Built-in Flash",
-   "prix_affiche": 349.98
-  },
-  {
    "asin": "B0GHRBHVMJ",
    "titre": "Google Google Pixel 10a - Unlocked Android Smartphone - Berry - 128 GB | 7 Years of Pixel Drops, 30+ Hours Battery, C",
    "prix_affiche": 679.0
@@ -16090,11 +16290,6 @@
    "asin": "B0DT1LXT42",
    "titre": "Under Armour Under Armour Men's Charged+ Assert 11, 410 Blue, 11.5",
    "prix_affiche": 59.98
-  },
-  {
-   "asin": "B0GK7JW5WZ",
-   "titre": "fixwink Fixwink Smart Watch for Men Women (Answer/Make Call), 1.83\" HD Fitness Tracker with Heart Rate/SpO2/Sleep Moni",
-   "prix_affiche": 39.99
   },
   {
    "asin": "B0FNRYHWF4",
