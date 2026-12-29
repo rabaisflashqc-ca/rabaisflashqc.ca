@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29T15:16-04:00",
+ "date": "2026-12-29T17:32-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -9,19 +9,19 @@
     "2026-12-22T21:59:43+00:00"
    ],
    [
-    "2026-12-29T16:41:14+00:00",
+    "2026-12-29T15:54:41+00:00",
     "2026-12-29T16:41:36+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   20,
-   20,
+   43,
+   25,
    [
-    "2026-12-23T02:31:01+00:00",
-    "2026-12-24T02:04:21+00:00"
+    "2026-12-22T22:05:26+00:00",
+    "2026-12-23T02:31:01+00:00"
    ],
    [
-    "2026-12-29T13:12:42+00:00",
+    "2026-12-29T15:54:41+00:00",
     "2026-12-29T18:32:57+00:00"
    ]
   ],
@@ -29,8 +29,8 @@
    44,
    18,
    [
-    "2026-12-25T01:04:46+00:00",
-    "2026-12-25T01:28:46+00:00"
+    "2026-12-25T00:38:28+00:00",
+    "2026-12-25T01:04:46+00:00"
    ],
    [
     "2026-12-29T16:41:36+00:00",
@@ -39,74 +39,56 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   31,
+   33,
    [
-    "2026-12-19T04:18:30+00:00",
-    "2026-12-19T07:07:50+00:00"
+    "2026-12-19T02:23:48+00:00",
+    "2026-12-19T03:22:37+00:00"
    ],
    [
-    "2026-12-25T00:27:07+00:00",
-    "2026-12-25T00:38:28+00:00"
+    "2026-12-25T00:19:39+00:00",
+    "2026-12-25T00:27:07+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-15T13:18:59+00:00",
-    "2026-12-15T13:33:47+00:00"
+    "2026-12-15T08:44:30+00:00",
+    "2026-12-15T12:58:12+00:00"
    ],
    [
-    "2026-12-19T02:23:48+00:00",
-    "2026-12-19T03:22:37+00:00"
+    "2026-12-18T21:11:35+00:00",
+    "2026-12-19T02:05:59+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-10T12:29:33+00:00",
-    "2026-12-10T14:30:03+00:00"
+    "2026-12-10T02:32:33+00:00",
+    "2026-12-10T03:28:29+00:00"
    ],
    [
-    "2026-12-15T08:44:30+00:00",
-    "2026-12-15T12:58:12+00:00"
+    "2026-12-15T04:32:46+00:00",
+    "2026-12-15T04:40:34+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-03T19:17:03+00:00",
-    "2026-12-04T05:22:49+00:00"
+    "2026-12-03T16:34:37+00:00",
+    "2026-12-03T18:47:48+00:00"
    ],
    [
-    "2026-12-10T02:32:33+00:00",
-    "2026-12-10T03:28:29+00:00"
+    "2026-12-09T19:01:39+00:00",
+    "2026-12-09T22:26:19+00:00"
    ]
   ],
   "avant_filtre_date": 130,
-  "apres_filtre_date": 39
+  "apres_filtre_date": 37
  },
  "items": [
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-knipex-87-01-125-cobra-pliers-38-95-365-day-low-2837774/",
-   "title": "Knipex 87 01 125 Cobra Pliers - $38.95 - 365 day low",
-   "price": 38.95,
-   "was": 49.94,
-   "votes": 59,
-   "posts": 41,
-   "time": "2026-12-23T21:31:08+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-knipex-87-01-125-cobra-pliers-38-95-365-day-low-2837774/",
-   "asin": "B000X4J2H0",
-   "pct": 22,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B000X4J2H0?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B000X4J2H0.jpg"
-  },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-38-medieval-sword-111-01-365-day-low-2837871/",
    "title": "38\" Medieval Sword - $111.01 - 365 day low",
@@ -148,7 +130,7 @@
    "title": "Free Kindle Books",
    "price": null,
    "was": null,
-   "votes": 34,
+   "votes": 33,
    "posts": 8,
    "time": "2026-12-27T04:04:19+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-free-kindle-books-2838155/",
@@ -160,24 +142,6 @@
    "morts": 0,
    "doute": false,
    "img": null
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-scotties-supreme-3-ply-soft-strong-facial-tissue-x-24-boxes-81-tissues-box-20-2838401/",
-   "title": "Scotties Supreme 3 Ply Soft & Strong Facial Tissue x 24 Boxes, 81 Tissues/Box - $20",
-   "price": 20.0,
-   "was": 38.99,
-   "votes": 33,
-   "posts": 13,
-   "time": "2026-12-29T16:41:14+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-scotties-supreme-3-ply-soft-strong-facial-tissue-x-24-boxes-81-tissues-box-20-2838401/",
-   "asin": "B0BWFPWV7H",
-   "pct": 49,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0BWFPWV7H?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0BWFPWV7H.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-ps5-elden-ring-29-96-2837679/",
@@ -288,6 +252,24 @@
    "img": "/img/p/B0GV1T7WT3.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-greenworks-8-amp-12-inch-electric-corded-snow-shovel-sale-99-99-169-atl-2838402/",
+   "title": "Greenworks 8 Amp 12-Inch Electric Corded Snow Shovel sale $99.99($169) ATL",
+   "price": 99.99,
+   "was": 169.0,
+   "votes": 9,
+   "posts": 7,
+   "time": "2026-12-29T16:41:36+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-greenworks-8-amp-12-inch-electric-corded-snow-shovel-sale-99-99-169-atl-2838402/",
+   "asin": "B00YYPQPDI",
+   "pct": 41,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B00YYPQPDI?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B00YYPQPDI.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-youtheory-collagen-powder-vitamin-c-biotin-231g-10-54-45-off-2837793/",
    "title": "Youtheory Collagen Powder with Vitamin C and Biotin 231g - $10.54 (45% off)",
    "price": 10.54,
@@ -322,24 +304,6 @@
    "morts": 2,
    "doute": true,
    "img": "/img/p/B0GBYPHJPP.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-greenworks-8-amp-12-inch-electric-corded-snow-shovel-sale-99-99-169-atl-2838402/",
-   "title": "Greenworks 8 Amp 12-Inch Electric Corded Snow Shovel sale $99.99($169) ATL",
-   "price": 99.99,
-   "was": 169.0,
-   "votes": 8,
-   "posts": 3,
-   "time": "2026-12-29T16:41:36+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-greenworks-8-amp-12-inch-electric-corded-snow-shovel-sale-99-99-169-atl-2838402/",
-   "asin": "B00YYPQPDI",
-   "pct": 41,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B00YYPQPDI?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B00YYPQPDI.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-north-face-mens-storm-strike-iii-waterproof-insulated-shoe-sale-122-55-184-99-2837886/",
@@ -522,6 +486,24 @@
    "img": "/img/p/B0BLRMCM9Y.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-oral-b-professional-clean-5000-x-electric-toothbrush-twin-pack-95-99-plus-blue-reward-points-2838336/",
+   "title": "Oral-B Professional Clean 5000 X Electric Toothbrush Twin Pack $95.99 plus Blue Reward Points",
+   "price": 95.99,
+   "was": null,
+   "votes": 4,
+   "posts": 5,
+   "time": "2026-12-29T03:04:23+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-oral-b-professional-clean-5000-x-electric-toothbrush-twin-pack-95-99-plus-blue-reward-points-2838336/",
+   "asin": "B0B917QFPD",
+   "pct": null,
+   "cat": "beaute",
+   "link": "https://www.amazon.ca/dp/B0B917QFPD?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0B917QFPD.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-knipex-cobra-plier-250mm-10-2837785/",
    "title": "Knipex Cobra Plier 250mm (10\")",
    "price": 44.95,
@@ -556,24 +538,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0CB36K662.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-oral-b-professional-clean-5000-x-electric-toothbrush-twin-pack-95-99-plus-blue-reward-points-2838336/",
-   "title": "Oral-B Professional Clean 5000 X Electric Toothbrush Twin Pack $95.99 plus Blue Reward Points",
-   "price": 95.99,
-   "was": null,
-   "votes": 3,
-   "posts": 5,
-   "time": "2026-12-29T03:04:23+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-oral-b-professional-clean-5000-x-electric-toothbrush-twin-pack-95-99-plus-blue-reward-points-2838336/",
-   "asin": "B0B917QFPD",
-   "pct": null,
-   "cat": "beaute",
-   "link": "https://www.amazon.ca/dp/B0B917QFPD?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0B917QFPD.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-thrive-reusable-ice-packs-4-pack-11-99-40-2837832/",
@@ -635,7 +599,7 @@
    "price": 143.99,
    "was": 322.0,
    "votes": 1,
-   "posts": 1,
+   "posts": 2,
    "time": "2026-12-29T15:54:41+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-viewsonic-xg2536-25-inch-1080p-ips-gaming-monitor-280hz-143-99-322-00-55-off-2838396/",
    "asin": "B0CZ3QJH8M",
@@ -643,8 +607,8 @@
    "cat": "tech",
    "link": "https://www.amazon.ca/dp/B0CZ3QJH8M?tag=coupdecoeurqc-20",
    "deja": false,
-   "morts": 0,
-   "doute": false,
+   "morts": 1,
+   "doute": true,
    "img": null
   },
   {
