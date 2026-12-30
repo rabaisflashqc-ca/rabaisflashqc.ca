@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30T13:09-04:00",
+ "date": "2026-12-30T14:06-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -184,8 +184,8 @@
    "title": "Starfrit Electric Grill & Panini Press, Ceramic Non-Stick, 1000W sale $19.97($34.97)",
    "price": 19.97,
    "was": 34.97,
-   "votes": 19,
-   "posts": 3,
+   "votes": 21,
+   "posts": 5,
    "time": "2026-12-30T06:59:28+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-starfrit-electric-grill-panini-press-ceramic-non-stick-1000w-sale-19-97-34-97-2838477/",
    "asin": "B0DD5JFDNV",
@@ -257,7 +257,7 @@
    "price": 200.0,
    "was": 400.0,
    "votes": 10,
-   "posts": 8,
+   "posts": 9,
    "time": "2026-12-30T14:33:40+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-steelseries-arctis-nova-pro-wireless-multi-system-gaming-headset-black-white-199-2838495/",
    "asin": "B0GX1QKC33",
@@ -450,24 +450,6 @@
    "img": "/img/p/B00BOAYUO2.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-hades-ii-switch-2-edition-can-version-44-96-atl-2838487/",
-   "title": "Hades II - Switch 2 Edition (CAN Version) - 44.96 ATL",
-   "price": 44.96,
-   "was": 69.99,
-   "votes": 6,
-   "posts": 3,
-   "time": "2026-12-30T08:43:15+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-hades-ii-switch-2-edition-can-version-44-96-atl-2838487/",
-   "asin": "B0FQYQ8FLY",
-   "pct": 36,
-   "cat": "enfants",
-   "link": "https://www.amazon.ca/dp/B0FQYQ8FLY?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FQYQ8FLY.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-north-face-womens-thermoball-traction-mule-v-65-98-reg-95-2837863/",
    "title": "The North Face Women's ThermoBall Traction Mule V - $65.98+ (Reg. $95)",
    "price": 66.5,
@@ -520,6 +502,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0B917QFPD.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-hades-ii-switch-2-edition-can-version-44-96-atl-2838487/",
+   "title": "Hades II - Switch 2 Edition (CAN Version) - 44.96 ATL",
+   "price": 44.96,
+   "was": 69.99,
+   "votes": 5,
+   "posts": 3,
+   "time": "2026-12-30T08:43:15+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-hades-ii-switch-2-edition-can-version-44-96-atl-2838487/",
+   "asin": "B0FQYQ8FLY",
+   "pct": 36,
+   "cat": "enfants",
+   "link": "https://www.amazon.ca/dp/B0FQYQ8FLY?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FQYQ8FLY.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-fellow-aiden-coffee-maker-fellow-ode-grinder-399-20-each-2838112/",
