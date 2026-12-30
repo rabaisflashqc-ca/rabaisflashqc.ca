@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-30T22:02+00:00",
+ "genere": "2026-12-30T23:55+00:00",
  "produits": [
   {
    "asin": "B00NVAWTLY",
@@ -57,19 +57,9 @@
    "prix_affiche": 10.0
   },
   {
-   "asin": "B0CSCW5S4D",
-   "titre": "ANGENIL ANGENIL Travel Essentials Heat Resistant Mat, Heat Tools for Curling Irons | Silicone Heat Resistant Mat for H",
-   "prix_affiche": 6.18
-  },
-  {
    "asin": "B0GT28CSYM",
    "titre": "Dyson Dyson V8 Cyclone Cordless Vacuum",
    "prix_affiche": 349.97
-  },
-  {
-   "asin": "B0DPJHBY4H",
-   "titre": "UGG W TASMAN II",
-   "prix_affiche": 99.99
   },
   {
    "asin": "B0FJSNWNLW",
@@ -95,6 +85,16 @@
    "asin": "B0CMSCJM4T",
    "titre": "Sorel Sorel Women's Tivoli V Waterproof Winter Boot | Snow Boots",
    "prix_affiche": 135.9
+  },
+  {
+   "asin": "B005H05SXM",
+   "titre": "Cuisinart Cuisinart Chef's Classic 11-Piece Stainless Pots and Pans Set | 77-11GC, Stainless Steel cookware with Even-He",
+   "prix_affiche": 168.0
+  },
+  {
+   "asin": "B07N9K3YZB",
+   "titre": "THE NORTH FACE THE NORTH FACE Thermoball Traction Mule V Winter Shoe, Blk/Blk, 6 | Insulated & Water Repellent, Rubber Outsol",
+   "prix_affiche": 65.98
   },
   {
    "asin": "B0GT8M7C12",
@@ -177,9 +177,9 @@
    "prix_affiche": 85.79
   },
   {
-   "asin": "B0DNWC2PXY",
-   "titre": "Sorel Sorel Women's Whitney III Mid Waterproof | Snow Boots",
-   "prix_affiche": 119.99
+   "asin": "B0G23HJZD9",
+   "titre": "Sorel Sorel Women's Out N About IV Chillz Waterproof",
+   "prix_affiche": 127.49
   },
   {
    "asin": "B0CLR12BXC",
@@ -205,16 +205,6 @@
    "asin": "B0FV13BPYQ",
    "titre": "Clinique Clinique Gift Set Full Face Forward: Simply Radiant Makeup Set",
    "prix_affiche": 59.0
-  },
-  {
-   "asin": "B09XP7CRPJ",
-   "titre": "Calvin Klein Calvin Klein Estelle Novelty Crossbody, Black Combo, One Size",
-   "prix_affiche": 79.68
-  },
-  {
-   "asin": "B089HTQXX4",
-   "titre": "STAUB STAUB 40503-120 Matte Black 10 Piece Utensil Set",
-   "prix_affiche": 109.99
   },
   {
    "asin": "B000ALFTSC",
@@ -282,14 +272,14 @@
    "prix_affiche": 41.6
   },
   {
-   "asin": "B0FN7L65C1",
-   "titre": "Dr.Reju-All Dr.Reju-All Advanced PDRN Rejuvenating Cream 20ml | 99% Pure Salmon DNA PDRN Face Moisturizer, Optimal 1200ppm",
-   "prix_affiche": 31.92
-  },
-  {
    "asin": "B0H6N4XPLG",
    "titre": "Paula's Choice Paula's Choice Brighten Up C15 Super Booster, 15% Pure Vitamin C Serum | 15% Vitamin C Serum for Dullness, Dar",
    "prix_affiche": 67.2
+  },
+  {
+   "asin": "B0FN7L65C1",
+   "titre": "Dr.Reju-All Dr.Reju-All Advanced PDRN Rejuvenating Cream 20ml | 99% Pure Salmon DNA PDRN Face Moisturizer, Optimal 1200ppm",
+   "prix_affiche": 31.92
   },
   {
    "asin": "B0HLZ38MD3",
@@ -317,6 +307,11 @@
    "prix_affiche": 30.65
   },
   {
+   "asin": "B0GMRQB1F7",
+   "titre": "Kitsch Kitsch Strengthening Rice Water Shampoo for Hair Growth – 355ml | Volumizing Shampoo for Women & Men – Hair Ca",
+   "prix_affiche": 15.99
+  },
+  {
    "asin": "B0DKVVK2DQ",
    "titre": "grace & stella grace & stella Retinol & Caffeine Eye Cream Stick - Under Eye Cream for Dark Circles, Anti-Aging, Puffiness, W",
    "prix_affiche": 11.16
@@ -337,14 +332,19 @@
    "prix_affiche": 15.12
   },
   {
-   "asin": "B0H2Z9MLPF",
-   "titre": "grace & stella grace & stella Luscious Lip Balm Butter (Toffee Apple) - 15 ml/0.5 fl oz | Hydrating Lip Gloss for Soft Lips -",
-   "prix_affiche": 11.16
-  },
-  {
    "asin": "B0GYZSSY9H",
    "titre": "grace & stella grace & stella Luscious Lip Balm Butter (Caramel Latte) - 15 ml/0.5 fl oz | Hydrating Lip Gloss for Soft Lips",
    "prix_affiche": 11.16
+  },
+  {
+   "asin": "B0GGYGFHKD",
+   "titre": "Sacheu Sacheu Low Key, Lip Liner STAY-N Peel Off Lip Stain, Longwear | Transfer-Proof and Smudge-Proof Matte Tint, Wa",
+   "prix_affiche": 14.39
+  },
+  {
+   "asin": "B0GL26G5G2",
+   "titre": "Dr.Reju-All Dr.Reju-All Advanced PDRN Rejuvenating Mask (36ml x 4EA) | Face & Neck Korean Sheet Mask with 1,200ppm PDRN, C",
+   "prix_affiche": 18.32
   },
   {
    "asin": "B0D5CP2YDB",
@@ -372,14 +372,14 @@
    "prix_affiche": 32.0
   },
   {
-   "asin": "B01N6HXS8L",
-   "titre": "Neutrogena Neutrogena Rapid Clear Stubborn Acne Spot Gel – 5% Benzoyl Peroxide, 28g | Maximum Strength 5% Benzoyl peroxid",
-   "prix_affiche": 9.87
-  },
-  {
    "asin": "B0DY11V1TV",
    "titre": "MEDIHEAL MEDIHEAL Collagen Essential Face Sheet Mask, Skin Firming (10ea) | with Peptide, Ceramide for Skin Nourishment",
    "prix_affiche": 22.85
+  },
+  {
+   "asin": "B01N6HXS8L",
+   "titre": "Neutrogena Neutrogena Rapid Clear Stubborn Acne Spot Gel – 5% Benzoyl Peroxide, 28g | Maximum Strength 5% Benzoyl peroxid",
+   "prix_affiche": 9.87
   },
   {
    "asin": "B01M72UU6B",
@@ -412,9 +412,9 @@
    "prix_affiche": 32.0
   },
   {
-   "asin": "B07YST59CJ",
-   "titre": "STAUB STAUB La Cocotte 5.25 L Enameled Cast Iron Dutch Oven, White Truffle, Round | Made in France, Self-Basting Lid",
-   "prix_affiche": 292.49
+   "asin": "B089HTQXX4",
+   "titre": "STAUB STAUB 40503-120 Matte Black 10 Piece Utensil Set",
+   "prix_affiche": 109.99
   },
   {
    "asin": "B097MNC6J2",
@@ -435,11 +435,6 @@
    "asin": "B07X6J43HS",
    "titre": "STAUB STAUB Premium Silicone Multipurpose Serving Spoon for Cookware - Kitchen Utensil, Non-Stick Gadget, Black",
    "prix_affiche": 15.29
-  },
-  {
-   "asin": "B0D1M28HFP",
-   "titre": "New Balance New Balance Women's Fresh Foam 520 V9 Running Shoe, Black/Black/Black Metallic, 5 XW",
-   "prix_affiche": 33.0
   },
   {
    "asin": "B0HN25KCVQ",
@@ -472,14 +467,14 @@
    "prix_affiche": 49.99
   },
   {
-   "asin": "B0D94XYL18",
-   "titre": "Hasbro Gaming Operation Electronic Board Game with All-in-One Carrying Case | 2 Ways to Play | Ages 6+ | 1+ Players | 10 Min",
-   "prix_affiche": 9.97
-  },
-  {
    "asin": "B0F7K67DY2",
    "titre": "Amazon Amazon Fire TV Stick HD (newest model), free & live TV, Alexa Voice Remote, powered by the TV, effortless setu",
    "prix_affiche": 27.99
+  },
+  {
+   "asin": "B0D94XYL18",
+   "titre": "Hasbro Gaming Operation Electronic Board Game with All-in-One Carrying Case | 2 Ways to Play | Ages 6+ | 1+ Players | 10 Min",
+   "prix_affiche": 9.97
   },
   {
    "asin": "B0HHQKCW8Q",
@@ -552,11 +547,6 @@
    "prix_affiche": 49.98
   },
   {
-   "asin": "B0DW994GH9",
-   "titre": "JBL JBL Vibe Flex 2 - True Wireless Earbuds - Black",
-   "prix_affiche": 49.98
-  },
-  {
    "asin": "B0BWNHZCCR",
    "titre": "NY Threads NY Threads Breathable Mesh Mens Athletic Shorts, Large, Black | Lightweight Activewear Knit Workout Shorts wit",
    "prix_affiche": 9.99
@@ -595,11 +585,6 @@
    "asin": "B09B2SBHQK",
    "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Designed for Alexa+, Char",
    "prix_affiche": 74.99
-  },
-  {
-   "asin": "B0GW9K31LY",
-   "titre": "Bandai Namco Bluey's Happy Snaps: Deluxe Edition | AMAZON EXCLUSIVE - Nintendo Switch",
-   "prix_affiche": 29.99
   },
   {
    "asin": "B0F2GRYPD1",
@@ -717,11 +702,6 @@
    "prix_affiche": 599.0
   },
   {
-   "asin": "B08YZCCK9C",
-   "titre": "Nespresso Nespresso Lattissima One Pod Coffee & Espresso Machine Shadow Black | By De'Longhi. Hot coffee and milk recipe",
-   "prix_affiche": 289.0
-  },
-  {
    "asin": "B0DC96PPZK",
    "titre": "Amazon Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewing area and spatial audio, Desi",
    "prix_affiche": 214.99
@@ -797,19 +777,19 @@
    "prix_affiche": 44.96
   },
   {
-   "asin": "B0H34K6KSD",
-   "titre": "Ubisoft RAYMAN LEGENDS RETOLD LE - Nintendo Switch 2",
-   "prix_affiche": 34.96
+   "asin": "B0F3QCWLLG",
+   "titre": "Shark Shark® Cyclone PET Handheld Vacuum, Pearl White, AA701 | HyperVelocity Suction, Lightweight 1.6 lbs (0.7 kg) D",
+   "prix_affiche": 69.99
+  },
+  {
+   "asin": "B0HD92WV1L",
+   "titre": "Shark Shark® PowerDetect Speed™ Cordless Vacuum, 60-Minute Runtime, IA1241C | PowerDetect Intelligence senses dirt &",
+   "prix_affiche": 349.99
   },
   {
    "asin": "B005KMDV9A",
    "titre": "Shark Shark® Navigator Lift-Away Vacuum, HEPA, Pet Hair, White and Silver, NV356E | Detachable pod for under-furnitu",
    "prix_affiche": 179.99
-  },
-  {
-   "asin": "B0F3QCWLLG",
-   "titre": "Shark Shark® Cyclone PET Handheld Vacuum, Pearl White, AA701 | HyperVelocity Suction, Lightweight 1.6 lbs (0.7 kg) D",
-   "prix_affiche": 69.99
   },
   {
    "asin": "B0BS1T9J4Y",
@@ -835,6 +815,11 @@
    "asin": "B0FSR8BP92",
    "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Amethyst and Made for Amazon Wall Mou",
    "prix_affiche": 116.98
+  },
+  {
+   "asin": "B0G44VR6QG",
+   "titre": "Ninja Ninja® French Door Premier Air Fryer Oven, 5 qt (4.7 L), FO101C | Largest French door capacity, 5 qt (4.7 L) b",
+   "prix_affiche": 249.98
   },
   {
    "asin": "B08TT4YHG1",
@@ -865,11 +850,6 @@
    "asin": "B0953DJ39N",
    "titre": "Ninja Ninja Single-Serve Combo Coffee Maker, K-Cup Pods & Grounds, Black, PB051C | Pods or grounds brewing for flexi",
    "prix_affiche": 119.99
-  },
-  {
-   "asin": "B0CFZN4LK9",
-   "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz. Vessel, Personal Blender for Shakes & Smoothies, BPA Free, Leakp",
-   "prix_affiche": 59.98
   },
   {
    "asin": "B0FQQTN6L7",
@@ -962,18 +942,13 @@
    "prix_affiche": 6.27
   },
   {
-   "asin": "B0FXBVGKHT",
-   "titre": "Ubisoft Assassin’s Creed Shadows - Nintendo Switch 2",
-   "prix_affiche": 34.99
+   "asin": "B0CB4ZF48Z",
+   "titre": "Nespresso Nespresso Vertuo Next Pod Coffee & Espresso Machine Glossy Black | By De'Longhi. Centrifusion technology, full",
+   "prix_affiche": 159.99
   },
   {
    "asin": "B0HTBVJZ1M",
    "titre": "Koepluoo Replacement Stick Remote Control Compatible with All TV FireStick 4K/Lite/4K Max/TV Cube, Fire Remote for Insi",
-   "prix_affiche": 13.99
-  },
-  {
-   "asin": "B0HX7QZKPV",
-   "titre": "Koepluoo Replacement TV Remote with Voice Search for FireSeries Stick (2nd/3rd Gen,Lite,4K,4K Max,Cube), Fire Smart TV",
    "prix_affiche": 13.99
   },
   {
@@ -1062,11 +1037,6 @@
    "prix_affiche": 249.99
   },
   {
-   "asin": "B0C8CCSXWM",
-   "titre": "WOQQW WOQQW Resistance Bands, Heavy Exercise Bands with Handles, Workout Bands for Men, Weight Fitness Bands Set for",
-   "prix_affiche": 49.99
-  },
-  {
    "asin": "B07WW4649W",
    "titre": "SHAPERMINT SHAPERMINT Wireless Bras for Women - Full Support Seamless Bralette, Compression Sports Bra, Plus Size Minimiz",
    "prix_affiche": 31.25
@@ -1117,19 +1087,14 @@
    "prix_affiche": 7.97
   },
   {
-   "asin": "B0HD3P8B2L",
-   "titre": "Trailmark Games Warrior Cats Clan of the Forest Feral Edition - Nintendo Switch",
-   "prix_affiche": 39.96
-  },
-  {
-   "asin": "B0GMNVWQDV",
-   "titre": "Konami Castlevania: Belmont’s Curse Midnight Edition - Nintendo Switch",
-   "prix_affiche": 39.96
-  },
-  {
    "asin": "B0D5PMB9MZ",
    "titre": "Keurig Keurig K-Express Single Serve K-Cup Pod Coffee Maker, Mint, With A Removable Reservoir And Strong Button Funct",
    "prix_affiche": 79.99
+  },
+  {
+   "asin": "B07G14HTBZ",
+   "titre": "Keurig Keurig K-Mini Single Serve K-Cup Pod Coffee Maker, Made from at Least 20% Recycled Plastic, Matte Black",
+   "prix_affiche": 79.79
   },
   {
    "asin": "B07N1FGL58",
@@ -1157,9 +1122,9 @@
    "prix_affiche": 199.99
   },
   {
-   "asin": "B0CB4ZF48Z",
-   "titre": "Nespresso Nespresso Vertuo Next Pod Coffee & Espresso Machine Glossy Black | By De'Longhi. Centrifusion technology, full",
-   "prix_affiche": 169.89
+   "asin": "B0C5ZP2RR5",
+   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee Maker Titan with Milk Frother | By Breville. One-touch machine, Centri",
+   "prix_affiche": 139.0
   },
   {
    "asin": "B0HFNDYY86",
@@ -1240,6 +1205,11 @@
    "asin": "B08DJ8Z3WH",
    "titre": "Shark Shark Navigator Swivel Pro Complete Upright Vacuum, Red, NV150C | HEPA filter, Anti-Allergen Seal, crevice/uph",
    "prix_affiche": 149.99
+  },
+  {
+   "asin": "B0F63ZGHGG",
+   "titre": "Roku Roku® Streaming Stick™ 2025 - HD Roku Streaming Device for TV with Voice Remote - Free & Live TV",
+   "prix_affiche": 29.93
   },
   {
    "asin": "B0GMK494ST",
@@ -1342,24 +1312,19 @@
    "prix_affiche": 84.96
   },
   {
-   "asin": "B0CK4Y8YLG",
-   "titre": "Aspyr Star Wars Heritage Pack Nintendo Switch",
-   "prix_affiche": 49.99
-  },
-  {
    "asin": "B0GXWXV7N5",
    "titre": "CeraVe CeraVe Intensive Moisturizing Balm, with 5% Hydro-Urea & Shea Butter, 8oz | For Very Dry Skin, 72H Hydration,",
    "prix_affiche": 19.97
   },
   {
+   "asin": "B0CM9WKNFX",
+   "titre": "Saucony Saucony Women's Cohesion 17 Running Shoe, Navy/Heather, 7 W US",
+   "prix_affiche": 60.07
+  },
+  {
    "asin": "B0B75RC9C3",
    "titre": "Fitbit Google Fitbit Inspire 3 - Health and Fitness Tracker - Midnight Zen / Black | Health and Fitness Tracker with",
    "prix_affiche": 99.93
-  },
-  {
-   "asin": "B0CV2KSL3V",
-   "titre": "LEGO LEGO Botanicals Chrysanthemum Building Set for Adults Ages 18+ - Artificial Flower for Dinner Table Centerpiec",
-   "prix_affiche": 31.0
   },
   {
    "asin": "B0D87PKYYK",
@@ -1385,6 +1350,11 @@
    "asin": "B0D4QB6ZKT",
    "titre": "MOVEUP MOVEUP Men's 2 in 1 Workout Running Shorts 7\" Quick Dry Athletic Shorts with Liner Gym Training Short for Men",
    "prix_affiche": 23.49
+  },
+  {
+   "asin": "B0DRW5M6XK",
+   "titre": "LEGO LEGO Botanicals Hibiscus Flower Building Set - Artificial Plant & Flower Building Blocks for Women & Men, Ages",
+   "prix_affiche": 71.0
   },
   {
    "asin": "B003FW0YZG",
@@ -1432,6 +1402,11 @@
    "prix_affiche": 63.72
   },
   {
+   "asin": "B0DRW6KZKF",
+   "titre": "LEGO LEGO Technic Ferrari FXX K Kids Toy Car - Building Toy for Girls & Boys - Ferrari Car Toy for Ages 10+ - Makes",
+   "prix_affiche": 63.98
+  },
+  {
    "asin": "B0FMS8X45Q",
    "titre": "LEGO LEGO City Police Prisoner Transport Van 60479 | Building Toys for Boys & Girls, Ages 6+, Toy for Pretend Play,",
    "prix_affiche": 19.98
@@ -1462,9 +1437,9 @@
    "prix_affiche": 20.8
   },
   {
-   "asin": "B0H4NMV8N6",
-   "titre": "Square Enix KINGDOM HEARTS Collection [I–III] - Nintendo Switch 2",
-   "prix_affiche": 79.96
+   "asin": "B07NW6ZVF3",
+   "titre": "Melissa & Doug Melissa & Doug Occupations Magnetic Dress-Up Wooden Dolls Pretend Play Set (82 pcs) Pretend Play Magnetic Dres",
+   "prix_affiche": 28.0
   },
   {
    "asin": "B0CLFPDVZ4",
@@ -1480,11 +1455,6 @@
    "asin": "B0DYJDNLRZ",
    "titre": "TOSOWOONG TOSOWOONG Hyaluronic Acid 9 Cream, Daily Face Moisturizer | 9 Hyaluronic Acids, Vitamin B5, Collagen, Niacinam",
    "prix_affiche": 33.32
-  },
-  {
-   "asin": "B07NF6424N",
-   "titre": "ATTITUDE ATTITUDE Hand Cream for Sensitive Skin, Unscented, EWG Verified, 2.5 Fl Oz | Fragrance Free Fast-Absorbing Car",
-   "prix_affiche": 10.39
   },
   {
    "asin": "B0HCVWNXDV",
@@ -1507,11 +1477,6 @@
    "prix_affiche": 59.98
   },
   {
-   "asin": "B093QJXJ1L",
-   "titre": "New Balance New Balance mens 574 Core Sneaker, Black/White, 10 US",
-   "prix_affiche": 103.99
-  },
-  {
    "asin": "B0C6SV2KDC",
    "titre": "PLEASION Fabric Resistance Bands for Working Out, 5 Levels Booty Bands for Women Men, Cloth Workout Bands Resistance Lo",
    "prix_affiche": 18.38
@@ -1520,6 +1485,16 @@
    "asin": "B0H1F6H8FN",
    "titre": "Garmin Garmin Forerunner® 70, Easy-to-Use GPS Running Smartwatch, Advanced Training Metrics and Recovery Insights, Up",
    "prix_affiche": 279.99
+  },
+  {
+   "asin": "B0H1FBRQD9",
+   "titre": "Garmin Garmin Forerunner® 70, Easy-to-Use GPS Running Smartwatch, Advanced Training Metrics and Recovery Insights, Up",
+   "prix_affiche": 279.99
+  },
+  {
+   "asin": "B0CC62ZG1M",
+   "titre": "Fitbit Google Fitbit Charge 6 - Health and Fitness Tracker - Black / Black | Advanced Health and Fitness Tracker with",
+   "prix_affiche": 169.94
   },
   {
    "asin": "B0FG7Y65CP",
@@ -1533,6 +1508,11 @@
   },
   {
    "asin": "B0GK7JW5WZ",
+   "titre": "fixwink Fixwink Smart Watch for Men Women (Answer/Make Call), 1.83\" HD Fitness Tracker with Heart Rate/SpO2/Sleep Moni",
+   "prix_affiche": 39.99
+  },
+  {
+   "asin": "B0GTT134D9",
    "titre": "fixwink Fixwink Smart Watch for Men Women (Answer/Make Call), 1.83\" HD Fitness Tracker with Heart Rate/SpO2/Sleep Moni",
    "prix_affiche": 39.99
   },
@@ -1662,6 +1642,116 @@
    "prix_affiche": 13.98
   },
   {
+   "asin": "B0CSCW5S4D",
+   "titre": "ANGENIL ANGENIL Travel Essentials Heat Resistant Mat, Heat Tools for Curling Irons | Silicone Heat Resistant Mat for H",
+   "prix_affiche": 6.18
+  },
+  {
+   "asin": "B0DPJHBY4H",
+   "titre": "UGG W TASMAN II",
+   "prix_affiche": 99.99
+  },
+  {
+   "asin": "B0DNWC2PXY",
+   "titre": "Sorel Sorel Women's Whitney III Mid Waterproof | Snow Boots",
+   "prix_affiche": 119.99
+  },
+  {
+   "asin": "B09XP7CRPJ",
+   "titre": "Calvin Klein Calvin Klein Estelle Novelty Crossbody, Black Combo, One Size",
+   "prix_affiche": 79.68
+  },
+  {
+   "asin": "B0H2Z9MLPF",
+   "titre": "grace & stella grace & stella Luscious Lip Balm Butter (Toffee Apple) - 15 ml/0.5 fl oz | Hydrating Lip Gloss for Soft Lips -",
+   "prix_affiche": 11.16
+  },
+  {
+   "asin": "B07YST59CJ",
+   "titre": "STAUB STAUB La Cocotte 5.25 L Enameled Cast Iron Dutch Oven, White Truffle, Round | Made in France, Self-Basting Lid",
+   "prix_affiche": 292.49
+  },
+  {
+   "asin": "B0D1M28HFP",
+   "titre": "New Balance New Balance Women's Fresh Foam 520 V9 Running Shoe, Black/Black/Black Metallic, 5 XW",
+   "prix_affiche": 33.0
+  },
+  {
+   "asin": "B0DW994GH9",
+   "titre": "JBL JBL Vibe Flex 2 - True Wireless Earbuds - Black",
+   "prix_affiche": 49.98
+  },
+  {
+   "asin": "B0GW9K31LY",
+   "titre": "Bandai Namco Bluey's Happy Snaps: Deluxe Edition | AMAZON EXCLUSIVE - Nintendo Switch",
+   "prix_affiche": 29.99
+  },
+  {
+   "asin": "B08YZCCK9C",
+   "titre": "Nespresso Nespresso Lattissima One Pod Coffee & Espresso Machine Shadow Black | By De'Longhi. Hot coffee and milk recipe",
+   "prix_affiche": 289.0
+  },
+  {
+   "asin": "B0H34K6KSD",
+   "titre": "Ubisoft RAYMAN LEGENDS RETOLD LE - Nintendo Switch 2",
+   "prix_affiche": 34.96
+  },
+  {
+   "asin": "B0CFZN4LK9",
+   "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz. Vessel, Personal Blender for Shakes & Smoothies, BPA Free, Leakp",
+   "prix_affiche": 59.98
+  },
+  {
+   "asin": "B0FXBVGKHT",
+   "titre": "Ubisoft Assassin’s Creed Shadows - Nintendo Switch 2",
+   "prix_affiche": 34.99
+  },
+  {
+   "asin": "B0HX7QZKPV",
+   "titre": "Koepluoo Replacement TV Remote with Voice Search for FireSeries Stick (2nd/3rd Gen,Lite,4K,4K Max,Cube), Fire Smart TV",
+   "prix_affiche": 13.99
+  },
+  {
+   "asin": "B0C8CCSXWM",
+   "titre": "WOQQW WOQQW Resistance Bands, Heavy Exercise Bands with Handles, Workout Bands for Men, Weight Fitness Bands Set for",
+   "prix_affiche": 49.99
+  },
+  {
+   "asin": "B0HD3P8B2L",
+   "titre": "Trailmark Games Warrior Cats Clan of the Forest Feral Edition - Nintendo Switch",
+   "prix_affiche": 39.96
+  },
+  {
+   "asin": "B0GMNVWQDV",
+   "titre": "Konami Castlevania: Belmont’s Curse Midnight Edition - Nintendo Switch",
+   "prix_affiche": 39.96
+  },
+  {
+   "asin": "B0CK4Y8YLG",
+   "titre": "Aspyr Star Wars Heritage Pack Nintendo Switch",
+   "prix_affiche": 49.99
+  },
+  {
+   "asin": "B0CV2KSL3V",
+   "titre": "LEGO LEGO Botanicals Chrysanthemum Building Set for Adults Ages 18+ - Artificial Flower for Dinner Table Centerpiec",
+   "prix_affiche": 31.0
+  },
+  {
+   "asin": "B0H4NMV8N6",
+   "titre": "Square Enix KINGDOM HEARTS Collection [I–III] - Nintendo Switch 2",
+   "prix_affiche": 79.96
+  },
+  {
+   "asin": "B07NF6424N",
+   "titre": "ATTITUDE ATTITUDE Hand Cream for Sensitive Skin, Unscented, EWG Verified, 2.5 Fl Oz | Fragrance Free Fast-Absorbing Car",
+   "prix_affiche": 10.39
+  },
+  {
+   "asin": "B093QJXJ1L",
+   "titre": "New Balance New Balance mens 574 Core Sneaker, Black/White, 10 US",
+   "prix_affiche": 103.99
+  },
+  {
    "asin": "B0H1K53XDK",
    "titre": "Fossil Fossil Men's Townsman Big Tic Stainless Steel Watch",
    "prix_affiche": 119.0
@@ -1670,11 +1760,6 @@
    "asin": "B00AFTTQQ0",
    "titre": "Fossil Fossil Men's FS4812 Grant Analog Display Quartz Black Watch",
    "prix_affiche": 125.0
-  },
-  {
-   "asin": "B005H05SXM",
-   "titre": "Cuisinart Cuisinart Chef's Classic 11-Piece Stainless Pots and Pans Set | 77-11GC, Stainless Steel cookware with Even-He",
-   "prix_affiche": 168.0
   },
   {
    "asin": "B0H7T31YDM",
@@ -1707,11 +1792,6 @@
    "prix_affiche": 9.45
   },
   {
-   "asin": "B0C5ZP2RR5",
-   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee Maker Titan with Milk Frother | By Breville. One-touch machine, Centri",
-   "prix_affiche": 139.0
-  },
-  {
    "asin": "B003M5L9LY",
    "titre": "Aveeno Aveeno Daily Moisturizing Body Lotion with Soothing Prebiotic Oat, 532mL | For normal to dry skin, 48-hour hyd",
    "prix_affiche": 9.97
@@ -1725,11 +1805,6 @@
    "asin": "B0HKYHDS9Y",
    "titre": "Mixa Mixa Urea Cica Repair+ Body Renewing Cream | With 10% Urea & Amino Acid, Repair Dry, Rough and Bumpy Skin, 400",
    "prix_affiche": 14.9
-  },
-  {
-   "asin": "B0DRW6KZKF",
-   "titre": "LEGO LEGO Technic Ferrari FXX K Kids Toy Car - Building Toy for Girls & Boys - Ferrari Car Toy for Ages 10+ - Makes",
-   "prix_affiche": 63.98
   },
   {
    "asin": "B0GW2BQLP2",
@@ -1755,11 +1830,6 @@
    "asin": "B003OSH6FW",
    "titre": "NIVEA NIVEA Nourishing Night Cream for Face, Face Moisturizer for Dry Skin with Shea Butter and Antioxidants, Face C",
    "prix_affiche": 7.98
-  },
-  {
-   "asin": "B0GGYGFHKD",
-   "titre": "Sacheu Sacheu Low Key, Lip Liner STAY-N Peel Off Lip Stain, Longwear | Transfer-Proof and Smudge-Proof Matte Tint, Wa",
-   "prix_affiche": 14.39
   },
   {
    "asin": "B0DW9BXCYW",
@@ -5895,11 +5965,6 @@
    "asin": "B09P24GP9M",
    "titre": "ATTITUDE ATTITUDE Hydrating Lip Balm for Dry Lips, Unscented, EWG Verified, 0.3 Oz | 100% Natural Origin, Non-Waxy Glid",
    "prix_affiche": 4.79
-  },
-  {
-   "asin": "B0GL26G5G2",
-   "titre": "Dr.Reju-All Dr.Reju-All Advanced PDRN Rejuvenating Mask (36ml x 4EA) | Face & Neck Korean Sheet Mask with 1,200ppm PDRN, C",
-   "prix_affiche": 18.32
   },
   {
    "asin": "B07ZZV27PJ",
@@ -11442,11 +11507,6 @@
    "prix_affiche": 145.0
   },
   {
-   "asin": "B07N9K3YZB",
-   "titre": "THE NORTH FACE THE NORTH FACE Thermoball Traction Mule V Winter Shoe, Blk/Blk, 6 | Insulated & Water Repellent, Rubber Outsol",
-   "prix_affiche": 65.98
-  },
-  {
    "asin": "B0FXVZKNDZ",
    "titre": "THE NORTH FACE THE NORTH FACE Men's ThermoBall Trac Mule V Shoe, Dk Chestnut/Blk, 11 | Warm Insulated Winter Shoes, Fleece Li",
    "prix_affiche": 65.98
@@ -15142,11 +15202,6 @@
    "prix_affiche": 11.52
   },
   {
-   "asin": "B0DRW5M6XK",
-   "titre": "LEGO LEGO Botanicals Hibiscus Flower Building Set - Artificial Plant & Flower Building Blocks for Women & Men, Ages",
-   "prix_affiche": 71.0
-  },
-  {
    "asin": "B0G2T2471K",
    "titre": "LEGO LEGO Shrek: Shrek, Donkey & Puss in Boots 72423 | Collectible Building Set for Adults, Ages 18+, Movie Display",
    "prix_affiche": 143.0
@@ -15512,11 +15567,6 @@
    "prix_affiche": 31.1
   },
   {
-   "asin": "B07NW6ZVF3",
-   "titre": "Melissa & Doug Melissa & Doug Occupations Magnetic Dress-Up Wooden Dolls Pretend Play Set (82 pcs) Pretend Play Magnetic Dres",
-   "prix_affiche": 28.0
-  },
-  {
    "asin": "B00H2XRACE",
    "titre": "Melissa & Doug Melissa & Doug On the Go Secret Decoder Deluxe Activity Set and Super Sleuth Toy | Seek and Find Book, Kids Ro",
    "prix_affiche": 19.59
@@ -15630,11 +15680,6 @@
    "asin": "B0894WZKXY",
    "titre": "CS CELERSPORT CS CELERSPORT 6 Pack Women's Ankle Running Socks Cushioned Low Cut Tab Athletic Sport Compression Socks, Black",
    "prix_affiche": 19.99
-  },
-  {
-   "asin": "B0GTT134D9",
-   "titre": "fixwink Fixwink Smart Watch for Men Women (Answer/Make Call), 1.83\" HD Fitness Tracker with Heart Rate/SpO2/Sleep Moni",
-   "prix_affiche": 39.99
   },
   {
    "asin": "B0CP9C4RKN",
