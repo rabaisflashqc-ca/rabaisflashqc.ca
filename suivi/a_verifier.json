@@ -1,11 +1,6 @@
 {
- "genere": "2026-12-30T20:53+00:00",
+ "genere": "2026-12-30T21:39+00:00",
  "produits": [
-  {
-   "asin": "B0H1K53XDK",
-   "titre": "Fossil Fossil Men's Townsman Big Tic Stainless Steel Watch",
-   "prix_affiche": 119.0
-  },
   {
    "asin": "B00NVAWTLY",
    "titre": "Fossil Fossil Men's Nate Quartz Stainless Steel and Leather Chronograph Watch, Color: Black, Dark Brown (Model: JR148",
@@ -14,11 +9,6 @@
   {
    "asin": "B00STAYV6C",
    "titre": "Fossil Fossil Men's Grant Quartz Stainless Steel and Leather Chronograph Watch, Color: Black, Navy (Model: FS5061)",
-   "prix_affiche": 125.0
-  },
-  {
-   "asin": "B00AFTTQQ0",
-   "titre": "Fossil Fossil Men's FS4812 Grant Analog Display Quartz Black Watch",
    "prix_affiche": 125.0
   },
   {
@@ -77,6 +67,11 @@
    "prix_affiche": 349.97
   },
   {
+   "asin": "B0DPJHBY4H",
+   "titre": "UGG W TASMAN II",
+   "prix_affiche": 99.99
+  },
+  {
    "asin": "B0FJSNWNLW",
    "titre": "grace & stella grace and stella Eye Roller with Cooling Metal Rollerball - Under Eye Cream for Dark Circles - With Caffeine a",
    "prix_affiche": 9.45
@@ -102,11 +97,6 @@
    "prix_affiche": 135.9
   },
   {
-   "asin": "B005H05SXM",
-   "titre": "Cuisinart Cuisinart Chef's Classic 11-Piece Stainless Pots and Pans Set | 77-11GC, Stainless Steel cookware with Even-He",
-   "prix_affiche": 168.0
-  },
-  {
    "asin": "B0GT8M7C12",
    "titre": "WEDDINEN WEDDINEN Silver Bracelets for Women, Layered Dainty Silver Plated Bracelet Stack Beaded Paperclip Chain Bracel",
    "prix_affiche": 8.99
@@ -130,6 +120,11 @@
    "asin": "B00H2ZDX00",
    "titre": "Fossil Fossil Men's FS4867 Dean Chronograph Stainless Steel Watch - Gold-Tone",
    "prix_affiche": 191.55
+  },
+  {
+   "asin": "B0DT8NM1F8",
+   "titre": "Fossil Fossil Men's Townsman Automatic Black Stainless Steel Watch",
+   "prix_affiche": 300.99
   },
   {
    "asin": "B0CLRB4QLM",
@@ -232,11 +227,6 @@
    "prix_affiche": 49.99
   },
   {
-   "asin": "B0H7T31YDM",
-   "titre": "Dyson Dyson V16 Piston Animal + Auto-Empty Dock Cordless Vacuum | 315AW, 70 min runtime, 2 Advanced Cleaner Heads fo",
-   "prix_affiche": 999.99
-  },
-  {
    "asin": "B0GF9F5HDF",
    "titre": "Ci Cosmetisse Beauty Cosmetisse Anti-Aging Under Eye Cream with Vibrating Massager Applicator - 12,000 RPM Cooling Metal Tip for Da",
    "prix_affiche": 37.91
@@ -287,19 +277,14 @@
    "prix_affiche": 33.6
   },
   {
-   "asin": "B0DQYM3J7X",
-   "titre": "CLARINS Clarins Water Lip Stain | Buildable Matte Finish | Kiss Proof, Transfer-Proof, Lightweight and Long Lasting |",
-   "prix_affiche": 33.6
+   "asin": "B0CJH3R48Z",
+   "titre": "Paula's Choice Paula's Choice SKIN PERFECTING 2% BHA Exfoliant, 118 mL Full Size | Daily Gentle Salicylic Acid Facial Exfolia",
+   "prix_affiche": 41.6
   },
   {
    "asin": "B0FN7L65C1",
    "titre": "Dr.Reju-All Dr.Reju-All Advanced PDRN Rejuvenating Cream 20ml | 99% Pure Salmon DNA PDRN Face Moisturizer, Optimal 1200ppm",
    "prix_affiche": 31.92
-  },
-  {
-   "asin": "B0CJH3R48Z",
-   "titre": "Paula's Choice Paula's Choice SKIN PERFECTING 2% BHA Exfoliant, 118 mL Full Size | Daily Gentle Salicylic Acid Facial Exfolia",
-   "prix_affiche": 41.6
   },
   {
    "asin": "B0H6N4XPLG",
@@ -397,11 +382,6 @@
    "prix_affiche": 22.85
   },
   {
-   "asin": "B00YPBGIIS",
-   "titre": "Neutrogena Neutrogena Hydro Boost Gel Cream Face Moisturizer - Oil-Free Facial Cream with Hyaluronic Acid for Dry Skin -",
-   "prix_affiche": 18.98
-  },
-  {
    "asin": "B01M72UU6B",
    "titre": "Lancôme Lancôme Bi-Facil Double Action Eye Makeup Remover with Bi-Phase Formula - Effortlessly Removes Waterproof Make",
    "prix_affiche": 95.0
@@ -422,9 +402,19 @@
    "prix_affiche": 105.94
   },
   {
+   "asin": "B00YPBGIIS",
+   "titre": "Neutrogena Neutrogena Hydro Boost Gel Cream Face Moisturizer - Oil-Free Facial Cream with Hyaluronic Acid for Dry Skin -",
+   "prix_affiche": 18.98
+  },
+  {
    "asin": "B00BNAQDVG",
    "titre": "Clinique Clinique All About Clean Liquid Facial Soap | Gentle Face Cleanser For Oily Skin | Type 3 & 4 Face Wash | Step",
    "prix_affiche": 32.0
+  },
+  {
+   "asin": "B07YST59CJ",
+   "titre": "STAUB STAUB La Cocotte 5.25 L Enameled Cast Iron Dutch Oven, White Truffle, Round | Made in France, Self-Basting Lid",
+   "prix_affiche": 292.49
   },
   {
    "asin": "B097MNC6J2",
@@ -642,7 +632,17 @@
    "prix_affiche": 179.99
   },
   {
+   "asin": "B0G67C4NZM",
+   "titre": "Amazon Echo Dot Max with Evolux Smart Bulb",
+   "prix_affiche": 103.38
+  },
+  {
    "asin": "B0G67DQ238",
+   "titre": "Amazon Echo Dot Max with Evolux Smart Bulb",
+   "prix_affiche": 103.38
+  },
+  {
+   "asin": "B0G67P75H3",
    "titre": "Amazon Echo Dot Max with Evolux Smart Bulb",
    "prix_affiche": 103.38
   },
@@ -657,24 +657,9 @@
    "prix_affiche": 39.99
   },
   {
-   "asin": "B01MRX9US8",
-   "titre": "CREST Crest 3D Whitestrips Vivid White At-home Teeth Whitening Kit, 10 Treatments, 6 Levels Whiter",
-   "prix_affiche": 19.97
-  },
-  {
    "asin": "B0CRMWHW47",
    "titre": "Stanley Stanley Quencher H2.0 Tumbler with Handle and Straw 30 oz | Flowstate 3-Position Lid | Cup Holder Compatible f",
    "prix_affiche": 26.0
-  },
-  {
-   "asin": "B0G67C4NZM",
-   "titre": "Amazon Echo Dot Max with Evolux Smart Bulb",
-   "prix_affiche": 104.98
-  },
-  {
-   "asin": "B0G67P75H3",
-   "titre": "Amazon Echo Dot Max with Evolux Smart Bulb",
-   "prix_affiche": 104.98
   },
   {
    "asin": "B0HQJC45W5",
@@ -683,11 +668,6 @@
   },
   {
    "asin": "B0CL9P7Z85",
-   "titre": "SIMIYA SIMIYA Sports Bras for Women Yoga Comfort Seamless Wireless Sports Bra | Light Support Stretchy Sport Bra with",
-   "prix_affiche": 29.99
-  },
-  {
-   "asin": "B0FWKN82GG",
    "titre": "SIMIYA SIMIYA Sports Bras for Women Yoga Comfort Seamless Wireless Sports Bra | Light Support Stretchy Sport Bra with",
    "prix_affiche": 29.99
   },
@@ -737,9 +717,19 @@
    "prix_affiche": 599.0
   },
   {
+   "asin": "B08YZCCK9C",
+   "titre": "Nespresso Nespresso Lattissima One Pod Coffee & Espresso Machine Shadow Black | By De'Longhi. Hot coffee and milk recipe",
+   "prix_affiche": 289.0
+  },
+  {
    "asin": "B0DC96PPZK",
    "titre": "Amazon Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewing area and spatial audio, Desi",
    "prix_affiche": 214.99
+  },
+  {
+   "asin": "B0CG82GX6S",
+   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Charcoal + Evolux Smart B",
+   "prix_affiche": 93.38
   },
   {
    "asin": "B0FJMLDY2Q",
@@ -750,11 +740,6 @@
    "asin": "B08QX4Y1QG",
    "titre": "Aveeno Aveeno Protect & Hydrate Face Sunscreen Lotion SPF 50 - Broad Spectrum UVA/UVB Protection with Oat Formula - W",
    "prix_affiche": 10.0
-  },
-  {
-   "asin": "B0CG82GX6S",
-   "titre": "Amazon Amazon Echo Show 5 (newest model), Smart display with deeper bass and clearer sound, Charcoal + Evolux Smart B",
-   "prix_affiche": 94.98
   },
   {
    "asin": "B0DPKRC84P",
@@ -817,14 +802,14 @@
    "prix_affiche": 34.96
   },
   {
-   "asin": "B0F3QCWLLG",
-   "titre": "Shark Shark® Cyclone PET Handheld Vacuum, Pearl White, AA701 | HyperVelocity Suction, Lightweight 1.6 lbs (0.7 kg) D",
-   "prix_affiche": 69.99
-  },
-  {
    "asin": "B005KMDV9A",
    "titre": "Shark Shark® Navigator Lift-Away Vacuum, HEPA, Pet Hair, White and Silver, NV356E | Detachable pod for under-furnitu",
    "prix_affiche": 179.99
+  },
+  {
+   "asin": "B0F3QCWLLG",
+   "titre": "Shark Shark® Cyclone PET Handheld Vacuum, Pearl White, AA701 | HyperVelocity Suction, Lightweight 1.6 lbs (0.7 kg) D",
+   "prix_affiche": 69.99
   },
   {
    "asin": "B0BS1T9J4Y",
@@ -897,11 +882,6 @@
    "prix_affiche": 9.98
   },
   {
-   "asin": "B07TSPB7L6",
-   "titre": "Shark Shark® Rocket Pro Cordless Stick Vacuum, IZ140C | Lightweight , Self-Cleaning Brushroll, Green",
-   "prix_affiche": 199.99
-  },
-  {
    "asin": "B0GGLVWNWL",
    "titre": "Amazon Amazon Kids Echo Time (all-new), kid-tuned Alexa, customizable clock face, 1 year of Kids+ included, parental",
    "prix_affiche": 199.99
@@ -915,11 +895,6 @@
    "asin": "B0FFTCJR4W",
    "titre": "Hot Wheels Hot Wheels City Shark Chomp Beach Playset and 1:64 Scale Toy Car | 1:64 Scale Die-Cast Vehicle and Track Set,",
    "prix_affiche": 22.92
-  },
-  {
-   "asin": "B0CPJMSNL1",
-   "titre": "grace & stella grace & stella Award Winning Hydrocolloid Patches with Salicylic Acid (Multishape, 36 Count) - Covers with Tea",
-   "prix_affiche": 9.45
   },
   {
    "asin": "B089KN8G5D",
@@ -994,6 +969,11 @@
   {
    "asin": "B0HTBVJZ1M",
    "titre": "Koepluoo Replacement Stick Remote Control Compatible with All TV FireStick 4K/Lite/4K Max/TV Cube, Fire Remote for Insi",
+   "prix_affiche": 13.99
+  },
+  {
+   "asin": "B0HX7QZKPV",
+   "titre": "Koepluoo Replacement TV Remote with Voice Search for FireSeries Stick (2nd/3rd Gen,Lite,4K,4K Max,Cube), Fire Smart TV",
    "prix_affiche": 13.99
   },
   {
@@ -1142,6 +1122,11 @@
    "prix_affiche": 39.96
   },
   {
+   "asin": "B0GMNVWQDV",
+   "titre": "Konami Castlevania: Belmont’s Curse Midnight Edition - Nintendo Switch",
+   "prix_affiche": 39.96
+  },
+  {
    "asin": "B0D5PMB9MZ",
    "titre": "Keurig Keurig K-Express Single Serve K-Cup Pod Coffee Maker, Mint, With A Removable Reservoir And Strong Button Funct",
    "prix_affiche": 79.99
@@ -1170,11 +1155,6 @@
    "asin": "B0FLQLG4TM",
    "titre": "Ninja Ninja® Foodi® XL Air Fryer, 10 qt (9.5 L) DualZone, 6-in-1, Black, DZ302C | Smart Finish syncs 2 foods, Match",
    "prix_affiche": 199.99
-  },
-  {
-   "asin": "B0C5ZP2RR5",
-   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee Maker Titan with Milk Frother | By Breville. One-touch machine, Centri",
-   "prix_affiche": 139.0
   },
   {
    "asin": "B0CB4ZF48Z",
@@ -1229,11 +1209,6 @@
   {
    "asin": "B00DFMSEOO",
    "titre": "Aveeno Aveeno Skin Relief Moisturizing Lotion with Colloidal Oatmeal, 532 mL | Triple Oat, shea butter, dimethicone s",
-   "prix_affiche": 9.97
-  },
-  {
-   "asin": "B003M5L9LY",
-   "titre": "Aveeno Aveeno Daily Moisturizing Body Lotion with Soothing Prebiotic Oat, 532mL | For normal to dry skin, 48-hour hyd",
    "prix_affiche": 9.97
   },
   {
@@ -1377,11 +1352,6 @@
    "prix_affiche": 19.97
   },
   {
-   "asin": "B00NATZZAI",
-   "titre": "Yupik Yupik Maple Leaf Hard Candies With Pure Maple Syrup, 1 kg, Individually Wrapped, Made in Canada, Authentic Fla",
-   "prix_affiche": 30.03
-  },
-  {
    "asin": "B0B75RC9C3",
    "titre": "Fitbit Google Fitbit Inspire 3 - Health and Fitness Tracker - Midnight Zen / Black | Health and Fitness Tracker with",
    "prix_affiche": 99.93
@@ -1405,11 +1375,6 @@
    "asin": "B01N0RWI5T",
    "titre": "Neutrogena Neutrogena Oil - Free Acne Face Wash with 2% Salicylic Acid, 269mL | Salicylic Acid, Gentle Daily Facial Clean",
    "prix_affiche": 10.87
-  },
-  {
-   "asin": "B0HKYHDS9Y",
-   "titre": "Mixa Mixa Urea Cica Repair+ Body Renewing Cream | With 10% Urea & Amino Acid, Repair Dry, Rough and Bumpy Skin, 400",
-   "prix_affiche": 14.9
   },
   {
    "asin": "B00N75PA7S",
@@ -1472,24 +1437,19 @@
    "prix_affiche": 19.98
   },
   {
-   "asin": "B0DRW6KZKF",
-   "titre": "LEGO LEGO Technic Ferrari FXX K Kids Toy Car - Building Toy for Girls & Boys - Ferrari Car Toy for Ages 10+ - Makes",
-   "prix_affiche": 63.98
-  },
-  {
    "asin": "B09F9XMRG5",
    "titre": "Ransom Notes Ransom Notes - The Ridiculous Word Magnet Party Game, 3+ Players | Easy to Learn in 1 Minute for Hilarious Gam",
    "prix_affiche": 39.5
   },
   {
-   "asin": "B08SYN9W4J",
-   "titre": "Nerf Nerf Elite Ace SD-1 Party Pack - 10 Blasters and 20 Official Nerf Elite Darts - Pull-Down Priming Handle, Sigh",
-   "prix_affiche": 33.11
-  },
-  {
    "asin": "B0H6C5PWZN",
    "titre": "Nerf Nerf Rebel Ops Doom Cannon Blaster, 60 Nerf Darts & 5 Supershells",
    "prix_affiche": 39.99
+  },
+  {
+   "asin": "B08SYN9W4J",
+   "titre": "Nerf Nerf Elite Ace SD-1 Party Pack - 10 Blasters and 20 Official Nerf Elite Darts - Pull-Down Priming Handle, Sigh",
+   "prix_affiche": 33.11
   },
   {
    "asin": "B0G2F2K8HL",
@@ -1502,9 +1462,9 @@
    "prix_affiche": 20.8
   },
   {
-   "asin": "B0GW2BQLP2",
-   "titre": "REMEDIAL PAXWELL Under Eye Cream - Retinol, Caffeine & Niacinamide Care for Dark Circles | Anti Aging Eye Cream Moisturizer wit",
-   "prix_affiche": 23.98
+   "asin": "B0H4NMV8N6",
+   "titre": "Square Enix KINGDOM HEARTS Collection [I–III] - Nintendo Switch 2",
+   "prix_affiche": 79.96
   },
   {
    "asin": "B0CLFPDVZ4",
@@ -1702,6 +1662,81 @@
    "prix_affiche": 13.98
   },
   {
+   "asin": "B0H1K53XDK",
+   "titre": "Fossil Fossil Men's Townsman Big Tic Stainless Steel Watch",
+   "prix_affiche": 119.0
+  },
+  {
+   "asin": "B00AFTTQQ0",
+   "titre": "Fossil Fossil Men's FS4812 Grant Analog Display Quartz Black Watch",
+   "prix_affiche": 125.0
+  },
+  {
+   "asin": "B005H05SXM",
+   "titre": "Cuisinart Cuisinart Chef's Classic 11-Piece Stainless Pots and Pans Set | 77-11GC, Stainless Steel cookware with Even-He",
+   "prix_affiche": 168.0
+  },
+  {
+   "asin": "B0H7T31YDM",
+   "titre": "Dyson Dyson V16 Piston Animal + Auto-Empty Dock Cordless Vacuum | 315AW, 70 min runtime, 2 Advanced Cleaner Heads fo",
+   "prix_affiche": 999.99
+  },
+  {
+   "asin": "B0DQYM3J7X",
+   "titre": "CLARINS Clarins Water Lip Stain | Buildable Matte Finish | Kiss Proof, Transfer-Proof, Lightweight and Long Lasting |",
+   "prix_affiche": 33.6
+  },
+  {
+   "asin": "B01MRX9US8",
+   "titre": "CREST Crest 3D Whitestrips Vivid White At-home Teeth Whitening Kit, 10 Treatments, 6 Levels Whiter",
+   "prix_affiche": 19.97
+  },
+  {
+   "asin": "B0FWKN82GG",
+   "titre": "SIMIYA SIMIYA Sports Bras for Women Yoga Comfort Seamless Wireless Sports Bra | Light Support Stretchy Sport Bra with",
+   "prix_affiche": 29.99
+  },
+  {
+   "asin": "B07TSPB7L6",
+   "titre": "Shark Shark® Rocket Pro Cordless Stick Vacuum, IZ140C | Lightweight , Self-Cleaning Brushroll, Green",
+   "prix_affiche": 199.99
+  },
+  {
+   "asin": "B0CPJMSNL1",
+   "titre": "grace & stella grace & stella Award Winning Hydrocolloid Patches with Salicylic Acid (Multishape, 36 Count) - Covers with Tea",
+   "prix_affiche": 9.45
+  },
+  {
+   "asin": "B0C5ZP2RR5",
+   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee Maker Titan with Milk Frother | By Breville. One-touch machine, Centri",
+   "prix_affiche": 139.0
+  },
+  {
+   "asin": "B003M5L9LY",
+   "titre": "Aveeno Aveeno Daily Moisturizing Body Lotion with Soothing Prebiotic Oat, 532mL | For normal to dry skin, 48-hour hyd",
+   "prix_affiche": 9.97
+  },
+  {
+   "asin": "B00NATZZAI",
+   "titre": "Yupik Yupik Maple Leaf Hard Candies With Pure Maple Syrup, 1 kg, Individually Wrapped, Made in Canada, Authentic Fla",
+   "prix_affiche": 30.03
+  },
+  {
+   "asin": "B0HKYHDS9Y",
+   "titre": "Mixa Mixa Urea Cica Repair+ Body Renewing Cream | With 10% Urea & Amino Acid, Repair Dry, Rough and Bumpy Skin, 400",
+   "prix_affiche": 14.9
+  },
+  {
+   "asin": "B0DRW6KZKF",
+   "titre": "LEGO LEGO Technic Ferrari FXX K Kids Toy Car - Building Toy for Girls & Boys - Ferrari Car Toy for Ages 10+ - Makes",
+   "prix_affiche": 63.98
+  },
+  {
+   "asin": "B0GW2BQLP2",
+   "titre": "REMEDIAL PAXWELL Under Eye Cream - Retinol, Caffeine & Niacinamide Care for Dark Circles | Anti Aging Eye Cream Moisturizer wit",
+   "prix_affiche": 23.98
+  },
+  {
    "asin": "B0FP927ZKQ",
    "titre": "Thunaraz Thunaraz 3 Pcs Bracelets for Women 925 Sterling Silver Plated Bracelet CZ | Silver Tone Bracelet for Women Dai",
    "prix_affiche": 13.99
@@ -1710,11 +1745,6 @@
    "asin": "B0FJLNLKSJ",
    "titre": "d'alba Piedmont d'Alba White Truffle Intensive The Real Eye Patch (68 Patches), Under Eye Care, Hydrating, Revitalizing, De-pu",
    "prix_affiche": 26.43
-  },
-  {
-   "asin": "B0DT8NM1F8",
-   "titre": "Fossil Fossil Men's Townsman Automatic Black Stainless Steel Watch",
-   "prix_affiche": 300.99
   },
   {
    "asin": "B0765J8NR9",
@@ -1757,11 +1787,6 @@
    "prix_affiche": 99.98
   },
   {
-   "asin": "B08YZCCK9C",
-   "titre": "Nespresso Nespresso Lattissima One Pod Coffee & Espresso Machine Shadow Black | By De'Longhi. Hot coffee and milk recipe",
-   "prix_affiche": 289.0
-  },
-  {
    "asin": "B093KFZ92B",
    "titre": "Ninja Ninja NC301C, CREAMi Ice Cream, Gelato, Milkshake, Sorbet, Smoothie Bowl, and Lite Ice Cream Maker, 7 One-Touc",
    "prix_affiche": 169.99
@@ -1787,11 +1812,6 @@
    "prix_affiche": 319.98
   },
   {
-   "asin": "B0HX7QZKPV",
-   "titre": "Koepluoo Replacement TV Remote with Voice Search for FireSeries Stick (2nd/3rd Gen,Lite,4K,4K Max,Cube), Fire Smart TV",
-   "prix_affiche": 13.99
-  },
-  {
    "asin": "B0CTP56C5R",
    "titre": "JBL JBL Clip 5 - Ultra-Portable, Waterproof and Dustproof Bluetooth Speaker, Integrated Carabiner, Up to 12 Hours",
    "prix_affiche": 69.98
@@ -1802,19 +1822,9 @@
    "prix_affiche": 9.33
   },
   {
-   "asin": "B0GMNVWQDV",
-   "titre": "Konami Castlevania: Belmont’s Curse Midnight Edition - Nintendo Switch",
-   "prix_affiche": 39.96
-  },
-  {
    "asin": "B0BT8BKJX7",
    "titre": "Playmobil Playmobil Tactical Unit - Rescue Aircraft",
    "prix_affiche": 100.67
-  },
-  {
-   "asin": "B0H4NMV8N6",
-   "titre": "Square Enix KINGDOM HEARTS Collection [I–III] - Nintendo Switch 2",
-   "prix_affiche": 79.96
   },
   {
    "asin": "B08KX8T3QM",
