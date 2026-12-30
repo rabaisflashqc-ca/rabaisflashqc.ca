@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-30T17:09+00:00",
+ "genere": "2026-12-30T17:56+00:00",
  "produits": [
   {
    "asin": "B0H1K53XDK",
@@ -82,11 +82,6 @@
    "prix_affiche": 26.43
   },
   {
-   "asin": "B0DPRGTS2X",
-   "titre": "UGG W Classic Micro",
-   "prix_affiche": 109.99
-  },
-  {
    "asin": "B0FJSNWNLW",
    "titre": "grace & stella grace and stella Eye Roller with Cooling Metal Rollerball - Under Eye Cream for Dark Circles - With Caffeine a",
    "prix_affiche": 9.45
@@ -140,6 +135,11 @@
    "asin": "B00H2ZDX00",
    "titre": "Fossil Fossil Men's FS4867 Dean Chronograph Stainless Steel Watch - Gold-Tone",
    "prix_affiche": 191.55
+  },
+  {
+   "asin": "B0DT8NM1F8",
+   "titre": "Fossil Fossil Men's Townsman Automatic Black Stainless Steel Watch",
+   "prix_affiche": 300.99
   },
   {
    "asin": "B0CLRB4QLM",
@@ -257,11 +257,6 @@
    "prix_affiche": 37.91
   },
   {
-   "asin": "B017SN1OI8",
-   "titre": "Fossil Fossil Men's Grant Stainless Steel Quartz Chronograph Watch, Blue",
-   "prix_affiche": 194.08
-  },
-  {
    "asin": "B00BMJTOSW",
    "titre": "Cetaphil Cetaphil Gentle Skin Cleanser (473ml) - Dermatolgoist Recommended Face Wash | Niacinamide & Vitamin B5, dermat",
    "prix_affiche": 14.99
@@ -292,9 +287,9 @@
    "prix_affiche": 132.0
   },
   {
-   "asin": "B07YF4VPFJ",
-   "titre": "CLARINS Clarins Instant Smooth Perfecting Touch | Face Primer & Pore Minimizer | Blurs Wrinkles and Imperfections | Al",
-   "prix_affiche": 39.2
+   "asin": "B0DQYM3DYM",
+   "titre": "CLARINS Clarins Water Lip Stain | Buildable Matte Finish | Kiss Proof, Transfer-Proof, Lightweight and Long Lasting |",
+   "prix_affiche": 33.6
   },
   {
    "asin": "B0FR8W54TG",
@@ -302,7 +297,7 @@
    "prix_affiche": 33.6
   },
   {
-   "asin": "B0DQYM3DYM",
+   "asin": "B0DQYM3J7X",
    "titre": "CLARINS Clarins Water Lip Stain | Buildable Matte Finish | Kiss Proof, Transfer-Proof, Lightweight and Long Lasting |",
    "prix_affiche": 33.6
   },
@@ -382,14 +377,14 @@
    "prix_affiche": 11.16
   },
   {
-   "asin": "B0G591P99B",
-   "titre": "The Body Shop The Body Shop Dewberry Body Butter | 96hr Hydration with Rich Shea Butter for Dry Skin | for All Skin Types, F",
-   "prix_affiche": 20.8
-  },
-  {
    "asin": "B0GGYGFHKD",
    "titre": "Sacheu Sacheu Low Key, Lip Liner STAY-N Peel Off Lip Stain, Longwear | Transfer-Proof and Smudge-Proof Matte Tint, Wa",
    "prix_affiche": 14.39
+  },
+  {
+   "asin": "B0D5CP2YDB",
+   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
+   "prix_affiche": 63.99
   },
   {
    "asin": "B0CCSS9J87",
@@ -502,8 +497,8 @@
    "prix_affiche": 44.99
   },
   {
-   "asin": "B09RX3N8Z6",
-   "titre": "Amazon Amazon Echo Dot Kids (5th gen), Designed for kids, with parental controls, Designed for Alexa+, Dragon",
+   "asin": "B0FD45KQNJ",
+   "titre": "Amazon Amazon Echo Dot Kids (5th gen), Designed for kids, with parental controls, Designed for Alexa+, Stardust",
    "prix_affiche": 44.99
   },
   {
@@ -550,11 +545,6 @@
    "asin": "B0BFC7WQ6R",
    "titre": "Amazon Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock, Designed for Alexa+, Black",
    "prix_affiche": 69.99
-  },
-  {
-   "asin": "B0HPGJCKH6",
-   "titre": "IMGadgets IMFIT Adjustable Dumbbells Set 5-52.5Lbs | Free Gloves, Grips & Ropes | 15 Adjustable Weights Setting | Space-",
-   "prix_affiche": 197.95
   },
   {
    "asin": "B0C2JS1WQJ",
@@ -827,17 +817,12 @@
    "prix_affiche": 29.99
   },
   {
-   "asin": "B0DZ6RWT1W",
-   "titre": "Anker Anker Nano 45W USB C Charger Block with Cable, Fast Phone Charger | Includes 6FT USB-C Cable and Foldable Plug",
-   "prix_affiche": 29.99
-  },
-  {
-   "asin": "B0GP89H2V2",
+   "asin": "B0GHYJ7BS9",
    "titre": "JBL JBL Go 5 - Ultra-Portable Waterproof & Drop-Proof Speaker with JBL Legendary Sound & Ambient Edge Lighting, Ai",
    "prix_affiche": 49.98
   },
   {
-   "asin": "B0GHYJ7BS9",
+   "asin": "B0GP89H2V2",
    "titre": "JBL JBL Go 5 - Ultra-Portable Waterproof & Drop-Proof Speaker with JBL Legendary Sound & Ambient Edge Lighting, Ai",
    "prix_affiche": 49.98
   },
@@ -902,11 +887,6 @@
    "prix_affiche": 419.99
   },
   {
-   "asin": "B0BS1T7G8S",
-   "titre": "Garmin Garmin Forerunner® 265 Running Smartwatch, Colorful AMOLED Display, Training Metrics and Recovery Insights, Wh",
-   "prix_affiche": 419.99
-  },
-  {
    "asin": "B01BD1BP7G",
    "titre": "Shark Shark Rocket Lightweight Corded Stick Vacuum, 2-in-1 Handheld, Blue HV300C | Ultra-lightweight under 9 lbs (4.",
    "prix_affiche": 129.99
@@ -930,6 +910,16 @@
    "asin": "B08TT4YHG1",
    "titre": "Shark Shark Navigator Lift-Away Vacuum, Self-Cleaning, HEPA, Teal, ZU503AMZ | Self-Cleaning brushroll for pet Hair,",
    "prix_affiche": 229.99
+  },
+  {
+   "asin": "B0F8VN61KR",
+   "titre": "Anker Anker Nano 70W Max 3-Port Fast Charger USB C, Type C Charger Fast Charging | Compact and Stylish USB C Charger",
+   "prix_affiche": 45.99
+  },
+  {
+   "asin": "B0GZ2HX911",
+   "titre": "COPINK 50000mAh Power Bank, 95W Fast-Charging Portable Charger, 4 Built-in Cables | 50000mAh, 95W Fast Charge, Digita",
+   "prix_affiche": 52.96
   },
   {
    "asin": "B00NAU3X38",
@@ -1102,6 +1092,16 @@
    "prix_affiche": 34.99
   },
   {
+   "asin": "B0G1TC6D3N",
+   "titre": "Anker Anker Nano USB C Charger Block, 45W Max GaN Charger with Smart Display | 180° Foldable Plug,Smart Recognition,",
+   "prix_affiche": 34.99
+  },
+  {
+   "asin": "B0D7HZ4G5G",
+   "titre": "Anker Anker MagGo Power Bank, 10,000mAh, Qi2-Certified 15W Max Portable Charger | Ultra-Slim MagSafe-Compatible Batt",
+   "prix_affiche": 69.99
+  },
+  {
    "asin": "B00NAUDGR6",
    "titre": "Yupik Yupik Organic Dark Chocolate Wafers, 70% Cacao, 1 kg, Vegan, Gluten-Free, GMO-Free, Kosher, Dairy-Free, Rich D",
    "prix_affiche": 31.3
@@ -1115,11 +1115,6 @@
    "asin": "B0D2ML85KT",
    "titre": "JAKKOFOXX Resistance Loop Exercise Bands Exercise Bands for Home Fitness, Stretching, Strength Training, Physical Therap",
    "prix_affiche": 9.85
-  },
-  {
-   "asin": "B0GMQ5TS14",
-   "titre": "ChronArk GPS Smart Watch for Men (Answer/Make Call), Smartwatch with 6 Satellite Positioning/Compass, AMOLED Display, S",
-   "prix_affiche": 48.99
   },
   {
    "asin": "B0CK2GPH95",
@@ -1182,6 +1177,11 @@
    "prix_affiche": 36.06
   },
   {
+   "asin": "B0H98P8PLR",
+   "titre": "CLDURHGE 50 Pack Silicone Thumb Grip Caps for PS5 Controller Accessories, Colorful Joystick Covers for PS4 PS3 PS2 Xbox",
+   "prix_affiche": 9.33
+  },
+  {
    "asin": "B0D88SMLS2",
    "titre": "Ninja Ninja SLUSHi Professional Frozen Drink Maker, Black, FS301C | RapidChill Technology for smooth frozen drinks,",
    "prix_affiche": 279.98
@@ -1214,6 +1214,11 @@
   {
    "asin": "B0HD3P8B2L",
    "titre": "Trailmark Games Warrior Cats Clan of the Forest Feral Edition - Nintendo Switch",
+   "prix_affiche": 39.96
+  },
+  {
+   "asin": "B0GMNVWQDV",
+   "titre": "Konami Castlevania: Belmont’s Curse Midnight Edition - Nintendo Switch",
    "prix_affiche": 39.96
   },
   {
@@ -1372,11 +1377,6 @@
    "prix_affiche": 29.98
   },
   {
-   "asin": "B0F38GK1QZ",
-   "titre": "Garmin Garmin vívoactive® 6, Health and Fitness GPS Smartwatch, AMOLED Display, Up to 11 Days of Battery, Slate with",
-   "prix_affiche": 329.99
-  },
-  {
    "asin": "B09VY6SCTC",
    "titre": "Garmin Garmin vívosmart® 5, Fitness Tracker, Long-Lasting Battery, Simple Design, Black Large",
    "prix_affiche": 149.98
@@ -1400,6 +1400,11 @@
    "asin": "B0FMS7YJFM",
    "titre": "LEGO LEGO Creator 3 in 1 Wild Animals: Colorful Hummingbird 31384 | Building Toys for Girls & Boys, Ages 8+, 3 Buil",
    "prix_affiche": 30.38
+  },
+  {
+   "asin": "B088B4SN1C",
+   "titre": "Hasbro Nerf Elite 2.0 50-Dart Refill Pack - 50 Official Nerf Elite 2.0 Foam Darts - Compatible with All Nerf Blasters",
+   "prix_affiche": 12.97
   },
   {
    "asin": "B00NAU59HQ",
@@ -1562,6 +1567,16 @@
    "prix_affiche": 33.11
   },
   {
+   "asin": "B0H6C5PWZN",
+   "titre": "Nerf Nerf Rebel Ops Doom Cannon Blaster, 60 Nerf Darts & 5 Supershells",
+   "prix_affiche": 39.99
+  },
+  {
+   "asin": "B0G2F2K8HL",
+   "titre": "XSHOT XSHOT Skins Pro Series Longshot 2.0 Blaster (40 Darts) By ZURU | Improved precision tube, full & half-length d",
+   "prix_affiche": 44.96
+  },
+  {
    "asin": "B00B4EJO1C",
    "titre": "Melissa & Doug Melissa & Doug Shape Sorting Clock - Wooden Educational ToyLearn to Tell Time Clock Toy for Kids 3+",
    "prix_affiche": 20.8
@@ -1632,11 +1647,6 @@
    "prix_affiche": 279.99
   },
   {
-   "asin": "B0H1F4K2MB",
-   "titre": "Garmin Garmin Forerunner® 70, Easy-to-Use GPS Running Smartwatch, Advanced Training Metrics and Recovery Insights, Up",
-   "prix_affiche": 279.98
-  },
-  {
    "asin": "B0FG7Y65CP",
    "titre": "aeac Smart Watch for Women Answer/Make Call 1.32'' AMOLED Screen（Pink Gold） | Fitness Tracker with Heart Rate/Sleep",
    "prix_affiche": 79.99
@@ -1687,14 +1697,14 @@
    "prix_affiche": 19.99
   },
   {
-   "asin": "B0G4XQ27ZQ",
-   "titre": "Melissa & Doug Melissa & Doug Cheery Lane Ice Cream & Pizza Modular Play House Play Set | 12 Pieces, Modular Fold-Out Restaur",
-   "prix_affiche": 37.99
-  },
-  {
    "asin": "B08BHHRSPK",
    "titre": "Hasbro Gaming The Game of Life, 2-4 Players, Ages 8 and Up",
    "prix_affiche": 27.98
+  },
+  {
+   "asin": "B072M2SB11",
+   "titre": "Melissa & Doug Melissa & Doug Fresh Mart Grocery Wooden Play Store | Wooden Grocery Store, Conveyor Belt, Scanner, Card Swipe",
+   "prix_affiche": 320.4
   },
   {
    "asin": "B0H3ZNQTZN",
@@ -1777,19 +1787,74 @@
    "prix_affiche": 35.93
   },
   {
-   "asin": "B00EJAEUBC",
-   "titre": "Spin Master Melissa & Doug Scissor Skills Activity Book With Pair of Child-Safe Scissors (20 Pages)",
-   "prix_affiche": 10.5
-  },
-  {
    "asin": "B0029NFRPO",
    "titre": "Spin Master Melissa & Doug Vehicles Sound Puzzle - Wooden Peg Puzzle With Sound Effects (8 pcs)",
    "prix_affiche": 13.98
   },
   {
-   "asin": "B0D5CP2YDB",
-   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
-   "prix_affiche": 63.99
+   "asin": "B0DPRGTS2X",
+   "titre": "UGG W Classic Micro",
+   "prix_affiche": 109.99
+  },
+  {
+   "asin": "B017SN1OI8",
+   "titre": "Fossil Fossil Men's Grant Stainless Steel Quartz Chronograph Watch, Blue",
+   "prix_affiche": 194.08
+  },
+  {
+   "asin": "B07YF4VPFJ",
+   "titre": "CLARINS Clarins Instant Smooth Perfecting Touch | Face Primer & Pore Minimizer | Blurs Wrinkles and Imperfections | Al",
+   "prix_affiche": 39.2
+  },
+  {
+   "asin": "B0G591P99B",
+   "titre": "The Body Shop The Body Shop Dewberry Body Butter | 96hr Hydration with Rich Shea Butter for Dry Skin | for All Skin Types, F",
+   "prix_affiche": 20.8
+  },
+  {
+   "asin": "B09RX3N8Z6",
+   "titre": "Amazon Amazon Echo Dot Kids (5th gen), Designed for kids, with parental controls, Designed for Alexa+, Dragon",
+   "prix_affiche": 44.99
+  },
+  {
+   "asin": "B0HPGJCKH6",
+   "titre": "IMGadgets IMFIT Adjustable Dumbbells Set 5-52.5Lbs | Free Gloves, Grips & Ropes | 15 Adjustable Weights Setting | Space-",
+   "prix_affiche": 197.95
+  },
+  {
+   "asin": "B0DZ6RWT1W",
+   "titre": "Anker Anker Nano 45W USB C Charger Block with Cable, Fast Phone Charger | Includes 6FT USB-C Cable and Foldable Plug",
+   "prix_affiche": 29.99
+  },
+  {
+   "asin": "B0BS1T7G8S",
+   "titre": "Garmin Garmin Forerunner® 265 Running Smartwatch, Colorful AMOLED Display, Training Metrics and Recovery Insights, Wh",
+   "prix_affiche": 419.99
+  },
+  {
+   "asin": "B0GMQ5TS14",
+   "titre": "ChronArk GPS Smart Watch for Men (Answer/Make Call), Smartwatch with 6 Satellite Positioning/Compass, AMOLED Display, S",
+   "prix_affiche": 48.99
+  },
+  {
+   "asin": "B0F38GK1QZ",
+   "titre": "Garmin Garmin vívoactive® 6, Health and Fitness GPS Smartwatch, AMOLED Display, Up to 11 Days of Battery, Slate with",
+   "prix_affiche": 329.99
+  },
+  {
+   "asin": "B0H1F4K2MB",
+   "titre": "Garmin Garmin Forerunner® 70, Easy-to-Use GPS Running Smartwatch, Advanced Training Metrics and Recovery Insights, Up",
+   "prix_affiche": 279.98
+  },
+  {
+   "asin": "B0G4XQ27ZQ",
+   "titre": "Melissa & Doug Melissa & Doug Cheery Lane Ice Cream & Pizza Modular Play House Play Set | 12 Pieces, Modular Fold-Out Restaur",
+   "prix_affiche": 37.99
+  },
+  {
+   "asin": "B00EJAEUBC",
+   "titre": "Spin Master Melissa & Doug Scissor Skills Activity Book With Pair of Child-Safe Scissors (20 Pages)",
+   "prix_affiche": 10.5
   },
   {
    "asin": "B0GJ6R749L",
@@ -12717,11 +12782,6 @@
    "prix_affiche": 35.99
   },
   {
-   "asin": "B0GMNVWQDV",
-   "titre": "Konami Castlevania: Belmont’s Curse Midnight Edition - Nintendo Switch",
-   "prix_affiche": 39.96
-  },
-  {
    "asin": "B0GSVWMT4N",
    "titre": "Sweetcrispy Sweetcrispy Mini Stair Steppers for Exercise at Home | Portable Exercise Twist Stepper Machine with Resistance",
    "prix_affiche": 39.95
@@ -15697,11 +15757,6 @@
    "prix_affiche": 22.6
   },
   {
-   "asin": "B0H6C5PWZN",
-   "titre": "Nerf Nerf Rebel Ops Doom Cannon Blaster, 60 Nerf Darts & 5 Supershells",
-   "prix_affiche": 39.99
-  },
-  {
    "asin": "B0DTBZYRNJ",
    "titre": "Cool MAKER Cool Maker Stack'd Heishi Studio Bracelet Making Kit, Ages 7+ | Stack, String & Snap 15 Friendship Bracelets,",
    "prix_affiche": 19.99
@@ -16455,11 +16510,6 @@
    "asin": "0156724006",
    "titre": "Ecco A Poetry Handbook: A Prose Guide to Understanding and Writing Poetry",
    "prix_affiche": 16.99
-  },
-  {
-   "asin": "B072M2SB11",
-   "titre": "Melissa & Doug Melissa & Doug Fresh Mart Grocery Wooden Play Store | Wooden Grocery Store, Conveyor Belt, Scanner, Card Swipe",
-   "prix_affiche": 320.4
   },
   {
    "asin": "B0F5HYMQM5",
