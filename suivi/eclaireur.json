@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29T18:13-04:00",
+ "date": "2026-12-29T22:40-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -9,16 +9,16 @@
     "2026-12-24T01:05:05+00:00"
    ],
    [
-    "2026-12-29T15:54:41+00:00",
-    "2026-12-29T16:41:36+00:00"
+    "2026-12-29T16:41:36+00:00",
+    "2026-12-30T00:16:15+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   41,
-   25,
+   38,
+   24,
    [
-    "2026-12-23T02:31:01+00:00",
-    "2026-12-23T14:28:54+00:00"
+    "2026-12-23T14:28:54+00:00",
+    "2026-12-24T01:05:05+00:00"
    ],
    [
     "2026-12-29T15:54:41+00:00",
@@ -33,8 +33,8 @@
     "2026-12-25T01:04:46+00:00"
    ],
    [
-    "2026-12-29T16:41:36+00:00",
-    "2026-12-29T18:32:57+00:00"
+    "2026-12-29T18:32:57+00:00",
+    "2026-12-30T00:16:15+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
@@ -342,6 +342,24 @@
    "img": "/img/p/B0GGDN4CYC.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-acer-aspire-14-ai-core-ultra-5-226v-16gb-1tb-916-2838331/",
+   "title": "Acer Aspire 14 AI - Core Ultra 5 226V - 16gb/1Tb - $916",
+   "price": 916.0,
+   "was": 1200.0,
+   "votes": 7,
+   "posts": 7,
+   "time": "2026-12-29T01:18:05+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-acer-aspire-14-ai-core-ultra-5-226v-16gb-1tb-916-2838331/",
+   "asin": "B0FGJ14KRX",
+   "pct": 24,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0FGJ14KRX?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FGJ14KRX.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-nespresso-compatible-coffee-pods-variety-pack-100-30-21-s-s-discount-2837960/",
    "title": "Nespresso Compatible Coffee Pods, Variety Pack 100 -$30.21 (with S&S discount)",
    "price": 30.21,
@@ -376,24 +394,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B00BOAYUO2.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-acer-aspire-14-ai-core-ultra-5-226v-16gb-1tb-916-2838331/",
-   "title": "Acer Aspire 14 AI - Core Ultra 5 226V - 16gb/1Tb - $916",
-   "price": 916.0,
-   "was": 1200.0,
-   "votes": 6,
-   "posts": 6,
-   "time": "2026-12-29T01:18:05+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-acer-aspire-14-ai-core-ultra-5-226v-16gb-1tb-916-2838331/",
-   "asin": "B0FGJ14KRX",
-   "pct": 24,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0FGJ14KRX?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FGJ14KRX.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-north-face-womens-thermoball-traction-mule-v-65-98-reg-95-2837863/",
@@ -437,7 +437,7 @@
    "price": 95.99,
    "was": null,
    "votes": 5,
-   "posts": 5,
+   "posts": 8,
    "time": "2026-12-29T03:04:23+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-oral-b-professional-clean-5000-x-electric-toothbrush-twin-pack-95-99-plus-blue-reward-points-2838336/",
    "asin": "B0B917QFPD",
@@ -563,7 +563,7 @@
    "price": 143.99,
    "was": 322.0,
    "votes": 1,
-   "posts": 2,
+   "posts": 4,
    "time": "2026-12-29T15:54:41+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-viewsonic-xg2536-25-inch-1080p-ips-gaming-monitor-280hz-143-99-322-00-55-off-2838396/",
    "asin": "B0CZ3QJH8M",
