@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29T22:40-04:00",
+ "date": "2026-12-29T23:27-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -9,84 +9,84 @@
     "2026-12-24T01:05:05+00:00"
    ],
    [
-    "2026-12-29T16:41:36+00:00",
-    "2026-12-30T00:16:15+00:00"
+    "2026-12-30T00:16:15+00:00",
+    "2026-12-30T03:14:49+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   38,
+   39,
    24,
    [
     "2026-12-23T14:28:54+00:00",
     "2026-12-24T01:05:05+00:00"
    ],
    [
-    "2026-12-29T15:54:41+00:00",
-    "2026-12-29T18:32:57+00:00"
+    "2026-12-29T18:32:57+00:00",
+    "2026-12-30T03:14:49+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
    18,
    [
-    "2026-12-25T00:38:28+00:00",
-    "2026-12-25T01:04:46+00:00"
+    "2026-12-25T01:04:46+00:00",
+    "2026-12-25T01:28:46+00:00"
    ],
    [
-    "2026-12-29T18:32:57+00:00",
-    "2026-12-30T00:16:15+00:00"
+    "2026-12-30T00:16:15+00:00",
+    "2026-12-30T03:14:49+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   36,
+   35,
    [
-    "2026-12-19T02:23:48+00:00",
-    "2026-12-19T03:22:37+00:00"
+    "2026-12-19T03:22:37+00:00",
+    "2026-12-19T04:18:30+00:00"
    ],
    [
-    "2026-12-25T00:19:39+00:00",
-    "2026-12-25T00:27:07+00:00"
+    "2026-12-25T00:27:07+00:00",
+    "2026-12-25T00:38:28+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-15T08:44:30+00:00",
-    "2026-12-15T12:58:12+00:00"
+    "2026-12-15T12:58:12+00:00",
+    "2026-12-15T13:18:59+00:00"
    ],
    [
-    "2026-12-18T21:11:35+00:00",
-    "2026-12-19T02:05:59+00:00"
+    "2026-12-19T02:05:59+00:00",
+    "2026-12-19T02:23:48+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/4/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-10T02:32:33+00:00",
-    "2026-12-10T03:28:29+00:00"
+    "2026-12-10T03:28:29+00:00",
+    "2026-12-10T12:29:33+00:00"
    ],
    [
-    "2026-12-15T04:32:46+00:00",
-    "2026-12-15T04:40:34+00:00"
+    "2026-12-15T04:40:34+00:00",
+    "2026-12-15T08:44:30+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/5/?dealer_id=775": [
    44,
    44,
    [
-    "2026-12-03T16:34:37+00:00",
-    "2026-12-03T18:47:48+00:00"
+    "2026-12-03T18:47:48+00:00",
+    "2026-12-03T19:17:03+00:00"
    ],
    [
-    "2026-12-09T19:01:39+00:00",
-    "2026-12-09T22:26:19+00:00"
+    "2026-12-09T22:26:19+00:00",
+    "2026-12-10T02:32:33+00:00"
    ]
   ],
   "avant_filtre_date": 130,
-  "apres_filtre_date": 34
+  "apres_filtre_date": 35
  },
  "items": [
   {
@@ -538,6 +538,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0FXBS5FWY.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-apple-m5-macbook-pro-max-16-inch-48-gb-ram-2tb-drive-40-gpu-cores-french-keyboard-2838456/",
+   "title": "Apple M5 MacBook Pro Max 16 Inch 48 GB RAM 2TB drive 40 GPU cores (French Keyboard)",
+   "price": 5399.0,
+   "was": 6999.0,
+   "votes": 2,
+   "posts": 0,
+   "time": "2026-12-30T03:14:49+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-apple-m5-macbook-pro-max-16-inch-48-gb-ram-2tb-drive-40-gpu-cores-french-keyboard-2838456/",
+   "asin": "B0GR19X8PB",
+   "pct": 23,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0GR19X8PB?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0GR19X8PB.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-eufycam-c37-wireless-outdoor-security-camera-no-monthly-fee-sale-89-98-129-99-2837891/",
