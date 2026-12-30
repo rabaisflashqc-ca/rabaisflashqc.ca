@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-30T00:57+00:00",
+ "genere": "2026-12-30T02:08+00:00",
  "produits": [
   {
    "asin": "B00NVAWTLY",
@@ -30,6 +30,11 @@
    "asin": "B01M4MCUAF",
    "titre": "TruSkin TruSkin Vitamin C Serum For Face – Anti Aging Formula with Vitamin C, Hyaluronic Acid, Vitamin E – Brightening",
    "prix_affiche": 19.99
+  },
+  {
+   "asin": "B0FP927ZKQ",
+   "titre": "Thunaraz Thunaraz 3 Pcs Bracelets for Women 925 Sterling Silver Plated Bracelet CZ | Silver Tone Bracelet for Women Dai",
+   "prix_affiche": 13.99
   },
   {
    "asin": "B00AFTTQQ0",
@@ -98,6 +103,11 @@
   },
   {
    "asin": "B0CMS2CBX6",
+   "titre": "Sorel Sorel Women's Tivoli V Waterproof Winter Boot | Snow Boots",
+   "prix_affiche": 135.9
+  },
+  {
+   "asin": "B0CMSCJM4T",
    "titre": "Sorel Sorel Women's Tivoli V Waterproof Winter Boot | Snow Boots",
    "prix_affiche": 135.9
   },
@@ -252,11 +262,6 @@
    "prix_affiche": 599.99
   },
   {
-   "asin": "B0HDVZK5KP",
-   "titre": "Dyson Dyson Special Edition Supersonic Nural Hair Dryer Plum Copper | Dyson Supersonic Nural™ hair dryer in Plum and",
-   "prix_affiche": 449.99
-  },
-  {
    "asin": "B0FV13BPYQ",
    "titre": "Clinique Clinique Gift Set Full Face Forward: Simply Radiant Makeup Set",
    "prix_affiche": 59.0
@@ -280,6 +285,11 @@
    "asin": "B0D1C88KWP",
    "titre": "DREAM PAIRS DREAM PAIRS Women's Slippers Genuine Suede,Chestnut,9 | Comfortable Warm Cozy,Slip On,for Fall Winter,Outdoor",
    "prix_affiche": 49.99
+  },
+  {
+   "asin": "B0H7T31YDM",
+   "titre": "Dyson Dyson V16 Piston Animal + Auto-Empty Dock Cordless Vacuum | 315AW, 70 min runtime, 2 Advanced Cleaner Heads fo",
+   "prix_affiche": 999.99
   },
   {
    "asin": "B0GF9F5HDF",
@@ -332,14 +342,14 @@
    "prix_affiche": 33.6
   },
   {
-   "asin": "B0FN7L65C1",
-   "titre": "Dr.Reju-All Dr.Reju-All Advanced PDRN Rejuvenating Cream 20ml | 99% Pure Salmon DNA PDRN Face Moisturizer, Optimal 1200ppm",
-   "prix_affiche": 31.92
-  },
-  {
    "asin": "B0CJH3R48Z",
    "titre": "Paula's Choice Paula's Choice SKIN PERFECTING 2% BHA Exfoliant, 118 mL Full Size | Daily Gentle Salicylic Acid Facial Exfolia",
    "prix_affiche": 41.6
+  },
+  {
+   "asin": "B0FN7L65C1",
+   "titre": "Dr.Reju-All Dr.Reju-All Advanced PDRN Rejuvenating Cream 20ml | 99% Pure Salmon DNA PDRN Face Moisturizer, Optimal 1200ppm",
+   "prix_affiche": 31.92
   },
   {
    "asin": "B0H6N4XPLG",
@@ -487,11 +497,6 @@
    "prix_affiche": 32.0
   },
   {
-   "asin": "B07YST59CJ",
-   "titre": "STAUB STAUB La Cocotte 5.25 L Enameled Cast Iron Dutch Oven, White Truffle, Round | Made in France, Self-Basting Lid",
-   "prix_affiche": 292.49
-  },
-  {
    "asin": "B09YH2F5HN",
    "titre": "KÉRASTASE Kérastase Genesis Fortifying Shampoo 500ml | Large anti-hair fall shampoo for fine or oily weakened hair Stops",
    "prix_affiche": 75.65
@@ -542,6 +547,11 @@
    "prix_affiche": 75.65
   },
   {
+   "asin": "B0DCBPBCX9",
+   "titre": "KÉRASTASE Kérastase Chroma Absolu Color Protect Shampoo for Sensitized Hair, 500 mL | Hydrating, color-protecting shampo",
+   "prix_affiche": 75.65
+  },
+  {
    "asin": "B0D5J47SHB",
    "titre": "KÉRASTASE Kérastase Chroma Absolu Éclat Hair Oil Refill, 75 mL | Refill pouch Strengthens color-treated hair and preserv",
    "prix_affiche": 63.75
@@ -555,11 +565,6 @@
    "asin": "B0DDL8DXZ2",
    "titre": "KÉRASTASE Kérastase Blond Absolu Cicagloss Hair Oil, 75 mL | Refillable multi-use oil deeply hydrates blonde hair and pr",
    "prix_affiche": 63.75
-  },
-  {
-   "asin": "B0DCBPBCX9",
-   "titre": "KÉRASTASE Kérastase Chroma Absolu Color Protect Shampoo for Sensitized Hair, 500 mL | Hydrating, color-protecting shampo",
-   "prix_affiche": 75.65
   },
   {
    "asin": "B097MNC6J2",
@@ -772,11 +777,6 @@
    "prix_affiche": 19.97
   },
   {
-   "asin": "B0CRMWHW47",
-   "titre": "Stanley Stanley Quencher H2.0 Tumbler with Handle and Straw 30 oz | Flowstate 3-Position Lid | Cup Holder Compatible f",
-   "prix_affiche": 26.0
-  },
-  {
    "asin": "B0G67C4NZM",
    "titre": "Amazon Echo Dot Max with Evolux Smart Bulb",
    "prix_affiche": 104.98
@@ -842,9 +842,19 @@
    "prix_affiche": 599.0
   },
   {
+   "asin": "B08YZCCK9C",
+   "titre": "Nespresso Nespresso Lattissima One Pod Coffee & Espresso Machine Shadow Black | By De'Longhi. Hot coffee and milk recipe",
+   "prix_affiche": 289.0
+  },
+  {
    "asin": "B07KWXWLLK",
    "titre": "REAL COFFEE GREAT TASTE. EVERY DAY Espresso Coffee Pods, Variety Pack 100 For Nespresso Original Line Machines | 9 Premium Blends | Rich Crema |",
    "prix_affiche": 43.16
+  },
+  {
+   "asin": "B0CJRRRFZ8",
+   "titre": "Nespresso Nespresso Creatista Pro Pod Coffee & Espresso Maker Brushed Stainless Steel | By Breville. Auto-frothing steam",
+   "prix_affiche": 599.0
   },
   {
    "asin": "B0DC96PPZK",
@@ -937,6 +947,11 @@
    "prix_affiche": 89.99
   },
   {
+   "asin": "B005KMDV9A",
+   "titre": "Shark Shark® Navigator Lift-Away Vacuum, HEPA, Pet Hair, White and Silver, NV356E | Detachable pod for under-furnitu",
+   "prix_affiche": 179.99
+  },
+  {
    "asin": "B0F3QCWLLG",
    "titre": "Shark Shark® Cyclone PET Handheld Vacuum, Pearl White, AA701 | HyperVelocity Suction, Lightweight 1.6 lbs (0.7 kg) D",
    "prix_affiche": 69.99
@@ -967,13 +982,13 @@
    "prix_affiche": 116.98
   },
   {
-   "asin": "B0FSR8BP92",
-   "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Amethyst and Made for Amazon Wall Mou",
+   "asin": "B0FSR8WPZ3",
+   "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Glacier White and Made for Amazon Wal",
    "prix_affiche": 116.98
   },
   {
-   "asin": "B0FSR8WPZ3",
-   "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Glacier White and Made for Amazon Wal",
+   "asin": "B0FSR8BP92",
+   "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Amethyst and Made for Amazon Wall Mou",
    "prix_affiche": 116.98
   },
   {
@@ -1045,6 +1060,11 @@
    "asin": "B0F75LXJ2Q",
    "titre": "Amazon Amazon Ember 32\" 2-Series with Fire TV (newest model), HD smart TV with Alexa Remote, fast streaming, Dolby Au",
    "prix_affiche": 169.99
+  },
+  {
+   "asin": "B0GHYH9DN9",
+   "titre": "JBL JBL Xtreme 5 - Portable Waterproof Speaker with Massive Legendary JBL Sound, Ambient Edge Lighting, and a Conv",
+   "prix_affiche": 319.98
   },
   {
    "asin": "B0CF56WHV4",
@@ -1272,11 +1292,6 @@
    "prix_affiche": 21.99
   },
   {
-   "asin": "B0F66W6YVB",
-   "titre": "CMF BY NOTHING CMF BY NOTHING Watch 3 Pro Smart Watch for Men Women, Bluetooth Call AI Energy Score, 1.43” Heart Rate Trackin",
-   "prix_affiche": 79.99
-  },
-  {
    "asin": "B00BMJTOIC",
    "titre": "Cetaphil Cetaphil Daily Facial Moisturizer with SPF 50, Dermatologist Recommended | Oil free, dermatologist recommended",
    "prix_affiche": 13.99
@@ -1290,11 +1305,6 @@
    "asin": "B0HFNDYY86",
    "titre": "Zemmio 90Mins Cordless Vacuum Cleaner,650W 65KPa Powerful Stick Vacuum Cleaner with 3 Suction Modes,Smart Display,Ant",
    "prix_affiche": 199.99
-  },
-  {
-   "asin": "B0HM7HNZFK",
-   "titre": "majuan 1pc Remote Control TV Stick 4K MAX Lite Cube for Fire 3rd Gen | Voice Remote Control TV Stick 4K MAX Lite Cube",
-   "prix_affiche": 25.72
   },
   {
    "asin": "B09D14YFR9",
@@ -1325,11 +1335,6 @@
    "asin": "B0CFZFXSL5",
    "titre": "Hasbro Monopoly Deal Card Game | Quick-Playing Card Game | Fun Games for Families and Kids | Ages 8 and Up | 2 to 5 P",
    "prix_affiche": 6.36
-  },
-  {
-   "asin": "B0GCJJQJMG",
-   "titre": "XSHOT XSHOT Insanity Blitz Hammer (48 Darts) By ZURU | 40-dart rotating barrel; rapid firing power; Air Pocket Techn",
-   "prix_affiche": 26.96
   },
   {
    "asin": "B0FQYLF5NV",
@@ -1517,11 +1522,6 @@
    "prix_affiche": 23.49
   },
   {
-   "asin": "B0DRW5M6XK",
-   "titre": "LEGO LEGO Botanicals Hibiscus Flower Building Set - Artificial Plant & Flower Building Blocks for Women & Men, Ages",
-   "prix_affiche": 71.0
-  },
-  {
    "asin": "B003FW0YZG",
    "titre": "Hot Wheels Hot Wheels 50-Pack of 1:64 Scale Vehicles (Styles May Vary)​ | Set of 50 Individually Packaged Toy Cars & Truc",
    "prix_affiche": 79.5
@@ -1539,7 +1539,7 @@
   {
    "asin": "B092RCLKHN",
    "titre": "Garmin Garmin Forerunner 55, GPS Running Watch with Daily Suggested Workouts, Up to 2 Weeks of Battery Life, Black",
-   "prix_affiche": 227.84
+   "prix_affiche": 227.83
   },
   {
    "asin": "B0HNMM3QD8",
@@ -1615,11 +1615,6 @@
    "asin": "B0HCVWNXDV",
    "titre": "TOPUTURE Treadmill with 16% Auto Incline, 9 MPH Folding Walking Pad with 3.0HP Motor for Home&Office, Under Desk Treadm",
    "prix_affiche": 639.18
-  },
-  {
-   "asin": "B0HTJCRVYF",
-   "titre": "AUDAXFIT Walking Pad & Treadmill Adjustable Height | 0.6-5.0MPH Under Desk Small for Home 300LBS 3.0HP Portable Walking",
-   "prix_affiche": 159.99
   },
   {
    "asin": "B093QK8S8R",
@@ -1702,11 +1697,6 @@
    "prix_affiche": 27.98
   },
   {
-   "asin": "B072M2SB11",
-   "titre": "Melissa & Doug Melissa & Doug Fresh Mart Grocery Wooden Play Store | Wooden Grocery Store, Conveyor Belt, Scanner, Card Swipe",
-   "prix_affiche": 320.4
-  },
-  {
    "asin": "B0H3ZNQTZN",
    "titre": "Atari Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack for Nintendo Switch",
    "prix_affiche": 44.99
@@ -1715,6 +1705,11 @@
    "asin": "B0G2T2FLDJ",
    "titre": "LEGO LEGO Botanicals Woodland Mushrooms 11505 | Building Sets for Adults, Ages 18+, Artificial Plants for Display,",
    "prix_affiche": 94.97
+  },
+  {
+   "asin": "B0G2SYFR2F",
+   "titre": "LEGO LEGO Pokémon Rayquaza 72168 | Collectible Building Set for Adults, Ages 18+, Posable Pokémon Model Kit for Dis",
+   "prix_affiche": 149.98
   },
   {
    "asin": "B0G7LPPZFK",
@@ -1787,9 +1782,49 @@
    "prix_affiche": 13.98
   },
   {
-   "asin": "B0CMSCJM4T",
-   "titre": "Sorel Sorel Women's Tivoli V Waterproof Winter Boot | Snow Boots",
-   "prix_affiche": 135.9
+   "asin": "B0HDVZK5KP",
+   "titre": "Dyson Dyson Special Edition Supersonic Nural Hair Dryer Plum Copper | Dyson Supersonic Nural™ hair dryer in Plum and",
+   "prix_affiche": 449.99
+  },
+  {
+   "asin": "B07YST59CJ",
+   "titre": "STAUB STAUB La Cocotte 5.25 L Enameled Cast Iron Dutch Oven, White Truffle, Round | Made in France, Self-Basting Lid",
+   "prix_affiche": 292.49
+  },
+  {
+   "asin": "B0CRMWHW47",
+   "titre": "Stanley Stanley Quencher H2.0 Tumbler with Handle and Straw 30 oz | Flowstate 3-Position Lid | Cup Holder Compatible f",
+   "prix_affiche": 26.0
+  },
+  {
+   "asin": "B0F66W6YVB",
+   "titre": "CMF BY NOTHING CMF BY NOTHING Watch 3 Pro Smart Watch for Men Women, Bluetooth Call AI Energy Score, 1.43” Heart Rate Trackin",
+   "prix_affiche": 79.99
+  },
+  {
+   "asin": "B0HM7HNZFK",
+   "titre": "majuan 1pc Remote Control TV Stick 4K MAX Lite Cube for Fire 3rd Gen | Voice Remote Control TV Stick 4K MAX Lite Cube",
+   "prix_affiche": 25.72
+  },
+  {
+   "asin": "B0GCJJQJMG",
+   "titre": "XSHOT XSHOT Insanity Blitz Hammer (48 Darts) By ZURU | 40-dart rotating barrel; rapid firing power; Air Pocket Techn",
+   "prix_affiche": 26.96
+  },
+  {
+   "asin": "B0DRW5M6XK",
+   "titre": "LEGO LEGO Botanicals Hibiscus Flower Building Set - Artificial Plant & Flower Building Blocks for Women & Men, Ages",
+   "prix_affiche": 71.0
+  },
+  {
+   "asin": "B0HTJCRVYF",
+   "titre": "AUDAXFIT Walking Pad & Treadmill Adjustable Height | 0.6-5.0MPH Under Desk Small for Home 300LBS 3.0HP Portable Walking",
+   "prix_affiche": 159.99
+  },
+  {
+   "asin": "B072M2SB11",
+   "titre": "Melissa & Doug Melissa & Doug Fresh Mart Grocery Wooden Play Store | Wooden Grocery Store, Conveyor Belt, Scanner, Card Swipe",
+   "prix_affiche": 320.4
   },
   {
    "asin": "B0CLR8QXKW",
@@ -2152,19 +2187,9 @@
    "prix_affiche": 79.96
   },
   {
-   "asin": "B0G2SYFR2F",
-   "titre": "LEGO LEGO Pokémon Rayquaza 72168 | Collectible Building Set for Adults, Ages 18+, Posable Pokémon Model Kit for Dis",
-   "prix_affiche": 149.98
-  },
-  {
    "asin": "B0CBQRXNVW",
    "titre": "Fisher-Price Fisher-Price Glow and Grow Kick & Play Piano Gym, Blue | Baby Playmat, 10 Linkable Toys, Removable Piano, Musi",
    "prix_affiche": 54.97
-  },
-  {
-   "asin": "B0FP927ZKQ",
-   "titre": "Thunaraz Thunaraz 3 Pcs Bracelets for Women 925 Sterling Silver Plated Bracelet CZ | Silver Tone Bracelet for Women Dai",
-   "prix_affiche": 13.99
   },
   {
    "asin": "B001SQLI9C",
@@ -2380,11 +2405,6 @@
    "asin": "B0FMLD45ZL",
    "titre": "Oral-B Oral-B iO Series 9 Rechargeable Electric Toothbrush (Limited Ultimate Clean), Signature with 3D Teeth Tracking",
    "prix_affiche": 299.99
-  },
-  {
-   "asin": "B0GHYH9DN9",
-   "titre": "JBL JBL Xtreme 5 - Portable Waterproof Speaker with Massive Legendary JBL Sound, Ambient Edge Lighting, and a Conv",
-   "prix_affiche": 299.98
   },
   {
    "asin": "B0DJ19581W",
@@ -9820,11 +9840,6 @@
    "asin": "B0B38KRTV6",
    "titre": "De'Longhi De'Longhi Magnifica Evo Automatic Espresso Machine, Milk Frother, Silver | #1 Worldwide Espresso Machine Maker",
    "prix_affiche": 599.97
-  },
-  {
-   "asin": "B0CJRRRFZ8",
-   "titre": "Nespresso Nespresso Creatista Pro Pod Coffee & Espresso Maker Brushed Stainless Steel | By Breville. Auto-frothing steam",
-   "prix_affiche": 599.0
   },
   {
    "asin": "B0DDV4QKVP",
