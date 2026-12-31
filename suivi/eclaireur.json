@@ -1,12 +1,12 @@
 {
- "date": "2026-12-30T22:34-04:00",
+ "date": "2026-12-30T23:37-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-12-24T02:58:59+00:00",
-    "2026-12-24T15:05:28+00:00"
+    "2026-12-24T15:05:28+00:00",
+    "2026-12-24T15:30:41+00:00"
    ],
    [
     "2026-12-30T16:26:50+00:00",
@@ -39,7 +39,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   31,
+   32,
    [
     "2026-12-19T21:49:15+00:00",
     "2026-12-20T03:57:03+00:00"
@@ -86,7 +86,7 @@
    ]
   ],
   "avant_filtre_date": 129,
-  "apres_filtre_date": 36
+  "apres_filtre_date": 35
  },
  "items": [
   {
@@ -185,7 +185,7 @@
    "price": 200.0,
    "was": 400.0,
    "votes": 15,
-   "posts": 18,
+   "posts": 20,
    "time": "2026-12-30T14:33:40+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-steelseries-arctis-nova-pro-wireless-multi-system-gaming-headset-black-white-199-2838495/",
    "asin": "B0GX1QKC33",
@@ -250,24 +250,6 @@
    "morts": 1,
    "doute": true,
    "img": "/img/p/B0GV1T7WT3.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-youtheory-collagen-powder-vitamin-c-biotin-231g-10-54-45-off-2837793/",
-   "title": "Youtheory Collagen Powder with Vitamin C and Biotin 231g - $10.54 (45% off)",
-   "price": 10.54,
-   "was": 18.89,
-   "votes": 8,
-   "posts": 5,
-   "time": "2026-12-24T02:58:59+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-youtheory-collagen-powder-vitamin-c-biotin-231g-10-54-45-off-2837793/",
-   "asin": "B0CNKH9H1D",
-   "pct": 44,
-   "cat": "beaute",
-   "link": "https://www.amazon.ca/dp/B0CNKH9H1D?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0CNKH9H1D.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-tcl-65-inch-qm64l-mini-led-tv-699-99-2837943/",
@@ -576,24 +558,6 @@
    "img": "/img/p/B0CB36K662.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-cyeelife-v-sharp-dart-sharpening-stones-4-pack-5-3-46-2838523/",
-   "title": "CyeeLife V-Sharp Dart Sharpening Stones (4 Pack) $5.3 (-46%)",
-   "price": 5.3,
-   "was": 9.9,
-   "votes": 2,
-   "posts": 1,
-   "time": "2026-12-30T19:37:50+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-cyeelife-v-sharp-dart-sharpening-stones-4-pack-5-3-46-2838523/",
-   "asin": "B0CZ6NWMPC",
-   "pct": 46,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0CZ6NWMPC?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0CZ6NWMPC.jpg"
-  },
-  {
    "url": "https://forums.redflagdeals.com/amazon-ca-eufycam-c37-wireless-outdoor-security-camera-no-monthly-fee-sale-89-98-129-99-2837891/",
    "title": "eufyCam C37, Wireless Outdoor Security Camera, No Monthly fee on sale $89.98($129.99)",
    "price": 89.98,
@@ -628,6 +592,24 @@
    "morts": 1,
    "doute": true,
    "img": null
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-cyeelife-v-sharp-dart-sharpening-stones-4-pack-5-3-46-2838523/",
+   "title": "CyeeLife V-Sharp Dart Sharpening Stones (4 Pack) $5.3 (-46%)",
+   "price": 5.3,
+   "was": 9.9,
+   "votes": 1,
+   "posts": 1,
+   "time": "2026-12-30T19:37:50+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-cyeelife-v-sharp-dart-sharpening-stones-4-pack-5-3-46-2838523/",
+   "asin": "B0CZ6NWMPC",
+   "pct": 46,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0CZ6NWMPC?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0CZ6NWMPC.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-iceman-chefman-slush-ease-max-90oz-slushie-machine-sale-189-99-299-99-2837895/",
