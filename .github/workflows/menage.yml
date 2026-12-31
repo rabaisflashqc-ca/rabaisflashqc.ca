@@ -4,6 +4,9 @@ name: Mise à jour des deals
 #   puis mises à jour rapides aux 2 h de 6 h 30 à 22 h 30 · fin de semaine aussi 8 h 30
 #   Vendredi fou (20 nov. au 2 déc.) et Boxing Day (24 au 28 déc.) : aussi 9 h 30, 15 h 30, 21 h 30
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/menage.yml']
   schedule:
     - cron: "30 0 * * *"
     - cron: "30 1 * * *"
@@ -40,6 +43,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   update:
+    if: github.event_name != 'push' || github.event.head_commit.message == 'Lancer le scan complet ponctuel des 764 marques (31 décembre 2026)'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -51,7 +55,7 @@ jobs:
       - name: Est-ce une heure prévue?
         id: h
         env:
-          COMPLET: ${{ inputs.complet }}
+          COMPLET: ${{ github.event_name == 'push' || inputs.complet }}
         run: python3 horaire.py
       - name: Chercher les deals sur Amazon
         if: steps.h.outputs.go == '1'
