@@ -1,11 +1,6 @@
 {
- "genere": "2026-12-31T21:52+00:00",
+ "genere": "2026-12-31T23:51+00:00",
  "produits": [
-  {
-   "asin": "B01AV68JXC",
-   "titre": "MONTBLANC Mont Blanc Legend Spirit EDT Spray Men 1.7 oz",
-   "prix_affiche": 58.95
-  },
   {
    "asin": "B00AFTTQQ0",
    "titre": "Fossil Fossil Men's FS4812 Grant Analog Display Quartz Black Watch",
@@ -32,14 +27,19 @@
    "prix_affiche": 106.98
   },
   {
-   "asin": "B0HQC3XGWV",
-   "titre": "KIMUSE KIMUSE 8 PCS Lip Care Gift Set: Tinted Lip Balm & Overnight Lip Mask Kit | With Brush, Keychain Holder, DIY Rh",
-   "prix_affiche": 19.99
+   "asin": "B0CSCW5S4D",
+   "titre": "ANGENIL ANGENIL Travel Essentials Heat Resistant Mat, Heat Tools for Curling Irons | Silicone Heat Resistant Mat for H",
+   "prix_affiche": 6.18
   },
   {
    "asin": "B0GT28CSYM",
    "titre": "Dyson Dyson V8 Cyclone Cordless Vacuum",
    "prix_affiche": 349.97
+  },
+  {
+   "asin": "B001T6OPZ0",
+   "titre": "Fossil Fossil Men's Coachman Quartz Stainless Steel and Leather Chronograph Watch, Color: Silver, Black (Model: CH256",
+   "prix_affiche": 150.0
   },
   {
    "asin": "B0FJSNWNLW",
@@ -167,11 +167,6 @@
    "prix_affiche": 24.02
   },
   {
-   "asin": "B0D1C88KWP",
-   "titre": "DREAM PAIRS DREAM PAIRS Women's Slippers Genuine Suede,Chestnut,9 | Comfortable Warm Cozy,Slip On,for Fall Winter,Outdoor",
-   "prix_affiche": 49.99
-  },
-  {
    "asin": "B071WG16KR",
    "titre": "Tommy Hilfiger Tommy Hilfiger Men's Quarter Socks - 6 Pack Performance Cushion Comfort Socks - Breathable Athletic Socks for",
    "prix_affiche": 32.89
@@ -187,14 +182,14 @@
    "prix_affiche": 37.91
   },
   {
-   "asin": "B0DSBRZVS9",
-   "titre": "Fossil Fossil Men's Machine Chronograph Stainless Steel Watch Silver/Blue",
-   "prix_affiche": 237.9
-  },
-  {
    "asin": "B0BZY8CD4Y",
    "titre": "PABBEU PABBEU 5 Pairs Stainless Steel Large Silver Plated Hoop Earrings for Women | Lightweight Hypoallergenic Big Th",
    "prix_affiche": 12.59
+  },
+  {
+   "asin": "B0F1ZC1WGZ",
+   "titre": "Lancôme Lancôme Lip Idôle JuicyTreat Oil-in-Gloss -24HR Hydrating Gloss with Squalane for Instant Shine - 40 All The T",
+   "prix_affiche": 34.4
   },
   {
    "asin": "B0DKVVK2DQ",
@@ -217,6 +212,11 @@
    "prix_affiche": 4.79
   },
   {
+   "asin": "B0D5CP2YDB",
+   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
+   "prix_affiche": 63.99
+  },
+  {
    "asin": "B0CMWHJD12",
    "titre": "Sorel Sorel Women's Out N About IV Chillz Waterproof",
    "prix_affiche": 135.99
@@ -225,6 +225,11 @@
    "asin": "B0DNWB97F9",
    "titre": "Sorel Sorel Women's Whitney III Mid Waterproof",
    "prix_affiche": 127.98
+  },
+  {
+   "asin": "B0CMVZT55N",
+   "titre": "Sorel Sorel Women's Out N About IV Chillz Waterproof",
+   "prix_affiche": 135.99
   },
   {
    "asin": "B0CMVQZR9S",
@@ -302,14 +307,14 @@
    "prix_affiche": 16.99
   },
   {
+   "asin": "B0CYCFRZKD",
+   "titre": "grace & stella grace & stella Award Winning Under Eye Patches (12 pairs) Eye Masks for Puffy Eyes & Dark Circles - Birthday G",
+   "prix_affiche": 16.95
+  },
+  {
    "asin": "B082HHRCBD",
    "titre": "UGG UGG Women's Classic Ultra Mini Ankle Boot, Chestnut, Numeric_7 | Casual Boots",
    "prix_affiche": 157.17
-  },
-  {
-   "asin": "B0DPJGSWPJ",
-   "titre": "UGG W TAZZ II",
-   "prix_affiche": 148.74
   },
   {
    "asin": "B0CQF8L3K2",
@@ -337,19 +342,19 @@
    "prix_affiche": 148.67
   },
   {
-   "asin": "B0BLCDFCQ9",
-   "titre": "UGG UGG-W LOWMEL-1144032-SAN-07",
-   "prix_affiche": 148.67
-  },
-  {
-   "asin": "B0C95YT17M",
-   "titre": "UGG UGG-K TAZZ,SAND,04",
-   "prix_affiche": 101.99
+   "asin": "B0DPJGSWPJ",
+   "titre": "UGG W TAZZ II",
+   "prix_affiche": 148.74
   },
   {
    "asin": "B0BLCBMHVG",
    "titre": "UGG UGG-W LOWMEL-1144032-BLK-07 | Casual Shoes",
    "prix_affiche": 148.74
+  },
+  {
+   "asin": "B0C95YT17M",
+   "titre": "UGG UGG-K TAZZ,SAND,04",
+   "prix_affiche": 101.99
   },
   {
    "asin": "B0GSXB8TSD",
@@ -372,19 +377,14 @@
    "prix_affiche": 165.74
   },
   {
-   "asin": "B0CMSCJM4T",
-   "titre": "Sorel Sorel Women's Tivoli V Waterproof Winter Boot | Snow Boots",
-   "prix_affiche": 169.87
-  },
-  {
    "asin": "B0CMS2CBX6",
    "titre": "Sorel Sorel Women's Tivoli V Waterproof Winter Boot | Snow Boots",
    "prix_affiche": 169.87
   },
   {
-   "asin": "B0CMVZT55N",
-   "titre": "Sorel Sorel Women's Out N About IV Chillz Waterproof",
-   "prix_affiche": 144.99
+   "asin": "B0CMSCJM4T",
+   "titre": "Sorel Sorel Women's Tivoli V Waterproof Winter Boot | Snow Boots",
+   "prix_affiche": 169.87
   },
   {
    "asin": "B07YKCJPVY",
@@ -462,19 +462,9 @@
    "prix_affiche": 94.49
   },
   {
-   "asin": "B0DR3CK8Q7",
-   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Silver | By De'Longhi. Stylish compact one-touch ma",
-   "prix_affiche": 93.99
-  },
-  {
    "asin": "B08KYF47JC",
    "titre": "Nespresso Nespresso Vertuo Next Pod Coffee & Espresso Machine Matte Black | By Breville. Centrifusion technology, full r",
    "prix_affiche": 113.98
-  },
-  {
-   "asin": "B0D712DKKD",
-   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Black & Gold | By Breville. Stylish compact one-tou",
-   "prix_affiche": 93.99
   },
   {
    "asin": "B0D6SX8VLQ",
@@ -549,12 +539,7 @@
   {
    "asin": "B0CTBCDD6D",
    "titre": "JBL JBL Tune 720BT - Wireless Over-Ear Headphones with JBL Pure Bass Sound, Bluetooth 5.3, Up to 76H Battery Life",
-   "prix_affiche": 59.98
-  },
-  {
-   "asin": "B0D6JKTRHP",
-   "titre": "SEGA Sonic X Shadow Generations - Nintendo Switch",
-   "prix_affiche": 36.58
+   "prix_affiche": 59.99
   },
   {
    "asin": "B0CFZN4LK9",
@@ -624,12 +609,7 @@
   {
    "asin": "B0BXPFSMPL",
    "titre": "Nespresso Nespresso Vertuo Creatista Pod Coffee & Espresso Machine Stainless Steel | By Breville. Hot & iced coffee and",
-   "prix_affiche": 599.0
-  },
-  {
-   "asin": "B0CJRRRFZ8",
-   "titre": "Nespresso Nespresso Creatista Pro Pod Coffee & Espresso Maker Brushed Stainless Steel | By Breville. Auto-frothing steam",
-   "prix_affiche": 599.0
+   "prix_affiche": 599.99
   },
   {
    "asin": "B0DC96PPZK",
@@ -642,17 +622,22 @@
    "prix_affiche": 29.99
   },
   {
+   "asin": "B0FKX1M63D",
+   "titre": "Amazon Amazon Echo Show 11 (newest model) with Amazon Adjustable Stand, Designed for Alexa+, Graphite",
+   "prix_affiche": 256.98
+  },
+  {
    "asin": "B0GHYJ7BS9",
    "titre": "JBL JBL Go 5 - Ultra-Portable Waterproof & Drop-Proof Speaker with JBL Legendary Sound & Ambient Edge Lighting, Ai",
    "prix_affiche": 49.98
   },
   {
-   "asin": "B0GP89H2V2",
+   "asin": "B0GHYKY79N",
    "titre": "JBL JBL Go 5 - Ultra-Portable Waterproof & Drop-Proof Speaker with JBL Legendary Sound & Ambient Edge Lighting, Ai",
    "prix_affiche": 49.98
   },
   {
-   "asin": "B0GHYKY79N",
+   "asin": "B0GP89H2V2",
    "titre": "JBL JBL Go 5 - Ultra-Portable Waterproof & Drop-Proof Speaker with JBL Legendary Sound & Ambient Edge Lighting, Ai",
    "prix_affiche": 49.98
   },
@@ -689,6 +674,11 @@
   {
    "asin": "B0FQYQ8FLY",
    "titre": "Nintendo Hades II (CAN Version) - Physical Edition",
+   "prix_affiche": 44.99
+  },
+  {
+   "asin": "B0GZ4P1TS8",
+   "titre": "Bandai Namco Hello Kitty Party Land: Day 1 Edition - Nintendo Switch",
    "prix_affiche": 44.99
   },
   {
@@ -730,6 +720,11 @@
    "asin": "B0FSR8WPZ3",
    "titre": "Amazon Amazon Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model), Glacier White and Made for Amazon Wal",
    "prix_affiche": 116.98
+  },
+  {
+   "asin": "B0DMQBNRMG",
+   "titre": "Maybelline Maybelline New York Poreless Jelly 24H Hydrating Blur Primer, Formulated with 2% Niacinamide for Hydration, No",
+   "prix_affiche": 11.96
   },
   {
    "asin": "B08TT4YHG1",
@@ -787,6 +782,11 @@
    "prix_affiche": 94.99
   },
   {
+   "asin": "B0GBZC4J49",
+   "titre": "Playmobil PLAYMOBIL Offroad Tuningcar",
+   "prix_affiche": 24.0
+  },
+  {
    "asin": "B0C8MVPX7T",
    "titre": "d'alba Piedmont d'alba Piedmont White Truffle Double Moisture Cream, 2-in-1 Face Moisturizer, Vegan Skincare, Vegan Collegen,",
    "prix_affiche": 32.99
@@ -805,11 +805,6 @@
    "asin": "B0FRPDXJYC",
    "titre": "Amazon Amazon Echo Time (all-new), Customizable smart clock, Smart alarms, Ambient sounds, Smart home hub, Ideal for",
    "prix_affiche": 199.99
-  },
-  {
-   "asin": "B0CDWJ5DVD",
-   "titre": "Amazon Amazon Echo Show 21 (newest model), Full HD 21” kitchen hub for home organization, with built-in Fire TV and A",
-   "prix_affiche": 499.99
   },
   {
    "asin": "B0C83TRH47",
@@ -839,6 +834,11 @@
   {
    "asin": "B00CMM6L9S",
    "titre": "Crayola Crayola 10 59ml Paint Jars Assorted Classic Colours Arts & Crafts",
+   "prix_affiche": 6.27
+  },
+  {
+   "asin": "B00H1LF08I",
+   "titre": "Crayola Crayola 54-1215 Washable Neon Paint, School, Craft, Painting and Art Supplies, Kids, Ages 3,4, 5, 6 and Up, Ba",
    "prix_affiche": 6.27
   },
   {
@@ -957,7 +957,7 @@
    "prix_affiche": 253.99
   },
   {
-   "asin": "B0H71L86R5",
+   "asin": "B0H6R4N7H3",
    "titre": "MERACH Merach V33 Pro Vibration Plate Exercise Machine with Touchscreen 150W Motor | Resistance Bands, Bluetooth, Vib",
    "prix_affiche": 119.99
   },
@@ -1032,14 +1032,24 @@
    "prix_affiche": 104.48
   },
   {
+   "asin": "B0CDC11HZ9",
+   "titre": "Bongkim Pull Up Station Bongkim Power Tower Portable Pull Up Bar for Home Gym Chin Up Bar Pull Up Tower Station 330LBS",
+   "prix_affiche": 159.98
+  },
+  {
    "asin": "B07N1FGL58",
    "titre": "Polygon Polygon Resistance Bands for Exercise, 3 Levels Booty Workout Bands | Non-Slip Fabric Elastic Thick Loops, Clo",
    "prix_affiche": 21.99
   },
   {
-   "asin": "B0CDC11HZ9",
-   "titre": "Bongkim Pull Up Station Bongkim Power Tower Portable Pull Up Bar for Home Gym Chin Up Bar Pull Up Tower Station 330LBS",
-   "prix_affiche": 159.98
+   "asin": "B0CK2H5GV5",
+   "titre": "Playmobil PLAYMOBIL Dinos: T-Rex Hunt",
+   "prix_affiche": 46.36
+  },
+  {
+   "asin": "B0D6JKTRHP",
+   "titre": "SEGA Sonic X Shadow Generations - Nintendo Switch",
+   "prix_affiche": 48.09
   },
   {
    "asin": "B0FLQLG4TM",
@@ -1050,11 +1060,6 @@
    "asin": "B0HFNDYY86",
    "titre": "Zemmio 90Mins Cordless Vacuum Cleaner,650W 65KPa Powerful Stick Vacuum Cleaner with 3 Suction Modes,Smart Display,Ant",
    "prix_affiche": 199.99
-  },
-  {
-   "asin": "B0H6R4N7H3",
-   "titre": "MERACH Merach V33 Pro Vibration Plate Exercise Machine with Touchscreen 150W Motor | Resistance Bands, Bluetooth, Vib",
-   "prix_affiche": 124.99
   },
   {
    "asin": "B0FMSBTFR6",
@@ -1099,6 +1104,11 @@
   {
    "asin": "B083PTTL8C",
    "titre": "Starbucks STARBUCKS By Nespresso Blonde Espresso Roast Coffee Capsules, 5-Pack",
+   "prix_affiche": 37.35
+  },
+  {
+   "asin": "B08QZKHL2S",
+   "titre": "Starbucks STARBUCKS By Nespresso Single Origin Colombia, 5 Boxes, 285 g",
    "prix_affiche": 37.35
   },
   {
@@ -1177,6 +1187,11 @@
    "prix_affiche": 41.42
   },
   {
+   "asin": "B00SXBLKUM",
+   "titre": "Melissa & Doug Melissa & Doug Created by Me! Cut, Sculpt, and Roll Modeling Dough Kit with 8 Tools and 4 Colors of Modeling D",
+   "prix_affiche": 23.68
+  },
+  {
    "asin": "B0CK4Y8YLG",
    "titre": "Aspyr Star Wars Heritage Pack Nintendo Switch",
    "prix_affiche": 49.99
@@ -1195,11 +1210,6 @@
    "asin": "B0CV2KSL3V",
    "titre": "LEGO LEGO Botanicals Chrysanthemum Building Set for Adults Ages 18+ - Artificial Flower for Dinner Table Centerpiec",
    "prix_affiche": 31.0
-  },
-  {
-   "asin": "B0BT8BKJX7",
-   "titre": "Playmobil Playmobil Tactical Unit - Rescue Aircraft",
-   "prix_affiche": 101.79
   },
   {
    "asin": "B0D87PKYYK",
@@ -1237,6 +1247,11 @@
    "prix_affiche": 27.99
   },
   {
+   "asin": "B0DBZZGCMC",
+   "titre": "Kicking Horse Coffee Kicking Horse Coffee - Three Sisters Blend, Ground 100% Arabica Coffee | Medium Roast | All Organic & Fairtrad",
+   "prix_affiche": 27.27
+  },
+  {
    "asin": "B0F33PWXSM",
    "titre": "Under Armour Under Armour Women's Charged Assert 11 Running Shoes, (002) Black/Black/Black, 8.5 Wide",
    "prix_affiche": 66.49
@@ -1260,6 +1275,11 @@
    "asin": "B003FW0YZG",
    "titre": "Hot Wheels Hot Wheels 50-Pack of 1:64 Scale Vehicles (Styles May Vary)​ | Set of 50 Individually Packaged Toy Cars & Truc",
    "prix_affiche": 79.5
+  },
+  {
+   "asin": "B07RQHB4T8",
+   "titre": "ROSSO CAFFÈ ROSSO CAFFÈ Espresso Pods for Nespresso Original Machines, Variety Pack 120 | Six Premium Coffee Blends • Smoo",
+   "prix_affiche": 59.0
   },
   {
    "asin": "B0F8J4WK57",
@@ -1292,11 +1312,6 @@
    "prix_affiche": 31.99
   },
   {
-   "asin": "B0DRW6KZKF",
-   "titre": "LEGO LEGO Technic Ferrari FXX K Kids Toy Car - Building Toy for Girls & Boys - Ferrari Car Toy for Ages 10+ - Makes",
-   "prix_affiche": 63.98
-  },
-  {
    "asin": "B0DX3RG8C5",
    "titre": "LEGO LEGO Ideas Mineral Collection Building Set for Adults, Ages 18+ - Bedroom or Office Decor with 3 Display Shelv",
    "prix_affiche": 63.72
@@ -1315,6 +1330,11 @@
    "asin": "B07NW6ZVF3",
    "titre": "Melissa & Doug Melissa & Doug Occupations Magnetic Dress-Up Wooden Dolls Pretend Play Set (82 pcs) Pretend Play Magnetic Dres",
    "prix_affiche": 28.0
+  },
+  {
+   "asin": "B00146LV5C",
+   "titre": "Melissa & Doug Melissa & Doug Wooden Pantry Products Play Food Set (9 pcs) Pretend Play Kitchen Accessories, Food Sets for Ki",
+   "prix_affiche": 31.1
   },
   {
    "asin": "B076G76DWY",
@@ -1345,6 +1365,11 @@
    "asin": "B0G6MJBJPF",
    "titre": "Ninja Ninja Fresh Brew Coffee Maker, 14-Cup Glass Carafe, Stainless Steel, CE451C | Thermal Flavour Extraction Techn",
    "prix_affiche": 119.99
+  },
+  {
+   "asin": "B09DT9LTS9",
+   "titre": "ROSSO CAFFÈ ROSSO CAFFÈ Espresso Pods for Nespresso Original Machines, Variety Pack 80 | 8 Signature Blends • Italian Made",
+   "prix_affiche": 60.0
   },
   {
    "asin": "B0B3G71YWF",
@@ -1387,11 +1412,6 @@
    "prix_affiche": 167.95
   },
   {
-   "asin": "B0F5N9JWNH",
-   "titre": "Brooks Brooks Men’s Glycerin GTS 23 Supportive Running Shoe - Grey/Blackened Pearl/Black - 11 Wide",
-   "prix_affiche": 167.95
-  },
-  {
    "asin": "B0H1FBRQD9",
    "titre": "Garmin Garmin Forerunner® 70, Easy-to-Use GPS Running Smartwatch, Advanced Training Metrics and Recovery Insights, Up",
    "prix_affiche": 279.99
@@ -1430,11 +1450,6 @@
    "asin": "B0DQVSZD36",
    "titre": "Playmobil PLAYMOBIL NHL Zamboni Machine",
    "prix_affiche": 24.38
-  },
-  {
-   "asin": "B0H271B3RT",
-   "titre": "Fisher-Price Fisher-Price™ Ocean Pal Floats Bath Toys, 6-Piece Floating Ocean Animal Bath Toy Set for Babies & Toddlers 6M+",
-   "prix_affiche": 17.8
   },
   {
    "asin": "B0BNNDTNTH",
@@ -1485,11 +1500,6 @@
    "asin": "B08BHHRSPK",
    "titre": "Hasbro Gaming The Game of Life, 2-4 Players, Ages 8 and Up",
    "prix_affiche": 27.98
-  },
-  {
-   "asin": "B072M2SB11",
-   "titre": "Melissa & Doug Melissa & Doug Fresh Mart Grocery Wooden Play Store | Wooden Grocery Store, Conveyor Belt, Scanner, Card Swipe",
-   "prix_affiche": 320.4
   },
   {
    "asin": "B0H3ZNQTZN",
@@ -1574,12 +1584,7 @@
   {
    "asin": "B0G1587LMZ",
    "titre": "Oral-B Oral-B iO2 Electric Toothbrush, for an Easy Switch to Electric, Peach, Rechargeable Electric Toothbrushes, iO",
-   "prix_affiche": 100.02
-  },
-  {
-   "asin": "B0CHBMZXMH",
-   "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz/530mL, Passion Fruit, BC151PRC | Cordless travel design, BlastBla",
-   "prix_affiche": 49.99
+   "prix_affiche": 99.14
   },
   {
    "asin": "B0CPRRMKX8",
@@ -1642,14 +1647,9 @@
    "prix_affiche": 47.6
   },
   {
-   "asin": "B00UB7P0XY",
-   "titre": "Gamewright Gamewright Outfoxed! A Cooperative Whodunit Board Game for Kids 5+",
-   "prix_affiche": 24.26
-  },
-  {
-   "asin": "B09JDMZ8X4",
-   "titre": "Hasbro Gaming Bop It! Extreme Electronic Game for 1 or More Players, Fun Party Game for Kids Ages 8+, 4 Modes Including One-",
-   "prix_affiche": 32.63
+   "asin": "B07FN1PKRX",
+   "titre": "Crayola Crayola 04-5176 Colour Chemistry Lab Set, STEAM, Holiday Toys, DIY, Science Projects, Gift for Boys and Girls,",
+   "prix_affiche": 20.97
   },
   {
    "asin": "B0CB9D3Y2Q",
@@ -1767,9 +1767,19 @@
    "prix_affiche": 31.45
   },
   {
-   "asin": "B0F4DW8X8C",
-   "titre": "Nespresso Nespresso Vertuo Pop+ Pod Coffee & Espresso Machine Sand Beige | By De'Longhi. Compact one-touch machine, Cent",
-   "prix_affiche": 143.76
+   "asin": "B0CTKYBW8X",
+   "titre": "innisfree innisfree Green Tea Enzyme Vitamin C Brightening Serum for Dark Spot Fading, Korean Face Serum for Glow",
+   "prix_affiche": 36.98
+  },
+  {
+   "asin": "B0D712DKKD",
+   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Black & Gold | By Breville. Stylish compact one-tou",
+   "prix_affiche": 159.98
+  },
+  {
+   "asin": "B0HCV6FPR6",
+   "titre": "CUSIMAX CUSIMAX Espresso Coffee Machine for Nespresso OriginalLine Capsule | coffee and espresso maker with 3 Coffee P",
+   "prix_affiche": 135.14
   },
   {
    "asin": "B0G77PF272",
@@ -1822,11 +1832,6 @@
    "prix_affiche": 26.38
   },
   {
-   "asin": "B00M31BORM",
-   "titre": "Kicking Horse Coffee Kicking Horse Coffee - Kick Ass Blend, Ground 100% Arabica Coffee Dark Roast All Organic & Fairtrade 284 g",
-   "prix_affiche": 11.0
-  },
-  {
    "asin": "B0DSWN53HG",
    "titre": "Purina Tidy Cats Tidy Cats Cat Litter, Lightweight Free & Clean Unscented Multi-Cat - 8.5 kg Box (1 Pack)",
    "prix_affiche": 31.06
@@ -1877,11 +1882,6 @@
    "prix_affiche": 464.99
   },
   {
-   "asin": "B0C2VND51M",
-   "titre": "IMGadgets IMFIT Adjustable Dumbbell Set 5-52.5lb Single/Set of 2 | Free Gloves, Grips | & Ropes, 15 Adjustable Weight Se",
-   "prix_affiche": 127.96
-  },
-  {
    "asin": "B01LR5SEKE",
    "titre": "Amazon Basics Amazon Basics Neoprene Dumbbell Hand Weights, 6.8 Kilograms, Pair, Dark Grey",
    "prix_affiche": 49.37
@@ -1892,19 +1892,109 @@
    "prix_affiche": 109.99
   },
   {
-   "asin": "B0CSCW5S4D",
-   "titre": "ANGENIL ANGENIL Travel Essentials Heat Resistant Mat, Heat Tools for Curling Irons | Silicone Heat Resistant Mat for H",
-   "prix_affiche": 6.18
+   "asin": "B01AV68JXC",
+   "titre": "MONTBLANC Mont Blanc Legend Spirit EDT Spray Men 1.7 oz",
+   "prix_affiche": 58.95
+  },
+  {
+   "asin": "B0HQC3XGWV",
+   "titre": "KIMUSE KIMUSE 8 PCS Lip Care Gift Set: Tinted Lip Balm & Overnight Lip Mask Kit | With Brush, Keychain Holder, DIY Rh",
+   "prix_affiche": 19.99
+  },
+  {
+   "asin": "B0D1C88KWP",
+   "titre": "DREAM PAIRS DREAM PAIRS Women's Slippers Genuine Suede,Chestnut,9 | Comfortable Warm Cozy,Slip On,for Fall Winter,Outdoor",
+   "prix_affiche": 49.99
+  },
+  {
+   "asin": "B0DSBRZVS9",
+   "titre": "Fossil Fossil Men's Machine Chronograph Stainless Steel Watch Silver/Blue",
+   "prix_affiche": 237.9
+  },
+  {
+   "asin": "B0BLCDFCQ9",
+   "titre": "UGG UGG-W LOWMEL-1144032-SAN-07",
+   "prix_affiche": 148.67
+  },
+  {
+   "asin": "B0DR3CK8Q7",
+   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Silver | By De'Longhi. Stylish compact one-touch ma",
+   "prix_affiche": 93.99
+  },
+  {
+   "asin": "B0CJRRRFZ8",
+   "titre": "Nespresso Nespresso Creatista Pro Pod Coffee & Espresso Maker Brushed Stainless Steel | By Breville. Auto-frothing steam",
+   "prix_affiche": 599.0
+  },
+  {
+   "asin": "B0CDWJ5DVD",
+   "titre": "Amazon Amazon Echo Show 21 (newest model), Full HD 21” kitchen hub for home organization, with built-in Fire TV and A",
+   "prix_affiche": 499.99
+  },
+  {
+   "asin": "B0H71L86R5",
+   "titre": "MERACH Merach V33 Pro Vibration Plate Exercise Machine with Touchscreen 150W Motor | Resistance Bands, Bluetooth, Vib",
+   "prix_affiche": 119.99
+  },
+  {
+   "asin": "B0BT8BKJX7",
+   "titre": "Playmobil Playmobil Tactical Unit - Rescue Aircraft",
+   "prix_affiche": 101.79
+  },
+  {
+   "asin": "B0DRW6KZKF",
+   "titre": "LEGO LEGO Technic Ferrari FXX K Kids Toy Car - Building Toy for Girls & Boys - Ferrari Car Toy for Ages 10+ - Makes",
+   "prix_affiche": 63.98
+  },
+  {
+   "asin": "B0F5N9JWNH",
+   "titre": "Brooks Brooks Men’s Glycerin GTS 23 Supportive Running Shoe - Grey/Blackened Pearl/Black - 11 Wide",
+   "prix_affiche": 167.95
+  },
+  {
+   "asin": "B0H271B3RT",
+   "titre": "Fisher-Price Fisher-Price™ Ocean Pal Floats Bath Toys, 6-Piece Floating Ocean Animal Bath Toy Set for Babies & Toddlers 6M+",
+   "prix_affiche": 17.8
+  },
+  {
+   "asin": "B072M2SB11",
+   "titre": "Melissa & Doug Melissa & Doug Fresh Mart Grocery Wooden Play Store | Wooden Grocery Store, Conveyor Belt, Scanner, Card Swipe",
+   "prix_affiche": 320.4
+  },
+  {
+   "asin": "B0CHBMZXMH",
+   "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz/530mL, Passion Fruit, BC151PRC | Cordless travel design, BlastBla",
+   "prix_affiche": 49.99
+  },
+  {
+   "asin": "B00UB7P0XY",
+   "titre": "Gamewright Gamewright Outfoxed! A Cooperative Whodunit Board Game for Kids 5+",
+   "prix_affiche": 24.26
+  },
+  {
+   "asin": "B09JDMZ8X4",
+   "titre": "Hasbro Gaming Bop It! Extreme Electronic Game for 1 or More Players, Fun Party Game for Kids Ages 8+, 4 Modes Including One-",
+   "prix_affiche": 32.63
+  },
+  {
+   "asin": "B0F4DW8X8C",
+   "titre": "Nespresso Nespresso Vertuo Pop+ Pod Coffee & Espresso Machine Sand Beige | By De'Longhi. Compact one-touch machine, Cent",
+   "prix_affiche": 143.76
+  },
+  {
+   "asin": "B00M31BORM",
+   "titre": "Kicking Horse Coffee Kicking Horse Coffee - Kick Ass Blend, Ground 100% Arabica Coffee Dark Roast All Organic & Fairtrade 284 g",
+   "prix_affiche": 11.0
+  },
+  {
+   "asin": "B0C2VND51M",
+   "titre": "IMGadgets IMFIT Adjustable Dumbbell Set 5-52.5lb Single/Set of 2 | Free Gloves, Grips | & Ropes, 15 Adjustable Weight Se",
+   "prix_affiche": 127.96
   },
   {
    "asin": "B08QX4Y1QG",
    "titre": "Aveeno Aveeno Protect & Hydrate Face Sunscreen Lotion SPF 50 - Broad Spectrum UVA/UVB Protection with Oat Formula - W",
    "prix_affiche": 10.0
-  },
-  {
-   "asin": "B0DMQBNRMG",
-   "titre": "Maybelline Maybelline New York Poreless Jelly 24H Hydrating Blur Primer, Formulated with 2% Niacinamide for Hydration, No",
-   "prix_affiche": 11.96
   },
   {
    "asin": "B0F8VN61KR",
@@ -1932,11 +2022,6 @@
    "prix_affiche": 45.85
   },
   {
-   "asin": "B0CTKYBW8X",
-   "titre": "innisfree innisfree Green Tea Enzyme Vitamin C Brightening Serum for Dark Spot Fading, Korean Face Serum for Glow",
-   "prix_affiche": 36.98
-  },
-  {
    "asin": "B093KFZ92B",
    "titre": "Ninja Ninja NC301C, CREAMi Ice Cream, Gelato, Milkshake, Sorbet, Smoothie Bowl, and Lite Ice Cream Maker, 7 One-Touc",
    "prix_affiche": 237.9
@@ -1945,11 +2030,6 @@
    "asin": "B0BH4RF4JZ",
    "titre": "UGG UGG Women's Classic Ultra Mini Platform Boot Black 8 Medium US",
    "prix_affiche": 97.5
-  },
-  {
-   "asin": "B0D5CP2YDB",
-   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
-   "prix_affiche": 63.99
   },
   {
    "asin": "B0DJ1C5854",
@@ -5225,11 +5305,6 @@
    "asin": "B0D94TJMRT",
    "titre": "grace & stella grace & stella Retinol & Caffeine Under Eye Cream Anti Aging - Hydrating Cream with Niacinamide & Peptides - R",
    "prix_affiche": 11.16
-  },
-  {
-   "asin": "B0F1ZC1WGZ",
-   "titre": "Lancôme Lancôme Lip Idôle JuicyTreat Oil-in-Gloss -24HR Hydrating Gloss with Squalane for Instant Shine - 40 All The T",
-   "prix_affiche": 34.4
   },
   {
    "asin": "B0CCYYMCZ9",
@@ -9022,11 +9097,6 @@
    "prix_affiche": 29.99
   },
   {
-   "asin": "B0FKX1M63D",
-   "titre": "Amazon Amazon Echo Show 11 (newest model) with Amazon Adjustable Stand, Designed for Alexa+, Graphite",
-   "prix_affiche": 256.98
-  },
-  {
    "asin": "B0FKWLJBKL",
    "titre": "Amazon Amazon Echo Show 11 (newest model) with Amazon Adjustable Stand, Designed for Alexa+, Glacier White",
    "prix_affiche": 256.98
@@ -9349,11 +9419,6 @@
   {
    "asin": "B09JHSG2R5",
    "titre": "NANOLEAF Nanoleaf Lines Smart Wall Lighting, LED Gaming Light Bar, Expansion Pack | RGBW Multicolour Wall Lights Work w",
-   "prix_affiche": 44.99
-  },
-  {
-   "asin": "B0GZ4P1TS8",
-   "titre": "Bandai Namco Hello Kitty Party Land: Day 1 Edition - Nintendo Switch",
    "prix_affiche": 44.99
   },
   {
@@ -10427,11 +10492,6 @@
    "prix_affiche": 37.68
   },
   {
-   "asin": "B0GBZC4J49",
-   "titre": "Playmobil PLAYMOBIL Offroad Tuningcar",
-   "prix_affiche": 24.0
-  },
-  {
    "asin": "1223080412",
    "titre": "Melissa & Doug Melissa & Doug Classic ABC Wooden Block Cart Educational Toy with 30 1-Inch Solid Wood BlocksABC Wood Blocks f",
    "prix_affiche": 14.86
@@ -10745,11 +10805,6 @@
    "asin": "B079KKTVSW",
    "titre": "MEGA BLOKS MEGA BLOKS First Builders ABC Musical Train Toddler Building Blocks Toy | 50 Pieces Featuring ABC Blocks, Musi",
    "prix_affiche": 18.97
-  },
-  {
-   "asin": "B00H1LF08I",
-   "titre": "Crayola Crayola 54-1215 Washable Neon Paint, School, Craft, Painting and Art Supplies, Kids, Ages 3,4, 5, 6 and Up, Ba",
-   "prix_affiche": 6.27
   },
   {
    "asin": "B076X4BB9V",
@@ -13012,11 +13067,6 @@
    "prix_affiche": 145.63
   },
   {
-   "asin": "B08QZKHL2S",
-   "titre": "Starbucks STARBUCKS By Nespresso Single Origin Colombia, 5 Boxes, 285 g",
-   "prix_affiche": 37.35
-  },
-  {
    "asin": "B0CGKNP82F",
    "titre": "Starbucks STARBUCKS Smooth Caramel, For NESPRESSO Original, 51 g | For Original Line, Flavoured Blonde Roast",
    "prix_affiche": 7.47
@@ -14165,11 +14215,6 @@
    "asin": "B0GSWPXFX1",
    "titre": "Playmobil PLAYMOBIL Vespa 80th Anniversary: Classic Style",
    "prix_affiche": 23.11
-  },
-  {
-   "asin": "B00SXBLKUM",
-   "titre": "Melissa & Doug Melissa & Doug Created by Me! Cut, Sculpt, and Roll Modeling Dough Kit with 8 Tools and 4 Colors of Modeling D",
-   "prix_affiche": 23.68
   },
   {
    "asin": "B07L9WCQZ5",
@@ -15890,11 +15935,6 @@
    "asin": "B00H2XRACE",
    "titre": "Melissa & Doug Melissa & Doug On the Go Secret Decoder Deluxe Activity Set and Super Sleuth Toy | Seek and Find Book, Kids Ro",
    "prix_affiche": 19.6
-  },
-  {
-   "asin": "B00146LV5C",
-   "titre": "Melissa & Doug Melissa & Doug Wooden Pantry Products Play Food Set (9 pcs) Pretend Play Kitchen Accessories, Food Sets for Ki",
-   "prix_affiche": 31.1
   },
   {
    "asin": "B00UHB72AI",
@@ -19285,11 +19325,6 @@
    "asin": "B0DMSVXBDV",
    "titre": "TOSY TOSY Magnet Pyramid Stone - 1 Billion Shapes, 12-Piece Transformable Cube, Holographic Creative Magnetic Puzzl",
    "prix_affiche": 29.99
-  },
-  {
-   "asin": "B07FN1PKRX",
-   "titre": "Crayola Crayola 04-5176 Colour Chemistry Lab Set, STEAM, Holiday Toys, DIY, Science Projects, Gift for Boys and Girls,",
-   "prix_affiche": 20.97
   },
   {
    "asin": "B0DT1K6619",
