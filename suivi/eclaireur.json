@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30T18:02-04:00",
+ "date": "2026-12-30T20:40-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -15,7 +15,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    39,
-   28,
+   27,
    [
     "2026-12-24T01:05:05+00:00",
     "2026-12-24T02:04:21+00:00"
@@ -27,7 +27,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   22,
+   21,
    [
     "2026-12-25T12:51:50+00:00",
     "2026-12-25T14:42:50+00:00"
@@ -85,8 +85,8 @@
     "2026-12-10T16:23:25+00:00"
    ]
   ],
-  "avant_filtre_date": 128,
-  "apres_filtre_date": 36
+  "avant_filtre_date": 129,
+  "apres_filtre_date": 37
  },
  "items": [
   {
@@ -180,6 +180,24 @@
    "img": "/img/p/B0D2G4VZB9.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-steelseries-arctis-nova-pro-wireless-multi-system-gaming-headset-black-white-199-2838495/",
+   "title": "SteelSeries Arctis Nova Pro Wireless Multi-System Gaming Headset - Black/White - 199$",
+   "price": 200.0,
+   "was": 400.0,
+   "votes": 14,
+   "posts": 17,
+   "time": "2026-12-30T14:33:40+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-steelseries-arctis-nova-pro-wireless-multi-system-gaming-headset-black-white-199-2838495/",
+   "asin": "B0GX1QKC33",
+   "pct": 50,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0GX1QKC33?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 1,
+   "doute": true,
+   "img": "/img/p/B0GX1QKC33.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-listerine-antiseptic-mouthwash-1l-many-flavours-sale-5-47-25-off-2838183/",
    "title": "Listerine Antiseptic Mouthwash 1L (Many flavours on sale) - $5.47 (25% off)",
    "price": 5.47,
@@ -202,8 +220,8 @@
    "title": "Greenworks 8 Amp 12-Inch Electric Corded Snow Shovel sale $99.99($169) ATL",
    "price": 99.99,
    "was": 169.0,
-   "votes": 12,
-   "posts": 8,
+   "votes": 11,
+   "posts": 9,
    "time": "2026-12-29T16:41:36+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-greenworks-8-amp-12-inch-electric-corded-snow-shovel-sale-99-99-169-atl-2838402/",
    "asin": "B00YYPQPDI",
@@ -232,24 +250,6 @@
    "morts": 1,
    "doute": true,
    "img": "/img/p/B0GV1T7WT3.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-steelseries-arctis-nova-pro-wireless-multi-system-gaming-headset-black-white-199-2838495/",
-   "title": "SteelSeries Arctis Nova Pro Wireless Multi-System Gaming Headset - Black/White - 199$",
-   "price": 200.0,
-   "was": 400.0,
-   "votes": 10,
-   "posts": 11,
-   "time": "2026-12-30T14:33:40+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-steelseries-arctis-nova-pro-wireless-multi-system-gaming-headset-black-white-199-2838495/",
-   "asin": "B0GX1QKC33",
-   "pct": 50,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0GX1QKC33?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 2,
-   "doute": true,
-   "img": "/img/p/B0GX1QKC33.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-youtheory-collagen-powder-vitamin-c-biotin-231g-10-54-45-off-2837793/",
@@ -360,6 +360,24 @@
    "img": "/img/p/B0FY6X2XXY.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-ispring-f19k75-nsf-certified-2-year-replacement-filter-set-6-stage-reverse-osmosis-systems-2838272/",
+   "title": "iSpring F19K75 NSF Certified 2-Year Replacement Filter Set for 6-Stage Reverse Osmosis Systems",
+   "price": 149.99,
+   "was": 208.0,
+   "votes": 7,
+   "posts": 8,
+   "time": "2026-12-28T15:48:02+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-ispring-f19k75-nsf-certified-2-year-replacement-filter-set-6-stage-reverse-osmosis-systems-2838272/",
+   "asin": "B00BOAYUO2",
+   "pct": 28,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B00BOAYUO2?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B00BOAYUO2.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-amazon-ca-blink-outdoor-xr-wireless-security-system-4-cameras-144-99-489-99-70-off-2838273/",
    "title": "[Amazon.ca] Blink Outdoor XR+ Wireless Security System (4 Cameras) - $144.99 (was $489.99, 70% off)",
    "price": 144.99,
@@ -378,6 +396,24 @@
    "img": "/img/p/B0GGDN4CYC.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-delonghi-magnifica-evo-automatic-espresso-machine-milk-frother-silver-599-40-off-2838493/",
+   "title": "De'Longhi Magnifica Evo Automatic Espresso Machine, Milk Frother, Silver -$599 -40% off",
+   "price": 599.0,
+   "was": 998.33,
+   "votes": 7,
+   "posts": 13,
+   "time": "2026-12-30T13:52:46+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-delonghi-magnifica-evo-automatic-espresso-machine-milk-frother-silver-599-40-off-2838493/",
+   "asin": "B0B38KRTV6",
+   "pct": 40,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0B38KRTV6?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0B38KRTV6.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-nespresso-compatible-coffee-pods-variety-pack-100-30-21-s-s-discount-2837960/",
    "title": "Nespresso Compatible Coffee Pods, Variety Pack 100 -$30.21 (with S&S discount)",
    "price": 30.21,
@@ -394,42 +430,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B014WU03LE.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-ispring-f19k75-nsf-certified-2-year-replacement-filter-set-6-stage-reverse-osmosis-systems-2838272/",
-   "title": "iSpring F19K75 NSF Certified 2-Year Replacement Filter Set for 6-Stage Reverse Osmosis Systems",
-   "price": 149.99,
-   "was": 208.0,
-   "votes": 6,
-   "posts": 7,
-   "time": "2026-12-28T15:48:02+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-ispring-f19k75-nsf-certified-2-year-replacement-filter-set-6-stage-reverse-osmosis-systems-2838272/",
-   "asin": "B00BOAYUO2",
-   "pct": 28,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B00BOAYUO2?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B00BOAYUO2.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-delonghi-magnifica-evo-automatic-espresso-machine-milk-frother-silver-599-40-off-2838493/",
-   "title": "De'Longhi Magnifica Evo Automatic Espresso Machine, Milk Frother, Silver -$599 -40% off",
-   "price": 599.0,
-   "was": 998.33,
-   "votes": 6,
-   "posts": 13,
-   "time": "2026-12-30T13:52:46+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-delonghi-magnifica-evo-automatic-espresso-machine-milk-frother-silver-599-40-off-2838493/",
-   "asin": "B0B38KRTV6",
-   "pct": 40,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0B38KRTV6?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0B38KRTV6.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-north-face-womens-thermoball-traction-mule-v-65-98-reg-95-2837863/",
@@ -594,6 +594,24 @@
    "img": "/img/p/B0CB36K662.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-cyeelife-v-sharp-dart-sharpening-stones-4-pack-5-3-46-2838523/",
+   "title": "CyeeLife V-Sharp Dart Sharpening Stones (4 Pack) $5.3 (-46%)",
+   "price": 5.3,
+   "was": 9.9,
+   "votes": 2,
+   "posts": 1,
+   "time": "2026-12-30T19:37:50+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-cyeelife-v-sharp-dart-sharpening-stones-4-pack-5-3-46-2838523/",
+   "asin": "B0CZ6NWMPC",
+   "pct": 46,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0CZ6NWMPC?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0CZ6NWMPC.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-eufycam-c37-wireless-outdoor-security-camera-no-monthly-fee-sale-89-98-129-99-2837891/",
    "title": "eufyCam C37, Wireless Outdoor Security Camera, No Monthly fee on sale $89.98($129.99)",
    "price": 89.98,
@@ -666,22 +684,22 @@
    "img": "/img/p/B0F1P4RZMK.jpg"
   },
   {
-   "url": "https://forums.redflagdeals.com/amazon-ca-cyeelife-v-sharp-dart-sharpening-stones-4-pack-5-3-46-2838523/",
-   "title": "CyeeLife V-Sharp Dart Sharpening Stones (4 Pack) $5.3 (-46%)",
-   "price": 5.3,
-   "was": 9.9,
+   "url": "https://forums.redflagdeals.com/amazon-ca-dji-osmo-action-4-essential-combo-4k-120fps-action-camera-ci-249-99-reg-319-2838488/",
+   "title": "DJI Osmo Action 4 Essential Combo 4K/120fps Action Camera – $249.99 (Reg. $319)",
+   "price": 249.99,
+   "was": 319.0,
    "votes": 0,
-   "posts": 0,
-   "time": "2026-12-30T19:37:50+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-cyeelife-v-sharp-dart-sharpening-stones-4-pack-5-3-46-2838523/",
-   "asin": "B0CZ6NWMPC",
-   "pct": 46,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0CZ6NWMPC?tag=coupdecoeurqc-20",
+   "posts": 4,
+   "time": "2026-12-30T09:20:53+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-dji-osmo-action-4-essential-combo-4k-120fps-action-camera-ci-249-99-reg-319-2838488/",
+   "asin": "B0DS2B3P2B",
+   "pct": 22,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0DS2B3P2B?tag=coupdecoeurqc-20",
    "deja": false,
    "morts": 0,
    "doute": false,
-   "img": "/img/p/B0CZ6NWMPC.jpg"
+   "img": "/img/p/B0DS2B3P2B.jpg"
   }
  ]
 }
