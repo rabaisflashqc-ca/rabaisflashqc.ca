@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-31T21:02+00:00",
+ "genere": "2026-12-31T21:32+00:00",
  "produits": [
   {
    "asin": "B01AV68JXC",
@@ -35,11 +35,6 @@
    "asin": "B0HQC3XGWV",
    "titre": "KIMUSE KIMUSE 8 PCS Lip Care Gift Set: Tinted Lip Balm & Overnight Lip Mask Kit | With Brush, Keychain Holder, DIY Rh",
    "prix_affiche": 19.99
-  },
-  {
-   "asin": "B0CSCW5S4D",
-   "titre": "ANGENIL ANGENIL Travel Essentials Heat Resistant Mat, Heat Tools for Curling Irons | Silicone Heat Resistant Mat for H",
-   "prix_affiche": 6.18
   },
   {
    "asin": "B0GT28CSYM",
@@ -197,6 +192,11 @@
    "prix_affiche": 237.9
   },
   {
+   "asin": "B0BZY8CD4Y",
+   "titre": "PABBEU PABBEU 5 Pairs Stainless Steel Large Silver Plated Hoop Earrings for Women | Lightweight Hypoallergenic Big Th",
+   "prix_affiche": 12.59
+  },
+  {
    "asin": "B0DKVVK2DQ",
    "titre": "grace & stella grace & stella Retinol & Caffeine Eye Cream Stick - Under Eye Cream for Dark Circles, Anti-Aging, Puffiness, W",
    "prix_affiche": 11.16
@@ -237,14 +237,14 @@
    "prix_affiche": 32.0
   },
   {
-   "asin": "B0DY11V1TV",
-   "titre": "MEDIHEAL MEDIHEAL Collagen Essential Face Sheet Mask, Skin Firming (10ea) | with Peptide, Ceramide for Skin Nourishment",
-   "prix_affiche": 22.85
-  },
-  {
    "asin": "B01N6HXS8L",
    "titre": "Neutrogena Neutrogena Rapid Clear Stubborn Acne Spot Gel – 5% Benzoyl Peroxide, 28g | Maximum Strength 5% Benzoyl peroxid",
    "prix_affiche": 9.87
+  },
+  {
+   "asin": "B0DY11V1TV",
+   "titre": "MEDIHEAL MEDIHEAL Collagen Essential Face Sheet Mask, Skin Firming (10ea) | with Peptide, Ceramide for Skin Nourishment",
+   "prix_affiche": 22.85
   },
   {
    "asin": "B0DKMQ7958",
@@ -255,6 +255,11 @@
    "asin": "B01M72UU6B",
    "titre": "Lancôme Lancôme Bi-Facil Double Action Eye Makeup Remover with Bi-Phase Formula - Effortlessly Removes Waterproof Make",
    "prix_affiche": 95.0
+  },
+  {
+   "asin": "B079FP6942",
+   "titre": "Cetaphil Cetaphil Hydrating Anti-Aging Night Cream, Hyaluronic Acid, 48g | Face moisturizer for dry skin, vitamin C & E",
+   "prix_affiche": 19.96
   },
   {
    "asin": "B0714LK2WT",
@@ -297,19 +302,14 @@
    "prix_affiche": 16.99
   },
   {
-   "asin": "B0DPJGSWPJ",
-   "titre": "UGG W TAZZ II",
-   "prix_affiche": 148.74
-  },
-  {
    "asin": "B082HHRCBD",
    "titre": "UGG UGG Women's Classic Ultra Mini Ankle Boot, Chestnut, Numeric_7 | Casual Boots",
    "prix_affiche": 157.17
   },
   {
-   "asin": "B0BLCDFCQ9",
-   "titre": "UGG UGG-W LOWMEL-1144032-SAN-07",
-   "prix_affiche": 148.67
+   "asin": "B0DPJGSWPJ",
+   "titre": "UGG W TAZZ II",
+   "prix_affiche": 148.74
   },
   {
    "asin": "B0CQF8L3K2",
@@ -322,14 +322,14 @@
    "prix_affiche": 106.17
   },
   {
-   "asin": "B084487JFG",
-   "titre": "UGG UGG Women's Cozy Slipper, Cream, 9 M US",
-   "prix_affiche": 127.49
-  },
-  {
    "asin": "B0BBR4TNWD",
    "titre": "UGG UGG W CLASSIC ULTRA MINI SAND 1116109, beige, 8 US",
    "prix_affiche": 157.24
+  },
+  {
+   "asin": "B084487JFG",
+   "titre": "UGG UGG Women's Cozy Slipper, Cream, 9 M US",
+   "prix_affiche": 127.49
   },
   {
    "asin": "B0DPJGFGT3",
@@ -337,9 +337,9 @@
    "prix_affiche": 148.67
   },
   {
-   "asin": "B0GSXB8TSD",
-   "titre": "UGG UGG W GOLDENSTAR UGGBRAID Clog -Chestnut-7",
-   "prix_affiche": 144.49
+   "asin": "B0BLCDFCQ9",
+   "titre": "UGG UGG-W LOWMEL-1144032-SAN-07",
+   "prix_affiche": 148.67
   },
   {
    "asin": "B0C95YT17M",
@@ -347,14 +347,19 @@
    "prix_affiche": 101.99
   },
   {
-   "asin": "B0DPRDRBBZ",
-   "titre": "UGG W Classic MINI II | Casual Boots",
-   "prix_affiche": 165.67
-  },
-  {
    "asin": "B0BLCBMHVG",
    "titre": "UGG UGG-W LOWMEL-1144032-BLK-07 | Casual Shoes",
    "prix_affiche": 148.74
+  },
+  {
+   "asin": "B0GSXB8TSD",
+   "titre": "UGG UGG W GOLDENSTAR UGGBRAID Clog -Chestnut-7",
+   "prix_affiche": 144.49
+  },
+  {
+   "asin": "B0DPRDRBBZ",
+   "titre": "UGG W Classic MINI II | Casual Boots",
+   "prix_affiche": 165.67
   },
   {
    "asin": "B01AII0LXY",
@@ -632,11 +637,6 @@
    "prix_affiche": 214.99
   },
   {
-   "asin": "B08QX4Y1QG",
-   "titre": "Aveeno Aveeno Protect & Hydrate Face Sunscreen Lotion SPF 50 - Broad Spectrum UVA/UVB Protection with Oat Formula - W",
-   "prix_affiche": 10.0
-  },
-  {
    "asin": "B0DPKRC84P",
    "titre": "Anker Anker Nano 45W USB C Charger Block with Cable, Fast Phone Charger | Includes 6FT USB-C Cable and Foldable Plug",
    "prix_affiche": 29.99
@@ -732,19 +732,9 @@
    "prix_affiche": 116.98
   },
   {
-   "asin": "B0DMQBNRMG",
-   "titre": "Maybelline Maybelline New York Poreless Jelly 24H Hydrating Blur Primer, Formulated with 2% Niacinamide for Hydration, No",
-   "prix_affiche": 11.96
-  },
-  {
    "asin": "B08TT4YHG1",
    "titre": "Shark Shark Navigator Lift-Away Vacuum, Self-Cleaning, HEPA, Teal, ZU503AMZ | Self-Cleaning brushroll for pet Hair,",
    "prix_affiche": 229.99
-  },
-  {
-   "asin": "B0F8VN61KR",
-   "titre": "Anker Anker Nano 70W Max 3-Port Fast Charger USB C, Type C Charger Fast Charging | Compact and Stylish USB C Charger",
-   "prix_affiche": 45.99
   },
   {
    "asin": "B0CT7LFN1L",
@@ -780,6 +770,11 @@
    "asin": "B0G7LK1YSB",
    "titre": "Playmobil PLAYMOBIL Offroad Buggy",
    "prix_affiche": 17.0
+  },
+  {
+   "asin": "B08GKZSVMS",
+   "titre": "Ninja Ninja Professional Plus DUO Blender, 1400W, Auto-iQ, 72oz/2.1L, BN751C | 1400 peak-watt Total Crushing & Extra",
+   "prix_affiche": 149.99
   },
   {
    "asin": "B0F75LXJ2Q",
@@ -872,13 +867,13 @@
    "prix_affiche": 69.99
   },
   {
-   "asin": "B0HGQ3VMVB",
-   "titre": "Anker Anker Nano Smart Display Charger, 45W Max Fast Charger USB C for iPhone 17 | 180° Foldable Plug,Smart Recognit",
+   "asin": "B0G1TC6D3N",
+   "titre": "Anker Anker Nano USB C Charger Block, 45W Max GaN Charger with Smart Display | 180° Foldable Plug,Smart Recognition,",
    "prix_affiche": 34.99
   },
   {
-   "asin": "B0G1TC6D3N",
-   "titre": "Anker Anker Nano USB C Charger Block, 45W Max GaN Charger with Smart Display | 180° Foldable Plug,Smart Recognition,",
+   "asin": "B0HGQ3VMVB",
+   "titre": "Anker Anker Nano Smart Display Charger, 45W Max Fast Charger USB C for iPhone 17 | 180° Foldable Plug,Smart Recognit",
    "prix_affiche": 34.99
   },
   {
@@ -1025,6 +1020,11 @@
    "asin": "B0D5PMB9MZ",
    "titre": "Keurig Keurig K-Express Single Serve K-Cup Pod Coffee Maker, Mint, With A Removable Reservoir And Strong Button Funct",
    "prix_affiche": 79.99
+  },
+  {
+   "asin": "B07G14HTBZ",
+   "titre": "Keurig Keurig K-Mini Single Serve K-Cup Pod Coffee Maker, Made from at Least 20% Recycled Plastic, Matte Black",
+   "prix_affiche": 79.79
   },
   {
    "asin": "B0D92HZS8M",
@@ -1192,9 +1192,24 @@
    "prix_affiche": 99.93
   },
   {
+   "asin": "B0CV2KSL3V",
+   "titre": "LEGO LEGO Botanicals Chrysanthemum Building Set for Adults Ages 18+ - Artificial Flower for Dinner Table Centerpiec",
+   "prix_affiche": 31.0
+  },
+  {
+   "asin": "B0BT8BKJX7",
+   "titre": "Playmobil Playmobil Tactical Unit - Rescue Aircraft",
+   "prix_affiche": 101.79
+  },
+  {
    "asin": "B0D87PKYYK",
    "titre": "Hasbro Gaming Jenga Official Hasbro Games | Digital Die for 6 More Ways to Play | Original Wood Block Game | Stacking Tower",
    "prix_affiche": 17.98
+  },
+  {
+   "asin": "B06XTJ76X2",
+   "titre": "Melissa & Doug Melissa & Doug Wooden Beauty Salon Play Set, 18-Piece Vanity with Pretend Play Toys, Makeup, Mirror, Accessori",
+   "prix_affiche": 71.12
   },
   {
    "asin": "B01N0RWI5T",
@@ -1277,14 +1292,14 @@
    "prix_affiche": 31.99
   },
   {
+   "asin": "B0DRW6KZKF",
+   "titre": "LEGO LEGO Technic Ferrari FXX K Kids Toy Car - Building Toy for Girls & Boys - Ferrari Car Toy for Ages 10+ - Makes",
+   "prix_affiche": 63.98
+  },
+  {
    "asin": "B0DX3RG8C5",
    "titre": "LEGO LEGO Ideas Mineral Collection Building Set for Adults, Ages 18+ - Bedroom or Office Decor with 3 Display Shelv",
    "prix_affiche": 63.72
-  },
-  {
-   "asin": "B0FMS6SQ4M",
-   "titre": "LEGO LEGO Creator 3 in 1 Fierce Shark with a Treasure Chest 31381 | Building Toys for Boys & Girls, Ages 8+, 3 Buil",
-   "prix_affiche": 35.98
   },
   {
    "asin": "B09F9XMRG5",
@@ -1342,6 +1357,11 @@
    "prix_affiche": 239.99
   },
   {
+   "asin": "B099F2H5KH",
+   "titre": "Anker Anker Nano Pro 20W USB-C Charger, Compact PIQ 3.0 Fast Charger | PIQ 3.0 Fast Charger for iPhone 16/15/14/13 S",
+   "prix_affiche": 19.99
+  },
+  {
    "asin": "B0CZ9M6X8Q",
    "titre": "Anker Anker Power Bank,10,000mAh 30W with USB-C Travel Essential Portable Charger | Out Fast Charging, Travel Essent",
    "prix_affiche": 36.99
@@ -1397,6 +1417,11 @@
    "prix_affiche": 151.99
   },
   {
+   "asin": "B0FMYXQVSQ",
+   "titre": "LEGO LEGO Pokémon Eevee 72151 | Building Sets for Adults, Ages 18+, Collectible Model for Display, Bedroom & Book S",
+   "prix_affiche": 69.0
+  },
+  {
    "asin": "B0G2T3JF5X",
    "titre": "LEGO LEGO Speed Champions Ken Block's '65 Ford Mustang Hoonicorn V1 77262 | Building Toy for Boys & Girls, Ages 9+,",
    "prix_affiche": 34.99
@@ -1405,6 +1430,11 @@
    "asin": "B0DQVSZD36",
    "titre": "Playmobil PLAYMOBIL NHL Zamboni Machine",
    "prix_affiche": 24.38
+  },
+  {
+   "asin": "B0H271B3RT",
+   "titre": "Fisher-Price Fisher-Price™ Ocean Pal Floats Bath Toys, 6-Piece Floating Ocean Animal Bath Toy Set for Babies & Toddlers 6M+",
+   "prix_affiche": 17.8
   },
   {
    "asin": "B0BNNDTNTH",
@@ -1467,11 +1497,6 @@
    "prix_affiche": 44.99
   },
   {
-   "asin": "B0F5HYMQM5",
-   "titre": "Nintendo STREET FIGHTER™ 6 Year 1-2 Fighters Edition – Nintendo Switch™ 2 Edition (CAN Version)",
-   "prix_affiche": 69.99
-  },
-  {
    "asin": "B0DCW8SXM4",
    "titre": "L'Oreal Paris L'Oréal Paris Hair Expertise Glycolic Gloss Shine Trio Set, With Glycolic Acid For Shine and Smoothness, (3x P",
    "prix_affiche": 27.11
@@ -1522,11 +1547,6 @@
    "prix_affiche": 94.99
   },
   {
-   "asin": "B0G2SYFR2F",
-   "titre": "LEGO LEGO Pokémon Rayquaza 72168 | Collectible Building Set for Adults, Ages 18+, Posable Pokémon Model Kit for Dis",
-   "prix_affiche": 149.99
-  },
-  {
    "asin": "B0G7LPPZFK",
    "titre": "Playmobil PLAYMOBIL Large Tractor with Potato Harvester",
    "prix_affiche": 78.95
@@ -1547,14 +1567,14 @@
    "prix_affiche": 27.5
   },
   {
-   "asin": "B079FP6942",
-   "titre": "Cetaphil Cetaphil Hydrating Anti-Aging Night Cream, Hyaluronic Acid, 48g | Face moisturizer for dry skin, vitamin C & E",
-   "prix_affiche": 19.96
-  },
-  {
    "asin": "B0G1Q4VG2N",
    "titre": "L'Oreal Paris L'Oréal Paris Revitalift Triple Power LZR Instant Eraser Eye Cream, Under Eye Cream for Puffiness and Wrinkles",
    "prix_affiche": 33.0
+  },
+  {
+   "asin": "B0G1587LMZ",
+   "titre": "Oral-B Oral-B iO2 Electric Toothbrush, for an Easy Switch to Electric, Peach, Rechargeable Electric Toothbrushes, iO",
+   "prix_affiche": 100.02
   },
   {
    "asin": "B0CHBMZXMH",
@@ -1597,6 +1617,11 @@
    "prix_affiche": 10.97
   },
   {
+   "asin": "B09ZNZ7X41",
+   "titre": "Keppi Keppi Adjustable Weight Bench, Heavy-Duty Workout Bench for Home Gym | 1200LB Weight Capacity for Bench Press,",
+   "prix_affiche": 297.49
+  },
+  {
    "asin": "B0G42ZB7NH",
    "titre": "MAGCOMSEN MAGCOMSEN Fleece Lined Sweatpants Heavyweight Sherpa Lined Warm Winter Thermal Athletic Joggers for Running Lo",
    "prix_affiche": 39.99
@@ -1635,11 +1660,6 @@
    "asin": "B0HKQ4MXMX",
    "titre": "L'Oreal Paris L'Oréal Paris Voluminous Click Mascara Volume Liberté, Volumizing Mascara, Weightless and Thicker Lashes, Enri",
    "prix_affiche": 19.42
-  },
-  {
-   "asin": "B0G1587LMZ",
-   "titre": "Oral-B Oral-B iO2 Electric Toothbrush, for an Easy Switch to Electric, Peach, Rechargeable Electric Toothbrushes, iO",
-   "prix_affiche": 101.2
   },
   {
    "asin": "B0FB5HZYG8",
@@ -1722,11 +1742,6 @@
    "prix_affiche": 33.26
   },
   {
-   "asin": "B0F4LV8TC5",
-   "titre": "Melissa & Doug Melissa & Doug Blockables Dinosaur Wooden Building Block Toy Set | 69 Piece Set, 33 Wooden Blocks, Connectors,",
-   "prix_affiche": 45.85
-  },
-  {
    "asin": "B0CGFF2G5V",
    "titre": "Melissa & Doug Melissa & Doug Sticker Wow!™ 24-Page Activity Pad and Sticker Stamper, 300 Stickers, Arts and Crafts Fidget To",
    "prix_affiche": 14.43
@@ -1750,16 +1765,6 @@
    "asin": "B0FKGJYFC8",
    "titre": "Dr.Althea Dr.Althea 345 Relief Cream, 50ml (Ver.2 - Pack of 1) | PDRN, Hyaluronic Acid for Instant Hydration, Blemish, P",
    "prix_affiche": 31.45
-  },
-  {
-   "asin": "B0CTKYBW8X",
-   "titre": "innisfree innisfree Green Tea Enzyme Vitamin C Brightening Serum for Dark Spot Fading, Korean Face Serum for Glow",
-   "prix_affiche": 36.98
-  },
-  {
-   "asin": "B093KFZ92B",
-   "titre": "Ninja Ninja NC301C, CREAMi Ice Cream, Gelato, Milkshake, Sorbet, Smoothie Bowl, and Lite Ice Cream Maker, 7 One-Touc",
-   "prix_affiche": 237.9
   },
   {
    "asin": "B0F4DW8X8C",
@@ -1887,6 +1892,56 @@
    "prix_affiche": 109.99
   },
   {
+   "asin": "B0CSCW5S4D",
+   "titre": "ANGENIL ANGENIL Travel Essentials Heat Resistant Mat, Heat Tools for Curling Irons | Silicone Heat Resistant Mat for H",
+   "prix_affiche": 6.18
+  },
+  {
+   "asin": "B08QX4Y1QG",
+   "titre": "Aveeno Aveeno Protect & Hydrate Face Sunscreen Lotion SPF 50 - Broad Spectrum UVA/UVB Protection with Oat Formula - W",
+   "prix_affiche": 10.0
+  },
+  {
+   "asin": "B0DMQBNRMG",
+   "titre": "Maybelline Maybelline New York Poreless Jelly 24H Hydrating Blur Primer, Formulated with 2% Niacinamide for Hydration, No",
+   "prix_affiche": 11.96
+  },
+  {
+   "asin": "B0F8VN61KR",
+   "titre": "Anker Anker Nano 70W Max 3-Port Fast Charger USB C, Type C Charger Fast Charging | Compact and Stylish USB C Charger",
+   "prix_affiche": 45.99
+  },
+  {
+   "asin": "B0FMS6SQ4M",
+   "titre": "LEGO LEGO Creator 3 in 1 Fierce Shark with a Treasure Chest 31381 | Building Toys for Boys & Girls, Ages 8+, 3 Buil",
+   "prix_affiche": 35.98
+  },
+  {
+   "asin": "B0F5HYMQM5",
+   "titre": "Nintendo STREET FIGHTER™ 6 Year 1-2 Fighters Edition – Nintendo Switch™ 2 Edition (CAN Version)",
+   "prix_affiche": 69.99
+  },
+  {
+   "asin": "B0G2SYFR2F",
+   "titre": "LEGO LEGO Pokémon Rayquaza 72168 | Collectible Building Set for Adults, Ages 18+, Posable Pokémon Model Kit for Dis",
+   "prix_affiche": 149.99
+  },
+  {
+   "asin": "B0F4LV8TC5",
+   "titre": "Melissa & Doug Melissa & Doug Blockables Dinosaur Wooden Building Block Toy Set | 69 Piece Set, 33 Wooden Blocks, Connectors,",
+   "prix_affiche": 45.85
+  },
+  {
+   "asin": "B0CTKYBW8X",
+   "titre": "innisfree innisfree Green Tea Enzyme Vitamin C Brightening Serum for Dark Spot Fading, Korean Face Serum for Glow",
+   "prix_affiche": 36.98
+  },
+  {
+   "asin": "B093KFZ92B",
+   "titre": "Ninja Ninja NC301C, CREAMi Ice Cream, Gelato, Milkshake, Sorbet, Smoothie Bowl, and Lite Ice Cream Maker, 7 One-Touc",
+   "prix_affiche": 237.9
+  },
+  {
    "asin": "B0BH4RF4JZ",
    "titre": "UGG UGG Women's Classic Ultra Mini Platform Boot Black 8 Medium US",
    "prix_affiche": 97.5
@@ -1907,19 +1962,9 @@
    "prix_affiche": 84.99
   },
   {
-   "asin": "B06XTJ76X2",
-   "titre": "Melissa & Doug Melissa & Doug Wooden Beauty Salon Play Set, 18-Piece Vanity with Pretend Play Toys, Makeup, Mirror, Accessori",
-   "prix_affiche": 71.12
-  },
-  {
    "asin": "B0GXWXV7N5",
    "titre": "CeraVe CeraVe Intensive Moisturizing Balm, with 5% Hydro-Urea & Shea Butter, 8oz | For Very Dry Skin, 72H Hydration,",
    "prix_affiche": 20.24
-  },
-  {
-   "asin": "B0FMYXQVSQ",
-   "titre": "LEGO LEGO Pokémon Eevee 72151 | Building Sets for Adults, Ages 18+, Collectible Model for Display, Bedroom & Book S",
-   "prix_affiche": 69.0
   },
   {
    "asin": "B01N6I3HPJ",
@@ -1940,11 +1985,6 @@
    "asin": "B0D94XYL18",
    "titre": "Hasbro Gaming Operation Electronic Board Game with All-in-One Carrying Case | 2 Ways to Play | Ages 6+ | 1+ Players | 10 Min",
    "prix_affiche": 18.0
-  },
-  {
-   "asin": "B0BT8BKJX7",
-   "titre": "Playmobil Playmobil Tactical Unit - Rescue Aircraft",
-   "prix_affiche": 101.79
   },
   {
    "asin": "B0766565HG",
@@ -5180,11 +5220,6 @@
    "asin": "B0DN9RHWXH",
    "titre": "JEMARA JEMARA Sterling Silver Hoop Earrings for Women, Hypoallergenic Small Silver Sleeper Huggie Earrings Minimalist",
    "prix_affiche": 10.99
-  },
-  {
-   "asin": "B0BZY8CD4Y",
-   "titre": "PABBEU PABBEU 5 Pairs Stainless Steel Large Silver Plated Hoop Earrings for Women | Lightweight Hypoallergenic Big Th",
-   "prix_affiche": 12.59
   },
   {
    "asin": "B0D94TJMRT",
@@ -10155,11 +10190,6 @@
    "asin": "B0G2SYM4P3",
    "titre": "LEGO LEGO Harry Potter Hogwarts Herbology Plants 76474 | Building Toy for Girls & Boys, Ages 12+, Movable Features,",
    "prix_affiche": 94.98
-  },
-  {
-   "asin": "B08GKZSVMS",
-   "titre": "Ninja Ninja Professional Plus DUO Blender, 1400W, Auto-iQ, 72oz/2.1L, BN751C | 1400 peak-watt Total Crushing & Extra",
-   "prix_affiche": 149.99
   },
   {
    "asin": "B0FS8W6ZHQ",
@@ -17985,11 +18015,6 @@
    "asin": "B09VPCD2B7",
    "titre": "MOVEUP MOVEUP Men's 2 in 1 Workout Running Shorts 7\" Quick Dry Athletic Shorts with Liner Gym Training Short for Men",
    "prix_affiche": 24.99
-  },
-  {
-   "asin": "B09ZNZ7X41",
-   "titre": "Keppi Keppi Adjustable Weight Bench, Heavy-Duty Workout Bench for Home Gym | 1200LB Weight Capacity for Bench Press,",
-   "prix_affiche": 297.49
   },
   {
    "asin": "B0HGB3ST66",
