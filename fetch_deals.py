@@ -14,7 +14,7 @@ TAG = "coupdecoeurqc-20"
 MARKET = "www.amazon.ca"
 TOKEN_URL = "https://api.amazon.com/auth/o2/token"
 API = "https://creatorsapi.amazon/catalog/v1"
-MIN_SAVING = 20      # rabais minimum par défaut (%)
+MIN_SAVING = 15      # seuil commun aux scans rapides et complets (%)
 PER_SEARCH = 10      # produits par recherche
 MAX_TOTAL = 6000    # plafond de deals automatiques sur le site
 QUOTA = {"luxe": 2500, "volume": 3500}   # équilibre : grosses commissions + gros volume
@@ -56,6 +56,8 @@ BASE = [
     ("volume", "maison", "Keurig", 25, ""), ("volume", "maison", "Shark aspirateur", 25, ""),
     ("volume", "maison", "Stanley gobelet", 20, ""), ("volume", "maison", "Yankee Candle", 25, ""),
     # VOLUME · tech populaire (commission plus basse, mais ça vend)
+    # Priorité à Apple dans les deux scans, dédupliqué par searches().
+    ("volume", "tech", "Apple", MIN_SAVING, "", "brand", ""),
     ("volume", "tech", "Fire TV Stick", 25, ""), ("volume", "tech", "Echo Dot", 25, ""),
     ("volume", "tech", "JBL", 30, ""), ("volume", "tech", "Anker chargeur", 30, ""),
     # VOLUME · enfants, épicerie, animaux
@@ -102,7 +104,9 @@ def searches(month):
     for s in BASE + seasonal + sports + (_extra() if complet else []):
         cle = (s[2].lower(), s[5] if len(s) > 5 else "kw", s[6] if len(s) > 6 else "")
         if cle not in vus:
-            vus.add(cle); out.append(s)
+            vus.add(cle)
+            # Le seuil commun remplace les anciens seuils individuels du catalogue.
+            out.append((*s[:3], MIN_SAVING, *s[4:]))
     return out
 
 
@@ -236,7 +240,7 @@ def main():
             if nb_req >= MAX_REQ:
                 print(f"Plafond de {MAX_REQ} requêtes atteint (quota Amazon) : arrêt."); stop = True; break
             body = {"partnerTag": TAG, "marketplace": MARKET, "itemCount": PER_SEARCH,
-                    "itemPage": page, "minSavingPercent": min(minpct, 20), "resources": RESOURCES}
+                    "itemPage": page, "minSavingPercent": minpct, "resources": RESOURCES}
             body["brand" if mode == "brand" else "keywords"] = kw
             if idx:
                 body["searchIndex"] = idx
