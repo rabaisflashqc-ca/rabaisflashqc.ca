@@ -6,6 +6,12 @@ var $=function(i){return document.getElementById(i)};
 var q=$("fq"),lst=$("fl"),cpt=$("fn"),plus=$("fp"),tri=$("ft");
 if(!q)return;
 var etat={cat:"",max:0,hot:0};
+
+// Pour « Apple », séparer la marque des arômes et des accessoires compatibles.
+function filtreApple(liste, valeur){
+ if(n(valeur).trim()!=="apple")return liste;
+ return liste.filter(function(x){return /^apple\b/i.test(x.t.trim())});
+}
 function n(s){return(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[’']/g," ")}
 function rac(w){return w.length>4?w.replace(/(aux|eaux)$/,"al").replace(/[sx]$/,""):w}
 function sportQuery(s){return s.replace(/tapis (?:roulant|de course|de marche)/g,"tapisroulant").replace(/velo (?:stationnaire|d.appartement)/g,"velostationnaire").replace(/course a pied/g,"course").replace(/appareils? (?:de )?musculation/g,"musculation").replace(/remise en forme/g,"fitness")}
@@ -30,7 +36,7 @@ function carte(x){var u="https://www.amazon.ca/dp/"+x.a+"?tag="+TAG;
  +'<h3>'+esc(x.t)+'</h3><p class="fpx">'+(x.w?'<s title="Prix de référence">'+$$(x.w)+'</s> ':x.calc?'<span class="calc-ref" title="Prix de référence calculé à partir du rabais affiché"><s>'+$$(x.calc)+'</s></span> ':'')+'<strong>'+$$(x.p)+'</strong></p>'
  +(x.e>=1?'<p class="fe">Tu économises '+x.e+' $</p>':'')+(x.v?'<p class="fv">'+esc(x.v)+'</p>':'')
  +'<p class="fd">Prix observé le '+esc(x.d)+'</p><span class="fb">Voir le deal 👉</span></a></li>'}
-function go(){var p=parse(q.value),L=D.filter(function(x){return ok(x,p)});L.sort(TRI[tri.value]||TRI.best);
+function go(){var p=parse(q.value),L=D.filter(function(x){return ok(x,p)});L=filtreApple(L,q.value);L.sort(TRI[tri.value]||TRI.best);
  cpt.textContent=L.length===D.length?D.length+" rabais vérifiés, tous ici":L.length+" rabais trouvés sur "+D.length;
  lst.innerHTML=L.length?L.slice(0,vus).map(carte).join(""):'<li class="fz">Rien pour ça en ce moment. Essaie un mot plus court ou enlève un filtre. Les deals changent chaque jour!</li>';
  var more=$("sport-amazon");if(!more){more=document.createElement("a");more.id="sport-amazon";more.target="_blank";more.rel="sponsored nofollow noopener";more.style.cssText="display:block;text-align:center;padding:16px;color:#a00;font-weight:bold";plus.insertAdjacentElement("afterend",more)}

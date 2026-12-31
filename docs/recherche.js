@@ -5,6 +5,12 @@ var TAG="coupdecoeurqc-20",MIN=15,D=null,LOAD=null,TOUT=[];
 var $=function(i){return document.getElementById(i)};
 var f=$("rq-f"),q=$("rq-q"),r=$("rq-r"),m=$("rq-m"),l=$("rq-l"),b=$("rq-b"),t=$("rq-t"),mo=$("rq-more"),mk=$("rq-mk");
 if(!f)return;
+
+// Pour « Apple », séparer la marque des arômes et des accessoires compatibles.
+function filtreApple(liste, valeur){
+ if(n(valeur).trim()!=="apple")return liste;
+ return liste.filter(function(x){return /^apple\b/i.test(x.t.trim())});
+}
 function n(s){return(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[’']/g," ")}
 function racine(w){return w.length>4?w.replace(/(aux|eaux)$/,"al").replace(/[sx]$/,""):w}
 function sportQuery(s){return s.replace(/tapis (?:roulant|de course|de marche)/g,"tapisroulant").replace(/velo (?:stationnaire|d.appartement)/g,"velostationnaire").replace(/course a pied/g,"course").replace(/appareils? (?:de )?musculation/g,"musculation").replace(/remise en forme/g,"fitness")}
@@ -24,7 +30,7 @@ function corrige(o){var V=vocab(),ch=false,mots=o.mots.map(function(w){if(w.leng
 function money(v){return v.toFixed(2).replace(".",",").replace(/\B(?=(\d{3})+(?!\d))/g," ")+" $"}
 function az(v,p){return"https://www.amazon.ca/s?k="+encodeURIComponent(v)+"&pct-off="+(p||MIN)+"-&tag="+TAG}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
-function marques(){if(!mk)return;var c=MARQUES.map(function(b){var k=n(b),re=new RegExp("(^|[^a-z])"+k.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"([^a-z]|$)");return[b,D.filter(function(x){return re.test(x.n)}).length]}).filter(function(x){return x[1]>0}).slice(0,18);
+function marques(){if(!mk)return;var c=MARQUES.map(function(b){var k=n(b),re=new RegExp("(^|[^a-z])"+k.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"([^a-z]|$)");return[b,D.filter(function(x){return k==="apple"?/^apple\b/i.test(x.t.trim()):re.test(x.n)}).length]}).filter(function(x){return x[1]>0}).slice(0,18);
 if(!c.length){mk.parentNode.hidden=true;return}mk.innerHTML=c.map(function(x){return'<button type="button" data-q="'+esc(x[0])+'">'+esc(x[0])+' <small>'+x[1]+'</small></button>'}).join("");
 [].forEach.call(mk.querySelectorAll("button"),function(x){x.addEventListener("click",function(){q.value=x.getAttribute("data-q");go(true)})})}
 function analyse(v){var s=sportQuery(n(v)),o={max:null,min:null,cats:null,hot:false,mots:[]},x;
@@ -50,7 +56,7 @@ var badge=x.v?'<span class="v'+(x.h?" hot":"")+'">'+esc(x.v)+'</span>':'<span>�
 return'<li class="deal" data-asin="'+x.a+'">'+pic+'<div><p class="badges">'+badge+'</p><h3>'+esc(x.t)+'</h3><p class="px">'+(x.w?'<s>'+money(x.w)+'</s> ':x.calc?'<span class="calc-ref" title="Prix de référence calculé à partir du rabais affiché"><s>'+money(x.calc)+'</s></span> ':'')+'<b>'+money(x.p)+'</b><span>-'+x.r+' %</span>'+(x.e>=1?'<em>Tu économises '+x.e+' $</em>':'')+'<small>prix vérifié le '+esc(x.d)+'</small></p><a class="go" href="https://www.amazon.ca/dp/'+x.a+'?tag='+TAG+'" target="_blank" rel="sponsored nofollow noopener">Voir le deal 👉</a></div></li>'}
 function montre(k){l.innerHTML=TOUT.slice(0,k).map(carte).join("");mo.hidden=TOUT.length<=k;mo.textContent="Voir les "+(TOUT.length-k)+" autres deals 👇"}
 function go(scroll){var v=q.value.trim();if(v.length<2){vedette();return}
-charge().then(function(){var o=analyse(v);TOUT=cherche(o);
+charge().then(function(){var o=analyse(v);TOUT=filtreApple(cherche(o),v);
 var corr=null;
 if(!TOUT.length&&o.mots.length){var cm=corrige(o);if(cm){var oc=JSON.parse(JSON.stringify(o));oc.mots=cm;var rc=cherche(oc);if(rc.length){TOUT=rc;o=oc;corr=cm.join(" ")}}}
 if(!TOUT.length&&o.mots.length>1){for(var ii=0;ii<o.mots.length&&!TOUT.length;ii++){var o2=JSON.parse(JSON.stringify(o));o2.mots=[o.mots[ii]];TOUT=cherche(o2);if(TOUT.length)corr=o.mots[ii]}}
