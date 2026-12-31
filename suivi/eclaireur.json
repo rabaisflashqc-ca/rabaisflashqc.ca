@@ -1,12 +1,12 @@
 {
- "date": "2026-12-31T17:02-04:00",
+ "date": "2026-12-31T17:52-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-12-24T21:21:26+00:00",
-    "2026-12-25T00:13:35+00:00"
+    "2026-12-25T00:13:35+00:00",
+    "2026-12-25T00:13:41+00:00"
    ],
    [
     "2026-12-31T16:00:36+00:00",
@@ -14,15 +14,15 @@
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   33,
+   31,
    24,
    [
     "2026-12-25T00:13:35+00:00",
     "2026-12-25T00:13:41+00:00"
    ],
    [
-    "2026-12-31T14:19:48+00:00",
-    "2026-12-31T15:20:47+00:00"
+    "2026-12-30T19:37:50+00:00",
+    "2026-12-31T14:19:48+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
@@ -39,7 +39,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   35,
+   36,
    [
     "2026-12-20T03:57:03+00:00",
     "2026-12-20T15:29:50+00:00"
@@ -86,27 +86,9 @@
    ]
   ],
   "avant_filtre_date": 130,
-  "apres_filtre_date": 33
+  "apres_filtre_date": 32
  },
  "items": [
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-38-medieval-sword-111-01-365-day-low-2837871/",
-   "title": "38\" Medieval Sword - $111.01 - 365 day low",
-   "price": 111.01,
-   "was": 158.59,
-   "votes": 55,
-   "posts": 69,
-   "time": "2026-12-24T21:21:26+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-38-medieval-sword-111-01-365-day-low-2837871/",
-   "asin": "B0DYZW6T1J",
-   "pct": 30,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0DYZW6T1J?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0DYZW6T1J.jpg"
-  },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-classic-monopoly-board-game-9-97-50-off-2838216/",
    "title": "Classic Monopoly Board Game - $9.97 (50% off)",
@@ -454,7 +436,7 @@
    "title": "Palmer's Cocoa Butter Formula With Vitamin E Lotion - $7.77 (46% off)",
    "price": 7.77,
    "was": 14.39,
-   "votes": 3,
+   "votes": 4,
    "posts": 1,
    "time": "2026-12-31T18:29:41+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-palmers-cocoa-butter-formula-vitamin-e-lotion-7-77-46-off-2838624/",
