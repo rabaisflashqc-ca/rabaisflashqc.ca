@@ -1,12 +1,12 @@
 {
- "date": "2026-12-30T20:40-04:00",
+ "date": "2026-12-30T22:34-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-12-24T01:05:05+00:00",
-    "2026-12-24T02:04:21+00:00"
+    "2026-12-24T02:58:59+00:00",
+    "2026-12-24T15:05:28+00:00"
    ],
    [
     "2026-12-30T16:26:50+00:00",
@@ -14,11 +14,11 @@
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   39,
-   27,
+   38,
+   26,
    [
-    "2026-12-24T01:05:05+00:00",
-    "2026-12-24T02:04:21+00:00"
+    "2026-12-24T14:37:30+00:00",
+    "2026-12-24T15:30:41+00:00"
    ],
    [
     "2026-12-30T16:26:50+00:00",
@@ -39,7 +39,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
    44,
-   30,
+   31,
    [
     "2026-12-19T21:49:15+00:00",
     "2026-12-20T03:57:03+00:00"
@@ -86,7 +86,7 @@
    ]
   ],
   "avant_filtre_date": 129,
-  "apres_filtre_date": 37
+  "apres_filtre_date": 36
  },
  "items": [
   {
@@ -184,8 +184,8 @@
    "title": "SteelSeries Arctis Nova Pro Wireless Multi-System Gaming Headset - Black/White - 199$",
    "price": 200.0,
    "was": 400.0,
-   "votes": 14,
-   "posts": 17,
+   "votes": 15,
+   "posts": 18,
    "time": "2026-12-30T14:33:40+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-steelseries-arctis-nova-pro-wireless-multi-system-gaming-headset-black-white-199-2838495/",
    "asin": "B0GX1QKC33",
@@ -193,7 +193,7 @@
    "cat": "tech",
    "link": "https://www.amazon.ca/dp/B0GX1QKC33?tag=coupdecoeurqc-20",
    "deja": false,
-   "morts": 1,
+   "morts": 2,
    "doute": true,
    "img": "/img/p/B0GX1QKC33.jpg"
   },
@@ -365,7 +365,7 @@
    "price": 149.99,
    "was": 208.0,
    "votes": 7,
-   "posts": 8,
+   "posts": 11,
    "time": "2026-12-28T15:48:02+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-ispring-f19k75-nsf-certified-2-year-replacement-filter-set-6-stage-reverse-osmosis-systems-2838272/",
    "asin": "B00BOAYUO2",
@@ -520,24 +520,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0BLRMCM9Y.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-knipex-cobra-plier-250mm-10-2837785/",
-   "title": "Knipex Cobra Plier 250mm (10\")",
-   "price": 44.95,
-   "was": 54.28,
-   "votes": 3,
-   "posts": 2,
-   "time": "2026-12-24T01:05:05+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-knipex-cobra-plier-250mm-10-2837785/",
-   "asin": "B000X4J2H0",
-   "pct": 17,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B000X4J2H0?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B000X4J2H0.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-thrive-reusable-ice-packs-4-pack-11-99-40-2837832/",
