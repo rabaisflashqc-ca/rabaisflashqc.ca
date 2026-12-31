@@ -1,11 +1,6 @@
 {
- "genere": "2026-12-31T19:07+00:00",
+ "genere": "2026-12-31T20:08+00:00",
  "produits": [
-  {
-   "asin": "B0BH4RF4JZ",
-   "titre": "UGG UGG Women's Classic Ultra Mini Platform Boot Black 8 Medium US",
-   "prix_affiche": 97.5
-  },
   {
    "asin": "B01AV68JXC",
    "titre": "MONTBLANC Mont Blanc Legend Spirit EDT Spray Men 1.7 oz",
@@ -177,9 +172,14 @@
    "prix_affiche": 24.02
   },
   {
+   "asin": "B0D1C88KWP",
+   "titre": "DREAM PAIRS DREAM PAIRS Women's Slippers Genuine Suede,Chestnut,9 | Comfortable Warm Cozy,Slip On,for Fall Winter,Outdoor",
+   "prix_affiche": 49.99
+  },
+  {
    "asin": "B071WG16KR",
    "titre": "Tommy Hilfiger Tommy Hilfiger Men's Quarter Socks - 6 Pack Performance Cushion Comfort Socks - Breathable Athletic Socks for",
-   "prix_affiche": 32.83
+   "prix_affiche": 32.89
   },
   {
    "asin": "B0CLQYBTWD",
@@ -217,9 +217,9 @@
    "prix_affiche": 4.79
   },
   {
-   "asin": "B0D5CP2YDB",
-   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
-   "prix_affiche": 63.99
+   "asin": "B0CMWHJD12",
+   "titre": "Sorel Sorel Women's Out N About IV Chillz Waterproof",
+   "prix_affiche": 135.99
   },
   {
    "asin": "B0DNWB97F9",
@@ -307,6 +307,11 @@
    "prix_affiche": 157.17
   },
   {
+   "asin": "B0BLCDFCQ9",
+   "titre": "UGG UGG-W LOWMEL-1144032-SAN-07",
+   "prix_affiche": 148.67
+  },
+  {
    "asin": "B0CQF8L3K2",
    "titre": "UGG UGG-W LOWMEL-1144032-CHE-07",
    "prix_affiche": 148.74
@@ -317,14 +322,14 @@
    "prix_affiche": 106.17
   },
   {
-   "asin": "B0BBR4TNWD",
-   "titre": "UGG UGG W CLASSIC ULTRA MINI SAND 1116109, beige, 8 US",
-   "prix_affiche": 157.24
-  },
-  {
    "asin": "B084487JFG",
    "titre": "UGG UGG Women's Cozy Slipper, Cream, 9 M US",
    "prix_affiche": 127.49
+  },
+  {
+   "asin": "B0BBR4TNWD",
+   "titre": "UGG UGG W CLASSIC ULTRA MINI SAND 1116109, beige, 8 US",
+   "prix_affiche": 157.24
   },
   {
    "asin": "B0DPJGFGT3",
@@ -342,14 +347,14 @@
    "prix_affiche": 101.99
   },
   {
-   "asin": "B0BLCBMHVG",
-   "titre": "UGG UGG-W LOWMEL-1144032-BLK-07 | Casual Shoes",
-   "prix_affiche": 148.74
-  },
-  {
    "asin": "B0DPRDRBBZ",
    "titre": "UGG W Classic MINI II | Casual Boots",
    "prix_affiche": 165.67
+  },
+  {
+   "asin": "B0BLCBMHVG",
+   "titre": "UGG UGG-W LOWMEL-1144032-BLK-07 | Casual Shoes",
+   "prix_affiche": 148.74
   },
   {
    "asin": "B01AII0LXY",
@@ -727,6 +732,11 @@
    "prix_affiche": 116.98
   },
   {
+   "asin": "B0DMQBNRMG",
+   "titre": "Maybelline Maybelline New York Poreless Jelly 24H Hydrating Blur Primer, Formulated with 2% Niacinamide for Hydration, No",
+   "prix_affiche": 11.96
+  },
+  {
    "asin": "B08TT4YHG1",
    "titre": "Shark Shark Navigator Lift-Away Vacuum, Self-Cleaning, HEPA, Teal, ZU503AMZ | Self-Cleaning brushroll for pet Hair,",
    "prix_affiche": 229.99
@@ -902,11 +912,6 @@
    "prix_affiche": 49.98
   },
   {
-   "asin": "B0DJ1C5854",
-   "titre": "LEGO LEGO Friends Heartlake City Candy Store Building Toy - Pretend Play Set for Kids, Girls and Boys, Ages 6+ - wi",
-   "prix_affiche": 28.46
-  },
-  {
    "asin": "B0CK2GPH95",
    "titre": "Playmobil PLAYMOBIL My Figures: Pirates",
    "prix_affiche": 19.8
@@ -1067,11 +1072,6 @@
    "prix_affiche": 20.99
   },
   {
-   "asin": "B0GCJJQJMG",
-   "titre": "XSHOT XSHOT Insanity Blitz Hammer (48 Darts) By ZURU | 40-dart rotating barrel; rapid firing power; Air Pocket Techn",
-   "prix_affiche": 26.96
-  },
-  {
    "asin": "B0FQYLF5NV",
    "titre": "Nintendo Hyrule Warriors: Age of Imprisonment (CAN Version) - Physical Edition",
    "prix_affiche": 74.96
@@ -1177,11 +1177,6 @@
    "prix_affiche": 41.42
   },
   {
-   "asin": "B0GJ6Z9M4D",
-   "titre": "Nintendo Super Mario Bros.™ Wonder Nintendo Switch™ 2 Edition + Meetup in Bellabel Park (CAN Version)",
-   "prix_affiche": 84.99
-  },
-  {
    "asin": "B0CK4Y8YLG",
    "titre": "Aspyr Star Wars Heritage Pack Nintendo Switch",
    "prix_affiche": 49.99
@@ -1200,16 +1195,6 @@
    "asin": "B0D87PKYYK",
    "titre": "Hasbro Gaming Jenga Official Hasbro Games | Digital Die for 6 More Ways to Play | Original Wood Block Game | Stacking Tower",
    "prix_affiche": 17.98
-  },
-  {
-   "asin": "B06XTJ76X2",
-   "titre": "Melissa & Doug Melissa & Doug Wooden Beauty Salon Play Set, 18-Piece Vanity with Pretend Play Toys, Makeup, Mirror, Accessori",
-   "prix_affiche": 71.12
-  },
-  {
-   "asin": "B0GXWXV7N5",
-   "titre": "CeraVe CeraVe Intensive Moisturizing Balm, with 5% Hydro-Urea & Shea Butter, 8oz | For Very Dry Skin, 72H Hydration,",
-   "prix_affiche": 20.24
   },
   {
    "asin": "B01N0RWI5T",
@@ -1297,6 +1282,11 @@
    "prix_affiche": 63.72
   },
   {
+   "asin": "B0FMS6SQ4M",
+   "titre": "LEGO LEGO Creator 3 in 1 Fierce Shark with a Treasure Chest 31381 | Building Toys for Boys & Girls, Ages 8+, 3 Buil",
+   "prix_affiche": 35.98
+  },
+  {
    "asin": "B09F9XMRG5",
    "titre": "Ransom Notes Ransom Notes - The Ridiculous Word Magnet Party Game, 3+ Players | Easy to Learn in 1 Minute for Hilarious Gam",
    "prix_affiche": 39.5
@@ -1322,11 +1312,6 @@
    "prix_affiche": 79.96
   },
   {
-   "asin": "B0F5SCS55M",
-   "titre": "Ninja Ninja® Sizzle™ Pro XL Indoor Griddle & Grill, Silver, GX101C | XL family-sized capacity feeds 8-10, 20 in (50.",
-   "prix_affiche": 199.99
-  },
-  {
    "asin": "B0HHBYLSW5",
    "titre": "Ninja Ninja® CREAMi® XL Deluxe 11-in-1 Ice Cream Maker, NC601C | XL family-size 24 oz (710 ml) tubs, two flavours in",
    "prix_affiche": 279.99
@@ -1335,6 +1320,11 @@
    "asin": "B0FNS1393Q",
    "titre": "Ninja Ninja Immersion Blender & Whisk, 4 Speeds, 4oz/120mL, Dark Grey, CI201CGY | Compact PowerBase for tough ingred",
    "prix_affiche": 79.99
+  },
+  {
+   "asin": "B0F5SCS55M",
+   "titre": "Ninja Ninja® Sizzle™ Pro XL Indoor Griddle & Grill, Silver, GX101C | XL family-sized capacity feeds 8-10, 20 in (50.",
+   "prix_affiche": 199.99
   },
   {
    "asin": "B0G6MJBJPF",
@@ -1397,14 +1387,14 @@
    "prix_affiche": 699.99
   },
   {
+   "asin": "B0FG7Y65CP",
+   "titre": "aeac Smart Watch for Women Answer/Make Call 1.32'' AMOLED Screen（Pink Gold） | Fitness Tracker with Heart Rate/Sleep",
+   "prix_affiche": 79.99
+  },
+  {
    "asin": "B0BNLSW9DC",
    "titre": "LifePro Lifepro Roman Chair Workout Bench, Back Extension, Home Gym Equipment | Hyperextension Bench, 20+ Exercises, 3",
    "prix_affiche": 151.99
-  },
-  {
-   "asin": "B0FMYXQVSQ",
-   "titre": "LEGO LEGO Pokémon Eevee 72151 | Building Sets for Adults, Ages 18+, Collectible Model for Display, Bedroom & Book S",
-   "prix_affiche": 69.0
   },
   {
    "asin": "B0G2T3JF5X",
@@ -1477,6 +1467,11 @@
    "prix_affiche": 44.99
   },
   {
+   "asin": "B0F5HYMQM5",
+   "titre": "Nintendo STREET FIGHTER™ 6 Year 1-2 Fighters Edition – Nintendo Switch™ 2 Edition (CAN Version)",
+   "prix_affiche": 69.99
+  },
+  {
    "asin": "B0DCW8SXM4",
    "titre": "L'Oreal Paris L'Oréal Paris Hair Expertise Glycolic Gloss Shine Trio Set, With Glycolic Acid For Shine and Smoothness, (3x P",
    "prix_affiche": 27.11
@@ -1542,6 +1537,11 @@
    "prix_affiche": 12.38
   },
   {
+   "asin": "B0GCJJQJMG",
+   "titre": "XSHOT XSHOT Insanity Blitz Hammer (48 Darts) By ZURU | 40-dart rotating barrel; rapid firing power; Air Pocket Techn",
+   "prix_affiche": 29.97
+  },
+  {
    "asin": "B0FR534CD2",
    "titre": "La Roche-Posay La Roche-Posay Effaclar Duo+M, Pimple & Acne Face Moisturizer, 40mL | Face Lotion for Oily, Acne-Prone Skin wi",
    "prix_affiche": 27.5
@@ -1555,11 +1555,6 @@
    "asin": "B0G1Q4VG2N",
    "titre": "L'Oreal Paris L'Oréal Paris Revitalift Triple Power LZR Instant Eraser Eye Cream, Under Eye Cream for Puffiness and Wrinkles",
    "prix_affiche": 33.0
-  },
-  {
-   "asin": "B0G1587LMZ",
-   "titre": "Oral-B Oral-B iO2 Electric Toothbrush, for an Easy Switch to Electric, Peach, Rechargeable Electric Toothbrushes, iO",
-   "prix_affiche": 99.42
   },
   {
    "asin": "B0CHBMZXMH",
@@ -1602,6 +1597,11 @@
    "prix_affiche": 10.97
   },
   {
+   "asin": "B0G42ZB7NH",
+   "titre": "MAGCOMSEN MAGCOMSEN Fleece Lined Sweatpants Heavyweight Sherpa Lined Warm Winter Thermal Athletic Joggers for Running Lo",
+   "prix_affiche": 39.99
+  },
+  {
    "asin": "B0DSG9VCRH",
    "titre": "Garmin Garmin Instinct® 3 45mm, Solar Charged Display, Rugged Outdoor GPS Smartwatch, Metal-Reinforced Bezel, Built-i",
    "prix_affiche": 349.99
@@ -1635,6 +1635,11 @@
    "asin": "B0HKQ4MXMX",
    "titre": "L'Oreal Paris L'Oréal Paris Voluminous Click Mascara Volume Liberté, Volumizing Mascara, Weightless and Thicker Lashes, Enri",
    "prix_affiche": 19.42
+  },
+  {
+   "asin": "B0G1587LMZ",
+   "titre": "Oral-B Oral-B iO2 Electric Toothbrush, for an Easy Switch to Electric, Peach, Rechargeable Electric Toothbrushes, iO",
+   "prix_affiche": 101.2
   },
   {
    "asin": "B0FB5HZYG8",
@@ -1715,6 +1720,11 @@
    "asin": "B0BWDH6D1D",
    "titre": "Queensell Queensell Bingo Game for Adults - Best Board Game With Metal Cage, Balls Set, and Cards - Family Game for Larg",
    "prix_affiche": 33.26
+  },
+  {
+   "asin": "B0F4LV8TC5",
+   "titre": "Melissa & Doug Melissa & Doug Blockables Dinosaur Wooden Building Block Toy Set | 69 Piece Set, 33 Wooden Blocks, Connectors,",
+   "prix_affiche": 45.85
   },
   {
    "asin": "B0CGFF2G5V",
@@ -1877,6 +1887,41 @@
    "prix_affiche": 109.99
   },
   {
+   "asin": "B0BH4RF4JZ",
+   "titre": "UGG UGG Women's Classic Ultra Mini Platform Boot Black 8 Medium US",
+   "prix_affiche": 97.5
+  },
+  {
+   "asin": "B0D5CP2YDB",
+   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
+   "prix_affiche": 63.99
+  },
+  {
+   "asin": "B0DJ1C5854",
+   "titre": "LEGO LEGO Friends Heartlake City Candy Store Building Toy - Pretend Play Set for Kids, Girls and Boys, Ages 6+ - wi",
+   "prix_affiche": 28.46
+  },
+  {
+   "asin": "B0GJ6Z9M4D",
+   "titre": "Nintendo Super Mario Bros.™ Wonder Nintendo Switch™ 2 Edition + Meetup in Bellabel Park (CAN Version)",
+   "prix_affiche": 84.99
+  },
+  {
+   "asin": "B06XTJ76X2",
+   "titre": "Melissa & Doug Melissa & Doug Wooden Beauty Salon Play Set, 18-Piece Vanity with Pretend Play Toys, Makeup, Mirror, Accessori",
+   "prix_affiche": 71.12
+  },
+  {
+   "asin": "B0GXWXV7N5",
+   "titre": "CeraVe CeraVe Intensive Moisturizing Balm, with 5% Hydro-Urea & Shea Butter, 8oz | For Very Dry Skin, 72H Hydration,",
+   "prix_affiche": 20.24
+  },
+  {
+   "asin": "B0FMYXQVSQ",
+   "titre": "LEGO LEGO Pokémon Eevee 72151 | Building Sets for Adults, Ages 18+, Collectible Model for Display, Bedroom & Book S",
+   "prix_affiche": 69.0
+  },
+  {
    "asin": "B01N6I3HPJ",
    "titre": "MARCY Marcy Foldable Magnetic Resistance Upright Exercise Bike NS-654, Black, One Size",
    "prix_affiche": 206.08
@@ -1910,11 +1955,6 @@
    "asin": "B0FRG18TLS",
    "titre": "Garmin Garmin Venu® 4, Advanced Fitness Smartwatch, 45mm, Black Silicone | 24/7 Health Monitoring, Advanced Sleep Tra",
    "prix_affiche": 629.97
-  },
-  {
-   "asin": "B0G42ZB7NH",
-   "titre": "MAGCOMSEN MAGCOMSEN Fleece Lined Sweatpants Heavyweight Sherpa Lined Warm Winter Thermal Athletic Joggers for Running Lo",
-   "prix_affiche": 39.99
   },
   {
    "asin": "B07767XFVG",
@@ -4692,11 +4732,6 @@
    "prix_affiche": 14.53
   },
   {
-   "asin": "B0D1C88KWP",
-   "titre": "DREAM PAIRS DREAM PAIRS Women's Slippers Genuine Suede,Chestnut,9 | Comfortable Warm Cozy,Slip On,for Fall Winter,Outdoor",
-   "prix_affiche": 49.99
-  },
-  {
    "asin": "B09D76Q7YG",
    "titre": "FamilyFairy FamilyFairy Women's Bootie Slippers Warm Winter Boots Black, 7-8 | Woolen Yarn Knit, Plush Fleece Lining, Memo",
    "prix_affiche": 29.99
@@ -6785,11 +6820,6 @@
    "asin": "B0DPJJ6LLC",
    "titre": "UGG W TAZZ II",
    "prix_affiche": 148.74
-  },
-  {
-   "asin": "B0BLCDFCQ9",
-   "titre": "UGG UGG-W LOWMEL-1144032-SAN-07",
-   "prix_affiche": 148.67
   },
   {
    "asin": "B082HHNT4C",
@@ -15652,11 +15682,6 @@
    "prix_affiche": 19.98
   },
   {
-   "asin": "B0FMS6SQ4M",
-   "titre": "LEGO LEGO Creator 3 in 1 Fierce Shark with a Treasure Chest 31381 | Building Toys for Boys & Girls, Ages 8+, 3 Buil",
-   "prix_affiche": 35.98
-  },
-  {
    "asin": "B0G2T2KWM9",
    "titre": "LEGO LEGO ONE PIECE Battle at Drum Castle 75645 | Building Toys for Boys & Girls, Ages 9+, 6 Minifigures, Castle To",
    "prix_affiche": 123.98
@@ -15740,11 +15765,6 @@
    "asin": "B0894WZKXY",
    "titre": "CS CELERSPORT CS CELERSPORT 6 Pack Women's Ankle Running Socks Cushioned Low Cut Tab Athletic Sport Compression Socks, Black",
    "prix_affiche": 19.99
-  },
-  {
-   "asin": "B0FG7Y65CP",
-   "titre": "aeac Smart Watch for Women Answer/Make Call 1.32'' AMOLED Screen（Pink Gold） | Fitness Tracker with Heart Rate/Sleep",
-   "prix_affiche": 79.99
   },
   {
    "asin": "B0HML2LSPW",
@@ -17480,11 +17500,6 @@
    "asin": "B0DDM7PFLW",
    "titre": "Garmin Garmin Dash Cam™ Mini 3, Ultracompact 1080p HD Dash Cam | Records 1080P HD Video with a 140-Degree Field of Vi",
    "prix_affiche": 139.99
-  },
-  {
-   "asin": "B0F5HYMQM5",
-   "titre": "Nintendo STREET FIGHTER™ 6 Year 1-2 Fighters Edition – Nintendo Switch™ 2 Edition (CAN Version)",
-   "prix_affiche": 69.99
   },
   {
    "asin": "B07VTWQZRX",
@@ -20295,11 +20310,6 @@
    "asin": "B0CMSC4NGW",
    "titre": "Sorel Sorel Women's Tivoli V Waterproof Winter Boot | Snow Boots",
    "prix_affiche": 169.87
-  },
-  {
-   "asin": "B0CMWHJD12",
-   "titre": "Sorel Sorel Women's Out N About IV Chillz Waterproof",
-   "prix_affiche": 144.37
   },
   {
    "asin": "B0CMVZT55Y",
