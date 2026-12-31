@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31T13:21-04:00",
+ "date": "2026-12-31T14:14-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -14,20 +14,20 @@
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   34,
-   28,
+   33,
+   26,
    [
     "2026-12-24T21:00:49+00:00",
     "2026-12-25T00:13:35+00:00"
    ],
    [
-    "2026-12-31T15:12:54+00:00",
+    "2026-12-31T14:19:48+00:00",
     "2026-12-31T15:20:47+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   24,
+   22,
    [
     "2026-12-25T12:51:50+00:00",
     "2026-12-25T14:42:50+00:00"
@@ -85,8 +85,8 @@
     "2026-12-10T14:30:03+00:00"
    ]
   ],
-  "avant_filtre_date": 127,
-  "apres_filtre_date": 30
+  "avant_filtre_date": 129,
+  "apres_filtre_date": 32
  },
  "items": [
   {
@@ -216,6 +216,24 @@
    "img": "/img/p/B0GV1T7WT3.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-sennheiser-hd-599se-open-back-wired-audiophile-headphones-sale-149-95-329-95-2837888/",
+   "title": "Sennheiser HD 599SE Open-Back Wired Audiophile Headphones, on sale $149.95($329.95)",
+   "price": 149.95,
+   "was": 329.95,
+   "votes": 8,
+   "posts": 10,
+   "time": "2026-12-25T00:38:28+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-sennheiser-hd-599se-open-back-wired-audiophile-headphones-sale-149-95-329-95-2837888/",
+   "asin": "B07RFNZYJZ",
+   "pct": 55,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B07RFNZYJZ?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B07RFNZYJZ.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-tcl-65-inch-qm64l-mini-led-tv-699-99-2837943/",
    "title": "TCL 65-Inch QM64L Mini LED TV $699.99",
    "price": 699.99,
@@ -268,24 +286,6 @@
    "morts": 0,
    "doute": false,
    "img": null
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-sennheiser-hd-599se-open-back-wired-audiophile-headphones-sale-149-95-329-95-2837888/",
-   "title": "Sennheiser HD 599SE Open-Back Wired Audiophile Headphones, on sale $149.95($329.95)",
-   "price": 149.95,
-   "was": 329.95,
-   "votes": 7,
-   "posts": 9,
-   "time": "2026-12-25T00:38:28+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-sennheiser-hd-599se-open-back-wired-audiophile-headphones-sale-149-95-329-95-2837888/",
-   "asin": "B07RFNZYJZ",
-   "pct": 55,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B07RFNZYJZ?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B07RFNZYJZ.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-ps5-dualsense-wireless-controller-68-98-2837901/",
@@ -432,6 +432,24 @@
    "img": "/img/p/B0BLRMCM9Y.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-asus-va27ehe-27-fhd-ips-monitor-108-00-213-78-49-off-2838603/",
+   "title": "Asus VA27EHE 27\" FHD IPS Monitor - $108.00 (was $213.78, 49% off)",
+   "price": 108.0,
+   "was": 213.78,
+   "votes": 4,
+   "posts": 1,
+   "time": "2026-12-31T16:00:36+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-asus-va27ehe-27-fhd-ips-monitor-108-00-213-78-49-off-2838603/",
+   "asin": "B082BYRR3L",
+   "pct": 49,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B082BYRR3L?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": null
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-jbl-sense-lite-true-wireless-open-ear-headphones-sale-99-98-179-98-2837893/",
    "title": "JBL Sense Lite - True Wireless Open-Ear Headphones, on sale $99.98($179.98)",
    "price": 99.98,
@@ -466,24 +484,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0CB36K662.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-asus-va27ehe-27-fhd-ips-monitor-108-00-213-78-49-off-2838603/",
-   "title": "Asus VA27EHE 27\" FHD IPS Monitor - $108.00 (was $213.78, 49% off)",
-   "price": 108.0,
-   "was": 213.78,
-   "votes": 2,
-   "posts": 1,
-   "time": "2026-12-31T16:00:36+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-asus-va27ehe-27-fhd-ips-monitor-108-00-213-78-49-off-2838603/",
-   "asin": "B082BYRR3L",
-   "pct": 49,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B082BYRR3L?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": null
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-eufycam-c37-wireless-outdoor-security-camera-no-monthly-fee-sale-89-98-129-99-2837891/",
@@ -540,6 +540,24 @@
    "img": "/img/p/B0CZ6NWMPC.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-ulanzi-71-magnetic-phone-tripod-remote-29-63-2838593/",
+   "title": "ULANZI 71\" Magnetic Phone Tripod with Remote - $29.63",
+   "price": 29.63,
+   "was": 49.39,
+   "votes": 1,
+   "posts": 3,
+   "time": "2026-12-31T15:12:54+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-ulanzi-71-magnetic-phone-tripod-remote-29-63-2838593/",
+   "asin": "B0GF7XMM1L",
+   "pct": 40,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0GF7XMM1L?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 1,
+   "doute": true,
+   "img": "/img/p/B0GF7XMM1L.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-iceman-chefman-slush-ease-max-90oz-slushie-machine-sale-189-99-299-99-2837895/",
    "title": "Iceman by Chefman Slush-Ease MAX 90oz Slushie Machine, on sale $189.99($299.99)",
    "price": 189.99,
@@ -592,6 +610,24 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0DS2B3P2B.jpg"
+  },
+  {
+   "url": "https://forums.redflagdeals.com/amazon-ca-roborock-q10-s5-robot-vacuum-mop-cleaner-229-99-2838595/",
+   "title": "Roborock Q10 S5 Robot Vacuum and Mop Cleaner - $229.99",
+   "price": 229.99,
+   "was": 299.99,
+   "votes": 0,
+   "posts": 5,
+   "time": "2026-12-31T15:20:47+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-roborock-q10-s5-robot-vacuum-mop-cleaner-229-99-2838595/",
+   "asin": "B0DSLBWP3W",
+   "pct": 23,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0DSLBWP3W?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": null
   }
  ]
 }
