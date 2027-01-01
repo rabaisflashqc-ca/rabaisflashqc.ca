@@ -1,10 +1,10 @@
 {
- "genere": "2027-01-01T11:41+00:00",
+ "genere": "2027-01-01T16:12+00:00",
  "produits": [
   {
    "asin": "B00AFTTQQ0",
    "titre": "Fossil Fossil Men's FS4812 Grant Analog Display Quartz Black Watch",
-   "prix_affiche": 137.41
+   "prix_affiche": 137.19
   },
   {
    "asin": "B07F9VS3RP",
@@ -32,6 +32,11 @@
    "prix_affiche": 19.99
   },
   {
+   "asin": "B0HQCDRC5K",
+   "titre": "KIMUSE KIMUSE 8 PCS Lip Care Gift Set: Tinted Lip Balm & Overnight Lip Mask Kit | With Brush, Keychain Holder, DIY Rh",
+   "prix_affiche": 19.99
+  },
+  {
    "asin": "B0CSCW5S4D",
    "titre": "ANGENIL ANGENIL Travel Essentials Heat Resistant Mat, Heat Tools for Curling Irons | Silicone Heat Resistant Mat for H",
    "prix_affiche": 6.18
@@ -42,16 +47,6 @@
    "prix_affiche": 99.98
   },
   {
-   "asin": "B0B4PW6ZKY",
-   "titre": "VELAMO ADVANCED Retinol Eye Balm Stick with Bakuchiol: Under Eye Cream for Dark Circles Puffiness Eye Bags Wrinkles Fine Lines",
-   "prix_affiche": 14.99
-  },
-  {
-   "asin": "B0B5VHKY71",
-   "titre": "CLARINS Clarins Super Restorative Day Cream | Anti-Aging Moisturizer For Mature Skin Weakened By Hormonal Changes | Re",
-   "prix_affiche": 110.0
-  },
-  {
    "asin": "B00H2ZDX00",
    "titre": "Fossil Fossil Men's FS4867 Dean Chronograph Stainless Steel Watch - Gold-Tone",
    "prix_affiche": 192.47
@@ -60,11 +55,6 @@
    "asin": "B0CLRB4QLM",
    "titre": "Columbia Columbia Mens Ascender Softshell Jacket, Black, Large",
    "prix_affiche": 83.99
-  },
-  {
-   "asin": "B0765J9WVH",
-   "titre": "Samsonite Samsonite Baseboost Spinner Large Exp., Model Number - 79202-1041, Black",
-   "prix_affiche": 184.95
   },
   {
    "asin": "B0765J8NR9",
@@ -132,6 +122,16 @@
    "prix_affiche": 600.0
   },
   {
+   "asin": "B0DMXJPM4T",
+   "titre": "Dyson Dyson Supersonic Nural | Dyson Nural hair dryer with intelligent sensor technology in Ceramic pink",
+   "prix_affiche": 450.0
+  },
+  {
+   "asin": "B0G1CYG9RR",
+   "titre": "Dyson Dyson Purifier Hot+Cool HP1",
+   "prix_affiche": 599.99
+  },
+  {
    "asin": "B0FV13BPYQ",
    "titre": "Clinique Clinique Gift Set Full Face Forward: Simply Radiant Makeup Set",
    "prix_affiche": 59.0
@@ -167,11 +167,6 @@
    "prix_affiche": 15.99
   },
   {
-   "asin": "B0D5CP2YDB",
-   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
-   "prix_affiche": 63.99
-  },
-  {
    "asin": "B0CMWHJD12",
    "titre": "Sorel Sorel Women's Out N About IV Chillz Waterproof",
    "prix_affiche": 135.99
@@ -197,9 +192,9 @@
    "prix_affiche": 85.57
   },
   {
-   "asin": "B08GK744CP",
-   "titre": "MAGCOMSEN MAGCOMSEN Winter Coats for Women Snow Jacket Waterproof Fleece Lined Ski Coats 3 in 1 Warm Dark Purple L",
-   "prix_affiche": 90.38
+   "asin": "B01M72UU6B",
+   "titre": "Lancôme Lancôme Bi-Facil Double Action Eye Makeup Remover with Bi-Phase Formula - Effortlessly Removes Waterproof Make",
+   "prix_affiche": 95.0
   },
   {
    "asin": "B000GI0NGW",
@@ -215,11 +210,6 @@
    "asin": "B0B88TZ9XL",
    "titre": "Kate Spade New York kate spade new york Make It Pop Gold Floral Decorative Box | stainless steel with enamel, goldplate finish | 1",
    "prix_affiche": 69.33
-  },
-  {
-   "asin": "B01M72UU6B",
-   "titre": "Lancôme Lancôme Bi-Facil Double Action Eye Makeup Remover with Bi-Phase Formula - Effortlessly Removes Waterproof Make",
-   "prix_affiche": 95.0
   },
   {
    "asin": "B079FP6942",
@@ -302,14 +292,14 @@
    "prix_affiche": 101.99
   },
   {
-   "asin": "B0GSXB8TSD",
-   "titre": "UGG UGG W GOLDENSTAR UGGBRAID Clog -Chestnut-7",
-   "prix_affiche": 144.49
-  },
-  {
    "asin": "B0BLCBMHVG",
    "titre": "UGG UGG-W LOWMEL-1144032-BLK-07 | Casual Shoes",
    "prix_affiche": 148.74
+  },
+  {
+   "asin": "B0GSXB8TSD",
+   "titre": "UGG UGG W GOLDENSTAR UGGBRAID Clog -Chestnut-7",
+   "prix_affiche": 144.49
   },
   {
    "asin": "B01AII0LXY",
@@ -330,6 +320,11 @@
    "asin": "B0CMSCJM4T",
    "titre": "Sorel Sorel Women's Tivoli V Waterproof Winter Boot | Snow Boots",
    "prix_affiche": 169.87
+  },
+  {
+   "asin": "B0765J9WVH",
+   "titre": "Samsonite Samsonite Baseboost Spinner Large Exp., Model Number - 79202-1041, Black",
+   "prix_affiche": 184.95
   },
   {
    "asin": "B0CBSQ4WK5",
@@ -367,6 +362,11 @@
    "prix_affiche": 9.0
   },
   {
+   "asin": "B0G2T2742B",
+   "titre": "LEGO LEGO Disney Moana Kakamora 43293 | Building Toys for Girls & Boys, Ages 9+, Moana Displayable Toy for Bedroom",
+   "prix_affiche": 29.99
+  },
+  {
    "asin": "B0G2T3J4M3",
    "titre": "LEGO LEGO Marvel The Fantastic Four H.E.R.B.I.E. 76339 | Building Toy for Boys & Girls, Ages 10+, Display as Bedroo",
    "prix_affiche": 59.99
@@ -402,11 +402,6 @@
    "prix_affiche": 12.93
   },
   {
-   "asin": "B0BXPFSMPL",
-   "titre": "Nespresso Nespresso Vertuo Creatista Pod Coffee & Espresso Machine Stainless Steel | By Breville. Hot & iced coffee and",
-   "prix_affiche": 599.99
-  },
-  {
    "asin": "B0GTZ8NW49",
    "titre": "Jojolemon JOJOLEMON Pickleball Paddles, T700 3K Raw Carbon Fiber Rackets with 16mm Power Polymer Core, Pickleball Paddle",
    "prix_affiche": 89.99
@@ -427,7 +422,7 @@
    "prix_affiche": 49.98
   },
   {
-   "asin": "B0GHY1H2JS",
+   "asin": "B0GHYKY79N",
    "titre": "JBL JBL Go 5 - Ultra-Portable Waterproof & Drop-Proof Speaker with JBL Legendary Sound & Ambient Edge Lighting, Ai",
    "prix_affiche": 49.98
   },
@@ -447,9 +442,19 @@
    "prix_affiche": 19.0
   },
   {
+   "asin": "B000B9RHYC",
+   "titre": "Melissa & Doug Melissa & Doug Safari Wooden Chunky Puzzle (8 pcs), Educational Screen Free Activity for Toddler, Preschoolers",
+   "prix_affiche": 11.99
+  },
+  {
    "asin": "B0F1H9CTPQ",
    "titre": "JBL JBL Boombox 4 - Most Powerful Portable Waterproof with Massive Pro Sound, Up to 34 Hours of Playtime, & Multi-",
    "prix_affiche": 399.98
+  },
+  {
+   "asin": "B00PQKRRXC",
+   "titre": "Lavazza Lavazza Classico Ground Coffee Blend, Medium Roast, 340g Bag - Rich Flavour with Notes of Dried Fruit",
+   "prix_affiche": 8.97
   },
   {
    "asin": "B09KNHZGKT",
@@ -485,6 +490,11 @@
    "asin": "B0CYTGLCXH",
    "titre": "adidas Adidas Unisex-Adult Defender 5 Small Duffel Bag, Team Navy, One Size Fits All",
    "prix_affiche": 33.0
+  },
+  {
+   "asin": "B07MWRK6MX",
+   "titre": "Ravensburger Ravensburger Cozy Retreat 500 Piece Large Format Jigsaw Puzzle for Adults - Every Piece is Unique, Softclick T",
+   "prix_affiche": 19.96
   },
   {
    "asin": "B0FQQTN6L7",
@@ -527,6 +537,11 @@
    "prix_affiche": 39.89
   },
   {
+   "asin": "B0FMYT1FJS",
+   "titre": "LEGO LEGO Technic Jeep Wrangler Rubicon SUV 42227 | Building Toys for Boys & Girls, Ages 10+, Model Car Kit for Dis",
+   "prix_affiche": 58.97
+  },
+  {
    "asin": "B0GBZC4J49",
    "titre": "Playmobil PLAYMOBIL Offroad Tuningcar",
    "prix_affiche": 24.0
@@ -554,11 +569,6 @@
   {
    "asin": "B00CMM6L9S",
    "titre": "Crayola Crayola 10 59ml Paint Jars Assorted Classic Colours Arts & Crafts",
-   "prix_affiche": 6.27
-  },
-  {
-   "asin": "B00H1LF08I",
-   "titre": "Crayola Crayola 54-1215 Washable Neon Paint, School, Craft, Painting and Art Supplies, Kids, Ages 3,4, 5, 6 and Up, Ba",
    "prix_affiche": 6.27
   },
   {
@@ -627,11 +637,6 @@
    "prix_affiche": 39.98
   },
   {
-   "asin": "B0F22GKPHP",
-   "titre": "Nintendo Super Mario Party™ Jamboree (CAN Version)",
-   "prix_affiche": 59.99
-  },
-  {
    "asin": "B07B8P9JTQ",
    "titre": "Keurig Keurig K-Elite Single Serve K-Cup Pod Coffee Maker, With Iced Brew Functionality And Quiet Brew Technology, Br",
    "prix_affiche": 178.48
@@ -645,11 +650,6 @@
    "asin": "B089KN8G5D",
    "titre": "Keurig Keurig K-Slim Single Serve K-Cup Pod Coffee Maker, Featuring Simple Push Button Controls And MultiStream Techn",
    "prix_affiche": 99.98
-  },
-  {
-   "asin": "B09BDKWRS3",
-   "titre": "CRAFTSMAN CRAFTSMAN Stackable Hardware Organizer, 30 Compartment Modular System (CMST40730)",
-   "prix_affiche": 24.99
   },
   {
    "asin": "B0BPRSDL6Z",
@@ -692,6 +692,11 @@
    "prix_affiche": 25.52
   },
   {
+   "asin": "B09QSMQBZK",
+   "titre": "Ravensburger Ravensburger Monster Minecraft",
+   "prix_affiche": 15.99
+  },
+  {
    "asin": "B00146K0I6",
    "titre": "Melissa & Doug Melissa & Doug Slice & Bake Cookie Set Wooden Pretend Play Food Toys | 28 Pieces, 12 Sliceable Cookies, Toppin",
    "prix_affiche": 28.47
@@ -715,16 +720,6 @@
    "asin": "B07N1FGL58",
    "titre": "Polygon Polygon Resistance Bands for Exercise, 3 Levels Booty Workout Bands | Non-Slip Fabric Elastic Thick Loops, Clo",
    "prix_affiche": 21.99
-  },
-  {
-   "asin": "B0CK2H5GV5",
-   "titre": "Playmobil PLAYMOBIL Dinos: T-Rex Hunt",
-   "prix_affiche": 46.34
-  },
-  {
-   "asin": "B0D6JKTRHP",
-   "titre": "SEGA Sonic X Shadow Generations - Nintendo Switch",
-   "prix_affiche": 48.3
   },
   {
    "asin": "B0HFNDYY86",
@@ -797,6 +792,11 @@
    "prix_affiche": 149.99
   },
   {
+   "asin": "B0DRW6C2RF",
+   "titre": "LEGO LEGO Botanicals Happy Plants Building Toy for Kids, Girls, and Boys 9+ - Playroom Decor for Desk or Shelf - Gi",
+   "prix_affiche": 19.0
+  },
+  {
    "asin": "B0FMS8BW3K",
    "titre": "LEGO LEGO Technic NASA Artemis Space Launch System Rocket 42221 | Building Toys for Boys & Girls, Ages 9+, STEM Lea",
    "prix_affiche": 60.78
@@ -810,11 +810,6 @@
    "asin": "B088B4SN1C",
    "titre": "Hasbro Nerf Elite 2.0 50-Dart Refill Pack - 50 Official Nerf Elite 2.0 Foam Darts - Compatible with All Nerf Blasters",
    "prix_affiche": 12.97
-  },
-  {
-   "asin": "B0GHYCVJY5",
-   "titre": "JBL JBL PartyBox 130 - Portable Party Speaker with JBL Legendary Sound, a Dynamic lightshow and a Foldable Ergonom",
-   "prix_affiche": 419.98
   },
   {
    "asin": "B08J8DZD5S",
@@ -837,14 +832,24 @@
    "prix_affiche": 23.78
   },
   {
+   "asin": "B0D8PYWHZR",
+   "titre": "Anker Anker MagGo UFO 3-in-1 MagSafe Compatible Qi2 15W Charging Station | Foldable Travel Design, Wireless Pad for",
+   "prix_affiche": 99.74
+  },
+  {
    "asin": "B0CXLK9PJ9",
    "titre": "Vtopmart Vtopmart Stackable Storage Drawers, Set of 5, 12\" Wide,4.4'' & 7.6'' High | Space-Saving,Quality Build,Versati",
    "prix_affiche": 49.99
   },
   {
+   "asin": "B0F5H1HWH3",
+   "titre": "JYSMYWS JYSMYWS 3 Pack Under Sink Organizers and Storage, 2 Tier Bathroom Cabinet Organizer Shelf with Hanging Cups fo",
+   "prix_affiche": 22.98
+  },
+  {
    "asin": "B0B75RC9C3",
    "titre": "Fitbit Google Fitbit Inspire 3 - Health and Fitness Tracker - Midnight Zen / Black | Health and Fitness Tracker with",
-   "prix_affiche": 99.95
+   "prix_affiche": 99.98
   },
   {
    "asin": "B00PPJSG4I",
@@ -855,11 +860,6 @@
    "asin": "B0DGXQVCMQ",
    "titre": "Enzoflex Enzoflex Carbon Fiber Pickleball Paddles Set of 2 | USAPA Approved Pickle Ball Rackets 2 Pack, 14mm Polypropyl",
    "prix_affiche": 45.99
-  },
-  {
-   "asin": "B0DJXWGRV2",
-   "titre": "LEGO LEGO Botanicals Petite Sunny Bouquet Flower Set - DIY Floral Arrangement - Home Decor - Gift for Birthdays - B",
-   "prix_affiche": 31.0
   },
   {
    "asin": "B0D87PKYYK",
@@ -917,9 +917,9 @@
    "prix_affiche": 51.99
   },
   {
-   "asin": "B0G2T2742B",
-   "titre": "LEGO LEGO Disney Moana Kakamora 43293 | Building Toys for Girls & Boys, Ages 9+, Moana Displayable Toy for Bedroom",
-   "prix_affiche": 43.34
+   "asin": "B0DX3J6MT7",
+   "titre": "LEGO LEGO Super Mario Game Boy - Retro Building Sets for Adults, Ages 18+ - Gifts for Birthdays - Collectible Model",
+   "prix_affiche": 63.0
   },
   {
    "asin": "B07RQHB4T8",
@@ -952,11 +952,6 @@
    "prix_affiche": 109.99
   },
   {
-   "asin": "B0DRW6C2RF",
-   "titre": "LEGO LEGO Botanicals Happy Plants Building Toy for Kids, Girls, and Boys 9+ - Playroom Decor for Desk or Shelf - Gi",
-   "prix_affiche": 19.99
-  },
-  {
    "asin": "B0FMS6XW8W",
    "titre": "LEGO LEGO City Tractor 60498 | Building Toys for Boys & Girls, Ages 6+, Pretend Play Tractor Toy, Farmer Minifigure",
    "prix_affiche": 19.98
@@ -977,14 +972,14 @@
    "prix_affiche": 19.98
   },
   {
+   "asin": "B08WR7RLX5",
+   "titre": "Ravensburger Ravensburger Pet School Pals 150 Piece XXL Jigsaw Puzzle for Kids - Every Piece is Unique, Pieces Fit Together",
+   "prix_affiche": 17.59
+  },
+  {
    "asin": "B09F9XMRG5",
    "titre": "Ransom Notes Ransom Notes - The Ridiculous Word Magnet Party Game, 3+ Players | Easy to Learn in 1 Minute for Hilarious Gam",
    "prix_affiche": 39.5
-  },
-  {
-   "asin": "B0H4NMV8N6",
-   "titre": "Square Enix KINGDOM HEARTS Collection [I–III] - Nintendo Switch 2",
-   "prix_affiche": 79.99
   },
   {
    "asin": "B0B5HRWH1S",
@@ -1037,14 +1032,14 @@
    "prix_affiche": 639.18
   },
   {
-   "asin": "B0FG7Y65CP",
-   "titre": "aeac Smart Watch for Women Answer/Make Call 1.32'' AMOLED Screen（Pink Gold） | Fitness Tracker with Heart Rate/Sleep",
-   "prix_affiche": 79.99
-  },
-  {
    "asin": "B0GK7JW5WZ",
    "titre": "fixwink Fixwink Smart Watch for Men Women (Answer/Make Call), 1.83\" HD Fitness Tracker with Heart Rate/SpO2/Sleep Moni",
    "prix_affiche": 39.99
+  },
+  {
+   "asin": "B0FG7Y65CP",
+   "titre": "aeac Smart Watch for Women Answer/Make Call 1.32'' AMOLED Screen（Pink Gold） | Fitness Tracker with Heart Rate/Sleep",
+   "prix_affiche": 79.99
   },
   {
    "asin": "B0H1FBRQD9",
@@ -1224,7 +1219,7 @@
   {
    "asin": "B0G1587LMZ",
    "titre": "Oral-B Oral-B iO2 Electric Toothbrush, for an Easy Switch to Electric, Peach, Rechargeable Electric Toothbrushes, iO",
-   "prix_affiche": 99.77
+   "prix_affiche": 99.17
   },
   {
    "asin": "B0D8LXRHQ8",
@@ -1235,11 +1230,6 @@
    "asin": "B0B9LGM8K7",
    "titre": "Shark Shark® WANDVAC® System Cordless Stick Vacuum, WS640C | Ultra-Lightweight, Powerful, 3-in-1, Blue Jean",
    "prix_affiche": 199.99
-  },
-  {
-   "asin": "B0CX4992Z8",
-   "titre": "Anker Anker Nano 3-in-1 Charger,10000mAh Built-in USB-C&Wall Plug Power Bank | Travel Power Bank with Foldable Wall",
-   "prix_affiche": 49.99
   },
   {
    "asin": "B00NAU47MO",
@@ -1262,9 +1252,9 @@
    "prix_affiche": 10.97
   },
   {
-   "asin": "B00PQKRVFG",
-   "titre": "Lavazza Lavazza Perfetto Ground Coffee Blend, Medium Roast, Non-GMO, 100% Arabica with Full-Bodied Taste",
-   "prix_affiche": 8.97
+   "asin": "B07CJ81GNG",
+   "titre": "Starbucks STARBUCKS Caramel Flavoured Ground Coffee K-Cup Pods Box, 101 g",
+   "prix_affiche": 10.97
   },
   {
    "asin": "B0DNQ8VPT7",
@@ -1362,6 +1352,11 @@
    "prix_affiche": 33.26
   },
   {
+   "asin": "B0F4LV8TC5",
+   "titre": "Melissa & Doug Melissa & Doug Blockables Dinosaur Wooden Building Block Toy Set | 69 Piece Set, 33 Wooden Blocks, Connectors,",
+   "prix_affiche": 45.85
+  },
+  {
    "asin": "B0CGFF2G5V",
    "titre": "Melissa & Doug Melissa & Doug Sticker Wow!™ 24-Page Activity Pad and Sticker Stamper, 300 Stickers, Arts and Crafts Fidget To",
    "prix_affiche": 14.43
@@ -1375,11 +1370,6 @@
    "asin": "B0FKGJYFC8",
    "titre": "Dr.Althea Dr.Althea 345 Relief Cream, 50ml (Ver.2 - Pack of 1) | PDRN, Hyaluronic Acid for Instant Hydration, Blemish, P",
    "prix_affiche": 31.45
-  },
-  {
-   "asin": "B0CTKYBW8X",
-   "titre": "innisfree innisfree Green Tea Enzyme Vitamin C Brightening Serum for Dark Spot Fading, Korean Face Serum for Glow",
-   "prix_affiche": 36.98
   },
   {
    "asin": "B0B69KJH18",
@@ -1472,11 +1462,6 @@
    "prix_affiche": 87.99
   },
   {
-   "asin": "B0DB4WR5QW",
-   "titre": "WALKINGPAD WalkingPad Z1 Foldable Walking Pad Treadmill for Home,Compact Design | for Home and Office with LED Digital Di",
-   "prix_affiche": 339.15
-  },
-  {
    "asin": "B07SRT28XY",
    "titre": "Polygon Polygon Pull Up Assistance Resistance Exercise Bands Set | Natural Latex, Heavy Duty Elastic Workout Loop Band",
    "prix_affiche": 42.49
@@ -1520,6 +1505,101 @@
    "asin": "B0D7QRJ621",
    "titre": "Fitness Factory Weslo's Momentum G 4.1 Rear-Drive Elliptical Exercise Machine by Fitness Factory with Inertia-Enhanced Flywhee",
    "prix_affiche": 144.99
+  },
+  {
+   "asin": "B07DR9BT5G",
+   "titre": "LEEKEY LEEKEY Resistance Bands for Exercise, 4 Long Elastic Pull Up Bands Set | 15-125 lb Long Loop Exercise Bands fo",
+   "prix_affiche": 31.44
+  },
+  {
+   "asin": "B0B4PW6ZKY",
+   "titre": "VELAMO ADVANCED Retinol Eye Balm Stick with Bakuchiol: Under Eye Cream for Dark Circles Puffiness Eye Bags Wrinkles Fine Lines",
+   "prix_affiche": 14.99
+  },
+  {
+   "asin": "B0B5VHKY71",
+   "titre": "CLARINS Clarins Super Restorative Day Cream | Anti-Aging Moisturizer For Mature Skin Weakened By Hormonal Changes | Re",
+   "prix_affiche": 110.0
+  },
+  {
+   "asin": "B0D5CP2YDB",
+   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
+   "prix_affiche": 63.99
+  },
+  {
+   "asin": "B08GK744CP",
+   "titre": "MAGCOMSEN MAGCOMSEN Winter Coats for Women Snow Jacket Waterproof Fleece Lined Ski Coats 3 in 1 Warm Dark Purple L",
+   "prix_affiche": 90.38
+  },
+  {
+   "asin": "B0BXPFSMPL",
+   "titre": "Nespresso Nespresso Vertuo Creatista Pod Coffee & Espresso Machine Stainless Steel | By Breville. Hot & iced coffee and",
+   "prix_affiche": 599.99
+  },
+  {
+   "asin": "B0GHY1H2JS",
+   "titre": "JBL JBL Go 5 - Ultra-Portable Waterproof & Drop-Proof Speaker with JBL Legendary Sound & Ambient Edge Lighting, Ai",
+   "prix_affiche": 49.98
+  },
+  {
+   "asin": "B00H1LF08I",
+   "titre": "Crayola Crayola 54-1215 Washable Neon Paint, School, Craft, Painting and Art Supplies, Kids, Ages 3,4, 5, 6 and Up, Ba",
+   "prix_affiche": 6.27
+  },
+  {
+   "asin": "B0F22GKPHP",
+   "titre": "Nintendo Super Mario Party™ Jamboree (CAN Version)",
+   "prix_affiche": 59.99
+  },
+  {
+   "asin": "B09BDKWRS3",
+   "titre": "CRAFTSMAN CRAFTSMAN Stackable Hardware Organizer, 30 Compartment Modular System (CMST40730)",
+   "prix_affiche": 24.99
+  },
+  {
+   "asin": "B0CK2H5GV5",
+   "titre": "Playmobil PLAYMOBIL Dinos: T-Rex Hunt",
+   "prix_affiche": 46.34
+  },
+  {
+   "asin": "B0D6JKTRHP",
+   "titre": "SEGA Sonic X Shadow Generations - Nintendo Switch",
+   "prix_affiche": 48.3
+  },
+  {
+   "asin": "B0GHYCVJY5",
+   "titre": "JBL JBL PartyBox 130 - Portable Party Speaker with JBL Legendary Sound, a Dynamic lightshow and a Foldable Ergonom",
+   "prix_affiche": 419.98
+  },
+  {
+   "asin": "B0DJXWGRV2",
+   "titre": "LEGO LEGO Botanicals Petite Sunny Bouquet Flower Set - DIY Floral Arrangement - Home Decor - Gift for Birthdays - B",
+   "prix_affiche": 31.0
+  },
+  {
+   "asin": "B0H4NMV8N6",
+   "titre": "Square Enix KINGDOM HEARTS Collection [I–III] - Nintendo Switch 2",
+   "prix_affiche": 79.99
+  },
+  {
+   "asin": "B0CX4992Z8",
+   "titre": "Anker Anker Nano 3-in-1 Charger,10000mAh Built-in USB-C&Wall Plug Power Bank | Travel Power Bank with Foldable Wall",
+   "prix_affiche": 49.99
+  },
+  {
+   "asin": "B00PQKRVFG",
+   "titre": "Lavazza Lavazza Perfetto Ground Coffee Blend, Medium Roast, Non-GMO, 100% Arabica with Full-Bodied Taste",
+   "prix_affiche": 8.97
+  },
+  {
+   "asin": "B0CTKYBW8X",
+   "titre": "innisfree innisfree Green Tea Enzyme Vitamin C Brightening Serum for Dark Spot Fading, Korean Face Serum for Glow",
+   "prix_affiche": 36.98
+  },
+  {
+   "asin": "B0DB4WR5QW",
+   "titre": "WALKINGPAD WalkingPad Z1 Foldable Walking Pad Treadmill for Home,Compact Design | for Home and Office with LED Digital Di",
+   "prix_affiche": 339.15
   },
   {
    "asin": "B0HSXQMGWK",
@@ -3465,16 +3545,6 @@
    "asin": "B0FYX5XVV1",
    "titre": "ABC Affirmations",
    "prix_affiche": 18.27
-  },
-  {
-   "asin": "B0DMXJPM4T",
-   "titre": "Dyson Dyson Supersonic Nural | Dyson Nural hair dryer with intelligent sensor technology in Ceramic pink",
-   "prix_affiche": 450.0
-  },
-  {
-   "asin": "B0G1CYG9RR",
-   "titre": "Dyson Dyson Purifier Hot+Cool HP1",
-   "prix_affiche": 599.99
   },
   {
    "asin": "B0DQVLQXBN",
@@ -12682,11 +12752,6 @@
    "prix_affiche": 99.99
   },
   {
-   "asin": "B0D8PYWHZR",
-   "titre": "Anker Anker MagGo UFO 3-in-1 MagSafe Compatible Qi2 15W Charging Station | Foldable Travel Design, Wireless Pad for",
-   "prix_affiche": 99.74
-  },
-  {
    "asin": "B0DFHF9DBS",
    "titre": "Coreykin 45W USB C Charger for Samsung Galaxy, 2 Pack Super Fast Charging Wall Charger Blocks with 2 x 10FT USB C to US",
    "prix_affiche": 23.74
@@ -13095,11 +13160,6 @@
    "asin": "B0B45XH44P",
    "titre": "GOLOZA GOLOZA Projection Alarm Clock, Digital Clock with 180° Rotatable Projector, 3-Level Brightness, LED Display, U",
    "prix_affiche": 26.99
-  },
-  {
-   "asin": "B0F5H1HWH3",
-   "titre": "JYSMYWS JYSMYWS 3 Pack Under Sink Organizers and Storage, 2 Tier Bathroom Cabinet Organizer Shelf with Hanging Cups fo",
-   "prix_affiche": 22.98
   },
   {
    "asin": "B08JCV4S5M",
@@ -16690,11 +16750,6 @@
    "asin": "B0CKFGRQNW",
    "titre": "TUMI Tumi Continuum EDP Spray Men 3.4 oz",
    "prix_affiche": 106.34
-  },
-  {
-   "asin": "B07CJ81GNG",
-   "titre": "Starbucks STARBUCKS Caramel Flavoured Ground Coffee K-Cup Pods Box, 101 g",
-   "prix_affiche": 10.97
   },
   {
    "asin": "B076JNMV9D",
