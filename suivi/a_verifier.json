@@ -1,5 +1,5 @@
 {
- "genere": "2027-01-01T17:36+00:00",
+ "genere": "2027-01-01T17:57+00:00",
  "produits": [
   {
    "asin": "B00AFTTQQ0",
@@ -102,14 +102,14 @@
    "prix_affiche": 97.49
   },
   {
-   "asin": "B0HDVVDGZW",
-   "titre": "Dyson Limited edition Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Plum and Copper",
-   "prix_affiche": 599.99
-  },
-  {
    "asin": "B0HDVZK5KP",
    "titre": "Dyson Dyson Special Edition Supersonic Nural Hair Dryer Plum Copper | Dyson Supersonic Nural™ hair dryer in Plum and",
    "prix_affiche": 450.0
+  },
+  {
+   "asin": "B0HDVVDGZW",
+   "titre": "Dyson Limited edition Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Plum and Copper",
+   "prix_affiche": 599.99
   },
   {
    "asin": "B0DQVKSHGN",
@@ -142,14 +142,14 @@
    "prix_affiche": 32.89
   },
   {
-   "asin": "B0CLQYBTWD",
-   "titre": "Columbia Columbia Mens Labyrinth Loop II Hooded Jacket, Black, Medium",
-   "prix_affiche": 170.29
-  },
-  {
    "asin": "B0GY5Z5BT4",
    "titre": "Dyson Dyson V16 Piston Animal Submarine™ Cordless Wet and Dry Vacuum | 315AW, 70 min runtime, 3 Advanced cleaner hea",
    "prix_affiche": 999.99
+  },
+  {
+   "asin": "B0CLQYBTWD",
+   "titre": "Columbia Columbia Mens Labyrinth Loop II Hooded Jacket, Black, Medium",
+   "prix_affiche": 171.73
   },
   {
    "asin": "B0BZY8CD4Y",
@@ -185,6 +185,11 @@
    "asin": "B07YKCJPVY",
    "titre": "TACVASEN TACVASEN Men's Winter Jackets Skiing Jacket with Hoodie Water-Resistant Heavy Winter Coat Softshell Coats Warm",
    "prix_affiche": 85.57
+  },
+  {
+   "asin": "B08GK744CP",
+   "titre": "MAGCOMSEN MAGCOMSEN Winter Coats for Women Snow Jacket Waterproof Fleece Lined Ski Coats 3 in 1 Warm Dark Purple L",
+   "prix_affiche": 90.38
   },
   {
    "asin": "B01M72UU6B",
@@ -287,14 +292,14 @@
    "prix_affiche": 148.67
   },
   {
-   "asin": "B0GSXB8TSD",
-   "titre": "UGG UGG W GOLDENSTAR UGGBRAID Clog -Chestnut-7",
-   "prix_affiche": 144.49
-  },
-  {
    "asin": "B0BLCBMHVG",
    "titre": "UGG UGG-W LOWMEL-1144032-BLK-07 | Casual Shoes",
    "prix_affiche": 148.74
+  },
+  {
+   "asin": "B0GSXB8TSD",
+   "titre": "UGG UGG W GOLDENSTAR UGGBRAID Clog -Chestnut-7",
+   "prix_affiche": 144.49
   },
   {
    "asin": "B0DPRDRBBZ",
@@ -512,11 +517,6 @@
    "prix_affiche": 19.99
   },
   {
-   "asin": "B0G7LK1YSB",
-   "titre": "Playmobil PLAYMOBIL Offroad Buggy",
-   "prix_affiche": 17.0
-  },
-  {
    "asin": "B0CF56WHV4",
    "titre": "Anker Anker MagGo 3-in-1 MagSafe-Compatible Qi2 15W Foldable Charging Station | Qi2-Certified Wireless Charging Stan",
    "prix_affiche": 94.99
@@ -554,11 +554,6 @@
   {
    "asin": "B00CMM6L9S",
    "titre": "Crayola Crayola 10 59ml Paint Jars Assorted Classic Colours Arts & Crafts",
-   "prix_affiche": 6.27
-  },
-  {
-   "asin": "B00H1LF08I",
-   "titre": "Crayola Crayola 54-1215 Washable Neon Paint, School, Craft, Painting and Art Supplies, Kids, Ages 3,4, 5, 6 and Up, Ba",
    "prix_affiche": 6.27
   },
   {
@@ -627,6 +622,11 @@
    "prix_affiche": 39.98
   },
   {
+   "asin": "B0CKCXHP5F",
+   "titre": "Ninja Ninja Espresso & Coffee Barista System, Single-Serve Coffee & Nespresso Capsule Compatible, 12-Cup Carafe, Bui",
+   "prix_affiche": 249.93
+  },
+  {
    "asin": "B07B8P9JTQ",
    "titre": "Keurig Keurig K-Elite Single Serve K-Cup Pod Coffee Maker, With Iced Brew Functionality And Quiet Brew Technology, Br",
    "prix_affiche": 178.48
@@ -645,11 +645,6 @@
    "asin": "B0BPRSDL6Z",
    "titre": "HAPBEAR HAPBEAR Extra Large Exercise Mat - 6'x4'x8mm(1/3 inch), Shoes-Friendly, Non-Slip, Ultra Durable, Thick Workout",
    "prix_affiche": 99.98
-  },
-  {
-   "asin": "B0C8CCSXWM",
-   "titre": "WOQQW WOQQW Resistance Bands, Heavy Exercise Bands with Handles, Workout Bands for Men, Weight Fitness Bands Set for",
-   "prix_affiche": 49.99
   },
   {
    "asin": "B0CGY3FHDR",
@@ -715,11 +710,6 @@
    "asin": "B0HFNDYY86",
    "titre": "Zemmio 90Mins Cordless Vacuum Cleaner,650W 65KPa Powerful Stick Vacuum Cleaner with 3 Suction Modes,Smart Display,Ant",
    "prix_affiche": 199.99
-  },
-  {
-   "asin": "B0BCVFGN7M",
-   "titre": "Lifewit Lifewit 95L Under Bed Storage Bins, Foldable Clothing Storage, Grey | 4 Packs Underbed Storage Bags, Closet Or",
-   "prix_affiche": 29.99
   },
   {
    "asin": "B0H6R4N7H3",
@@ -1077,8 +1067,8 @@
    "prix_affiche": 35.01
   },
   {
-   "asin": "B0H96FFSY6",
-   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine White Gold | By De'Longhi. Stylish compact one-touc",
+   "asin": "B0DR3CK8Q7",
+   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Silver | By De'Longhi. Stylish compact one-touch ma",
    "prix_affiche": 152.53
   },
   {
@@ -1154,17 +1144,12 @@
   {
    "asin": "B0F7ZGDDCX",
    "titre": "Garmin Garmin® HRM 600 Premium Heart Rate Monitor, Accurate Heart Rate and HRV Data, Running Dynamics, Stand-Alone Ac",
-   "prix_affiche": 204.89
+   "prix_affiche": 204.0
   },
   {
    "asin": "B0GXW163TQ",
    "titre": "Olakids OLAKIDS Kids Bike, 12 14 16 18 Inch Toddlers Bicycle for Boys Girls Age 3-8 Years with Training Wheels Safety",
    "prix_affiche": 89.99
-  },
-  {
-   "asin": "B0BM3ZHXSS",
-   "titre": "sportsnew Gym Duffle Bag for Men Sports Travel Backpack with Shoe and Wet Compartments, Toiletry Bag Carry on Weekender",
-   "prix_affiche": 31.18
   },
   {
    "asin": "B0F8BT62XS",
@@ -1284,7 +1269,7 @@
   {
    "asin": "B0G1587LMZ",
    "titre": "Oral-B Oral-B iO2 Electric Toothbrush, for an Easy Switch to Electric, Peach, Rechargeable Electric Toothbrushes, iO",
-   "prix_affiche": 100.82
+   "prix_affiche": 101.17
   },
   {
    "asin": "B0D712DKKD",
@@ -1364,7 +1349,7 @@
   {
    "asin": "B0F4LV8TC5",
    "titre": "Melissa & Doug Melissa & Doug Blockables Dinosaur Wooden Building Block Toy Set | 69 Piece Set, 33 Wooden Blocks, Connectors,",
-   "prix_affiche": 45.82
+   "prix_affiche": 45.8
   },
   {
    "asin": "B0CGFF2G5V",
@@ -1422,14 +1407,14 @@
    "prix_affiche": 8.91
   },
   {
-   "asin": "B00NAUB69G",
-   "titre": "Yupik Yupik Organic Brown Flax Seeds, 1 kg, Gluten-Free, Non-GMO, Kosher, Vegan, Raw Seeds, Rich in Omega-3, Excelle",
-   "prix_affiche": 9.34
-  },
-  {
    "asin": "B00N75PP0A",
    "titre": "Yupik Yupik Raw Almonds, Large Size, 1 kg, Gluten-Free, Kosher, Vegan, Natural Whole Nuts, Unsalted, Unroasted, Oil-",
    "prix_affiche": 20.81
+  },
+  {
+   "asin": "B00NAUB69G",
+   "titre": "Yupik Yupik Organic Brown Flax Seeds, 1 kg, Gluten-Free, Non-GMO, Kosher, Vegan, Raw Seeds, Rich in Omega-3, Excelle",
+   "prix_affiche": 9.34
   },
   {
    "asin": "B0CWS59XCX",
@@ -1522,6 +1507,36 @@
    "prix_affiche": 31.44
   },
   {
+   "asin": "B0G7LK1YSB",
+   "titre": "Playmobil PLAYMOBIL Offroad Buggy",
+   "prix_affiche": 17.0
+  },
+  {
+   "asin": "B00H1LF08I",
+   "titre": "Crayola Crayola 54-1215 Washable Neon Paint, School, Craft, Painting and Art Supplies, Kids, Ages 3,4, 5, 6 and Up, Ba",
+   "prix_affiche": 6.27
+  },
+  {
+   "asin": "B0C8CCSXWM",
+   "titre": "WOQQW WOQQW Resistance Bands, Heavy Exercise Bands with Handles, Workout Bands for Men, Weight Fitness Bands Set for",
+   "prix_affiche": 49.99
+  },
+  {
+   "asin": "B0BCVFGN7M",
+   "titre": "Lifewit Lifewit 95L Under Bed Storage Bins, Foldable Clothing Storage, Grey | 4 Packs Underbed Storage Bags, Closet Or",
+   "prix_affiche": 29.99
+  },
+  {
+   "asin": "B0H96FFSY6",
+   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine White Gold | By De'Longhi. Stylish compact one-touc",
+   "prix_affiche": 152.53
+  },
+  {
+   "asin": "B0BM3ZHXSS",
+   "titre": "sportsnew Gym Duffle Bag for Men Sports Travel Backpack with Shoe and Wet Compartments, Toiletry Bag Carry on Weekender",
+   "prix_affiche": 31.18
+  },
+  {
    "asin": "B0HDVRZ1ZB",
    "titre": "Dyson Dyson Airwrap™ Multi-styler and dryer Complete Long with Travel bag and Diffuser (Bundle)",
    "prix_affiche": 599.99
@@ -1565,11 +1580,6 @@
    "asin": "B0D5CP2YDB",
    "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
    "prix_affiche": 63.99
-  },
-  {
-   "asin": "B08GK744CP",
-   "titre": "MAGCOMSEN MAGCOMSEN Winter Coats for Women Snow Jacket Waterproof Fleece Lined Ski Coats 3 in 1 Warm Dark Purple L",
-   "prix_affiche": 90.38
   },
   {
    "asin": "B0BXPFSMPL",
@@ -10382,11 +10392,6 @@
    "prix_affiche": 49.86
   },
   {
-   "asin": "B0CKCXHP5F",
-   "titre": "Ninja Ninja Espresso & Coffee Barista System, Single-Serve Coffee & Nespresso Capsule Compatible, 12-Cup Carafe, Bui",
-   "prix_affiche": 249.93
-  },
-  {
    "asin": "B0DN5JKXD2",
    "titre": "PDBEST PDBEST PowerBank 60000mAh Fast Charging,Portable Charger 22.5W with Lanyard | Power Bank with USB C, Battery P",
    "prix_affiche": 49.98
@@ -15535,11 +15540,6 @@
    "asin": "B0FNRYHWF4",
    "titre": "LEGO LEGO Roses 40460 | Building Toys for Girls & Boys, Ages 8+, Artificial Flowers Craft Kit, Home Décor & Display",
    "prix_affiche": 16.17
-  },
-  {
-   "asin": "B0DR3CK8Q7",
-   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Silver | By De'Longhi. Stylish compact one-touch ma",
-   "prix_affiche": 152.53
   },
   {
    "asin": "B08YWHN79N",
