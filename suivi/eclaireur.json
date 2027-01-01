@@ -1,40 +1,40 @@
 {
- "date": "2027-01-01T15:06-04:00",
+ "date": "2027-01-01T18:14-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
    44,
    [
-    "2026-12-25T21:12:58+00:00",
-    "2026-12-26T15:30:12+00:00"
+    "2026-12-26T15:30:12+00:00",
+    "2026-12-26T21:08:16+00:00"
    ],
    [
-    "2027-01-01T16:11:57+00:00",
-    "2027-01-01T17:37:46+00:00"
+    "2027-01-01T17:37:46+00:00",
+    "2027-01-01T22:05:23+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   26,
+   27,
    26,
    [
-    "2026-12-25T21:12:58+00:00",
-    "2026-12-27T04:06:38+00:00"
+    "2026-12-27T04:06:38+00:00",
+    "2026-12-27T07:39:25+00:00"
    ],
    [
-    "2027-01-01T11:19:03+00:00",
-    "2027-01-01T16:11:57+00:00"
+    "2027-01-01T16:11:57+00:00",
+    "2027-01-01T22:05:23+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
    23,
    [
-    "2026-12-27T07:53:23+00:00",
-    "2026-12-27T14:44:27+00:00"
+    "2026-12-27T14:44:27+00:00",
+    "2026-12-27T14:51:12+00:00"
    ],
    [
-    "2027-01-01T16:11:57+00:00",
-    "2027-01-01T17:37:46+00:00"
+    "2027-01-01T17:37:46+00:00",
+    "2027-01-01T22:05:23+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775": [
@@ -45,8 +45,8 @@
     "2026-12-21T18:05:26+00:00"
    ],
    [
-    "2026-12-27T04:06:38+00:00",
-    "2026-12-27T07:39:25+00:00"
+    "2026-12-27T07:39:25+00:00",
+    "2026-12-27T07:53:23+00:00"
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/3/?dealer_id=775": [
@@ -85,7 +85,7 @@
     "2026-12-10T20:10:14+00:00"
    ]
   ],
-  "avant_filtre_date": 128,
+  "avant_filtre_date": 127,
   "apres_filtre_date": 24
  },
  "items": [
@@ -112,7 +112,7 @@
    "title": "SteelSeries Arctis Nova Pro Wireless Multi-System Gaming Headset - Black/White - 199$",
    "price": 200.0,
    "was": 400.0,
-   "votes": 18,
+   "votes": 19,
    "posts": 30,
    "time": "2026-12-30T14:33:40+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-steelseries-arctis-nova-pro-wireless-multi-system-gaming-headset-black-white-199-2838495/",
@@ -131,7 +131,7 @@
    "price": 3997.0,
    "was": 5968.6,
    "votes": 16,
-   "posts": 15,
+   "posts": 17,
    "time": "2027-01-01T01:08:56+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-lg-g6-83-3997-amazon-ca-again-ymmv-temporarily-oos-2838660/",
    "asin": "B0GQD6F41Q",
@@ -360,6 +360,24 @@
    "img": "/img/p/B0BLRMCM9Y.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-canon-ivy-2-mini-photo-printer-pure-white-98-00-159-99-39-off-2838728/",
+   "title": "Canon IVY 2 Mini Photo Printer Pure White - $98.00 (was $159.99, 39% off)",
+   "price": 98.0,
+   "was": 159.99,
+   "votes": 3,
+   "posts": 1,
+   "time": "2027-01-01T17:37:46+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-canon-ivy-2-mini-photo-printer-pure-white-98-00-159-99-39-off-2838728/",
+   "asin": "B0BGM5WRQ1",
+   "pct": 39,
+   "cat": "maison",
+   "link": "https://www.amazon.ca/dp/B0BGM5WRQ1?tag=coupdecoeurqc-20",
+   "deja": true,
+   "morts": 0,
+   "doute": false,
+   "img": null
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-xgimi-horizon-ultra-4k-projector-2838335/",
    "title": "XGIMI Horizon Ultra 4K Projector",
    "price": 1499.0,
@@ -394,24 +412,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0CZ6NWMPC.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-canon-ivy-2-mini-photo-printer-pure-white-98-00-159-99-39-off-2838728/",
-   "title": "Canon IVY 2 Mini Photo Printer Pure White - $98.00 (was $159.99, 39% off)",
-   "price": 98.0,
-   "was": 159.99,
-   "votes": 2,
-   "posts": 1,
-   "time": "2027-01-01T17:37:46+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-canon-ivy-2-mini-photo-printer-pure-white-98-00-159-99-39-off-2838728/",
-   "asin": "B0BGM5WRQ1",
-   "pct": 39,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B0BGM5WRQ1?tag=coupdecoeurqc-20",
-   "deja": true,
-   "morts": 0,
-   "doute": false,
-   "img": null
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-viewsonic-xg2536-25-inch-1080p-ips-gaming-monitor-280hz-143-99-322-00-55-off-2838396/",
