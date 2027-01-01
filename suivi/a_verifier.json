@@ -1,5 +1,5 @@
 {
- "genere": "2027-01-01T00:55+00:00",
+ "genere": "2027-01-01T02:04+00:00",
  "produits": [
   {
    "asin": "B01M4MCUAF",
@@ -172,6 +172,11 @@
    "prix_affiche": 24.02
   },
   {
+   "asin": "B0D1C88KWP",
+   "titre": "DREAM PAIRS DREAM PAIRS Women's Slippers Genuine Suede,Chestnut,9 | Comfortable Warm Cozy,Slip On,for Fall Winter,Outdoor",
+   "prix_affiche": 49.99
+  },
+  {
    "asin": "B071WG16KR",
    "titre": "Tommy Hilfiger Tommy Hilfiger Men's Quarter Socks - 6 Pack Performance Cushion Comfort Socks - Breathable Athletic Socks for",
    "prix_affiche": 32.89
@@ -190,11 +195,6 @@
    "asin": "B0BZY8CD4Y",
    "titre": "PABBEU PABBEU 5 Pairs Stainless Steel Large Silver Plated Hoop Earrings for Women | Lightweight Hypoallergenic Big Th",
    "prix_affiche": 12.59
-  },
-  {
-   "asin": "B0F1ZC1WGZ",
-   "titre": "Lancôme Lancôme Lip Idôle JuicyTreat Oil-in-Gloss -24HR Hydrating Gloss with Squalane for Instant Shine - 40 All The T",
-   "prix_affiche": 34.4
   },
   {
    "asin": "B08YF7M43H",
@@ -342,14 +342,14 @@
    "prix_affiche": 157.24
   },
   {
-   "asin": "B084487JFG",
-   "titre": "UGG UGG Women's Cozy Slipper, Cream, 9 M US",
-   "prix_affiche": 127.49
-  },
-  {
    "asin": "B0DPJGFGT3",
    "titre": "UGG W TAZZ II",
    "prix_affiche": 148.67
+  },
+  {
+   "asin": "B084487JFG",
+   "titre": "UGG UGG Women's Cozy Slipper, Cream, 9 M US",
+   "prix_affiche": 127.49
   },
   {
    "asin": "B0DPJGSWPJ",
@@ -357,14 +357,14 @@
    "prix_affiche": 148.74
   },
   {
-   "asin": "B0BLCBMHVG",
-   "titre": "UGG UGG-W LOWMEL-1144032-BLK-07 | Casual Shoes",
-   "prix_affiche": 148.74
-  },
-  {
    "asin": "B0C95YT17M",
    "titre": "UGG UGG-K TAZZ,SAND,04",
    "prix_affiche": 101.99
+  },
+  {
+   "asin": "B0BLCBMHVG",
+   "titre": "UGG UGG-W LOWMEL-1144032-BLK-07 | Casual Shoes",
+   "prix_affiche": 148.74
   },
   {
    "asin": "B0GSXB8TSD",
@@ -397,6 +397,11 @@
    "prix_affiche": 90.93
   },
   {
+   "asin": "B0CBSQ4WK5",
+   "titre": "STAUB Staub Ceramique 6 Piece Ceramic Bowl Set in Macaron Colours, Mixed Colours | 400 ml, Stackable, Dishwasher and",
+   "prix_affiche": 84.99
+  },
+  {
    "asin": "B0GSHCSJ4R",
    "titre": "Amazon Amazon Fire TV Stick 4K (newest model), simple 4K streaming, new Fire TV Remote, all your apps in one place, f",
    "prix_affiche": 29.99
@@ -415,6 +420,11 @@
    "asin": "B0F7K67DY2",
    "titre": "Amazon Amazon Fire TV Stick HD (newest model), free & live TV, Alexa Voice Remote, powered by the TV, effortless setu",
    "prix_affiche": 27.99
+  },
+  {
+   "asin": "B0BHBVWJWX",
+   "titre": "Simple Modern Simple Modern Tumbler with Handle and Straw | 40oz | Pink | Trek Tumbler, Travel Mug | Insulated Water Bottle,",
+   "prix_affiche": 21.23
   },
   {
    "asin": "B0HHQKCW8Q",
@@ -532,11 +542,6 @@
    "prix_affiche": 59.99
   },
   {
-   "asin": "B0CQN16GC4",
-   "titre": "Merrell Merrell Men's Speed Strike 2 Hiking Shoe, Black, 11W US",
-   "prix_affiche": 71.98
-  },
-  {
    "asin": "B0CFZN4LK9",
    "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz. Vessel, Personal Blender for Shakes & Smoothies, BPA Free, Leakp",
    "prix_affiche": 49.99
@@ -627,17 +632,17 @@
    "prix_affiche": 29.99
   },
   {
+   "asin": "B0D4RB3RQN",
+   "titre": "Shark Shark® Cyclone Handheld Vacuum, Green and Grey, CH700C | HyperVelocity suction, lightweight at only 1.6 lbs (0",
+   "prix_affiche": 49.99
+  },
+  {
    "asin": "B0GHYJ7BS9",
    "titre": "JBL JBL Go 5 - Ultra-Portable Waterproof & Drop-Proof Speaker with JBL Legendary Sound & Ambient Edge Lighting, Ai",
    "prix_affiche": 49.98
   },
   {
    "asin": "B0GP89H2V2",
-   "titre": "JBL JBL Go 5 - Ultra-Portable Waterproof & Drop-Proof Speaker with JBL Legendary Sound & Ambient Edge Lighting, Ai",
-   "prix_affiche": 49.98
-  },
-  {
-   "asin": "B0GHYKY79N",
    "titre": "JBL JBL Go 5 - Ultra-Portable Waterproof & Drop-Proof Speaker with JBL Legendary Sound & Ambient Edge Lighting, Ai",
    "prix_affiche": 49.98
   },
@@ -697,11 +702,6 @@
    "prix_affiche": 179.99
   },
   {
-   "asin": "B0F3QCWLLG",
-   "titre": "Shark Shark® Cyclone PET Handheld Vacuum, Pearl White, AA701 | HyperVelocity Suction, Lightweight 1.6 lbs (0.7 kg) D",
-   "prix_affiche": 69.99
-  },
-  {
    "asin": "B00PQKRRXC",
    "titre": "Lavazza Lavazza Classico Ground Coffee Blend, Medium Roast, 340g Bag - Rich Flavour with Notes of Dried Fruit",
    "prix_affiche": 8.97
@@ -747,6 +747,11 @@
    "prix_affiche": 229.99
   },
   {
+   "asin": "B0GZ2HX911",
+   "titre": "COPINK 50000mAh Power Bank, 95W Fast-Charging Portable Charger, 4 Built-in Cables | 50000mAh, 95W Fast Charge, Digita",
+   "prix_affiche": 52.96
+  },
+  {
    "asin": "B0CYTGLCXH",
    "titre": "adidas Adidas Unisex-Adult Defender 5 Small Duffel Bag, Team Navy, One Size Fits All",
    "prix_affiche": 33.0
@@ -770,11 +775,6 @@
    "asin": "B0FQQTN6L7",
    "titre": "Keurig Keurig K-Mini Go Single Serve K-Cup Pod Coffee Maker, 1.24 L removable reservoir, Gray",
    "prix_affiche": 79.99
-  },
-  {
-   "asin": "B07TSPB7L6",
-   "titre": "Shark Shark® Rocket Pro Cordless Stick Vacuum, IZ140C | Lightweight , Self-Cleaning Brushroll, Green",
-   "prix_affiche": 199.99
   },
   {
    "asin": "B0GGLVWNWL",
@@ -812,11 +812,6 @@
    "prix_affiche": 94.99
   },
   {
-   "asin": "B0CVXM1Y75",
-   "titre": "Yvette Yvette Sports Bras for Women, Adjustable Criss-Cross Back High Impact for Running, Black, Large",
-   "prix_affiche": 39.89
-  },
-  {
    "asin": "B0GBZC4J49",
    "titre": "Playmobil PLAYMOBIL Offroad Tuningcar",
    "prix_affiche": 24.0
@@ -852,14 +847,9 @@
    "prix_affiche": 124.98
   },
   {
-   "asin": "B0FCYPKTTT",
-   "titre": "Merrell Merrell Men's Agility Trail Running Shoe, Mariana, 14 M US",
-   "prix_affiche": 89.99
-  },
-  {
-   "asin": "B0FR5XN7CF",
-   "titre": "LEGO LEGO Editions Lionel Messi – Soccer Legend 43015 | Building Toys for Boys & Girls, Ages 12+, Collectible Socce",
-   "prix_affiche": 69.98
+   "asin": "B0CDWJ5DVD",
+   "titre": "Amazon Amazon Echo Show 21 (newest model), Full HD 21” kitchen hub for home organization, with built-in Fire TV and A",
+   "prix_affiche": 499.99
   },
   {
    "asin": "B0DLGNF8WG",
@@ -927,19 +917,9 @@
    "prix_affiche": 69.99
   },
   {
-   "asin": "B0F13V8B83",
-   "titre": "Poetish Pilates Equipment Machine for Home, 5-in-1 Foldable Auto-Rebound Ab Board | Pilates Reformer and Core Training",
-   "prix_affiche": 69.99
-  },
-  {
    "asin": "B0HGLWVTF3",
    "titre": "TOPUTURE Treadmills with Incline,6 in 1 Walking Pad for Home/Office, Under Desk Treadmill, Portable Compact Treadmills",
    "prix_affiche": 394.65
-  },
-  {
-   "asin": "B0FP4GLZJX",
-   "titre": "Merrell Merrell Women's Agility Trail Wp Trail Running Shoe, Lost Lilac, 8 M US",
-   "prix_affiche": 104.99
   },
   {
    "asin": "B0FWKCSK21",
@@ -990,6 +970,11 @@
    "asin": "B089KN8G5D",
    "titre": "Keurig Keurig K-Slim Single Serve K-Cup Pod Coffee Maker, Featuring Simple Push Button Controls And MultiStream Techn",
    "prix_affiche": 99.98
+  },
+  {
+   "asin": "B0H1YB7K3Q",
+   "titre": "Shark Shark® PowerLite Cordless Stick Vacuum, BU1621C | Lightweight, Powerful Suction, FloorDetect, Self-Cleaning Br",
+   "prix_affiche": 249.99
   },
   {
    "asin": "B0FH9L2ZSN",
@@ -1087,11 +1072,6 @@
    "prix_affiche": 46.36
   },
   {
-   "asin": "B0FD69BD3P",
-   "titre": "Turtle Beach Turtle Beach XBX Victrix Pro BFG Reloaded (BFG 1.5) – Black",
-   "prix_affiche": 199.99
-  },
-  {
    "asin": "B0D6JKTRHP",
    "titre": "SEGA Sonic X Shadow Generations - Nintendo Switch",
    "prix_affiche": 48.09
@@ -1102,14 +1082,19 @@
    "prix_affiche": 199.99
   },
   {
-   "asin": "B0FMSBTFR6",
-   "titre": "LEGO LEGO City Cement Mixer 60478 | Building Toys for Boys & Girls, Ages 7+, Construction Toy Truck for Pretend Pla",
-   "prix_affiche": 37.48
+   "asin": "B0HFNDYY86",
+   "titre": "Zemmio 90Mins Cordless Vacuum Cleaner,650W 65KPa Powerful Stick Vacuum Cleaner with 3 Suction Modes,Smart Display,Ant",
+   "prix_affiche": 199.99
   },
   {
    "asin": "B0FMS9GZ4P",
    "titre": "LEGO LEGO City Yellow Taxi 60487 | Building Toys for Boys & Girls, Ages 5+, Toy Car for Pretend Play, Includes 2 Mi",
    "prix_affiche": 14.98
+  },
+  {
+   "asin": "B0FMSBTFR6",
+   "titre": "LEGO LEGO City Cement Mixer 60478 | Building Toys for Boys & Girls, Ages 7+, Construction Toy Truck for Pretend Pla",
+   "prix_affiche": 37.48
   },
   {
    "asin": "B07S6CGNCY",
@@ -1130,11 +1115,6 @@
    "asin": "B0B69NSSVB",
    "titre": "Oral-B Oral-B iO Series Gentle Care Replacment Brush Head for Oral-B iO Series Electric Toothbrushes, White, 4 count",
    "prix_affiche": 44.99
-  },
-  {
-   "asin": "B0G53V17VS",
-   "titre": "Ninja Ninja BlendBOSS Personal Blender, 26 oz (770 ml), Cyberspace, DB351CCY | 1200-peak-watt motor, travel essentia",
-   "prix_affiche": 149.98
   },
   {
    "asin": "B083Q1S2NV",
@@ -1402,6 +1382,11 @@
    "prix_affiche": 31.99
   },
   {
+   "asin": "B0DX3RG8C5",
+   "titre": "LEGO LEGO Ideas Mineral Collection Building Set for Adults, Ages 18+ - Bedroom or Office Decor with 3 Display Shelv",
+   "prix_affiche": 63.72
+  },
+  {
    "asin": "B09F9XMRG5",
    "titre": "Ransom Notes Ransom Notes - The Ridiculous Word Magnet Party Game, 3+ Players | Easy to Learn in 1 Minute for Hilarious Gam",
    "prix_affiche": 39.5
@@ -1415,11 +1400,6 @@
    "asin": "B07NW6ZVF3",
    "titre": "Melissa & Doug Melissa & Doug Occupations Magnetic Dress-Up Wooden Dolls Pretend Play Set (82 pcs) Pretend Play Magnetic Dres",
    "prix_affiche": 28.0
-  },
-  {
-   "asin": "B00146LV5C",
-   "titre": "Melissa & Doug Melissa & Doug Wooden Pantry Products Play Food Set (9 pcs) Pretend Play Kitchen Accessories, Food Sets for Ki",
-   "prix_affiche": 31.1
   },
   {
    "asin": "B076G76DWY",
@@ -1502,11 +1482,6 @@
    "prix_affiche": 72.0
   },
   {
-   "asin": "B0F9LQ1DPC",
-   "titre": "Columbia Columbia Men's Benson﻿ II, Wet Sand/Black, 10.5 Wide | Hiking Shoes",
-   "prix_affiche": 88.0
-  },
-  {
    "asin": "B0GK7JW5WZ",
    "titre": "fixwink Fixwink Smart Watch for Men Women (Answer/Make Call), 1.83\" HD Fitness Tracker with Heart Rate/SpO2/Sleep Moni",
    "prix_affiche": 39.99
@@ -1520,6 +1495,11 @@
    "asin": "B0H1FBRQD9",
    "titre": "Garmin Garmin Forerunner® 70, Easy-to-Use GPS Running Smartwatch, Advanced Training Metrics and Recovery Insights, Up",
    "prix_affiche": 279.99
+  },
+  {
+   "asin": "B0C1GJGBL5",
+   "titre": "Yvette Yvette Sports Bras for Women, Adjustable Criss-Cross Back High Impact for Running, Black, S+",
+   "prix_affiche": 32.07
   },
   {
    "asin": "B0HH3QC6HH",
@@ -1562,6 +1542,11 @@
    "prix_affiche": 18.3
   },
   {
+   "asin": "B0DR3CK8Q7",
+   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Silver | By De'Longhi. Stylish compact one-touch ma",
+   "prix_affiche": 152.74
+  },
+  {
    "asin": "B0FBNQY35F",
    "titre": "Shark Shark® PowerPro Flex Reveal Cordless Vacuum, IZ380HC | HyperVelocity Suction - Floor Detect & Dirt-Reveal Tech",
    "prix_affiche": 349.99
@@ -1578,7 +1563,7 @@
   },
   {
    "asin": "B07HFKD77Z",
-   "titre": "Cuisinel Heavy Duty Pan Organizer, 5 Tier Rack - Holds up to 50 LB - For Cast Iron Skillets, Griddles, Pots - Durable S",
+   "titre": "Cuisinel Cuisinel Pan Organizer Rack for Cabinet & Countertop, Cast Iron Pan Storage | Cuisinel",
    "prix_affiche": 28.49
   },
   {
@@ -1590,11 +1575,6 @@
    "asin": "B0HNSKJ91G",
    "titre": "OurPeace OurPeace Compact Walking Pad Treadmill with Handle Bar and Incline for Home | 3.5HP Electric Mini Treadmills w",
    "prix_affiche": 129.59
-  },
-  {
-   "asin": "B0HBJ9XHG4",
-   "titre": "MAYZOOM MAYZOOM Trail Running Shoes Men Breathable Hiking Trekking Sports Sneakers | Walking Shoes,Non-Slip Cross Trai",
-   "prix_affiche": 25.99
   },
   {
    "asin": "B071P2MQ5D",
@@ -1622,11 +1602,6 @@
    "prix_affiche": 27.11
   },
   {
-   "asin": "B0DR3CK8Q7",
-   "titre": "Nespresso Nespresso Vertuo Pop+ Deluxe Pod Coffee & Espresso Machine Silver | By De'Longhi. Stylish compact one-touch ma",
-   "prix_affiche": 154.1
-  },
-  {
    "asin": "B0FM4H247Q",
    "titre": "Starfrit Starfrit 2-in-1 Coffee Maker, K-Cup & Ground Coffee, 1050W, White | K-Cup or ground coffee. Fits travel mugs.",
    "prix_affiche": 50.92
@@ -1645,16 +1620,6 @@
    "asin": "B0C4XZ32FH",
    "titre": "Rendpas Rendpas Adjustable Dumbbells Set of 2, Quick-Lock Free Weights | Space-Saving Adjustable Weights with Anti-Sli",
    "prix_affiche": 188.99
-  },
-  {
-   "asin": "B0C5NSLGGN",
-   "titre": "Columbia Columbia Women's Vertisol Trail, Black/Salmon Rose, 8.5",
-   "prix_affiche": 64.98
-  },
-  {
-   "asin": "B0CKM8F6MB",
-   "titre": "adidas Adidas Men's Terrex Anylander Hiking, Core Black/Core Black/Grey Four, 10.5",
-   "prix_affiche": 81.91
   },
   {
    "asin": "B0HQ5N1Z5Z",
@@ -2027,6 +1992,91 @@
    "prix_affiche": 144.99
   },
   {
+   "asin": "B0F1ZC1WGZ",
+   "titre": "Lancôme Lancôme Lip Idôle JuicyTreat Oil-in-Gloss -24HR Hydrating Gloss with Squalane for Instant Shine - 40 All The T",
+   "prix_affiche": 34.4
+  },
+  {
+   "asin": "B0CQN16GC4",
+   "titre": "Merrell Merrell Men's Speed Strike 2 Hiking Shoe, Black, 11W US",
+   "prix_affiche": 71.98
+  },
+  {
+   "asin": "B0GHYKY79N",
+   "titre": "JBL JBL Go 5 - Ultra-Portable Waterproof & Drop-Proof Speaker with JBL Legendary Sound & Ambient Edge Lighting, Ai",
+   "prix_affiche": 49.98
+  },
+  {
+   "asin": "B0F3QCWLLG",
+   "titre": "Shark Shark® Cyclone PET Handheld Vacuum, Pearl White, AA701 | HyperVelocity Suction, Lightweight 1.6 lbs (0.7 kg) D",
+   "prix_affiche": 69.99
+  },
+  {
+   "asin": "B07TSPB7L6",
+   "titre": "Shark Shark® Rocket Pro Cordless Stick Vacuum, IZ140C | Lightweight , Self-Cleaning Brushroll, Green",
+   "prix_affiche": 199.99
+  },
+  {
+   "asin": "B0CVXM1Y75",
+   "titre": "Yvette Yvette Sports Bras for Women, Adjustable Criss-Cross Back High Impact for Running, Black, Large",
+   "prix_affiche": 39.89
+  },
+  {
+   "asin": "B0FCYPKTTT",
+   "titre": "Merrell Merrell Men's Agility Trail Running Shoe, Mariana, 14 M US",
+   "prix_affiche": 89.99
+  },
+  {
+   "asin": "B0FR5XN7CF",
+   "titre": "LEGO LEGO Editions Lionel Messi – Soccer Legend 43015 | Building Toys for Boys & Girls, Ages 12+, Collectible Socce",
+   "prix_affiche": 69.98
+  },
+  {
+   "asin": "B0F13V8B83",
+   "titre": "Poetish Pilates Equipment Machine for Home, 5-in-1 Foldable Auto-Rebound Ab Board | Pilates Reformer and Core Training",
+   "prix_affiche": 69.99
+  },
+  {
+   "asin": "B0FP4GLZJX",
+   "titre": "Merrell Merrell Women's Agility Trail Wp Trail Running Shoe, Lost Lilac, 8 M US",
+   "prix_affiche": 104.99
+  },
+  {
+   "asin": "B0FD69BD3P",
+   "titre": "Turtle Beach Turtle Beach XBX Victrix Pro BFG Reloaded (BFG 1.5) – Black",
+   "prix_affiche": 199.99
+  },
+  {
+   "asin": "B0G53V17VS",
+   "titre": "Ninja Ninja BlendBOSS Personal Blender, 26 oz (770 ml), Cyberspace, DB351CCY | 1200-peak-watt motor, travel essentia",
+   "prix_affiche": 149.98
+  },
+  {
+   "asin": "B00146LV5C",
+   "titre": "Melissa & Doug Melissa & Doug Wooden Pantry Products Play Food Set (9 pcs) Pretend Play Kitchen Accessories, Food Sets for Ki",
+   "prix_affiche": 31.1
+  },
+  {
+   "asin": "B0F9LQ1DPC",
+   "titre": "Columbia Columbia Men's Benson﻿ II, Wet Sand/Black, 10.5 Wide | Hiking Shoes",
+   "prix_affiche": 88.0
+  },
+  {
+   "asin": "B0HBJ9XHG4",
+   "titre": "MAYZOOM MAYZOOM Trail Running Shoes Men Breathable Hiking Trekking Sports Sneakers | Walking Shoes,Non-Slip Cross Trai",
+   "prix_affiche": 25.99
+  },
+  {
+   "asin": "B0C5NSLGGN",
+   "titre": "Columbia Columbia Women's Vertisol Trail, Black/Salmon Rose, 8.5",
+   "prix_affiche": 64.98
+  },
+  {
+   "asin": "B0CKM8F6MB",
+   "titre": "adidas Adidas Men's Terrex Anylander Hiking, Core Black/Core Black/Grey Four, 10.5",
+   "prix_affiche": 81.91
+  },
+  {
    "asin": "B0CSCW5S4D",
    "titre": "ANGENIL ANGENIL Travel Essentials Heat Resistant Mat, Heat Tools for Curling Irons | Silicone Heat Resistant Mat for H",
    "prix_affiche": 6.18
@@ -2107,11 +2157,6 @@
    "prix_affiche": 69.99
   },
   {
-   "asin": "B0H1YB7K3Q",
-   "titre": "Shark Shark® PowerLite Cordless Stick Vacuum, BU1621C | Lightweight, Powerful Suction, FloorDetect, Self-Cleaning Br",
-   "prix_affiche": 249.99
-  },
-  {
    "asin": "B09WD32VM3",
    "titre": "ProForm ProForm Pro C10U Exercise Bike with 10” HD Touchscreen and 24 digital resistance levels for home workout on in",
    "prix_affiche": 253.99
@@ -2130,11 +2175,6 @@
    "asin": "B0CDC11HZ9",
    "titre": "Bongkim Pull Up Station Bongkim Power Tower Portable Pull Up Bar for Home Gym Chin Up Bar Pull Up Tower Station 330LBS",
    "prix_affiche": 159.98
-  },
-  {
-   "asin": "B0HFNDYY86",
-   "titre": "Zemmio 90Mins Cordless Vacuum Cleaner,650W 65KPa Powerful Stick Vacuum Cleaner with 3 Suction Modes,Smart Display,Ant",
-   "prix_affiche": 199.99
   },
   {
    "asin": "B09Z387FKD",
@@ -2180,11 +2220,6 @@
    "asin": "B0FFGQWW7M",
    "titre": "we fleece we fleece Plus Size Leggings for Women XL-4XL-High Waisted Stretchy Yoga Pants Tummy Control Workout Sets Butt",
    "prix_affiche": 17.99
-  },
-  {
-   "asin": "B0DX3RG8C5",
-   "titre": "LEGO LEGO Ideas Mineral Collection Building Set for Adults, Ages 18+ - Bedroom or Office Decor with 3 Display Shelv",
-   "prix_affiche": 63.72
   },
   {
    "asin": "B07B3VM8D2",
@@ -2342,11 +2377,6 @@
    "prix_affiche": 58.95
   },
   {
-   "asin": "B0D1C88KWP",
-   "titre": "DREAM PAIRS DREAM PAIRS Women's Slippers Genuine Suede,Chestnut,9 | Comfortable Warm Cozy,Slip On,for Fall Winter,Outdoor",
-   "prix_affiche": 49.99
-  },
-  {
    "asin": "B0DSBRZVS9",
    "titre": "Fossil Fossil Men's Machine Chronograph Stainless Steel Watch Silver/Blue",
    "prix_affiche": 237.9
@@ -2360,11 +2390,6 @@
    "asin": "B0CJRRRFZ8",
    "titre": "Nespresso Nespresso Creatista Pro Pod Coffee & Espresso Maker Brushed Stainless Steel | By Breville. Auto-frothing steam",
    "prix_affiche": 599.0
-  },
-  {
-   "asin": "B0CDWJ5DVD",
-   "titre": "Amazon Amazon Echo Show 21 (newest model), Full HD 21” kitchen hub for home organization, with built-in Fire TV and A",
-   "prix_affiche": 499.99
   },
   {
    "asin": "B0H71L86R5",
@@ -8162,11 +8187,6 @@
    "prix_affiche": 19.99
   },
   {
-   "asin": "B0BHBVWJWX",
-   "titre": "Simple Modern Simple Modern Tumbler with Handle and Straw | 40oz | Pink | Trek Tumbler, Travel Mug | Insulated Water Bottle,",
-   "prix_affiche": 21.55
-  },
-  {
    "asin": "B0HPGJCKH6",
    "titre": "IMGadgets IMFIT Adjustable Dumbbells Set 5-52.5Lbs | Free Gloves, Grips & Ropes | 15 Adjustable Weights Setting | Space-",
    "prix_affiche": 197.95
@@ -10075,11 +10095,6 @@
    "asin": "B0CQX58CNN",
    "titre": "IECOii IECOii Dog Coat Winter Waterproof - Black, XLarge - Zip Up Vest, Jacket, Fleece Snow Snowsuit for Large Dogs,",
    "prix_affiche": 32.99
-  },
-  {
-   "asin": "B0GZ2HX911",
-   "titre": "COPINK 50000mAh Power Bank, 95W Fast-Charging Portable Charger, 4 Built-in Cables | 50000mAh, 95W Fast Charge, Digita",
-   "prix_affiche": 52.96
   },
   {
    "asin": "B091Z6JNX4",
