@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01T14:34-04:00",
+ "date": "2027-01-01T15:06-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -15,7 +15,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    26,
-   25,
+   26,
    [
     "2026-12-25T21:12:58+00:00",
     "2026-12-27T04:06:38+00:00"
@@ -27,7 +27,7 @@
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775": [
    44,
-   22,
+   23,
    [
     "2026-12-27T07:53:23+00:00",
     "2026-12-27T14:44:27+00:00"
@@ -85,8 +85,8 @@
     "2026-12-10T20:10:14+00:00"
    ]
   ],
-  "avant_filtre_date": 129,
-  "apres_filtre_date": 25
+  "avant_filtre_date": 128,
+  "apres_filtre_date": 24
  },
  "items": [
   {
@@ -113,7 +113,7 @@
    "price": 200.0,
    "was": 400.0,
    "votes": 18,
-   "posts": 29,
+   "posts": 30,
    "time": "2026-12-30T14:33:40+00:00",
    "rfd": "https://forums.redflagdeals.com/amazon-ca-steelseries-arctis-nova-pro-wireless-multi-system-gaming-headset-black-white-199-2838495/",
    "asin": "B0GX1QKC33",
@@ -484,24 +484,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0DS2B3P2B.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-levoit-core-mini-p-air-purifier-white-68-99-reg-89-99-23-off-2838701/",
-   "title": "Levoit Core Mini-P Air Purifier (White) - $68.99 (Reg. $89.99) - 23% Off",
-   "price": 68.99,
-   "was": 89.99,
-   "votes": 0,
-   "posts": 3,
-   "time": "2027-01-01T07:07:09+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-levoit-core-mini-p-air-purifier-white-68-99-reg-89-99-23-off-2838701/",
-   "asin": "B09GTRVJQM",
-   "pct": 23,
-   "cat": "maison",
-   "link": "https://www.amazon.ca/dp/B09GTRVJQM?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B09GTRVJQM.jpg"
   }
  ]
 }
