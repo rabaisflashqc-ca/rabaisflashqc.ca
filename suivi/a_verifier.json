@@ -1,5 +1,5 @@
 {
- "genere": "2027-01-02T00:48+00:00",
+ "genere": "2027-01-02T00:55+00:00",
  "produits": [
   {
    "asin": "B0G3KB4X9W",
@@ -117,14 +117,14 @@
    "prix_affiche": 97.49
   },
   {
-   "asin": "B0HDVVDGZW",
-   "titre": "Dyson Limited edition Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Plum and Copper",
-   "prix_affiche": 599.99
-  },
-  {
    "asin": "B0HDVZK5KP",
    "titre": "Dyson Dyson Special Edition Supersonic Nural Hair Dryer Plum Copper | Dyson Supersonic Nural™ hair dryer in Plum and",
    "prix_affiche": 450.0
+  },
+  {
+   "asin": "B0HDVVDGZW",
+   "titre": "Dyson Limited edition Dyson Airwrap i.d.™ multi-styler Straight+Wavy in Plum and Copper",
+   "prix_affiche": 599.99
   },
   {
    "asin": "B0DQVKSHGN",
@@ -167,11 +167,6 @@
    "prix_affiche": 12.59
   },
   {
-   "asin": "B0D5CP2YDB",
-   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
-   "prix_affiche": 63.99
-  },
-  {
    "asin": "B0CMWHJD12",
    "titre": "Sorel Sorel Women's Out N About IV Chillz Waterproof",
    "prix_affiche": 135.99
@@ -212,14 +207,14 @@
    "prix_affiche": 32.0
   },
   {
-   "asin": "B0DY11V1TV",
-   "titre": "MEDIHEAL MEDIHEAL Collagen Essential Face Sheet Mask, Skin Firming (10ea) | with Peptide, Ceramide for Skin Nourishment",
-   "prix_affiche": 22.85
-  },
-  {
    "asin": "B01N6HXS8L",
    "titre": "Neutrogena Neutrogena Rapid Clear Stubborn Acne Spot Gel – 5% Benzoyl Peroxide, 28g | Maximum Strength 5% Benzoyl peroxid",
    "prix_affiche": 9.87
+  },
+  {
+   "asin": "B0DY11V1TV",
+   "titre": "MEDIHEAL MEDIHEAL Collagen Essential Face Sheet Mask, Skin Firming (10ea) | with Peptide, Ceramide for Skin Nourishment",
+   "prix_affiche": 22.85
   },
   {
    "asin": "B0DKMQ7958",
@@ -362,6 +357,31 @@
    "prix_affiche": 139.99
   },
   {
+   "asin": "B0HGM46X8K",
+   "titre": "Mosdos Mosdos Foldable Pilates Reformer Machine, Multifunctional Pilates Board, Portable Pilates Equipment for Home W",
+   "prix_affiche": 89.99
+  },
+  {
+   "asin": "B0H9L5LP38",
+   "titre": "Mosdos Mosdos Foldable Pilates Reformer Machine, Multifunctional Pilates Board, Portable Pilates Equipment for Home W",
+   "prix_affiche": 89.99
+  },
+  {
+   "asin": "B0HW6SK165",
+   "titre": "RLQA Fitness Tracker, Smart Watches for Women Men with 24/7 Heart Rate/Blood Pressure/Blood Oxygen Monitor, Sleep T",
+   "prix_affiche": 49.99
+  },
+  {
+   "asin": "B0HN25KCVQ",
+   "titre": "RLQA Fitness Tracker, Smart Watches for Women Men with 24/7 Heart Rate/Blood Pressure/Blood Oxygen Monitor, Sleep T",
+   "prix_affiche": 49.99
+  },
+  {
+   "asin": "B01N9BCUIJ",
+   "titre": "Stamina Stamina Products 15-0141-Mini Exercise Bike with Smooth Pedal System | Compact Portable Design for Home or Off",
+   "prix_affiche": 49.99
+  },
+  {
    "asin": "B0HHQKCW8Q",
    "titre": "Amazon Amazon Fire TV Stick 4K (newest model) bundle with 2-Year Protection Plan",
    "prix_affiche": 37.98
@@ -382,14 +402,29 @@
    "prix_affiche": 49.98
   },
   {
-   "asin": "B0FCYMDFGJ",
-   "titre": "Merrell Merrell Women's Agility Trail Running Shoe, Aura, 8 M US",
-   "prix_affiche": 64.98
+   "asin": "B082Y114TB",
+   "titre": "Wattne Muscle Massage Gun, Deep Tissue Percussion Massager for Body Relaxation | Portable Handheld Sport Massagers wi",
+   "prix_affiche": 69.99
+  },
+  {
+   "asin": "B0BWNHZCCR",
+   "titre": "NY Threads NY Threads Breathable Mesh Mens Athletic Shorts, Large, Black | Lightweight Activewear Knit Workout Shorts wit",
+   "prix_affiche": 9.99
+  },
+  {
+   "asin": "B0F3NSR93R",
+   "titre": "adidas adidas Men's Entrada26 Training Shorts Men, Team Navy Blue/White, Large",
+   "prix_affiche": 18.0
   },
   {
    "asin": "B0HT4BLHZ7",
    "titre": "IMFIT IMFIT Exercise Bike, 243 LB Stationary Bike 6 Way Adjustable Seat Spin Bike | Quick Assembly, Adjustable Handl",
    "prix_affiche": 289.95
+  },
+  {
+   "asin": "B0DXFH8QY6",
+   "titre": "BROKIG BROKIG Men's Liner Running Shorts 2 in 1 Gym Workout Short(Black,L) | Zipper Pocket,Quick Dry Lightweight Nylo",
+   "prix_affiche": 32.98
   },
   {
    "asin": "B0CB6M9J9F",
@@ -405,11 +440,6 @@
    "asin": "B0HD4QJ72L",
    "titre": "Amazon Amazon Fire TV Stick 4K (newest model) bundle with Right Angle USB-C Ethernet Adapter",
    "prix_affiche": 59.98
-  },
-  {
-   "asin": "B0CQMMYJ9F",
-   "titre": "Merrell Merrell Men's Speed Strike 2 Hiking Shoe, Black, 10.5M US | Hiking shoes",
-   "prix_affiche": 71.98
   },
   {
    "asin": "B0CFZN4LK9",
@@ -432,19 +462,9 @@
    "prix_affiche": 12.93
   },
   {
-   "asin": "B0DRW6GDXN",
-   "titre": "LEGO LEGO Wicked Emerald City & Kiamo Ko Castle Building Toy - Elphaba & Glinda Toy Figures, 2 Buildable Playsets,",
-   "prix_affiche": 59.97
-  },
-  {
    "asin": "B0BPB2W1CC",
    "titre": "Oral-B Oral-B Professional Clean 5000 X Electric Toothbrush Twin Pack, Rechargeable Power Toothbrushes, Black & White",
    "prix_affiche": 95.99
-  },
-  {
-   "asin": "B0GTZ8NW49",
-   "titre": "Jojolemon JOJOLEMON Pickleball Paddles, T700 3K Raw Carbon Fiber Rackets with 16mm Power Polymer Core, Pickleball Paddle",
-   "prix_affiche": 89.99
   },
   {
    "asin": "B0DPKRC84P",
@@ -482,24 +502,19 @@
    "prix_affiche": 11.99
   },
   {
-   "asin": "B0F1H9CTPQ",
-   "titre": "JBL JBL Boombox 4 - Most Powerful Portable Waterproof with Massive Pro Sound, Up to 34 Hours of Playtime, & Multi-",
-   "prix_affiche": 399.98
+   "asin": "B0FF3CRTWS",
+   "titre": "Fitabok Smart Watch for Women, 1.19-inch AMOLED Display, Fitness Tracker with Heart Rate Monitor, SpO2, Sleep Tracking",
+   "prix_affiche": 26.99
+  },
+  {
+   "asin": "B0FH1ZWD4H",
+   "titre": "EagleStone EagleStone Kids Basketball Hoop with Stand Adjustable Height Indoor Outdoor | 3 Balls, Extra Sandbag for Stabi",
+   "prix_affiche": 35.99
   },
   {
    "asin": "B09KNHZGKT",
    "titre": "HEILAIYI Clothes Drying Rack,Laundry Drying Rack,Wall Mounted Clothes Rack,Clothes Hanger Rack,Laundry Rack Wall Mount,",
    "prix_affiche": 38.99
-  },
-  {
-   "asin": "B0D4824R6H",
-   "titre": "ALTRA Altra Men's Lone Peak 9 Trail Running Shoe, Black, 9.5",
-   "prix_affiche": 115.38
-  },
-  {
-   "asin": "B0040EKZDY",
-   "titre": "TRIGGERPOINT TriggerPoint Grid Foam Roller with Free Online Instructional Videos, Original (13-inch), Orange",
-   "prix_affiche": 28.97
   },
   {
    "asin": "B01BD1BP7G",
@@ -517,16 +532,6 @@
    "prix_affiche": 45.99
   },
   {
-   "asin": "B0GZ2HX911",
-   "titre": "COPINK 50000mAh Power Bank, 95W Fast-Charging Portable Charger, 4 Built-in Cables | 50000mAh, 95W Fast Charge, Digita",
-   "prix_affiche": 52.96
-  },
-  {
-   "asin": "B0CYTGLCXH",
-   "titre": "adidas Adidas Unisex-Adult Defender 5 Small Duffel Bag, Team Navy, One Size Fits All",
-   "prix_affiche": 33.0
-  },
-  {
    "asin": "B07MWRK6MX",
    "titre": "Ravensburger Ravensburger Cozy Retreat 500 Piece Large Format Jigsaw Puzzle for Adults - Every Piece is Unique, Softclick T",
    "prix_affiche": 19.96
@@ -542,28 +547,8 @@
    "prix_affiche": 79.99
   },
   {
-   "asin": "B0HFFQZWXC",
-   "titre": "Zehaukee Chest Workout Equipment 22-440 lbs Twister Arm Trainer with 15-Level | 2 in 1 Adjustable Hydraulic Chest Exerc",
-   "prix_affiche": 39.99
-  },
-  {
-   "asin": "B0B3DQDD26",
-   "titre": "EAST MOUNT EAST MOUNT Adjustable Hand Dumbbell for Women 5lb Dumbbells Set of 2, 4 in 1 Small Dumbbell Set Each 2lb 3lb 4",
-   "prix_affiche": 39.99
-  },
-  {
-   "asin": "B0GZWL4W72",
-   "titre": "Horuhue Slim Running Belt for Women Men, Running Bag Phone Holder Pouch Fanny Pack | Adjustable Money Waist Belt for W",
-   "prix_affiche": 5.99
-  },
-  {
-   "asin": "B0HH3WXPDT",
-   "titre": "AIKEBRA Smart Watch for Men Women, Bluetooth Call Smartwatch with AI Voice, 1.85\" HD Fitness Watch, Heart Rate/Steps/S",
-   "prix_affiche": 39.99
-  },
-  {
-   "asin": "B0F43Z2PGP",
-   "titre": "BYAWAY BYAWAY High Impact Sports Bra for Women - Criss-Cross Back, Molded Cups, Hook and Eye Closure - High Support R",
+   "asin": "B0CSN5DGQ7",
+   "titre": "NY Threads NY Threads Multipack Mens Athletic Shorts, Large, Black/Black | Quick Dry Activewear Knit Running Gym Shorts w",
    "prix_affiche": 19.99
   },
   {
@@ -612,13 +597,18 @@
    "prix_affiche": 89.99
   },
   {
-   "asin": "B0FCYPKTTT",
-   "titre": "Merrell Merrell Men's Agility Trail Running Shoe, Mariana, 14 M US",
-   "prix_affiche": 89.99
+   "asin": "B0BST4KNM6",
+   "titre": "SHAPERMINT SHAPERMINT Sports Bras for Women, Racerback Workout Bra, Medium Support | Seamless racerback sports bra with r",
+   "prix_affiche": 42.99
   },
   {
    "asin": "B00CMM6L9S",
    "titre": "Crayola Crayola 10 59ml Paint Jars Assorted Classic Colours Arts & Crafts",
+   "prix_affiche": 6.27
+  },
+  {
+   "asin": "B00H1LF08I",
+   "titre": "Crayola Crayola 54-1215 Washable Neon Paint, School, Craft, Painting and Art Supplies, Kids, Ages 3,4, 5, 6 and Up, Ba",
    "prix_affiche": 6.27
   },
   {
@@ -657,19 +647,14 @@
    "prix_affiche": 69.99
   },
   {
-   "asin": "B0HGLWVTF3",
-   "titre": "TOPUTURE Treadmills with Incline,6 in 1 Walking Pad for Home/Office, Under Desk Treadmill, Portable Compact Treadmills",
-   "prix_affiche": 394.65
+   "asin": "B0FF43KQSX",
+   "titre": "Zelvot Zelvot Running Vest for Women Men, Hydration Vest with 500ml Soft Flask | Adjustable Fit, Phone Holder, Lightw",
+   "prix_affiche": 32.0
   },
   {
-   "asin": "B0FP4GLZJX",
-   "titre": "Merrell Merrell Women's Agility Trail Wp Trail Running Shoe, Lost Lilac, 8 M US",
-   "prix_affiche": 104.99
-  },
-  {
-   "asin": "B0FWKCSK21",
-   "titre": "CIVO CIVO Digital Watch Women Green: Sport Waterproof Big Numbers LED Stopwatch with Alarm Week & Date - Ladies Wri",
-   "prix_affiche": 25.19
+   "asin": "B0D22CHHRQ",
+   "titre": "adidas Adidas Men's Squadra 25 Shorts, Black/Black/White, Medium",
+   "prix_affiche": 21.14
   },
   {
    "asin": "B0G2SXJKWZ",
@@ -707,9 +692,9 @@
    "prix_affiche": 99.98
   },
   {
-   "asin": "B0BPRSDL6Z",
-   "titre": "HAPBEAR HAPBEAR Extra Large Exercise Mat - 6'x4'x8mm(1/3 inch), Shoes-Friendly, Non-Slip, Ultra Durable, Thick Workout",
-   "prix_affiche": 99.98
+   "asin": "B09WD32VM3",
+   "titre": "ProForm ProForm Pro C10U Exercise Bike with 10” HD Touchscreen and 24 digital resistance levels for home workout on in",
+   "prix_affiche": 253.99
   },
   {
    "asin": "B0CGY3FHDR",
@@ -732,9 +717,19 @@
    "prix_affiche": 36.12
   },
   {
+   "asin": "B00005RF5C",
+   "titre": "Melissa & Doug Melissa & Doug Band-in-a-Box Clap Clang Tap Wooden Musical Instrument Set | 11 Pieces, Real Musical Instrument",
+   "prix_affiche": 33.28
+  },
+  {
    "asin": "B0CNF63GQZ",
    "titre": "Ninja Ninja Blast Portable Blender, 18 oz (530 ml), Denim Blue, BC151NVC | BlastBlade Assembly for ice and frozen fr",
    "prix_affiche": 49.92
+  },
+  {
+   "asin": "B0DN2ZCZX6",
+   "titre": "JBL JBL Charge 6 - Portable Waterproof & Drop-Proof Bluetooth Speaker - Black | Powerful JBL Pro Sound with AI Sou",
+   "prix_affiche": 179.98
   },
   {
    "asin": "B07RGGYLGY",
@@ -742,9 +737,9 @@
    "prix_affiche": 22.94
   },
   {
-   "asin": "B0FXLGDGJH",
-   "titre": "KIBFLE Smart Watch for Men Women, Bluetooth Call Smartwatch with AI Voice, 1.85\" HD DIY Dial Fitness Watch, Heart Rat",
-   "prix_affiche": 35.99
+   "asin": "B08NDFMSF6",
+   "titre": "GF Garren Fitness Maximiza Pull Up Bar for Doorway – Adjustable Width Screw-In Chin Up Bar | Fits standard 27-39 inch doors. 300",
+   "prix_affiche": 49.95
   },
   {
    "asin": "B0DRW5TL43",
@@ -777,11 +772,6 @@
    "prix_affiche": 79.79
   },
   {
-   "asin": "B07N1FGL58",
-   "titre": "Polygon Polygon Resistance Bands for Exercise, 3 Levels Booty Workout Bands | Non-Slip Fabric Elastic Thick Loops, Clo",
-   "prix_affiche": 21.99
-  },
-  {
    "asin": "B00EJAEUBC",
    "titre": "Spin Master Melissa & Doug Scissor Skills Activity Book With Pair of Child-Safe Scissors (20 Pages)",
    "prix_affiche": 9.13
@@ -797,6 +787,11 @@
    "prix_affiche": 199.99
   },
   {
+   "asin": "B0DMYQ32SC",
+   "titre": "JBL JBL Flip 7 - Portable Waterproof and Drop-Proof Speaker - Blue | Up To 16 Hours Playtime, IP68 Dustproof Build",
+   "prix_affiche": 139.98
+  },
+  {
    "asin": "B0BCVFGN7M",
    "titre": "Lifewit Lifewit 95L Under Bed Storage Bins, Foldable Clothing Storage, Grey | 4 Packs Underbed Storage Bags, Closet Or",
    "prix_affiche": 29.99
@@ -807,19 +802,14 @@
    "prix_affiche": 124.99
   },
   {
-   "asin": "B0DHVRZ3Q6",
-   "titre": "adidas Adidas Men's Terrex Tracefinder 2 Climaproof Trail Running, Core Black/Core Black/Grey Six, 12",
-   "prix_affiche": 73.7
+   "asin": "B0FMS9GZ4P",
+   "titre": "LEGO LEGO City Yellow Taxi 60487 | Building Toys for Boys & Girls, Ages 5+, Toy Car for Pretend Play, Includes 2 Mi",
+   "prix_affiche": 14.98
   },
   {
    "asin": "B0FMSBTFR6",
    "titre": "LEGO LEGO City Cement Mixer 60478 | Building Toys for Boys & Girls, Ages 7+, Construction Toy Truck for Pretend Pla",
    "prix_affiche": 37.48
-  },
-  {
-   "asin": "B0FMS9GZ4P",
-   "titre": "LEGO LEGO City Yellow Taxi 60487 | Building Toys for Boys & Girls, Ages 5+, Toy Car for Pretend Play, Includes 2 Mi",
-   "prix_affiche": 14.98
   },
   {
    "asin": "B07S6CGNCY",
@@ -857,9 +847,14 @@
    "prix_affiche": 10.97
   },
   {
-   "asin": "B0CB2446FG",
-   "titre": "Skechers Skechers Men's Stamina AT Upper Stitch Sneaker,Black/Charcoal,10 | Casual, Trail, Memory Foam, DuraLeather Mes",
-   "prix_affiche": 59.98
+   "asin": "B0F38GK1QZ",
+   "titre": "Garmin Garmin vívoactive® 6, Health and Fitness GPS Smartwatch, AMOLED Display, Up to 11 Days of Battery, Slate with",
+   "prix_affiche": 329.99
+  },
+  {
+   "asin": "B09VY6SCTC",
+   "titre": "Garmin Garmin vívosmart® 5, Fitness Tracker, Long-Lasting Battery, Simple Design, Black Large",
+   "prix_affiche": 149.99
   },
   {
    "asin": "B09VY63659",
@@ -887,29 +882,9 @@
    "prix_affiche": 12.97
   },
   {
-   "asin": "B0GHYCVJY5",
-   "titre": "JBL JBL PartyBox 130 - Portable Party Speaker with JBL Legendary Sound, a Dynamic lightshow and a Foldable Ergonom",
-   "prix_affiche": 419.98
-  },
-  {
    "asin": "B092RCLKHN",
    "titre": "Garmin Garmin Forerunner 55, GPS Running Watch with Daily Suggested Workouts, Up to 2 Weeks of Battery Life, Black",
    "prix_affiche": 219.0
-  },
-  {
-   "asin": "B0GY98XJ13",
-   "titre": "Olakids OLAKIDS Girls Bike, 12 14 16 18 20 Inch Kids Bike for Toddlers Age 3-8 Years with Training Wheels Rattan Baske",
-   "prix_affiche": 105.99
-  },
-  {
-   "asin": "B08J8DZD5S",
-   "titre": "HPYGN HPYGN Resistance Bands, Exercise Bands with Handles, Door Anchor, Legs Ankle Straps, Fitness Tubes Resistance",
-   "prix_affiche": 27.97
-  },
-  {
-   "asin": "B078S7P7GR",
-   "titre": "Ravensburger Ravensburger 10796 Disney Princesses - 100 Piece Jigsaw Puzzle for Kids – Every Piece is Unique, Pieces Fit To",
-   "prix_affiche": 16.96
   },
   {
    "asin": "B00SXBLKUM",
@@ -937,14 +912,14 @@
    "prix_affiche": 99.98
   },
   {
-   "asin": "B00PPJSG4I",
-   "titre": "NIYIKOW NIYIKOW 2 Pack Hand Grip Strengthener, Grip Strength Trainer, Adjustable Resistance 22-132Lbs (10-60kg), Forea",
-   "prix_affiche": 16.99
+   "asin": "B0HFBXJS7N",
+   "titre": "cotsoco Cotsoco Massage Gun, Deep Tissue Back Massager Gun 9 Head 20 Speed, Case | Handheld Percussion Muscle Massager",
+   "prix_affiche": 38.69
   },
   {
-   "asin": "B0DGXQVCMQ",
-   "titre": "Enzoflex Enzoflex Carbon Fiber Pickleball Paddles Set of 2 | USAPA Approved Pickle Ball Rackets 2 Pack, 14mm Polypropyl",
-   "prix_affiche": 45.99
+   "asin": "B0CD9NRWRK",
+   "titre": "Sunny Health & Fitness Sunny Health & Fitness Smart Mini Bike, Under Desk Pedal Arm/Leg Exerciser | Free SunnyFit App, Dual Functiona",
+   "prix_affiche": 91.94
   },
   {
    "asin": "B0DJXWGRV2",
@@ -960,6 +935,11 @@
    "asin": "B0CT7LFN1L",
    "titre": "Melissa & Doug Melissa & Doug Salad Spinner 28-Piece Play Kitchen Toy | 28 Pieces, Wooden Salad Spinner, Pretend Play Food Se",
    "prix_affiche": 29.26
+  },
+  {
+   "asin": "B06XTJ76X2",
+   "titre": "Melissa & Doug Melissa & Doug Wooden Beauty Salon Play Set, 18-Piece Vanity with Pretend Play Toys, Makeup, Mirror, Accessori",
+   "prix_affiche": 71.31
   },
   {
    "asin": "B0GXWXV7N5",
@@ -997,11 +977,6 @@
    "prix_affiche": 37.98
   },
   {
-   "asin": "B09PNDBVYF",
-   "titre": "Beives Pickleball Paddles, Fiberglass Pickleball Paddles Set of 4, USAPA Pickleball Set with 4 Pickleballs & 1 Bag, P",
-   "prix_affiche": 51.99
-  },
-  {
    "asin": "B07RQHB4T8",
    "titre": "ROSSO CAFFÈ ROSSO CAFFÈ Espresso Pods for Nespresso Original Machines, Variety Pack 120 | Six Premium Coffee Blends • Smoo",
    "prix_affiche": 59.0
@@ -1010,16 +985,6 @@
    "asin": "B0F8J4WK57",
    "titre": "Anker Anker Nano Power Bank, 5,000mAh, Qi2-Certified 15W Portable Charger | Ultra-Slim MagSafe-Compatible Battery Pa",
    "prix_affiche": 54.99
-  },
-  {
-   "asin": "B0061Z84AG",
-   "titre": "Yes4All Yes4All Solid Cast Iron Kettlebell Weights Set – Great for Full Body Workout and Strength Training – Kettlebel",
-   "prix_affiche": 19.04
-  },
-  {
-   "asin": "B0DHVQL5V3",
-   "titre": "adidas Adidas Men's Terrex Tracefinder 2 Climaproof Trail Running, Core Black/Core Black/Grey Six, 10.5",
-   "prix_affiche": 79.21
   },
   {
    "asin": "B0CC62ZG1M",
@@ -1037,6 +1002,11 @@
    "prix_affiche": 19.98
   },
   {
+   "asin": "B0DX3RG8C5",
+   "titre": "LEGO LEGO Ideas Mineral Collection Building Set for Adults, Ages 18+ - Bedroom or Office Decor with 3 Display Shelv",
+   "prix_affiche": 63.72
+  },
+  {
    "asin": "B0FMS6SQ4M",
    "titre": "LEGO LEGO Creator 3 in 1 Fierce Shark with a Treasure Chest 31381 | Building Toys for Boys & Girls, Ages 8+, 3 Buil",
    "prix_affiche": 35.98
@@ -1047,9 +1017,9 @@
    "prix_affiche": 19.98
   },
   {
-   "asin": "B0DX3RG8C5",
-   "titre": "LEGO LEGO Ideas Mineral Collection Building Set for Adults, Ages 18+ - Bedroom or Office Decor with 3 Display Shelv",
-   "prix_affiche": 63.72
+   "asin": "B0DRW6KZKF",
+   "titre": "LEGO LEGO Technic Ferrari FXX K Kids Toy Car - Building Toy for Girls & Boys - Ferrari Car Toy for Ages 10+ - Makes",
+   "prix_affiche": 63.98
   },
   {
    "asin": "B08WR7RLX5",
@@ -1107,17 +1077,12 @@
    "prix_affiche": 31.98
   },
   {
-   "asin": "B0HCVWNXDV",
-   "titre": "TOPUTURE Treadmill with 16% Auto Incline, 9 MPH Folding Walking Pad with 3.0HP Motor for Home&Office, Under Desk Treadm",
-   "prix_affiche": 639.18
+   "asin": "B0H1F6H8FN",
+   "titre": "Garmin Garmin Forerunner® 70, Easy-to-Use GPS Running Smartwatch, Advanced Training Metrics and Recovery Insights, Up",
+   "prix_affiche": 279.98
   },
   {
-   "asin": "B0F9LQ1DPC",
-   "titre": "Columbia Columbia Men's Benson﻿ II, Wet Sand/Black, 10.5 Wide | Hiking Shoes",
-   "prix_affiche": 88.0
-  },
-  {
-   "asin": "B0H1FBRQD9",
+   "asin": "B0H1F4K2MB",
    "titre": "Garmin Garmin Forerunner® 70, Easy-to-Use GPS Running Smartwatch, Advanced Training Metrics and Recovery Insights, Up",
    "prix_affiche": 279.98
   },
@@ -1127,24 +1092,24 @@
    "prix_affiche": 79.99
   },
   {
+   "asin": "B0HML2LSPW",
+   "titre": "PJIVE Smart Bracelet, Health Fitness & Activity Tracker with All-Day Continuous Heart Rate/Blood Pressure Monitor, S",
+   "prix_affiche": 79.99
+  },
+  {
    "asin": "B0GK7JW5WZ",
    "titre": "fixwink Fixwink Smart Watch for Men Women (Answer/Make Call), 1.83\" HD Fitness Tracker with Heart Rate/SpO2/Sleep Moni",
    "prix_affiche": 39.99
   },
   {
-   "asin": "B0C1GJGBL5",
-   "titre": "Yvette Yvette Sports Bras for Women, Adjustable Criss-Cross Back High Impact for Running, Black, S+",
-   "prix_affiche": 32.07
+   "asin": "B0H25MWRDW",
+   "titre": "OTraki OTraki Cordless Jump Rope with Counter, Adjustable Ropeless Skipping Rope | Smart Skipp Rope with LCD Display,",
+   "prix_affiche": 13.59
   },
   {
-   "asin": "B0HH3QC6HH",
-   "titre": "TODO TODO Magnetic Elliptical Machine for Home, Elliptical Trainer with Swing Arm, 2-in-1 Cross Trainer with App Su",
-   "prix_affiche": 399.99
-  },
-  {
-   "asin": "B0CMRN7GPC",
-   "titre": "Sunny Health & Fitness Sunny Health & Fitness Upright Magnetic Elliptical with Pulse Sensor | 41cm Stride, Pre-Assembled, Cross Train",
-   "prix_affiche": 514.38
+   "asin": "B0D1BFDQ7Y",
+   "titre": "RENRANRING Jump Rope, 3LB Weighted Jump Rope for Fitness, 9.8ft Heavy Jumping Ropes for Exercise, Adult Workout Rope for",
+   "prix_affiche": 28.84
   },
   {
    "asin": "B0G2T3JF5X",
@@ -1175,6 +1140,11 @@
    "asin": "B07YR9T251",
    "titre": "Melissa & Doug Melissa & Doug Take-Along Wooden Toy Barn, 11-Pc Portable Toddler Playset with Farm Animals & Pop-Up Roof, Pre",
    "prix_affiche": 35.01
+  },
+  {
+   "asin": "B0B5HQZ4QB",
+   "titre": "Oral-B Oral-B iO Series 3 Limited Electric Toothbrush with (2) Brush Heads, Rechargeable, Icy Blue",
+   "prix_affiche": 145.95
   },
   {
    "asin": "B0B91928YJ",
@@ -1212,19 +1182,9 @@
    "prix_affiche": 28.49
   },
   {
-   "asin": "B0HBJ9XHG4",
-   "titre": "MAYZOOM MAYZOOM Trail Running Shoes Men Breathable Hiking Trekking Sports Sneakers | Walking Shoes,Non-Slip Cross Trai",
-   "prix_affiche": 25.99
-  },
-  {
-   "asin": "B0CC63GZ3R",
-   "titre": "Fitbit Google Fitbit Charge 6 - Health and Fitness Tracker - Silver / White | Advanced Health and Fitness Tracker wit",
-   "prix_affiche": 169.99
-  },
-  {
-   "asin": "B0B8CVNR4S",
-   "titre": "LSTECICE Pickleball Paddles, USAPA Standard Pickleball Paddles Set of 4 Rackets, Fiberglass Pickleball Set with 4 Racqu",
-   "prix_affiche": 56.99
+   "asin": "B0D31767J1",
+   "titre": "WINDFOOT Pilates Reformer Machine Equipment with Springs & Cords for Home Workout, Foldable Pilates Equipment with Spri",
+   "prix_affiche": 323.99
   },
   {
    "asin": "B0DCW8SXM4",
@@ -1247,44 +1207,9 @@
    "prix_affiche": 7.62
   },
   {
-   "asin": "B0C4XZ32FH",
-   "titre": "Rendpas Rendpas Adjustable Dumbbells Set of 2, Quick-Lock Free Weights | Space-Saving Adjustable Weights with Anti-Sli",
-   "prix_affiche": 188.99
-  },
-  {
-   "asin": "B0093CMZ04",
-   "titre": "Yes4All Yes4All Vinyl Coated Kettlebell Weights – Great for Full Body Workout and Strength Training – Vinyl Kettlebell",
-   "prix_affiche": 54.67
-  },
-  {
-   "asin": "B0C5NSLGGN",
-   "titre": "Columbia Columbia Women's Vertisol Trail, Black/Salmon Rose, 8.5",
-   "prix_affiche": 64.98
-  },
-  {
-   "asin": "B0HQ5N1Z5Z",
-   "titre": "MEQUER Travel Money Belt, Portable Hidden Nylon Purse Waist Pack Money Wallet | Quick Access Design, Invisible Fit, I",
-   "prix_affiche": 8.99
-  },
-  {
-   "asin": "B08JM4G4GS",
-   "titre": "SENSYNE Sensyne Resistance Bands Set 16PCS Exercise Band for Working Out Up to 150 lbs, for Indoor and Outdoor Sports,",
-   "prix_affiche": 32.99
-  },
-  {
-   "asin": "B0F7ZGDDCX",
-   "titre": "Garmin Garmin® HRM 600 Premium Heart Rate Monitor, Accurate Heart Rate and HRV Data, Running Dynamics, Stand-Alone Ac",
-   "prix_affiche": 206.0
-  },
-  {
-   "asin": "B0GXW163TQ",
-   "titre": "Olakids OLAKIDS Kids Bike, 12 14 16 18 Inch Toddlers Bicycle for Boys Girls Age 3-8 Years with Training Wheels Safety",
-   "prix_affiche": 89.99
-  },
-  {
-   "asin": "B0F8BT62XS",
-   "titre": "CHAOKE Recumbent Exercise Bike for Home 16 Levels Magnetic Resistance Stationary Bikes for Adults Seniors with Smart",
-   "prix_affiche": 279.99
+   "asin": "B08MY2Y338",
+   "titre": "Ally Peaks ALLY PEAKS Pull Up Bar Thickened Steel Pipe Super Heavy Duty Steel Frame Upper Workout Bar| Multi-Grip Strengt",
+   "prix_affiche": 41.99
   },
   {
    "asin": "B0HNSFNZFH",
@@ -1292,9 +1217,29 @@
    "prix_affiche": 329.99
   },
   {
+   "asin": "B0F8BT62XS",
+   "titre": "CHAOKE Recumbent Exercise Bike for Home 16 Levels Magnetic Resistance Stationary Bikes for Adults Seniors with Smart",
+   "prix_affiche": 279.99
+  },
+  {
+   "asin": "B0H93Y497R",
+   "titre": "Garmin Garmin CIRQA™ Smart Band, No Subscription, L-XL Black | Screenless Health & Fitness Tracker, No Subscription R",
+   "prix_affiche": 229.99
+  },
+  {
+   "asin": "B0DCFLWLMW",
+   "titre": "Yagud Yagud Under Desk Machine, Electric Ellipse Leg Exerciser for Senior, 13 Adjustable Speeds Quiet and Portable S",
+   "prix_affiche": 87.09
+  },
+  {
    "asin": "B0G2T2FLDJ",
    "titre": "LEGO LEGO Botanicals Woodland Mushrooms 11505 | Building Sets for Adults, Ages 18+, Artificial Plants for Display,",
    "prix_affiche": 94.99
+  },
+  {
+   "asin": "B0G7LPPZFK",
+   "titre": "Playmobil PLAYMOBIL Large Tractor with Potato Harvester",
+   "prix_affiche": 78.95
   },
   {
    "asin": "B00C3MXOSS",
@@ -1334,12 +1279,7 @@
   {
    "asin": "B0G1587LMZ",
    "titre": "Oral-B Oral-B iO2 Electric Toothbrush, for an Easy Switch to Electric, Peach, Rechargeable Electric Toothbrushes, iO",
-   "prix_affiche": 99.22
-  },
-  {
-   "asin": "B0B5HQZ4QB",
-   "titre": "Oral-B Oral-B iO Series 3 Limited Electric Toothbrush with (2) Brush Heads, Rechargeable, Icy Blue",
-   "prix_affiche": 148.95
+   "prix_affiche": 99.47
   },
   {
    "asin": "B0CHBMZXMH",
@@ -1372,14 +1312,14 @@
    "prix_affiche": 19.97
   },
   {
-   "asin": "B00PQKRVFG",
-   "titre": "Lavazza Lavazza Perfetto Ground Coffee Blend, Medium Roast, Non-GMO, 100% Arabica with Full-Bodied Taste",
-   "prix_affiche": 8.97
-  },
-  {
    "asin": "B00IQSF3J6",
    "titre": "Starbucks STARBUCKS French Roast Dark Roast Ground Coffee 340g Bag",
    "prix_affiche": 10.97
+  },
+  {
+   "asin": "B00PQKRVFG",
+   "titre": "Lavazza Lavazza Perfetto Ground Coffee Blend, Medium Roast, Non-GMO, 100% Arabica with Full-Bodied Taste",
+   "prix_affiche": 8.97
   },
   {
    "asin": "B0DNQ8VPT7",
@@ -1387,19 +1327,34 @@
    "prix_affiche": 24.99
   },
   {
-   "asin": "B0FT4GGBVT",
-   "titre": "adidas adidas Women's Terrex Rockadia Trail Running, Carbon/Black/Pure Turbo, 7.5",
-   "prix_affiche": 74.27
+   "asin": "B09KGK5K6C",
+   "titre": "baleaf BALEAF Mens Cycling Rain Jacket Windbreaker Waterproof Running Gear Golf Mountain Biking Hood Lightweight Refl",
+   "prix_affiche": 62.99
   },
   {
-   "asin": "B0DYJKTHYF",
-   "titre": "Amazfit Amazfit Bip 6 Smartwatch, 46mm, GPS, 14 Day Battery, No Subscription | Vivid AMOLED, Water-Resistant, 140+ Spo",
-   "prix_affiche": 99.99
+   "asin": "B08G525CMX",
+   "titre": "baleaf baleaf Men's Rain Jacket Waterproof Hood Lightweight Reflective Packable Black M",
+   "prix_affiche": 62.99
+  },
+  {
+   "asin": "B09KGM4MTZ",
+   "titre": "baleaf baleaf Men's Rain Jacket Waterproof Hood Lightweight Reflective Packable Blue M",
+   "prix_affiche": 62.99
+  },
+  {
+   "asin": "B0DHLB29JV",
+   "titre": "baleaf baleaf Men's Rain Jacket Waterproof Hood Lightweight Reflective Packable Steel Gray L",
+   "prix_affiche": 62.99
   },
   {
    "asin": "B0BS1T9J4Y",
    "titre": "Garmin Garmin Forerunner® 265 Running Smartwatch, Colorful AMOLED Display, Training Metrics and Recovery Insights, Bl",
    "prix_affiche": 550.74
+  },
+  {
+   "asin": "B0DK4N6K3B",
+   "titre": "DUREXO DUREXO Under Desk Elliptical, Leg Exerciser While Sitting for Seniors, Quiet Portable Electric Seated Pedal Ex",
+   "prix_affiche": 99.04
   },
   {
    "asin": "B0CB9D3Y2Q",
@@ -1437,29 +1392,44 @@
    "prix_affiche": 13.49
   },
   {
-   "asin": "B0093CMYSW",
-   "titre": "Yes4All Yes4All Vinyl Coated Kettlebell Weights – Great for Full Body Workout and Strength Training – Vinyl Kettlebell",
-   "prix_affiche": 46.78
-  },
-  {
-   "asin": "B081L9MDC8",
-   "titre": "HPYGN HPYGN Resistance Bands, Exercise Bands Set for Stretch, Pilates, Yoga | Pilates Bands for Exercise, Strength T",
-   "prix_affiche": 15.97
-  },
-  {
-   "asin": "B0G3WQ7CP3",
-   "titre": "Umatoll Umatoll Tricycle for Toddler 2-5 Year Old, Birthday Gift for Girls Boys | Toddler Bike with Adjustable Seat&Li",
-   "prix_affiche": 58.99
-  },
-  {
    "asin": "B0FGX3PL8L",
    "titre": "YOSUDA YOSUDA Exercise Bike,Brake Pad Stationary Bike for Home with Exclusive App, Indoor Cycling Bike with Comfortab",
    "prix_affiche": 269.97
   },
   {
+   "asin": "B087ZJK977",
+   "titre": "Schwinn Fitness Schwinn Fitness 230 Recumbent Bike",
+   "prix_affiche": 599.99
+  },
+  {
+   "asin": "B0C9ML5YGK",
+   "titre": "Sportsroyals Sportsroyals Stair Stepper,Twist/Mini Stepper for Exercise at Home,Step Machine with Resistance Bands for Full",
+   "prix_affiche": 79.99
+  },
+  {
+   "asin": "B0CQRBVHCB",
+   "titre": "baleaf BALEAF Women's Rain Jackets Waterproof Windbreaker Running Cycling Gear Packable Reflective Lightweight Hooded",
+   "prix_affiche": 63.99
+  },
+  {
+   "asin": "B083NRNWSD",
+   "titre": "baleaf BALEAF Women's Reflective Cycling Rain Jackets Windbreaker Waterproof Lightweight Packable Running Walking Hik",
+   "prix_affiche": 63.99
+  },
+  {
+   "asin": "B083NTSM3C",
+   "titre": "baleaf BALEAF Women's Reflective Cycling Rain Jackets Windbreaker Waterproof Lightweight Packable Running Walking Hik",
+   "prix_affiche": 63.99
+  },
+  {
    "asin": "B0FVFL1VNX",
    "titre": "HOWHAI Under Desk Elliptical Machine, HOWHAI Portable Ellipse Leg Exerciser for Seniors, Quiet Electric Seated Pedal",
    "prix_affiche": 71.99
+  },
+  {
+   "asin": "B0CK26S7VT",
+   "titre": "Playmobil Playmobil Mermaid Family",
+   "prix_affiche": 25.52
   },
   {
    "asin": "B0DL6GVZR8",
@@ -1572,6 +1542,321 @@
    "prix_affiche": 33.95
   },
   {
+   "asin": "B0CMYKKXXH",
+   "titre": "PROFORM Proform X Bike Ultra-Quiet Folding Exercise Bike with Two 2 lb Dumbbells, Heart Rate and LCD Monitor, Easy to",
+   "prix_affiche": 114.99
+  },
+  {
+   "asin": "B08R89L3VS",
+   "titre": "Polygon Polygon Exercise Ball, Anti-Burst Stability Yoga Ball, 65cm Black | Anti-Slip, 880Lbs Load Capacity, Core & Ba",
+   "prix_affiche": 28.89
+  },
+  {
+   "asin": "B095PDYYVF",
+   "titre": "Polygon Polygon Exercise Ball, Anti-Burst Stability Yoga Ball, 65cm Mint | Anti-Slip, 880Lbs Load Capacity, Core & Bal",
+   "prix_affiche": 28.89
+  },
+  {
+   "asin": "B08R8CKN62",
+   "titre": "Polygon Polygon Exercise Ball, Anti-Burst Stability Yoga Ball, 75cm Black | Anti-Slip, 880Lbs Load Capacity, Core & Ba",
+   "prix_affiche": 31.44
+  },
+  {
+   "asin": "B09D3DGS4T",
+   "titre": "RENPHO RENPHO Smart Cordless Jump Rope with App, Fitness Training, Weighted Ball | Skipping Rope with Counter, Tracks",
+   "prix_affiche": 32.99
+  },
+  {
+   "asin": "B0H6W8KW5W",
+   "titre": "UMAY UMAY Under Desk Elliptical Machine, Electric Leg Exerciser for Seniors | Foot Peddler Exerciser Machine with 1",
+   "prix_affiche": 84.99
+  },
+  {
+   "asin": "B0DHCJ83PP",
+   "titre": "NY Threads NY Threads 5 Pack Shorts, X-Large, Black/Navy/Dark Grey/Medium Grey | Lightweight Activewear Knit Workout Runn",
+   "prix_affiche": 34.99
+  },
+  {
+   "asin": "B0DHCHN684",
+   "titre": "NY Threads NY Threads 5 Pack Shorts, Medium, Black/Dark Grey/Medium Grey | Lightweight Activewear Knit Workout Running Sh",
+   "prix_affiche": 34.99
+  },
+  {
+   "asin": "B0F2SHZYLY",
+   "titre": "HMIYA HMIYA Mens Black Gym Running Shorts Athletic Short de Sport Homme Workout Summer Casual Shorts Pockets 3X Plus",
+   "prix_affiche": 18.59
+  },
+  {
+   "asin": "B0D5CP2YDB",
+   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
+   "prix_affiche": 63.99
+  },
+  {
+   "asin": "B0FCYMDFGJ",
+   "titre": "Merrell Merrell Women's Agility Trail Running Shoe, Aura, 8 M US",
+   "prix_affiche": 64.98
+  },
+  {
+   "asin": "B0CQMMYJ9F",
+   "titre": "Merrell Merrell Men's Speed Strike 2 Hiking Shoe, Black, 10.5M US | Hiking shoes",
+   "prix_affiche": 71.98
+  },
+  {
+   "asin": "B0DRW6GDXN",
+   "titre": "LEGO LEGO Wicked Emerald City & Kiamo Ko Castle Building Toy - Elphaba & Glinda Toy Figures, 2 Buildable Playsets,",
+   "prix_affiche": 59.97
+  },
+  {
+   "asin": "B0GTZ8NW49",
+   "titre": "Jojolemon JOJOLEMON Pickleball Paddles, T700 3K Raw Carbon Fiber Rackets with 16mm Power Polymer Core, Pickleball Paddle",
+   "prix_affiche": 89.99
+  },
+  {
+   "asin": "B0F1H9CTPQ",
+   "titre": "JBL JBL Boombox 4 - Most Powerful Portable Waterproof with Massive Pro Sound, Up to 34 Hours of Playtime, & Multi-",
+   "prix_affiche": 399.98
+  },
+  {
+   "asin": "B0D4824R6H",
+   "titre": "ALTRA Altra Men's Lone Peak 9 Trail Running Shoe, Black, 9.5",
+   "prix_affiche": 115.38
+  },
+  {
+   "asin": "B0040EKZDY",
+   "titre": "TRIGGERPOINT TriggerPoint Grid Foam Roller with Free Online Instructional Videos, Original (13-inch), Orange",
+   "prix_affiche": 28.97
+  },
+  {
+   "asin": "B0GZ2HX911",
+   "titre": "COPINK 50000mAh Power Bank, 95W Fast-Charging Portable Charger, 4 Built-in Cables | 50000mAh, 95W Fast Charge, Digita",
+   "prix_affiche": 52.96
+  },
+  {
+   "asin": "B0CYTGLCXH",
+   "titre": "adidas Adidas Unisex-Adult Defender 5 Small Duffel Bag, Team Navy, One Size Fits All",
+   "prix_affiche": 33.0
+  },
+  {
+   "asin": "B0HFFQZWXC",
+   "titre": "Zehaukee Chest Workout Equipment 22-440 lbs Twister Arm Trainer with 15-Level | 2 in 1 Adjustable Hydraulic Chest Exerc",
+   "prix_affiche": 39.99
+  },
+  {
+   "asin": "B0B3DQDD26",
+   "titre": "EAST MOUNT EAST MOUNT Adjustable Hand Dumbbell for Women 5lb Dumbbells Set of 2, 4 in 1 Small Dumbbell Set Each 2lb 3lb 4",
+   "prix_affiche": 39.99
+  },
+  {
+   "asin": "B0GZWL4W72",
+   "titre": "Horuhue Slim Running Belt for Women Men, Running Bag Phone Holder Pouch Fanny Pack | Adjustable Money Waist Belt for W",
+   "prix_affiche": 5.99
+  },
+  {
+   "asin": "B0HH3WXPDT",
+   "titre": "AIKEBRA Smart Watch for Men Women, Bluetooth Call Smartwatch with AI Voice, 1.85\" HD Fitness Watch, Heart Rate/Steps/S",
+   "prix_affiche": 39.99
+  },
+  {
+   "asin": "B0F43Z2PGP",
+   "titre": "BYAWAY BYAWAY High Impact Sports Bra for Women - Criss-Cross Back, Molded Cups, Hook and Eye Closure - High Support R",
+   "prix_affiche": 19.99
+  },
+  {
+   "asin": "B0FCYPKTTT",
+   "titre": "Merrell Merrell Men's Agility Trail Running Shoe, Mariana, 14 M US",
+   "prix_affiche": 89.99
+  },
+  {
+   "asin": "B0HGLWVTF3",
+   "titre": "TOPUTURE Treadmills with Incline,6 in 1 Walking Pad for Home/Office, Under Desk Treadmill, Portable Compact Treadmills",
+   "prix_affiche": 394.65
+  },
+  {
+   "asin": "B0FP4GLZJX",
+   "titre": "Merrell Merrell Women's Agility Trail Wp Trail Running Shoe, Lost Lilac, 8 M US",
+   "prix_affiche": 104.99
+  },
+  {
+   "asin": "B0FWKCSK21",
+   "titre": "CIVO CIVO Digital Watch Women Green: Sport Waterproof Big Numbers LED Stopwatch with Alarm Week & Date - Ladies Wri",
+   "prix_affiche": 25.19
+  },
+  {
+   "asin": "B0BPRSDL6Z",
+   "titre": "HAPBEAR HAPBEAR Extra Large Exercise Mat - 6'x4'x8mm(1/3 inch), Shoes-Friendly, Non-Slip, Ultra Durable, Thick Workout",
+   "prix_affiche": 99.98
+  },
+  {
+   "asin": "B0FXLGDGJH",
+   "titre": "KIBFLE Smart Watch for Men Women, Bluetooth Call Smartwatch with AI Voice, 1.85\" HD DIY Dial Fitness Watch, Heart Rat",
+   "prix_affiche": 35.99
+  },
+  {
+   "asin": "B07N1FGL58",
+   "titre": "Polygon Polygon Resistance Bands for Exercise, 3 Levels Booty Workout Bands | Non-Slip Fabric Elastic Thick Loops, Clo",
+   "prix_affiche": 21.99
+  },
+  {
+   "asin": "B0DHVRZ3Q6",
+   "titre": "adidas Adidas Men's Terrex Tracefinder 2 Climaproof Trail Running, Core Black/Core Black/Grey Six, 12",
+   "prix_affiche": 73.7
+  },
+  {
+   "asin": "B0CB2446FG",
+   "titre": "Skechers Skechers Men's Stamina AT Upper Stitch Sneaker,Black/Charcoal,10 | Casual, Trail, Memory Foam, DuraLeather Mes",
+   "prix_affiche": 59.98
+  },
+  {
+   "asin": "B0GHYCVJY5",
+   "titre": "JBL JBL PartyBox 130 - Portable Party Speaker with JBL Legendary Sound, a Dynamic lightshow and a Foldable Ergonom",
+   "prix_affiche": 419.98
+  },
+  {
+   "asin": "B0GY98XJ13",
+   "titre": "Olakids OLAKIDS Girls Bike, 12 14 16 18 20 Inch Kids Bike for Toddlers Age 3-8 Years with Training Wheels Rattan Baske",
+   "prix_affiche": 105.99
+  },
+  {
+   "asin": "B08J8DZD5S",
+   "titre": "HPYGN HPYGN Resistance Bands, Exercise Bands with Handles, Door Anchor, Legs Ankle Straps, Fitness Tubes Resistance",
+   "prix_affiche": 27.97
+  },
+  {
+   "asin": "B078S7P7GR",
+   "titre": "Ravensburger Ravensburger 10796 Disney Princesses - 100 Piece Jigsaw Puzzle for Kids – Every Piece is Unique, Pieces Fit To",
+   "prix_affiche": 16.96
+  },
+  {
+   "asin": "B00PPJSG4I",
+   "titre": "NIYIKOW NIYIKOW 2 Pack Hand Grip Strengthener, Grip Strength Trainer, Adjustable Resistance 22-132Lbs (10-60kg), Forea",
+   "prix_affiche": 16.99
+  },
+  {
+   "asin": "B0DGXQVCMQ",
+   "titre": "Enzoflex Enzoflex Carbon Fiber Pickleball Paddles Set of 2 | USAPA Approved Pickle Ball Rackets 2 Pack, 14mm Polypropyl",
+   "prix_affiche": 45.99
+  },
+  {
+   "asin": "B09PNDBVYF",
+   "titre": "Beives Pickleball Paddles, Fiberglass Pickleball Paddles Set of 4, USAPA Pickleball Set with 4 Pickleballs & 1 Bag, P",
+   "prix_affiche": 51.99
+  },
+  {
+   "asin": "B0061Z84AG",
+   "titre": "Yes4All Yes4All Solid Cast Iron Kettlebell Weights Set – Great for Full Body Workout and Strength Training – Kettlebel",
+   "prix_affiche": 19.04
+  },
+  {
+   "asin": "B0DHVQL5V3",
+   "titre": "adidas Adidas Men's Terrex Tracefinder 2 Climaproof Trail Running, Core Black/Core Black/Grey Six, 10.5",
+   "prix_affiche": 79.21
+  },
+  {
+   "asin": "B0HCVWNXDV",
+   "titre": "TOPUTURE Treadmill with 16% Auto Incline, 9 MPH Folding Walking Pad with 3.0HP Motor for Home&Office, Under Desk Treadm",
+   "prix_affiche": 639.18
+  },
+  {
+   "asin": "B0F9LQ1DPC",
+   "titre": "Columbia Columbia Men's Benson﻿ II, Wet Sand/Black, 10.5 Wide | Hiking Shoes",
+   "prix_affiche": 88.0
+  },
+  {
+   "asin": "B0H1FBRQD9",
+   "titre": "Garmin Garmin Forerunner® 70, Easy-to-Use GPS Running Smartwatch, Advanced Training Metrics and Recovery Insights, Up",
+   "prix_affiche": 279.98
+  },
+  {
+   "asin": "B0C1GJGBL5",
+   "titre": "Yvette Yvette Sports Bras for Women, Adjustable Criss-Cross Back High Impact for Running, Black, S+",
+   "prix_affiche": 32.07
+  },
+  {
+   "asin": "B0HH3QC6HH",
+   "titre": "TODO TODO Magnetic Elliptical Machine for Home, Elliptical Trainer with Swing Arm, 2-in-1 Cross Trainer with App Su",
+   "prix_affiche": 399.99
+  },
+  {
+   "asin": "B0CMRN7GPC",
+   "titre": "Sunny Health & Fitness Sunny Health & Fitness Upright Magnetic Elliptical with Pulse Sensor | 41cm Stride, Pre-Assembled, Cross Train",
+   "prix_affiche": 514.38
+  },
+  {
+   "asin": "B0HBJ9XHG4",
+   "titre": "MAYZOOM MAYZOOM Trail Running Shoes Men Breathable Hiking Trekking Sports Sneakers | Walking Shoes,Non-Slip Cross Trai",
+   "prix_affiche": 25.99
+  },
+  {
+   "asin": "B0CC63GZ3R",
+   "titre": "Fitbit Google Fitbit Charge 6 - Health and Fitness Tracker - Silver / White | Advanced Health and Fitness Tracker wit",
+   "prix_affiche": 169.99
+  },
+  {
+   "asin": "B0B8CVNR4S",
+   "titre": "LSTECICE Pickleball Paddles, USAPA Standard Pickleball Paddles Set of 4 Rackets, Fiberglass Pickleball Set with 4 Racqu",
+   "prix_affiche": 56.99
+  },
+  {
+   "asin": "B0C4XZ32FH",
+   "titre": "Rendpas Rendpas Adjustable Dumbbells Set of 2, Quick-Lock Free Weights | Space-Saving Adjustable Weights with Anti-Sli",
+   "prix_affiche": 188.99
+  },
+  {
+   "asin": "B0093CMZ04",
+   "titre": "Yes4All Yes4All Vinyl Coated Kettlebell Weights – Great for Full Body Workout and Strength Training – Vinyl Kettlebell",
+   "prix_affiche": 54.67
+  },
+  {
+   "asin": "B0C5NSLGGN",
+   "titre": "Columbia Columbia Women's Vertisol Trail, Black/Salmon Rose, 8.5",
+   "prix_affiche": 64.98
+  },
+  {
+   "asin": "B0HQ5N1Z5Z",
+   "titre": "MEQUER Travel Money Belt, Portable Hidden Nylon Purse Waist Pack Money Wallet | Quick Access Design, Invisible Fit, I",
+   "prix_affiche": 8.99
+  },
+  {
+   "asin": "B08JM4G4GS",
+   "titre": "SENSYNE Sensyne Resistance Bands Set 16PCS Exercise Band for Working Out Up to 150 lbs, for Indoor and Outdoor Sports,",
+   "prix_affiche": 32.99
+  },
+  {
+   "asin": "B0F7ZGDDCX",
+   "titre": "Garmin Garmin® HRM 600 Premium Heart Rate Monitor, Accurate Heart Rate and HRV Data, Running Dynamics, Stand-Alone Ac",
+   "prix_affiche": 206.0
+  },
+  {
+   "asin": "B0GXW163TQ",
+   "titre": "Olakids OLAKIDS Kids Bike, 12 14 16 18 Inch Toddlers Bicycle for Boys Girls Age 3-8 Years with Training Wheels Safety",
+   "prix_affiche": 89.99
+  },
+  {
+   "asin": "B0FT4GGBVT",
+   "titre": "adidas adidas Women's Terrex Rockadia Trail Running, Carbon/Black/Pure Turbo, 7.5",
+   "prix_affiche": 74.27
+  },
+  {
+   "asin": "B0DYJKTHYF",
+   "titre": "Amazfit Amazfit Bip 6 Smartwatch, 46mm, GPS, 14 Day Battery, No Subscription | Vivid AMOLED, Water-Resistant, 140+ Spo",
+   "prix_affiche": 99.99
+  },
+  {
+   "asin": "B0093CMYSW",
+   "titre": "Yes4All Yes4All Vinyl Coated Kettlebell Weights – Great for Full Body Workout and Strength Training – Vinyl Kettlebell",
+   "prix_affiche": 46.78
+  },
+  {
+   "asin": "B081L9MDC8",
+   "titre": "HPYGN HPYGN Resistance Bands, Exercise Bands Set for Stretch, Pilates, Yoga | Pilates Bands for Exercise, Strength T",
+   "prix_affiche": 15.97
+  },
+  {
+   "asin": "B0G3WQ7CP3",
+   "titre": "Umatoll Umatoll Tricycle for Toddler 2-5 Year Old, Birthday Gift for Girls Boys | Toddler Bike with Adjustable Seat&Li",
+   "prix_affiche": 58.99
+  },
+  {
    "asin": "B0FRNG2N5H",
    "titre": "Bowflex BowFlex Results Series 552 SelectTech Dumbbell Pair",
    "prix_affiche": 464.99
@@ -1612,19 +1897,9 @@
    "prix_affiche": 39.95
   },
   {
-   "asin": "B0CMYKKXXH",
-   "titre": "PROFORM Proform X Bike Ultra-Quiet Folding Exercise Bike with Two 2 lb Dumbbells, Heart Rate and LCD Monitor, Easy to",
-   "prix_affiche": 114.99
-  },
-  {
    "asin": "B0C1LKSX3S",
    "titre": "Weslo Weslo Momentum G 4.1 Rear-Drive Elliptical with Inertia-Enhanced Flywheel, Black",
    "prix_affiche": 140.99
-  },
-  {
-   "asin": "B0H6W8KW5W",
-   "titre": "UMAY UMAY Under Desk Elliptical Machine, Electric Leg Exerciser for Seniors | Foot Peddler Exerciser Machine with 1",
-   "prix_affiche": 84.99
   },
   {
    "asin": "B0D7QRJ621",
@@ -1717,11 +1992,6 @@
    "prix_affiche": 75.99
   },
   {
-   "asin": "B0CK26S7VT",
-   "titre": "Playmobil Playmobil Mermaid Family",
-   "prix_affiche": 25.52
-  },
-  {
    "asin": "B0GY5Z5BT4",
    "titre": "Dyson Dyson V16 Piston Animal Submarine™ Cordless Wet and Dry Vacuum | 315AW, 70 min runtime, 3 Advanced cleaner hea",
    "prix_affiche": 999.99
@@ -1752,11 +2022,6 @@
    "prix_affiche": 28.46
   },
   {
-   "asin": "B06XTJ76X2",
-   "titre": "Melissa & Doug Melissa & Doug Wooden Beauty Salon Play Set, 18-Piece Vanity with Pretend Play Toys, Makeup, Mirror, Accessori",
-   "prix_affiche": 71.31
-  },
-  {
    "asin": "B0DX3J6MT7",
    "titre": "LEGO LEGO Super Mario Game Boy - Retro Building Sets for Adults, Ages 18+ - Gifts for Birthdays - Collectible Model",
    "prix_affiche": 63.0
@@ -1765,11 +2030,6 @@
    "asin": "B0B5HRWH1S",
    "titre": "Oral-B Oral-B Power iO Series 3 Limited Electric Toothbrush, Black, iO3 Rechargeable Power Toothbrush with 2 Brush He",
    "prix_affiche": 99.99
-  },
-  {
-   "asin": "B0G7LPPZFK",
-   "titre": "Playmobil PLAYMOBIL Large Tractor with Potato Harvester",
-   "prix_affiche": 78.95
   },
   {
    "asin": "B0F4LV8TC5",
@@ -1785,11 +2045,6 @@
    "asin": "B0G7LK1YSB",
    "titre": "Playmobil PLAYMOBIL Offroad Buggy",
    "prix_affiche": 17.0
-  },
-  {
-   "asin": "B00H1LF08I",
-   "titre": "Crayola Crayola 54-1215 Washable Neon Paint, School, Craft, Painting and Art Supplies, Kids, Ages 3,4, 5, 6 and Up, Ba",
-   "prix_affiche": 6.27
   },
   {
    "asin": "B0C8CCSXWM",
@@ -7072,16 +7327,6 @@
    "prix_affiche": 58.0
   },
   {
-   "asin": "B0HGM46X8K",
-   "titre": "Mosdos Mosdos Foldable Pilates Reformer Machine, Multifunctional Pilates Board, Portable Pilates Equipment for Home W",
-   "prix_affiche": 89.99
-  },
-  {
-   "asin": "B0H9L5LP38",
-   "titre": "Mosdos Mosdos Foldable Pilates Reformer Machine, Multifunctional Pilates Board, Portable Pilates Equipment for Home W",
-   "prix_affiche": 89.99
-  },
-  {
    "asin": "B0GGDN4CYC",
    "titre": "Blink Blink Outdoor XR+ — Extended Range Wireless Outdoor 4 Camera with 10x security coverage powered by Blink's pro",
    "prix_affiche": 144.99
@@ -7163,11 +7408,6 @@
   },
   {
    "asin": "B0HW6QKXDH",
-   "titre": "RLQA Fitness Tracker, Smart Watches for Women Men with 24/7 Heart Rate/Blood Pressure/Blood Oxygen Monitor, Sleep T",
-   "prix_affiche": 49.99
-  },
-  {
-   "asin": "B0HW6SK165",
    "titre": "RLQA Fitness Tracker, Smart Watches for Women Men with 24/7 Heart Rate/Blood Pressure/Blood Oxygen Monitor, Sleep T",
    "prix_affiche": 49.99
   },
@@ -7260,11 +7500,6 @@
    "asin": "B0GNTX895N",
    "titre": "Blink Blink Battery Doorbell 2K+ (new model) and Outdoor 2K+ (new model) — Wireless smart security, 2K video, enhanc",
    "prix_affiche": 118.98
-  },
-  {
-   "asin": "B01N9BCUIJ",
-   "titre": "Stamina Stamina Products 15-0141-Mini Exercise Bike with Smooth Pedal System | Compact Portable Design for Home or Off",
-   "prix_affiche": 49.99
   },
   {
    "asin": "B0GGD94VWM",
@@ -7752,16 +7987,6 @@
    "prix_affiche": 13.99
   },
   {
-   "asin": "B082Y114TB",
-   "titre": "Wattne Muscle Massage Gun, Deep Tissue Percussion Massager for Body Relaxation | Portable Handheld Sport Massagers wi",
-   "prix_affiche": 69.99
-  },
-  {
-   "asin": "B0BWNHZCCR",
-   "titre": "NY Threads NY Threads Breathable Mesh Mens Athletic Shorts, Large, Black | Lightweight Activewear Knit Workout Shorts wit",
-   "prix_affiche": 9.99
-  },
-  {
    "asin": "B0DLWYRB64",
    "titre": "Ninja Ninja Sip Perfect 16oz Travel Mug, Brings Hot Drinks to Sippable Temperature in Minutes, Stainless Steel, Leak",
    "prix_affiche": 29.99
@@ -7920,11 +8145,6 @@
    "asin": "B07TJW59YZ",
    "titre": "BENYAR BY BENYAR Mens Watches Analog Quartz Chronograph Waterproof Dress Watch for Men Business Work Sport Casual Cla",
    "prix_affiche": 50.99
-  },
-  {
-   "asin": "B0DXFH8QY6",
-   "titre": "BROKIG BROKIG Men's Liner Running Shorts 2 in 1 Gym Workout Short(Black,L) | Zipper Pocket,Quick Dry Lightweight Nylo",
-   "prix_affiche": 32.98
   },
   {
    "asin": "B0FPSYN3NN",
@@ -8925,16 +9145,6 @@
    "asin": "B0GT28BL4M",
    "titre": "FIFA FIFA Men's Canada RED Hoodie",
    "prix_affiche": 13.76
-  },
-  {
-   "asin": "B0FF3CRTWS",
-   "titre": "Fitabok Smart Watch for Women, 1.19-inch AMOLED Display, Fitness Tracker with Heart Rate Monitor, SpO2, Sleep Tracking",
-   "prix_affiche": 26.99
-  },
-  {
-   "asin": "B0FH1ZWD4H",
-   "titre": "EagleStone EagleStone Kids Basketball Hoop with Stand Adjustable Height Indoor Outdoor | 3 Balls, Extra Sandbag for Stabi",
-   "prix_affiche": 35.99
   },
   {
    "asin": "B0H36TNH7F",
@@ -10102,11 +10312,6 @@
    "prix_affiche": 90.99
   },
   {
-   "asin": "B0FF43KQSX",
-   "titre": "Zelvot Zelvot Running Vest for Women Men, Hydration Vest with 500ml Soft Flask | Adjustable Fit, Phone Holder, Lightw",
-   "prix_affiche": 32.0
-  },
-  {
    "asin": "B0D2ML85KT",
    "titre": "JAKKOFOXX Resistance Loop Exercise Bands Exercise Bands for Home Fitness, Stretching, Strength Training, Physical Therap",
    "prix_affiche": 9.85
@@ -10587,11 +10792,6 @@
    "prix_affiche": 49.98
   },
   {
-   "asin": "B09WD32VM3",
-   "titre": "ProForm ProForm Pro C10U Exercise Bike with 10” HD Touchscreen and 24 digital resistance levels for home workout on in",
-   "prix_affiche": 253.99
-  },
-  {
    "asin": "B0H71L86R5",
    "titre": "MERACH Merach V33 Pro Vibration Plate Exercise Machine with Touchscreen 150W Motor | Resistance Bands, Bluetooth, Vib",
    "prix_affiche": 119.99
@@ -10882,11 +11082,6 @@
    "prix_affiche": 279.99
   },
   {
-   "asin": "B0DN2ZCZX6",
-   "titre": "JBL JBL Charge 6 - Portable Waterproof & Drop-Proof Bluetooth Speaker - Black | Powerful JBL Pro Sound with AI Sou",
-   "prix_affiche": 179.98
-  },
-  {
    "asin": "B09Q52CXX1",
    "titre": "Anker Anker 100W USB-C Charger, Compact and Fast 3-Port (GaN II) Wall Adapter | For MacBook, Dell XPS, iPad Pro, iPh",
    "prix_affiche": 64.99
@@ -10895,11 +11090,6 @@
    "asin": "B091BGMKYS",
    "titre": "UGREEN UGREEN Nexode 65W USB C Charger Block, 3 Port GaN Foldable Fast Charging | PD PPS Wall Charger Power Adapter C",
    "prix_affiche": 35.99
-  },
-  {
-   "asin": "B08NDFMSF6",
-   "titre": "GF Garren Fitness Maximiza Pull Up Bar for Doorway – Adjustable Width Screw-In Chin Up Bar | Fits standard 27-39 inch doors. 300",
-   "prix_affiche": 49.95
   },
   {
    "asin": "B071HQFKBY",
@@ -11752,11 +11942,6 @@
    "prix_affiche": 149.99
   },
   {
-   "asin": "B09VY6SCTC",
-   "titre": "Garmin Garmin vívosmart® 5, Fitness Tracker, Long-Lasting Battery, Simple Design, Black Large",
-   "prix_affiche": 149.99
-  },
-  {
    "asin": "B0CL5D65S5",
    "titre": "LifePro Lifepro Roman Chair Workout Bench, Back Extension, Home Gym Equipment | Hyperextension Bench, 20+ Exercises, 3",
    "prix_affiche": 97.49
@@ -11860,11 +12045,6 @@
    "asin": "B0BJ7XJ27X",
    "titre": "TP-Link TP-Link Archer T2UB Nano, AC600 Nano WiFi + Bluetooth 4.2 Adapter | 2.4G/5G Dual Band Wireless Network Adapter",
    "prix_affiche": 14.99
-  },
-  {
-   "asin": "B0F38GK1QZ",
-   "titre": "Garmin Garmin vívoactive® 6, Health and Fitness GPS Smartwatch, AMOLED Display, Up to 11 Days of Battery, Slate with",
-   "prix_affiche": 329.99
   },
   {
    "asin": "B0FMS7MZWW",
@@ -12955,16 +13135,6 @@
    "asin": "B0DFHF9DBS",
    "titre": "Coreykin 45W USB C Charger for Samsung Galaxy, 2 Pack Super Fast Charging Wall Charger Blocks with 2 x 10FT USB C to US",
    "prix_affiche": 23.74
-  },
-  {
-   "asin": "B0HFBXJS7N",
-   "titre": "cotsoco Cotsoco Massage Gun, Deep Tissue Back Massager Gun 9 Head 20 Speed, Case | Handheld Percussion Muscle Massager",
-   "prix_affiche": 38.69
-  },
-  {
-   "asin": "B0CD9NRWRK",
-   "titre": "Sunny Health & Fitness Sunny Health & Fitness Smart Mini Bike, Under Desk Pedal Arm/Leg Exerciser | Free SunnyFit App, Dual Functiona",
-   "prix_affiche": 91.94
   },
   {
    "asin": "B0BBYNPV33",
@@ -14412,16 +14582,6 @@
    "prix_affiche": 19.99
   },
   {
-   "asin": "B0H1F6H8FN",
-   "titre": "Garmin Garmin Forerunner® 70, Easy-to-Use GPS Running Smartwatch, Advanced Training Metrics and Recovery Insights, Up",
-   "prix_affiche": 279.98
-  },
-  {
-   "asin": "B0HML2LSPW",
-   "titre": "PJIVE Smart Bracelet, Health Fitness & Activity Tracker with All-Day Continuous Heart Rate/Blood Pressure Monitor, S",
-   "prix_affiche": 79.99
-  },
-  {
    "asin": "B0BS1XZY7T",
    "titre": "Garmin Garmin Forerunner® 965 Running Smartwatch, Colorful AMOLED Display, Training Metrics and Recovery Insights, Bl",
    "prix_affiche": 699.99
@@ -14430,16 +14590,6 @@
    "asin": "B0GNZRJJ5D",
    "titre": "vcloo Outdoor Basketball Hoop with Basketball: 5ft-7ft Durable Basketball Hoop for Kids Ages 4-8 Years with Basketba",
    "prix_affiche": 103.98
-  },
-  {
-   "asin": "B0D1BFDQ7Y",
-   "titre": "RENRANRING Jump Rope, 3LB Weighted Jump Rope for Fitness, 9.8ft Heavy Jumping Ropes for Exercise, Adult Workout Rope for",
-   "prix_affiche": 28.84
-  },
-  {
-   "asin": "B0H25MWRDW",
-   "titre": "OTraki OTraki Cordless Jump Rope with Counter, Adjustable Ropeless Skipping Rope | Smart Skipp Rope with LCD Display,",
-   "prix_affiche": 13.59
   },
   {
    "asin": "B01A9C4PT0",
@@ -15697,11 +15847,6 @@
    "prix_affiche": 227.99
   },
   {
-   "asin": "B0D31767J1",
-   "titre": "WINDFOOT Pilates Reformer Machine Equipment with Springs & Cords for Home Workout, Foldable Pilates Equipment with Spri",
-   "prix_affiche": 323.99
-  },
-  {
    "asin": "B01ENULZ7E",
    "titre": "ProSource ProsourceFit Tri-Fold Folding Thick Exercise Mat 6’x2’ with Carrying Handles for MMA, Gymnastics Core Workouts",
    "prix_affiche": 50.43
@@ -16212,11 +16357,6 @@
    "prix_affiche": 98.56
   },
   {
-   "asin": "B08MY2Y338",
-   "titre": "Ally Peaks ALLY PEAKS Pull Up Bar Thickened Steel Pipe Super Heavy Duty Steel Frame Upper Workout Bar| Multi-Grip Strengt",
-   "prix_affiche": 41.99
-  },
-  {
    "asin": "B0C27XKJJN",
    "titre": "PASYOU PASYOU Adjustable Squat Power Rack, Free Weight Racks | 2400LBS Max Load, Dual Steel Frame, Push-up Handles, w",
    "prix_affiche": 224.99
@@ -16225,16 +16365,6 @@
    "asin": "B01G3LZ02W",
    "titre": "PUMA PUMA Mens Tazon 6 Cross Trainer, White Black Silver, 9.5",
    "prix_affiche": 83.34
-  },
-  {
-   "asin": "B0H93Y497R",
-   "titre": "Garmin Garmin CIRQA™ Smart Band, No Subscription, L-XL Black | Screenless Health & Fitness Tracker, No Subscription R",
-   "prix_affiche": 229.99
-  },
-  {
-   "asin": "B0DCFLWLMW",
-   "titre": "Yagud Yagud Under Desk Machine, Electric Ellipse Leg Exerciser for Senior, 13 Adjustable Speeds Quiet and Portable S",
-   "prix_affiche": 87.09
   },
   {
    "asin": "B00Z0UWWYC",
@@ -16647,26 +16777,6 @@
    "prix_affiche": 297.49
   },
   {
-   "asin": "B09KGK5K6C",
-   "titre": "baleaf BALEAF Mens Cycling Rain Jacket Windbreaker Waterproof Running Gear Golf Mountain Biking Hood Lightweight Refl",
-   "prix_affiche": 62.99
-  },
-  {
-   "asin": "B08G525CMX",
-   "titre": "baleaf baleaf Men's Rain Jacket Waterproof Hood Lightweight Reflective Packable Black M",
-   "prix_affiche": 62.99
-  },
-  {
-   "asin": "B09KGM4MTZ",
-   "titre": "baleaf baleaf Men's Rain Jacket Waterproof Hood Lightweight Reflective Packable Blue M",
-   "prix_affiche": 62.99
-  },
-  {
-   "asin": "B0DHLB29JV",
-   "titre": "baleaf baleaf Men's Rain Jacket Waterproof Hood Lightweight Reflective Packable Steel Gray L",
-   "prix_affiche": 62.99
-  },
-  {
    "asin": "B07G996FY9",
    "titre": "CS CELERSPORT CS CELERSPORT Ankle Athletic Running Socks Low Cut Sport Tab Sock for Men and Women (6 Pairs), Medium, White",
    "prix_affiche": 19.99
@@ -16675,11 +16785,6 @@
    "asin": "B0HGB3ST66",
    "titre": "ONETWOFIT 2-in-1 Adjustable Weight Bench/Hip Abductor Machine for Gym Home, Foldable | Glute Machine,1000lb Incline Decl",
    "prix_affiche": 149.99
-  },
-  {
-   "asin": "B0DK4N6K3B",
-   "titre": "DUREXO DUREXO Under Desk Elliptical, Leg Exerciser While Sitting for Seniors, Quiet Portable Electric Seated Pedal Ex",
-   "prix_affiche": 99.04
   },
   {
    "asin": "B0DKSRF24W",
@@ -17407,31 +17512,6 @@
    "prix_affiche": 159.97
   },
   {
-   "asin": "B087ZJK977",
-   "titre": "Schwinn Fitness Schwinn Fitness 230 Recumbent Bike",
-   "prix_affiche": 599.99
-  },
-  {
-   "asin": "B0C9ML5YGK",
-   "titre": "Sportsroyals Sportsroyals Stair Stepper,Twist/Mini Stepper for Exercise at Home,Step Machine with Resistance Bands for Full",
-   "prix_affiche": 79.99
-  },
-  {
-   "asin": "B0CQRBVHCB",
-   "titre": "baleaf BALEAF Women's Rain Jackets Waterproof Windbreaker Running Cycling Gear Packable Reflective Lightweight Hooded",
-   "prix_affiche": 63.99
-  },
-  {
-   "asin": "B083NRNWSD",
-   "titre": "baleaf BALEAF Women's Reflective Cycling Rain Jackets Windbreaker Waterproof Lightweight Packable Running Walking Hik",
-   "prix_affiche": 63.99
-  },
-  {
-   "asin": "B083NTSM3C",
-   "titre": "baleaf BALEAF Women's Reflective Cycling Rain Jackets Windbreaker Waterproof Lightweight Packable Running Walking Hik",
-   "prix_affiche": 63.99
-  },
-  {
    "asin": "B0CM766QH7",
    "titre": "NordicTrack NordicTrack reversible 1/2 inch yoga mat with extra thickness, Smooth anti slip front and textured exercise ma",
    "prix_affiche": 17.99
@@ -18062,16 +18142,6 @@
    "prix_affiche": 14.44
   },
   {
-   "asin": "B08R89L3VS",
-   "titre": "Polygon Polygon Exercise Ball, Anti-Burst Stability Yoga Ball, 65cm Black | Anti-Slip, 880Lbs Load Capacity, Core & Ba",
-   "prix_affiche": 28.89
-  },
-  {
-   "asin": "B095PDYYVF",
-   "titre": "Polygon Polygon Exercise Ball, Anti-Burst Stability Yoga Ball, 65cm Mint | Anti-Slip, 880Lbs Load Capacity, Core & Bal",
-   "prix_affiche": 28.89
-  },
-  {
    "asin": "B0F5WKCJ2B",
    "titre": "Polygon Polygon Exercise Ball, Anti-Burst Stability Yoga Ball, 65cm Pink | Anti-Slip, 880Lbs Load Capacity, Core & Bal",
    "prix_affiche": 28.89
@@ -18087,16 +18157,6 @@
    "prix_affiche": 449.0
   },
   {
-   "asin": "B0DHCJ83PP",
-   "titre": "NY Threads NY Threads 5 Pack Shorts, X-Large, Black/Navy/Dark Grey/Medium Grey | Lightweight Activewear Knit Workout Runn",
-   "prix_affiche": 34.99
-  },
-  {
-   "asin": "B0DHCHN684",
-   "titre": "NY Threads NY Threads 5 Pack Shorts, Medium, Black/Dark Grey/Medium Grey | Lightweight Activewear Knit Workout Running Sh",
-   "prix_affiche": 34.99
-  },
-  {
    "asin": "B0H1QF24XF",
    "titre": "DHSO DHSO Fleece Lined Leggings with Pockets Women High Waisted Winter Warm Workout Leggings Thick Thermal Yoga Pan",
    "prix_affiche": 32.29
@@ -18110,11 +18170,6 @@
    "asin": "B0F8H9ZJX9",
    "titre": "Yaheetech Yaheetech Olympic 30 KG /66 lb Lifting Exercise Barbell Weight Set, Black | All-in-One Barbell Weight Set| Beg",
    "prix_affiche": 109.99
-  },
-  {
-   "asin": "B08R8CKN62",
-   "titre": "Polygon Polygon Exercise Ball, Anti-Burst Stability Yoga Ball, 75cm Black | Anti-Slip, 880Lbs Load Capacity, Core & Ba",
-   "prix_affiche": 31.44
   },
   {
    "asin": "3948324360",
