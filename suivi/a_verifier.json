@@ -1,15 +1,10 @@
 {
- "genere": "2027-01-02T03:18+00:00",
+ "genere": "2027-01-02T03:40+00:00",
  "produits": [
   {
    "asin": "B0C9VHWMNM",
    "titre": "UGG UGG Women's Classic Ultra Mini Platform Fashion Boot, Sand,9 | Casual boots",
    "prix_affiche": 97.5
-  },
-  {
-   "asin": "B0G3KB4X9W",
-   "titre": "UGG UGG W LOWMEL, Dusted Cocoa, 07 | Leisure shoes",
-   "prix_affiche": 92.75
   },
   {
    "asin": "B00AFTTQQ0",
@@ -104,7 +99,7 @@
   {
    "asin": "B09DJYPRGB",
    "titre": "Marc Anthony Marc Anthony Argan Oil of Morocco, Smooth & Shine Shampoo, Conditioner Set | Frizz Taming, Smooth and Shine Mo",
-   "prix_affiche": 19.91
+   "prix_affiche": 19.98
   },
   {
    "asin": "B0DBJ6P1XB",
@@ -157,11 +152,6 @@
    "prix_affiche": 32.89
   },
   {
-   "asin": "B0FLB6LH12",
-   "titre": "Dyson Dyson Hushjet™ Purifier Compact Black/Teal",
-   "prix_affiche": 339.99
-  },
-  {
    "asin": "B0CLQYBTWD",
    "titre": "Columbia Columbia Mens Labyrinth Loop II Hooded Jacket, Black, Medium",
    "prix_affiche": 171.73
@@ -170,6 +160,21 @@
    "asin": "B0BZY8CD4Y",
    "titre": "PABBEU PABBEU 5 Pairs Stainless Steel Large Silver Plated Hoop Earrings for Women | Lightweight Hypoallergenic Big Th",
    "prix_affiche": 12.59
+  },
+  {
+   "asin": "B0F1ZC1WGZ",
+   "titre": "Lancôme Lancôme Lip Idôle JuicyTreat Oil-in-Gloss -24HR Hydrating Gloss with Squalane for Instant Shine - 40 All The T",
+   "prix_affiche": 34.4
+  },
+  {
+   "asin": "B09P24GP9M",
+   "titre": "ATTITUDE ATTITUDE Hydrating Lip Balm for Dry Lips, Unscented, EWG Verified, 0.3 Oz | 100% Natural Origin, Non-Waxy Glid",
+   "prix_affiche": 4.79
+  },
+  {
+   "asin": "B0D5CP2YDB",
+   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
+   "prix_affiche": 63.99
   },
   {
    "asin": "B0CMWHJD12",
@@ -212,14 +217,14 @@
    "prix_affiche": 32.0
   },
   {
-   "asin": "B0DY11V1TV",
-   "titre": "MEDIHEAL MEDIHEAL Collagen Essential Face Sheet Mask, Skin Firming (10ea) | with Peptide, Ceramide for Skin Nourishment",
-   "prix_affiche": 22.85
-  },
-  {
    "asin": "B01N6HXS8L",
    "titre": "Neutrogena Neutrogena Rapid Clear Stubborn Acne Spot Gel – 5% Benzoyl Peroxide, 28g | Maximum Strength 5% Benzoyl peroxid",
    "prix_affiche": 9.87
+  },
+  {
+   "asin": "B0DY11V1TV",
+   "titre": "MEDIHEAL MEDIHEAL Collagen Essential Face Sheet Mask, Skin Firming (10ea) | with Peptide, Ceramide for Skin Nourishment",
+   "prix_affiche": 22.85
   },
   {
    "asin": "B0DKMQ7958",
@@ -250,11 +255,6 @@
    "asin": "B00YPBGIIS",
    "titre": "Neutrogena Neutrogena Hydro Boost Gel Cream Face Moisturizer - Oil-Free Facial Cream with Hyaluronic Acid for Dry Skin -",
    "prix_affiche": 18.98
-  },
-  {
-   "asin": "B0CZ3DQKLK",
-   "titre": "IONSGAKO IONSGAKO 3PCS Bee Lip Balm Honey Pot, Strawberry Watermelon Honey Lip Mask | Overnight Hydrating Sleeping Prop",
-   "prix_affiche": 14.98
   },
   {
    "asin": "B08CPR697X",
@@ -317,14 +317,19 @@
    "prix_affiche": 148.74
   },
   {
+   "asin": "B0GSXB8TSD",
+   "titre": "UGG UGG W GOLDENSTAR UGGBRAID Clog -Chestnut-7",
+   "prix_affiche": 144.49
+  },
+  {
    "asin": "B0BLCBMHVG",
    "titre": "UGG UGG-W LOWMEL-1144032-BLK-07 | Casual Shoes",
    "prix_affiche": 148.74
   },
   {
-   "asin": "B0GSXB8TSD",
-   "titre": "UGG UGG W GOLDENSTAR UGGBRAID Clog -Chestnut-7",
-   "prix_affiche": 144.49
+   "asin": "B0G3KCK3R9",
+   "titre": "UGG UGG W LOWMEL, Dusted Cocoa, 08",
+   "prix_affiche": 148.74
   },
   {
    "asin": "B0DPRDRBBZ",
@@ -340,11 +345,6 @@
    "asin": "B0CMSCJM4T",
    "titre": "Sorel Sorel Women's Tivoli V Waterproof Winter Boot | Snow Boots",
    "prix_affiche": 169.87
-  },
-  {
-   "asin": "B0G2365KJW",
-   "titre": "Sorel Sorel Women's ONA Ave Alpine Plus Waterproof",
-   "prix_affiche": 161.5
   },
   {
    "asin": "B0765J9WVH",
@@ -452,19 +452,14 @@
    "prix_affiche": 59.98
   },
   {
-   "asin": "B0CFZN4LK9",
-   "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz. Vessel, Personal Blender for Shakes & Smoothies, BPA Free, Leakp",
-   "prix_affiche": 49.99
+   "asin": "B0FMYXQVSQ",
+   "titre": "LEGO LEGO Pokémon Eevee 72151 | Building Sets for Adults, Ages 18+, Collectible Model for Display, Bedroom & Book S",
+   "prix_affiche": 48.99
   },
   {
    "asin": "B097JQYZR1",
    "titre": "JAKKOFOXX Resistance Loop Exercise Bands Exercise Bands for Home Fitness, Stretching, Strength Training, Physical Therap",
    "prix_affiche": 9.85
-  },
-  {
-   "asin": "B0FMYXQVSQ",
-   "titre": "LEGO LEGO Pokémon Eevee 72151 | Building Sets for Adults, Ages 18+, Collectible Model for Display, Bedroom & Book S",
-   "prix_affiche": 49.99
   },
   {
    "asin": "B00J57138C",
@@ -527,14 +522,14 @@
    "prix_affiche": 129.99
   },
   {
-   "asin": "B0DMQBNRMG",
-   "titre": "Maybelline Maybelline New York Poreless Jelly 24H Hydrating Blur Primer, Formulated with 2% Niacinamide for Hydration, No",
-   "prix_affiche": 11.96
-  },
-  {
    "asin": "B0F8VN61KR",
    "titre": "Anker Anker Nano 70W Max 3-Port Fast Charger USB C, Type C Charger Fast Charging | Compact and Stylish USB C Charger",
    "prix_affiche": 45.99
+  },
+  {
+   "asin": "B0GZ2HX911",
+   "titre": "COPINK 50000mAh Power Bank, 95W Fast-Charging Portable Charger, 4 Built-in Cables | 50000mAh, 95W Fast Charge, Digita",
+   "prix_affiche": 52.96
   },
   {
    "asin": "B07MWRK6MX",
@@ -552,19 +547,9 @@
    "prix_affiche": 79.99
   },
   {
-   "asin": "B0HFFQZWXC",
-   "titre": "Zehaukee Chest Workout Equipment 22-440 lbs Twister Arm Trainer with 15-Level | 2 in 1 Adjustable Hydraulic Chest Exerc",
-   "prix_affiche": 39.99
-  },
-  {
    "asin": "B0CSN5DGQ7",
    "titre": "NY Threads NY Threads Multipack Mens Athletic Shorts, Large, Black/Black | Quick Dry Activewear Knit Running Gym Shorts w",
    "prix_affiche": 19.99
-  },
-  {
-   "asin": "B08GKZSVMS",
-   "titre": "Ninja Ninja Professional Plus DUO Blender, 1400W, Auto-iQ, 72oz/2.1L, BN751C | 1400 peak-watt Total Crushing & Extra",
-   "prix_affiche": 149.99
   },
   {
    "asin": "B0CB4ZF48Z",
@@ -609,11 +594,6 @@
   {
    "asin": "B00CMM6L9S",
    "titre": "Crayola Crayola 10 59ml Paint Jars Assorted Classic Colours Arts & Crafts",
-   "prix_affiche": 6.27
-  },
-  {
-   "asin": "B00H1LF08I",
-   "titre": "Crayola Crayola 54-1215 Washable Neon Paint, School, Craft, Painting and Art Supplies, Kids, Ages 3,4, 5, 6 and Up, Ba",
    "prix_affiche": 6.27
   },
   {
@@ -672,16 +652,6 @@
    "prix_affiche": 39.98
   },
   {
-   "asin": "B0CKCXHP5F",
-   "titre": "Ninja Ninja Espresso & Coffee Barista System, Single-Serve Coffee & Nespresso Capsule Compatible, 12-Cup Carafe, Bui",
-   "prix_affiche": 249.93
-  },
-  {
-   "asin": "B0HN5TZLC1",
-   "titre": "Ninja Ninja® DualZone™ XL 12-in-1 Multicooker, Cyberspace, MZ1001CBL1 | DualZone Technology, 12 Cooking Functions, X",
-   "prix_affiche": 249.99
-  },
-  {
    "asin": "B07B8P9JTQ",
    "titre": "Keurig Keurig K-Elite Single Serve K-Cup Pod Coffee Maker, With Iced Brew Functionality And Quiet Brew Technology, Br",
    "prix_affiche": 178.48
@@ -695,6 +665,11 @@
    "asin": "B0GQ51GD4R",
    "titre": "Keurig Keurig K-Elite Single Serve K-Cup Pod Coffee Maker, With Iced Brew Functionality And Quiet Brew Technology, Br",
    "prix_affiche": 178.48
+  },
+  {
+   "asin": "B09WD32VM3",
+   "titre": "ProForm ProForm Pro C10U Exercise Bike with 10” HD Touchscreen and 24 digital resistance levels for home workout on in",
+   "prix_affiche": 253.99
   },
   {
    "asin": "B0CGY3FHDR",
@@ -720,11 +695,6 @@
    "asin": "B00005RF5C",
    "titre": "Melissa & Doug Melissa & Doug Band-in-a-Box Clap Clang Tap Wooden Musical Instrument Set | 11 Pieces, Real Musical Instrument",
    "prix_affiche": 33.28
-  },
-  {
-   "asin": "B0CNF63GQZ",
-   "titre": "Ninja Ninja Blast Portable Blender, 18 oz (530 ml), Denim Blue, BC151NVC | BlastBlade Assembly for ice and frozen fr",
-   "prix_affiche": 49.92
   },
   {
    "asin": "B0DN2ZCZX6",
@@ -782,11 +752,6 @@
    "prix_affiche": 199.99
   },
   {
-   "asin": "B0DMYQ32SC",
-   "titre": "JBL JBL Flip 7 - Portable Waterproof and Drop-Proof Speaker - Blue | Up To 16 Hours Playtime, IP68 Dustproof Build",
-   "prix_affiche": 139.98
-  },
-  {
    "asin": "B0H6R4N7H3",
    "titre": "MERACH Merach V33 Pro Vibration Plate Exercise Machine with Touchscreen 150W Motor | Resistance Bands, Bluetooth, Vib",
    "prix_affiche": 124.99
@@ -827,11 +792,6 @@
    "prix_affiche": 37.35
   },
   {
-   "asin": "B08QZKHL2S",
-   "titre": "Starbucks STARBUCKS By Nespresso Single Origin Colombia, 5 Boxes, 285 g",
-   "prix_affiche": 37.35
-  },
-  {
    "asin": "B0FHWK3W1S",
    "titre": "Anker Anker Prime 25W Qi2.2-Certified Palm-Sized 3-in-1 Foldable MagSafe Charger | Travel-Ready Charging Station, Ai",
    "prix_affiche": 149.99
@@ -840,11 +800,6 @@
    "asin": "B0F5BMQ2KW",
    "titre": "Starbucks STARBUCKS SUNSERA BLEND, Blonde Roast Ground Coffee, 340 g | Smooth Blend Arabica Coffee, Citrus & Almond Note",
    "prix_affiche": 10.97
-  },
-  {
-   "asin": "B0F38GK1QZ",
-   "titre": "Garmin Garmin vívoactive® 6, Health and Fitness GPS Smartwatch, AMOLED Display, Up to 11 Days of Battery, Slate with",
-   "prix_affiche": 329.99
   },
   {
    "asin": "B09VY6SCTC",
@@ -877,6 +832,11 @@
    "prix_affiche": 12.97
   },
   {
+   "asin": "B0GHYCVJY5",
+   "titre": "JBL JBL PartyBox 130 - Portable Party Speaker with JBL Legendary Sound, a Dynamic lightshow and a Foldable Ergonom",
+   "prix_affiche": 419.98
+  },
+  {
    "asin": "B092RCLKHN",
    "titre": "Garmin Garmin Forerunner 55, GPS Running Watch with Daily Suggested Workouts, Up to 2 Weeks of Battery Life, Black",
    "prix_affiche": 219.0
@@ -902,19 +862,9 @@
    "prix_affiche": 99.74
   },
   {
-   "asin": "B0DFHF9DBS",
-   "titre": "Coreykin 45W USB C Charger for Samsung Galaxy, 2 Pack Super Fast Charging Wall Charger Blocks with 2 x 10FT USB C to US",
-   "prix_affiche": 23.74
-  },
-  {
    "asin": "B0CXLK9PJ9",
    "titre": "Vtopmart Vtopmart Stackable Storage Drawers, Set of 5, 12\" Wide,4.4'' & 7.6'' High | Space-Saving,Quality Build,Versati",
    "prix_affiche": 49.99
-  },
-  {
-   "asin": "B0B75RC9C3",
-   "titre": "Fitbit Google Fitbit Inspire 3 - Health and Fitness Tracker - Midnight Zen / Black | Health and Fitness Tracker with",
-   "prix_affiche": 99.98
   },
   {
    "asin": "B0HFBXJS7N",
@@ -957,11 +907,6 @@
    "prix_affiche": 10.87
   },
   {
-   "asin": "B0B5HQZ4QB",
-   "titre": "Oral-B Oral-B iO Series 3 Limited Electric Toothbrush with (2) Brush Heads, Rechargeable, Icy Blue",
-   "prix_affiche": 140.95
-  },
-  {
    "asin": "B08KYF47JC",
    "titre": "Nespresso Nespresso Vertuo Next Pod Coffee & Espresso Machine Matte Black | By Breville. Centrifusion technology, full r",
    "prix_affiche": 178.9
@@ -985,6 +930,11 @@
    "asin": "B08TWBX7KT",
    "titre": "PRAKI PRAKI 16 Pcs Airtight Food Storage Containers Set with Lids, 4 Sizes, Black | Kitchen Pantry Organizers and St",
    "prix_affiche": 37.98
+  },
+  {
+   "asin": "B0G9BTVK3D",
+   "titre": "Philips Sonicare Philips Sonicare 6100 Rechargeable Electric Toothbrush, 1 Brush Head, Black | 1000% More Plaque Removal¹, Gent",
+   "prix_affiche": 109.99
   },
   {
    "asin": "B07RQHB4T8",
@@ -1027,11 +977,6 @@
    "prix_affiche": 35.98
   },
   {
-   "asin": "B0DRW6KZKF",
-   "titre": "LEGO LEGO Technic Ferrari FXX K Kids Toy Car - Building Toy for Girls & Boys - Ferrari Car Toy for Ages 10+ - Makes",
-   "prix_affiche": 63.98
-  },
-  {
    "asin": "B08WR7RLX5",
    "titre": "Ravensburger Ravensburger Pet School Pals 150 Piece XXL Jigsaw Puzzle for Kids - Every Piece is Unique, Pieces Fit Together",
    "prix_affiche": 17.59
@@ -1045,21 +990,6 @@
    "asin": "B095L32HHF",
    "titre": "Ninja Ninja Professional Plus Food Processor 850-Watts With Auto-iQ Preset Programs Chop Puree Dough Slice Shred Wit",
    "prix_affiche": 119.99
-  },
-  {
-   "asin": "B0HHBYLSW5",
-   "titre": "Ninja Ninja® CREAMi® XL Deluxe 11-in-1 Ice Cream Maker, NC601C | XL family-size 24 oz (710 ml) tubs, two flavours in",
-   "prix_affiche": 279.99
-  },
-  {
-   "asin": "B0F5SCS55M",
-   "titre": "Ninja Ninja® Sizzle™ Pro XL Indoor Griddle & Grill, Silver, GX101C | XL family-sized capacity feeds 8-10, 20 in (50.",
-   "prix_affiche": 199.99
-  },
-  {
-   "asin": "B0FNS1393Q",
-   "titre": "Ninja Ninja Immersion Blender & Whisk, 4 Speeds, 4oz/120mL, Dark Grey, CI201CGY | Compact PowerBase for tough ingred",
-   "prix_affiche": 79.99
   },
   {
    "asin": "B0F4DW8X8C",
@@ -1082,7 +1012,7 @@
    "prix_affiche": 24.69
   },
   {
-   "asin": "B0H1F4K2MB",
+   "asin": "B0H1FBRQD9",
    "titre": "Garmin Garmin Forerunner® 70, Easy-to-Use GPS Running Smartwatch, Advanced Training Metrics and Recovery Insights, Up",
    "prix_affiche": 279.98
   },
@@ -1102,19 +1032,24 @@
    "prix_affiche": 39.99
   },
   {
-   "asin": "B0H25MWRDW",
-   "titre": "OTraki OTraki Cordless Jump Rope with Counter, Adjustable Ropeless Skipping Rope | Smart Skipp Rope with LCD Display,",
-   "prix_affiche": 13.59
-  },
-  {
    "asin": "B0D1BFDQ7Y",
    "titre": "RENRANRING Jump Rope, 3LB Weighted Jump Rope for Fitness, 9.8ft Heavy Jumping Ropes for Exercise, Adult Workout Rope for",
    "prix_affiche": 28.84
   },
   {
+   "asin": "B0H25MWRDW",
+   "titre": "OTraki OTraki Cordless Jump Rope with Counter, Adjustable Ropeless Skipping Rope | Smart Skipp Rope with LCD Display,",
+   "prix_affiche": 13.59
+  },
+  {
    "asin": "B0G2T3JF5X",
    "titre": "LEGO LEGO Speed Champions Ken Block's '65 Ford Mustang Hoonicorn V1 77262 | Building Toy for Boys & Girls, Ages 9+,",
    "prix_affiche": 34.99
+  },
+  {
+   "asin": "B0DHLJ6TR9",
+   "titre": "LEGO LEGO Botanicals Pretty Pink Flower Bouquet Building Set for Adults for Women & Men - Artificial Flowers for De",
+   "prix_affiche": 64.99
   },
   {
    "asin": "B0DQVSZD36",
@@ -1142,6 +1077,11 @@
    "prix_affiche": 35.01
   },
   {
+   "asin": "B0B5HQZ4QB",
+   "titre": "Oral-B Oral-B iO Series 3 Limited Electric Toothbrush with (2) Brush Heads, Rechargeable, Icy Blue",
+   "prix_affiche": 145.95
+  },
+  {
    "asin": "B0B91928YJ",
    "titre": "Oral-B Oral-B iO Ultimate White Replacement Brush Heads, Electric Toothbrush Heads for Whitening & Stain Removal, Com",
    "prix_affiche": 29.97
@@ -1167,14 +1107,14 @@
    "prix_affiche": 29.79
   },
   {
-   "asin": "B0CDXMVLVK",
-   "titre": "Vtopmart Vtopmart 3 Pack Stackable Clear Plastic Drawer Organizer, Makeup Organizers and Storage for Eyeshadow Palettes",
-   "prix_affiche": 29.99
-  },
-  {
    "asin": "B07HFKD77Z",
    "titre": "Cuisinel Cuisinel Pan Organizer Rack for Cabinet & Countertop, Cast Iron Pan Storage | No Assembly Required, Holds 70 L",
    "prix_affiche": 28.49
+  },
+  {
+   "asin": "B0CDXMVLVK",
+   "titre": "Vtopmart Vtopmart 3 Pack Stackable Clear Plastic Drawer Organizer, Makeup Organizers and Storage for Eyeshadow Palettes",
+   "prix_affiche": 29.99
   },
   {
    "asin": "B0D31767J1",
@@ -1232,11 +1172,6 @@
    "prix_affiche": 94.99
   },
   {
-   "asin": "B0G7LPPZFK",
-   "titre": "Playmobil PLAYMOBIL Large Tractor with Potato Harvester",
-   "prix_affiche": 78.95
-  },
-  {
    "asin": "B00C3MXOSS",
    "titre": "Ravensburger Ravensburger 09264 Disney Frozen Winter Adventures Puzzle Box (3 x 49-Piece)",
    "prix_affiche": 14.99
@@ -1245,11 +1180,6 @@
    "asin": "B0CBNR2ML6",
    "titre": "Mattel Games Mattel Games UNO Show ‘Em No Mercy Card Game, Ages 7+, 2-6 Players | Includes Extra Cards, Special Rules & Tou",
    "prix_affiche": 12.38
-  },
-  {
-   "asin": "B09JDMZ8X4",
-   "titre": "Hasbro Gaming Bop It! Extreme Electronic Game for 1 or More Players, Fun Party Game for Kids Ages 8+, 4 Modes Including One-",
-   "prix_affiche": 32.53
   },
   {
    "asin": "B0GCJJQJMG",
@@ -1275,16 +1205,6 @@
    "asin": "B0G1Q4VG2N",
    "titre": "L'Oreal Paris L'Oréal Paris Revitalift Triple Power LZR Instant Eraser Eye Cream, Under Eye Cream for Puffiness and Wrinkles",
    "prix_affiche": 33.0
-  },
-  {
-   "asin": "B0G1587LMZ",
-   "titre": "Oral-B Oral-B iO2 Electric Toothbrush, for an Easy Switch to Electric, Peach, Rechargeable Electric Toothbrushes, iO",
-   "prix_affiche": 99.42
-  },
-  {
-   "asin": "B0CHBMZXMH",
-   "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz/530mL, Passion Fruit, BC151PRC | Cordless travel design, BlastBla",
-   "prix_affiche": 49.99
   },
   {
    "asin": "B0D8LXRHQ8",
@@ -1332,6 +1252,16 @@
    "prix_affiche": 62.99
   },
   {
+   "asin": "B08G525CMX",
+   "titre": "baleaf baleaf Men's Rain Jacket Waterproof Hood Lightweight Reflective Packable Black M",
+   "prix_affiche": 62.99
+  },
+  {
+   "asin": "B09KGM4MTZ",
+   "titre": "baleaf baleaf Men's Rain Jacket Waterproof Hood Lightweight Reflective Packable Blue M",
+   "prix_affiche": 62.99
+  },
+  {
    "asin": "B0BS1T9J4Y",
    "titre": "Garmin Garmin Forerunner® 265 Running Smartwatch, Colorful AMOLED Display, Training Metrics and Recovery Insights, Bl",
    "prix_affiche": 550.74
@@ -1342,14 +1272,14 @@
    "prix_affiche": 99.04
   },
   {
-   "asin": "B00UB7P0XY",
-   "titre": "Gamewright Gamewright Outfoxed! A Cooperative Whodunit Board Game for Kids 5+",
-   "prix_affiche": 24.24
-  },
-  {
    "asin": "B0CB9D3Y2Q",
    "titre": "La Roche-Posay La Roche-Posay Lipikar Lait Urea 10% Body Lotion. For Very Dry, Rouch, and Flaky Skin. Tested on Dry Skin, Age",
    "prix_affiche": 31.0
+  },
+  {
+   "asin": "B0G1587LMZ",
+   "titre": "Oral-B Oral-B iO2 Electric Toothbrush, for an Easy Switch to Electric, Peach, Rechargeable Electric Toothbrushes, iO",
+   "prix_affiche": 100.68
   },
   {
    "asin": "B0B1RJ8FDJ",
@@ -1417,11 +1347,6 @@
    "prix_affiche": 71.99
   },
   {
-   "asin": "B0CK26S7VT",
-   "titre": "Playmobil Playmobil Mermaid Family",
-   "prix_affiche": 25.52
-  },
-  {
    "asin": "B0DL6GVZR8",
    "titre": "Fisher-Price Fisher-Price Laugh & Learn Ready to Go Gift Set | 3 Electronic Baby Toys with Learning Activities, Pretend Pla",
    "prix_affiche": 28.04
@@ -1457,14 +1382,14 @@
    "prix_affiche": 36.98
   },
   {
-   "asin": "B0DLLGG2Z8",
-   "titre": "Oral-B Oral-B iO2 Electric Toothbrush, for an Easy Switch to Electric, Night Black, Rechargeable Electric Toothbrushe",
-   "prix_affiche": 102.35
-  },
-  {
    "asin": "B0B69KJH18",
    "titre": "Oral-B Oral-B iO Ultimate Clean Refills Black 4ct | Deep Clean Plaque Removal, 12 Month Supply, Compatible Exclusivel",
    "prix_affiche": 51.26
+  },
+  {
+   "asin": "B0B5HVM6JX",
+   "titre": "Oral-B Oral-B iO Series 5 Limited Electric Toothbrush with (3) Brush Head, Rechargeable, Black",
+   "prix_affiche": 212.49
   },
   {
    "asin": "B0HCV6FPR6",
@@ -1562,11 +1487,6 @@
    "prix_affiche": 31.44
   },
   {
-   "asin": "B09D3DGS4T",
-   "titre": "RENPHO RENPHO Smart Cordless Jump Rope with App, Fitness Training, Weighted Ball | Skipping Rope with Counter, Tracks",
-   "prix_affiche": 32.99
-  },
-  {
    "asin": "B0H6W8KW5W",
    "titre": "UMAY UMAY Under Desk Elliptical Machine, Electric Leg Exerciser for Seniors | Foot Peddler Exerciser Machine with 1",
    "prix_affiche": 84.99
@@ -1585,6 +1505,151 @@
    "asin": "B0F2SHZYLY",
    "titre": "HMIYA HMIYA Mens Black Gym Running Shorts Athletic Short de Sport Homme Workout Summer Casual Shorts Pockets 3X Plus",
    "prix_affiche": 18.59
+  },
+  {
+   "asin": "B09D3DGS4T",
+   "titre": "RENPHO RENPHO Smart Cordless Jump Rope with App, Fitness Training, Weighted Ball | Skipping Rope with Counter, Tracks",
+   "prix_affiche": 32.99
+  },
+  {
+   "asin": "B0G3KB4X9W",
+   "titre": "UGG UGG W LOWMEL, Dusted Cocoa, 07 | Leisure shoes",
+   "prix_affiche": 92.75
+  },
+  {
+   "asin": "B0FLB6LH12",
+   "titre": "Dyson Dyson Hushjet™ Purifier Compact Black/Teal",
+   "prix_affiche": 339.99
+  },
+  {
+   "asin": "B0CZ3DQKLK",
+   "titre": "IONSGAKO IONSGAKO 3PCS Bee Lip Balm Honey Pot, Strawberry Watermelon Honey Lip Mask | Overnight Hydrating Sleeping Prop",
+   "prix_affiche": 14.98
+  },
+  {
+   "asin": "B0G2365KJW",
+   "titre": "Sorel Sorel Women's ONA Ave Alpine Plus Waterproof",
+   "prix_affiche": 161.5
+  },
+  {
+   "asin": "B0CFZN4LK9",
+   "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz. Vessel, Personal Blender for Shakes & Smoothies, BPA Free, Leakp",
+   "prix_affiche": 49.99
+  },
+  {
+   "asin": "B0DMQBNRMG",
+   "titre": "Maybelline Maybelline New York Poreless Jelly 24H Hydrating Blur Primer, Formulated with 2% Niacinamide for Hydration, No",
+   "prix_affiche": 11.96
+  },
+  {
+   "asin": "B0HFFQZWXC",
+   "titre": "Zehaukee Chest Workout Equipment 22-440 lbs Twister Arm Trainer with 15-Level | 2 in 1 Adjustable Hydraulic Chest Exerc",
+   "prix_affiche": 39.99
+  },
+  {
+   "asin": "B08GKZSVMS",
+   "titre": "Ninja Ninja Professional Plus DUO Blender, 1400W, Auto-iQ, 72oz/2.1L, BN751C | 1400 peak-watt Total Crushing & Extra",
+   "prix_affiche": 149.99
+  },
+  {
+   "asin": "B00H1LF08I",
+   "titre": "Crayola Crayola 54-1215 Washable Neon Paint, School, Craft, Painting and Art Supplies, Kids, Ages 3,4, 5, 6 and Up, Ba",
+   "prix_affiche": 6.27
+  },
+  {
+   "asin": "B0CKCXHP5F",
+   "titre": "Ninja Ninja Espresso & Coffee Barista System, Single-Serve Coffee & Nespresso Capsule Compatible, 12-Cup Carafe, Bui",
+   "prix_affiche": 249.93
+  },
+  {
+   "asin": "B0HN5TZLC1",
+   "titre": "Ninja Ninja® DualZone™ XL 12-in-1 Multicooker, Cyberspace, MZ1001CBL1 | DualZone Technology, 12 Cooking Functions, X",
+   "prix_affiche": 249.99
+  },
+  {
+   "asin": "B0CNF63GQZ",
+   "titre": "Ninja Ninja Blast Portable Blender, 18 oz (530 ml), Denim Blue, BC151NVC | BlastBlade Assembly for ice and frozen fr",
+   "prix_affiche": 49.92
+  },
+  {
+   "asin": "B0DMYQ32SC",
+   "titre": "JBL JBL Flip 7 - Portable Waterproof and Drop-Proof Speaker - Blue | Up To 16 Hours Playtime, IP68 Dustproof Build",
+   "prix_affiche": 139.98
+  },
+  {
+   "asin": "B08QZKHL2S",
+   "titre": "Starbucks STARBUCKS By Nespresso Single Origin Colombia, 5 Boxes, 285 g",
+   "prix_affiche": 37.35
+  },
+  {
+   "asin": "B0F38GK1QZ",
+   "titre": "Garmin Garmin vívoactive® 6, Health and Fitness GPS Smartwatch, AMOLED Display, Up to 11 Days of Battery, Slate with",
+   "prix_affiche": 329.99
+  },
+  {
+   "asin": "B0DFHF9DBS",
+   "titre": "Coreykin 45W USB C Charger for Samsung Galaxy, 2 Pack Super Fast Charging Wall Charger Blocks with 2 x 10FT USB C to US",
+   "prix_affiche": 23.74
+  },
+  {
+   "asin": "B0B75RC9C3",
+   "titre": "Fitbit Google Fitbit Inspire 3 - Health and Fitness Tracker - Midnight Zen / Black | Health and Fitness Tracker with",
+   "prix_affiche": 99.98
+  },
+  {
+   "asin": "B0DRW6KZKF",
+   "titre": "LEGO LEGO Technic Ferrari FXX K Kids Toy Car - Building Toy for Girls & Boys - Ferrari Car Toy for Ages 10+ - Makes",
+   "prix_affiche": 63.98
+  },
+  {
+   "asin": "B0HHBYLSW5",
+   "titre": "Ninja Ninja® CREAMi® XL Deluxe 11-in-1 Ice Cream Maker, NC601C | XL family-size 24 oz (710 ml) tubs, two flavours in",
+   "prix_affiche": 279.99
+  },
+  {
+   "asin": "B0F5SCS55M",
+   "titre": "Ninja Ninja® Sizzle™ Pro XL Indoor Griddle & Grill, Silver, GX101C | XL family-sized capacity feeds 8-10, 20 in (50.",
+   "prix_affiche": 199.99
+  },
+  {
+   "asin": "B0FNS1393Q",
+   "titre": "Ninja Ninja Immersion Blender & Whisk, 4 Speeds, 4oz/120mL, Dark Grey, CI201CGY | Compact PowerBase for tough ingred",
+   "prix_affiche": 79.99
+  },
+  {
+   "asin": "B0H1F4K2MB",
+   "titre": "Garmin Garmin Forerunner® 70, Easy-to-Use GPS Running Smartwatch, Advanced Training Metrics and Recovery Insights, Up",
+   "prix_affiche": 279.98
+  },
+  {
+   "asin": "B0G7LPPZFK",
+   "titre": "Playmobil PLAYMOBIL Large Tractor with Potato Harvester",
+   "prix_affiche": 78.95
+  },
+  {
+   "asin": "B09JDMZ8X4",
+   "titre": "Hasbro Gaming Bop It! Extreme Electronic Game for 1 or More Players, Fun Party Game for Kids Ages 8+, 4 Modes Including One-",
+   "prix_affiche": 32.53
+  },
+  {
+   "asin": "B0CHBMZXMH",
+   "titre": "Ninja Ninja Blast Portable Blender, Cordless, 18oz/530mL, Passion Fruit, BC151PRC | Cordless travel design, BlastBla",
+   "prix_affiche": 49.99
+  },
+  {
+   "asin": "B00UB7P0XY",
+   "titre": "Gamewright Gamewright Outfoxed! A Cooperative Whodunit Board Game for Kids 5+",
+   "prix_affiche": 24.24
+  },
+  {
+   "asin": "B0CK26S7VT",
+   "titre": "Playmobil Playmobil Mermaid Family",
+   "prix_affiche": 25.52
+  },
+  {
+   "asin": "B0DLLGG2Z8",
+   "titre": "Oral-B Oral-B iO2 Electric Toothbrush, for an Easy Switch to Electric, Night Black, Rechargeable Electric Toothbrushe",
+   "prix_affiche": 102.35
   },
   {
    "asin": "B09WW15JB7",
@@ -1607,11 +1672,6 @@
    "prix_affiche": 75.98
   },
   {
-   "asin": "B09WD32VM3",
-   "titre": "ProForm ProForm Pro C10U Exercise Bike with 10” HD Touchscreen and 24 digital resistance levels for home workout on in",
-   "prix_affiche": 253.99
-  },
-  {
    "asin": "B0BCVFGN7M",
    "titre": "Lifewit Lifewit 95L Under Bed Storage Bins, Foldable Clothing Storage, Grey | 4 Packs Underbed Storage Bags, Closet Or",
    "prix_affiche": 29.99
@@ -1627,24 +1687,9 @@
    "prix_affiche": 279.98
   },
   {
-   "asin": "B08G525CMX",
-   "titre": "baleaf baleaf Men's Rain Jacket Waterproof Hood Lightweight Reflective Packable Black M",
-   "prix_affiche": 62.99
-  },
-  {
-   "asin": "B09KGM4MTZ",
-   "titre": "baleaf baleaf Men's Rain Jacket Waterproof Hood Lightweight Reflective Packable Blue M",
-   "prix_affiche": 62.99
-  },
-  {
    "asin": "B0DHLB29JV",
    "titre": "baleaf baleaf Men's Rain Jacket Waterproof Hood Lightweight Reflective Packable Steel Gray L",
    "prix_affiche": 62.99
-  },
-  {
-   "asin": "B0D5CP2YDB",
-   "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
-   "prix_affiche": 63.99
   },
   {
    "asin": "B0FCYMDFGJ",
@@ -1680,11 +1725,6 @@
    "asin": "B0040EKZDY",
    "titre": "TRIGGERPOINT TriggerPoint Grid Foam Roller with Free Online Instructional Videos, Original (13-inch), Orange",
    "prix_affiche": 28.97
-  },
-  {
-   "asin": "B0GZ2HX911",
-   "titre": "COPINK 50000mAh Power Bank, 95W Fast-Charging Portable Charger, 4 Built-in Cables | 50000mAh, 95W Fast Charge, Digita",
-   "prix_affiche": 52.96
   },
   {
    "asin": "B0CYTGLCXH",
@@ -1757,11 +1797,6 @@
    "prix_affiche": 59.98
   },
   {
-   "asin": "B0GHYCVJY5",
-   "titre": "JBL JBL PartyBox 130 - Portable Party Speaker with JBL Legendary Sound, a Dynamic lightshow and a Foldable Ergonom",
-   "prix_affiche": 419.98
-  },
-  {
    "asin": "B0GY98XJ13",
    "titre": "Olakids OLAKIDS Girls Bike, 12 14 16 18 20 Inch Kids Bike for Toddlers Age 3-8 Years with Training Wheels Rattan Baske",
    "prix_affiche": 105.99
@@ -1810,11 +1845,6 @@
    "asin": "B0F9LQ1DPC",
    "titre": "Columbia Columbia Men's Benson﻿ II, Wet Sand/Black, 10.5 Wide | Hiking Shoes",
    "prix_affiche": 88.0
-  },
-  {
-   "asin": "B0H1FBRQD9",
-   "titre": "Garmin Garmin Forerunner® 70, Easy-to-Use GPS Running Smartwatch, Advanced Training Metrics and Recovery Insights, Up",
-   "prix_affiche": 279.98
   },
   {
    "asin": "B0C1GJGBL5",
@@ -2005,11 +2035,6 @@
    "asin": "B099F2H5KH",
    "titre": "Anker Anker Nano Pro 20W USB-C Charger, Compact PIQ 3.0 Fast Charger | PIQ 3.0 Fast Charger for iPhone 16/15/14/13 S",
    "prix_affiche": 19.99
-  },
-  {
-   "asin": "B0DHLJ6TR9",
-   "titre": "LEGO LEGO Botanicals Pretty Pink Flower Bouquet Building Set for Adults for Women & Men - Artificial Flowers for De",
-   "prix_affiche": 64.99
   },
   {
    "asin": "B071P2MQ5D",
@@ -5342,11 +5367,6 @@
    "prix_affiche": 39.62
   },
   {
-   "asin": "B0G9BTVK3D",
-   "titre": "Philips Sonicare Philips Sonicare 6100 Rechargeable Electric Toothbrush, 1 Brush Head, Black | 1000% More Plaque Removal¹, Gent",
-   "prix_affiche": 109.99
-  },
-  {
    "asin": "B0HKY8Z1N4",
    "titre": "Mixa Mixa Panthenol Comfort Anti-Itching Body Lotion | For Very Sensitive Skin, Babies, Children, Adults with 10% G",
    "prix_affiche": 9.48
@@ -5435,11 +5455,6 @@
    "asin": "B0DN9RHWXH",
    "titre": "JEMARA JEMARA Sterling Silver Hoop Earrings for Women, Hypoallergenic Small Silver Sleeper Huggie Earrings Minimalist",
    "prix_affiche": 10.99
-  },
-  {
-   "asin": "B0F1ZC1WGZ",
-   "titre": "Lancôme Lancôme Lip Idôle JuicyTreat Oil-in-Gloss -24HR Hydrating Gloss with Squalane for Instant Shine - 40 All The T",
-   "prix_affiche": 34.4
   },
   {
    "asin": "B0CCYYMCZ9",
@@ -7035,11 +7050,6 @@
    "asin": "B0C9VC3N97",
    "titre": "UGG UGG Women's Scuffette Slipper, Sand, 8",
    "prix_affiche": 106.24
-  },
-  {
-   "asin": "B0G3KCK3R9",
-   "titre": "UGG UGG W LOWMEL, Dusted Cocoa, 08",
-   "prix_affiche": 148.74
   },
   {
    "asin": "B00BKQT5X6",
