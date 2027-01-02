@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01T22:40-04:00",
+ "date": "2027-01-01T23:18-04:00",
  "stats": {
   "https://forums.redflagdeals.com/hot-deals-f9/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
    44,
@@ -14,8 +14,8 @@
    ]
   ],
   "https://forums.redflagdeals.com/hot-deals-f9/2/?dealer_id=775&sk=pv&rfd_sk=pv&sd=d&st=7": [
-   25,
-   25,
+   24,
+   24,
    [
     "2026-12-27T04:06:38+00:00",
     "2026-12-27T07:39:25+00:00"
@@ -324,6 +324,24 @@
    "img": "/img/p/B0GF7XMM1L.jpg"
   },
   {
+   "url": "https://forums.redflagdeals.com/amazon-ca-moondrop-space-travel-2-earbuds-hifi-anc-bt6-0-sbc-aac-34-84-15-off-2838769/",
+   "title": "Moondrop Space Travel 2 Earbuds HiFi/ANC/BT6.0/SBC/AAC [$34.84 - 15%Off]",
+   "price": 34.84,
+   "was": 40.99,
+   "votes": 5,
+   "posts": 12,
+   "time": "2027-01-01T22:05:23+00:00",
+   "rfd": "https://forums.redflagdeals.com/amazon-ca-moondrop-space-travel-2-earbuds-hifi-anc-bt6-0-sbc-aac-34-84-15-off-2838769/",
+   "asin": "B0FGDFR8CM",
+   "pct": 15,
+   "cat": "tech",
+   "link": "https://www.amazon.ca/dp/B0FGDFR8CM?tag=coupdecoeurqc-20",
+   "deja": false,
+   "morts": 0,
+   "doute": false,
+   "img": "/img/p/B0FGDFR8CM.jpg"
+  },
+  {
    "url": "https://forums.redflagdeals.com/amazon-ca-fellow-aiden-coffee-maker-fellow-ode-grinder-399-20-each-2838112/",
    "title": "Fellow Aiden Coffee Maker and Fellow Ode Grinder - $399.20 EACH",
    "price": 399.2,
@@ -340,24 +358,6 @@
    "morts": 0,
    "doute": false,
    "img": "/img/p/B0BLRMCM9Y.jpg"
-  },
-  {
-   "url": "https://forums.redflagdeals.com/amazon-ca-moondrop-space-travel-2-earbuds-hifi-anc-bt6-0-sbc-aac-34-84-15-off-2838769/",
-   "title": "Moondrop Space Travel 2 Earbuds HiFi/ANC/BT6.0/SBC/AAC [$34.84 - 15%Off]",
-   "price": 34.84,
-   "was": 40.99,
-   "votes": 4,
-   "posts": 11,
-   "time": "2027-01-01T22:05:23+00:00",
-   "rfd": "https://forums.redflagdeals.com/amazon-ca-moondrop-space-travel-2-earbuds-hifi-anc-bt6-0-sbc-aac-34-84-15-off-2838769/",
-   "asin": "B0FGDFR8CM",
-   "pct": 15,
-   "cat": "tech",
-   "link": "https://www.amazon.ca/dp/B0FGDFR8CM?tag=coupdecoeurqc-20",
-   "deja": false,
-   "morts": 0,
-   "doute": false,
-   "img": "/img/p/B0FGDFR8CM.jpg"
   },
   {
    "url": "https://forums.redflagdeals.com/amazon-ca-canon-ivy-2-mini-photo-printer-pure-white-98-00-159-99-39-off-2838728/",
