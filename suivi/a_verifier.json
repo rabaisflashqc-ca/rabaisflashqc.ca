@@ -1,10 +1,20 @@
 {
- "genere": "2027-01-02T00:55+00:00",
+ "genere": "2027-01-02T02:12+00:00",
  "produits": [
+  {
+   "asin": "B0C9VHWMNM",
+   "titre": "UGG UGG Women's Classic Ultra Mini Platform Fashion Boot, Sand,9 | Casual boots",
+   "prix_affiche": 97.5
+  },
   {
    "asin": "B0G3KB4X9W",
    "titre": "UGG UGG W LOWMEL, Dusted Cocoa, 07 | Leisure shoes",
    "prix_affiche": 92.75
+  },
+  {
+   "asin": "B00AFTTQQ0",
+   "titre": "Fossil Fossil Men's FS4812 Grant Analog Display Quartz Black Watch",
+   "prix_affiche": 137.19
   },
   {
    "asin": "B07F9VS3RP",
@@ -17,14 +27,14 @@
    "prix_affiche": 499.99
   },
   {
-   "asin": "B00AFTTQQ0",
-   "titre": "Fossil Fossil Men's FS4812 Grant Analog Display Quartz Black Watch",
-   "prix_affiche": 144.82
-  },
-  {
    "asin": "B0CC2HZ8WL",
    "titre": "d'alba Piedmont d'alba Piedmont Italian White Truffle Intensive Grinding Cream, Volufiline 50,000ppm, elasticity care and nour",
    "prix_affiche": 36.99
+  },
+  {
+   "asin": "B0CLRBRZHS",
+   "titre": "Columbia Columbia Men's Powder Lite II Jacket, Black, Large",
+   "prix_affiche": 106.98
   },
   {
    "asin": "B08K8P2YQZ",
@@ -95,11 +105,6 @@
    "asin": "B09DJYPRGB",
    "titre": "Marc Anthony Marc Anthony Argan Oil of Morocco, Smooth & Shine Shampoo, Conditioner Set | Frizz Taming, Smooth and Shine Mo",
    "prix_affiche": 19.91
-  },
-  {
-   "asin": "B09WW15JB7",
-   "titre": "Shiseido Shiseido Total Revitalizer Light Fluid Serum - Men 2.3 oz",
-   "prix_affiche": 71.98
   },
   {
    "asin": "B0DBJ6P1XB",
@@ -207,14 +212,14 @@
    "prix_affiche": 32.0
   },
   {
-   "asin": "B01N6HXS8L",
-   "titre": "Neutrogena Neutrogena Rapid Clear Stubborn Acne Spot Gel – 5% Benzoyl Peroxide, 28g | Maximum Strength 5% Benzoyl peroxid",
-   "prix_affiche": 9.87
-  },
-  {
    "asin": "B0DY11V1TV",
    "titre": "MEDIHEAL MEDIHEAL Collagen Essential Face Sheet Mask, Skin Firming (10ea) | with Peptide, Ceramide for Skin Nourishment",
    "prix_affiche": 22.85
+  },
+  {
+   "asin": "B01N6HXS8L",
+   "titre": "Neutrogena Neutrogena Rapid Clear Stubborn Acne Spot Gel – 5% Benzoyl Peroxide, 28g | Maximum Strength 5% Benzoyl peroxid",
+   "prix_affiche": 9.87
   },
   {
    "asin": "B0DKMQ7958",
@@ -327,11 +332,6 @@
    "prix_affiche": 165.67
   },
   {
-   "asin": "B01AII0LXY",
-   "titre": "UGG UGG womens Classic Boot, Brown, 8 US | Casual Boots",
-   "prix_affiche": 182.67
-  },
-  {
    "asin": "B0CMS2CBX6",
    "titre": "Sorel Sorel Women's Tivoli V Waterproof Winter Boot | Snow Boots",
    "prix_affiche": 169.87
@@ -340,6 +340,11 @@
    "asin": "B0CMSCJM4T",
    "titre": "Sorel Sorel Women's Tivoli V Waterproof Winter Boot | Snow Boots",
    "prix_affiche": 169.87
+  },
+  {
+   "asin": "B0G2365KJW",
+   "titre": "Sorel Sorel Women's ONA Ave Alpine Plus Waterproof",
+   "prix_affiche": 161.5
   },
   {
    "asin": "B0765J9WVH",
@@ -365,6 +370,11 @@
    "asin": "B0H9L5LP38",
    "titre": "Mosdos Mosdos Foldable Pilates Reformer Machine, Multifunctional Pilates Board, Portable Pilates Equipment for Home W",
    "prix_affiche": 89.99
+  },
+  {
+   "asin": "B0HW6QKXDH",
+   "titre": "RLQA Fitness Tracker, Smart Watches for Women Men with 24/7 Heart Rate/Blood Pressure/Blood Oxygen Monitor, Sleep T",
+   "prix_affiche": 49.99
   },
   {
    "asin": "B0HW6SK165",
@@ -512,11 +522,6 @@
    "prix_affiche": 35.99
   },
   {
-   "asin": "B09KNHZGKT",
-   "titre": "HEILAIYI Clothes Drying Rack,Laundry Drying Rack,Wall Mounted Clothes Rack,Clothes Hanger Rack,Laundry Rack Wall Mount,",
-   "prix_affiche": 38.99
-  },
-  {
    "asin": "B01BD1BP7G",
    "titre": "Shark Shark Rocket Lightweight Corded Stick Vacuum, 2-in-1 Handheld, Blue HV300C | Ultra-lightweight under 9 lbs (4.",
    "prix_affiche": 129.99
@@ -547,6 +552,11 @@
    "prix_affiche": 79.99
   },
   {
+   "asin": "B0HFFQZWXC",
+   "titre": "Zehaukee Chest Workout Equipment 22-440 lbs Twister Arm Trainer with 15-Level | 2 in 1 Adjustable Hydraulic Chest Exerc",
+   "prix_affiche": 39.99
+  },
+  {
    "asin": "B0CSN5DGQ7",
    "titre": "NY Threads NY Threads Multipack Mens Athletic Shorts, Large, Black/Black | Quick Dry Activewear Knit Running Gym Shorts w",
    "prix_affiche": 19.99
@@ -575,11 +585,6 @@
    "asin": "B0DRW73TRY",
    "titre": "LEGO LEGO Ideas Disney Pixar Luxo Jr. - Room Decor and Building Set for Adults - Office and Desk Decor for Women an",
    "prix_affiche": 62.24
-  },
-  {
-   "asin": "B0G2T3J4M3",
-   "titre": "LEGO LEGO Marvel The Fantastic Four H.E.R.B.I.E. 76339 | Building Toy for Boys & Girls, Ages 10+, Display as Bedroo",
-   "prix_affiche": 75.98
   },
   {
    "asin": "B0C8MVPX7T",
@@ -682,19 +687,14 @@
    "prix_affiche": 178.48
   },
   {
-   "asin": "B0GQ51GD4R",
-   "titre": "Keurig Keurig K-Elite Single Serve K-Cup Pod Coffee Maker, With Iced Brew Functionality And Quiet Brew Technology, Br",
-   "prix_affiche": 178.48
-  },
-  {
    "asin": "B089KN8G5D",
    "titre": "Keurig Keurig K-Slim Single Serve K-Cup Pod Coffee Maker, Featuring Simple Push Button Controls And MultiStream Techn",
    "prix_affiche": 99.98
   },
   {
-   "asin": "B09WD32VM3",
-   "titre": "ProForm ProForm Pro C10U Exercise Bike with 10” HD Touchscreen and 24 digital resistance levels for home workout on in",
-   "prix_affiche": 253.99
+   "asin": "B0GQ51GD4R",
+   "titre": "Keurig Keurig K-Elite Single Serve K-Cup Pod Coffee Maker, With Iced Brew Functionality And Quiet Brew Technology, Br",
+   "prix_affiche": 178.48
   },
   {
    "asin": "B0CGY3FHDR",
@@ -772,11 +772,6 @@
    "prix_affiche": 79.79
   },
   {
-   "asin": "B00EJAEUBC",
-   "titre": "Spin Master Melissa & Doug Scissor Skills Activity Book With Pair of Child-Safe Scissors (20 Pages)",
-   "prix_affiche": 9.13
-  },
-  {
    "asin": "B0B5B4GJ28",
    "titre": "Oral-B Oral-B Pro 500 + Electric Toothbrush with 2 Brush Heads, Lilac | Brushing timer, 3 modes, budget-friendly, fro",
    "prix_affiche": 37.21
@@ -790,11 +785,6 @@
    "asin": "B0DMYQ32SC",
    "titre": "JBL JBL Flip 7 - Portable Waterproof and Drop-Proof Speaker - Blue | Up To 16 Hours Playtime, IP68 Dustproof Build",
    "prix_affiche": 139.98
-  },
-  {
-   "asin": "B0BCVFGN7M",
-   "titre": "Lifewit Lifewit 95L Under Bed Storage Bins, Foldable Clothing Storage, Grey | 4 Packs Underbed Storage Bags, Closet Or",
-   "prix_affiche": 29.99
   },
   {
    "asin": "B0H6R4N7H3",
@@ -834,6 +824,11 @@
   {
    "asin": "B083PTTL8C",
    "titre": "Starbucks STARBUCKS By Nespresso Blonde Espresso Roast Coffee Capsules, 5-Pack",
+   "prix_affiche": 37.35
+  },
+  {
+   "asin": "B08QZKHL2S",
+   "titre": "Starbucks STARBUCKS By Nespresso Single Origin Colombia, 5 Boxes, 285 g",
    "prix_affiche": 37.35
   },
   {
@@ -887,6 +882,11 @@
    "prix_affiche": 219.0
   },
   {
+   "asin": "B00EJAEUBC",
+   "titre": "Spin Master Melissa & Doug Scissor Skills Activity Book With Pair of Child-Safe Scissors (20 Pages)",
+   "prix_affiche": 9.52
+  },
+  {
    "asin": "B00SXBLKUM",
    "titre": "Melissa & Doug Melissa & Doug Created by Me! Cut, Sculpt, and Roll Modeling Dough Kit with 8 Tools and 4 Colors of Modeling D",
    "prix_affiche": 23.78
@@ -900,6 +900,11 @@
    "asin": "B0D8PYWHZR",
    "titre": "Anker Anker MagGo UFO 3-in-1 MagSafe Compatible Qi2 15W Charging Station | Foldable Travel Design, Wireless Pad for",
    "prix_affiche": 99.74
+  },
+  {
+   "asin": "B0DFHF9DBS",
+   "titre": "Coreykin 45W USB C Charger for Samsung Galaxy, 2 Pack Super Fast Charging Wall Charger Blocks with 2 x 10FT USB C to US",
+   "prix_affiche": 23.74
   },
   {
    "asin": "B0CXLK9PJ9",
@@ -950,6 +955,11 @@
    "asin": "B01N0RWI5T",
    "titre": "Neutrogena Neutrogena Oil - Free Acne Face Wash with 2% Salicylic Acid, 269mL | Salicylic Acid, Gentle Daily Facial Clean",
    "prix_affiche": 10.87
+  },
+  {
+   "asin": "B0B5HQZ4QB",
+   "titre": "Oral-B Oral-B iO Series 3 Limited Electric Toothbrush with (2) Brush Heads, Rechargeable, Icy Blue",
+   "prix_affiche": 140.95
   },
   {
    "asin": "B08KYF47JC",
@@ -1007,14 +1017,14 @@
    "prix_affiche": 63.72
   },
   {
-   "asin": "B0FMS6SQ4M",
-   "titre": "LEGO LEGO Creator 3 in 1 Fierce Shark with a Treasure Chest 31381 | Building Toys for Boys & Girls, Ages 8+, 3 Buil",
-   "prix_affiche": 35.98
-  },
-  {
    "asin": "B0FMS8X45Q",
    "titre": "LEGO LEGO City Police Prisoner Transport Van 60479 | Building Toys for Boys & Girls, Ages 6+, Toy for Pretend Play,",
    "prix_affiche": 19.98
+  },
+  {
+   "asin": "B0FMS6SQ4M",
+   "titre": "LEGO LEGO Creator 3 in 1 Fierce Shark with a Treasure Chest 31381 | Building Toys for Boys & Girls, Ages 8+, 3 Buil",
+   "prix_affiche": 35.98
   },
   {
    "asin": "B0DRW6KZKF",
@@ -1070,16 +1080,6 @@
    "asin": "B097M3XJ49",
    "titre": "Vtopmart Vtopmart 4 Pack Food Storage Organizer Bins, Clear Plastic, 4 Compartments | For Pantry, Kitchen, Fridge and C",
    "prix_affiche": 24.69
-  },
-  {
-   "asin": "B0B3JPFTQX",
-   "titre": "petisal Under Sink Organizer 2 Pack,2 Tier Slide Out Storage for Kitchen Bathroom | Multi-purpose Under Cabinet Storag",
-   "prix_affiche": 31.98
-  },
-  {
-   "asin": "B0H1F6H8FN",
-   "titre": "Garmin Garmin Forerunner® 70, Easy-to-Use GPS Running Smartwatch, Advanced Training Metrics and Recovery Insights, Up",
-   "prix_affiche": 279.98
   },
   {
    "asin": "B0H1F4K2MB",
@@ -1140,11 +1140,6 @@
    "asin": "B07YR9T251",
    "titre": "Melissa & Doug Melissa & Doug Take-Along Wooden Toy Barn, 11-Pc Portable Toddler Playset with Farm Animals & Pop-Up Roof, Pre",
    "prix_affiche": 35.01
-  },
-  {
-   "asin": "B0B5HQZ4QB",
-   "titre": "Oral-B Oral-B iO Series 3 Limited Electric Toothbrush with (2) Brush Heads, Rechargeable, Icy Blue",
-   "prix_affiche": 145.95
   },
   {
    "asin": "B0B91928YJ",
@@ -1252,6 +1247,11 @@
    "prix_affiche": 12.38
   },
   {
+   "asin": "B09JDMZ8X4",
+   "titre": "Hasbro Gaming Bop It! Extreme Electronic Game for 1 or More Players, Fun Party Game for Kids Ages 8+, 4 Modes Including One-",
+   "prix_affiche": 32.53
+  },
+  {
    "asin": "B0GCJJQJMG",
    "titre": "XSHOT XSHOT Insanity Blitz Hammer (48 Darts) By ZURU | 40-dart rotating barrel; rapid firing power; Air Pocket Techn",
    "prix_affiche": 29.97
@@ -1279,7 +1279,7 @@
   {
    "asin": "B0G1587LMZ",
    "titre": "Oral-B Oral-B iO2 Electric Toothbrush, for an Easy Switch to Electric, Peach, Rechargeable Electric Toothbrushes, iO",
-   "prix_affiche": 99.47
+   "prix_affiche": 99.42
   },
   {
    "asin": "B0CHBMZXMH",
@@ -1332,21 +1332,6 @@
    "prix_affiche": 62.99
   },
   {
-   "asin": "B08G525CMX",
-   "titre": "baleaf baleaf Men's Rain Jacket Waterproof Hood Lightweight Reflective Packable Black M",
-   "prix_affiche": 62.99
-  },
-  {
-   "asin": "B09KGM4MTZ",
-   "titre": "baleaf baleaf Men's Rain Jacket Waterproof Hood Lightweight Reflective Packable Blue M",
-   "prix_affiche": 62.99
-  },
-  {
-   "asin": "B0DHLB29JV",
-   "titre": "baleaf baleaf Men's Rain Jacket Waterproof Hood Lightweight Reflective Packable Steel Gray L",
-   "prix_affiche": 62.99
-  },
-  {
    "asin": "B0BS1T9J4Y",
    "titre": "Garmin Garmin Forerunner® 265 Running Smartwatch, Colorful AMOLED Display, Training Metrics and Recovery Insights, Bl",
    "prix_affiche": 550.74
@@ -1355,6 +1340,11 @@
    "asin": "B0DK4N6K3B",
    "titre": "DUREXO DUREXO Under Desk Elliptical, Leg Exerciser While Sitting for Seniors, Quiet Portable Electric Seated Pedal Ex",
    "prix_affiche": 99.04
+  },
+  {
+   "asin": "B00UB7P0XY",
+   "titre": "Gamewright Gamewright Outfoxed! A Cooperative Whodunit Board Game for Kids 5+",
+   "prix_affiche": 24.24
   },
   {
    "asin": "B0CB9D3Y2Q",
@@ -1467,6 +1457,11 @@
    "prix_affiche": 36.98
   },
   {
+   "asin": "B0DLLGG2Z8",
+   "titre": "Oral-B Oral-B iO2 Electric Toothbrush, for an Easy Switch to Electric, Night Black, Rechargeable Electric Toothbrushe",
+   "prix_affiche": 102.35
+  },
+  {
    "asin": "B0B69KJH18",
    "titre": "Oral-B Oral-B iO Ultimate Clean Refills Black 4ct | Deep Clean Plaque Removal, 12 Month Supply, Compatible Exclusivel",
    "prix_affiche": 51.26
@@ -1475,6 +1470,11 @@
    "asin": "B0HCV6FPR6",
    "titre": "CUSIMAX CUSIMAX Espresso Coffee Machine for Nespresso OriginalLine Capsule | coffee and espresso maker with 3 Coffee P",
    "prix_affiche": 135.14
+  },
+  {
+   "asin": "B0H7K7GMCD",
+   "titre": "Shark Shark® Cordless Pet Stick Vacuum, Self-Cleaning Brushroll, IY143HC | Powerful pet Hair Pickup, 40-Minute runti",
+   "prix_affiche": 322.37
   },
   {
    "asin": "B0GCBTN16V",
@@ -1587,6 +1587,61 @@
    "prix_affiche": 18.59
   },
   {
+   "asin": "B09WW15JB7",
+   "titre": "Shiseido Shiseido Total Revitalizer Light Fluid Serum - Men 2.3 oz",
+   "prix_affiche": 71.98
+  },
+  {
+   "asin": "B01AII0LXY",
+   "titre": "UGG UGG womens Classic Boot, Brown, 8 US | Casual Boots",
+   "prix_affiche": 182.67
+  },
+  {
+   "asin": "B09KNHZGKT",
+   "titre": "HEILAIYI Clothes Drying Rack,Laundry Drying Rack,Wall Mounted Clothes Rack,Clothes Hanger Rack,Laundry Rack Wall Mount,",
+   "prix_affiche": 38.99
+  },
+  {
+   "asin": "B0G2T3J4M3",
+   "titre": "LEGO LEGO Marvel The Fantastic Four H.E.R.B.I.E. 76339 | Building Toy for Boys & Girls, Ages 10+, Display as Bedroo",
+   "prix_affiche": 75.98
+  },
+  {
+   "asin": "B09WD32VM3",
+   "titre": "ProForm ProForm Pro C10U Exercise Bike with 10” HD Touchscreen and 24 digital resistance levels for home workout on in",
+   "prix_affiche": 253.99
+  },
+  {
+   "asin": "B0BCVFGN7M",
+   "titre": "Lifewit Lifewit 95L Under Bed Storage Bins, Foldable Clothing Storage, Grey | 4 Packs Underbed Storage Bags, Closet Or",
+   "prix_affiche": 29.99
+  },
+  {
+   "asin": "B0B3JPFTQX",
+   "titre": "petisal Under Sink Organizer 2 Pack,2 Tier Slide Out Storage for Kitchen Bathroom | Multi-purpose Under Cabinet Storag",
+   "prix_affiche": 31.98
+  },
+  {
+   "asin": "B0H1F6H8FN",
+   "titre": "Garmin Garmin Forerunner® 70, Easy-to-Use GPS Running Smartwatch, Advanced Training Metrics and Recovery Insights, Up",
+   "prix_affiche": 279.98
+  },
+  {
+   "asin": "B08G525CMX",
+   "titre": "baleaf baleaf Men's Rain Jacket Waterproof Hood Lightweight Reflective Packable Black M",
+   "prix_affiche": 62.99
+  },
+  {
+   "asin": "B09KGM4MTZ",
+   "titre": "baleaf baleaf Men's Rain Jacket Waterproof Hood Lightweight Reflective Packable Blue M",
+   "prix_affiche": 62.99
+  },
+  {
+   "asin": "B0DHLB29JV",
+   "titre": "baleaf baleaf Men's Rain Jacket Waterproof Hood Lightweight Reflective Packable Steel Gray L",
+   "prix_affiche": 62.99
+  },
+  {
    "asin": "B0D5CP2YDB",
    "titre": "TYMO TYMO ROVY Hair Waver Curling Iron, 3-Barrel Ionic Hair Curler | Curling Wand with 9 Heat Temps, Beach Waves Cr",
    "prix_affiche": 63.99
@@ -1635,11 +1690,6 @@
    "asin": "B0CYTGLCXH",
    "titre": "adidas Adidas Unisex-Adult Defender 5 Small Duffel Bag, Team Navy, One Size Fits All",
    "prix_affiche": 33.0
-  },
-  {
-   "asin": "B0HFFQZWXC",
-   "titre": "Zehaukee Chest Workout Equipment 22-440 lbs Twister Arm Trainer with 15-Level | 2 in 1 Adjustable Hydraulic Chest Exerc",
-   "prix_affiche": 39.99
   },
   {
    "asin": "B0B3DQDD26",
@@ -1907,11 +1957,6 @@
    "prix_affiche": 144.99
   },
   {
-   "asin": "B0CLRBRZHS",
-   "titre": "Columbia Columbia Men's Powder Lite II Jacket, Black, Large",
-   "prix_affiche": 106.98
-  },
-  {
    "asin": "B08W8Q7NBS",
    "titre": "ATTITUDE ATTITUDE Curly Hair Shampoo, Wavy to Curly, EWG Verified, 473 mL | Curl Definition & Bounce & Coconut Oil & Ty",
    "prix_affiche": 9.5
@@ -1925,11 +1970,6 @@
    "asin": "B0G1CYG9RR",
    "titre": "Dyson Dyson Purifier Hot+Cool HP1",
    "prix_affiche": 599.99
-  },
-  {
-   "asin": "B0G2365KJW",
-   "titre": "Sorel Sorel Women's ONA Ave Alpine Plus Waterproof",
-   "prix_affiche": 161.5
   },
   {
    "asin": "B0C758987T",
@@ -1955,11 +1995,6 @@
    "asin": "B08C7ZW4BM",
    "titre": "Refresh Sports Toy Rocket Launcher for Kids: Outdoor Toys Slingshot - Best Gifts for Boys - Fun Gifts for 8 9 10 11 12 13 14",
    "prix_affiche": 24.97
-  },
-  {
-   "asin": "B08QZKHL2S",
-   "titre": "Starbucks STARBUCKS By Nespresso Single Origin Colombia, 5 Boxes, 285 g",
-   "prix_affiche": 37.35
   },
   {
    "asin": "B0F5H1HWH3",
@@ -7405,11 +7440,6 @@
    "asin": "B0DHQP95B8",
    "titre": "OLEVS OLEVS Black Watches for Men Stainless Steel Waterproof Quartz Mens Watch Classy Casual Analog Chronograph Men'",
    "prix_affiche": 49.88
-  },
-  {
-   "asin": "B0HW6QKXDH",
-   "titre": "RLQA Fitness Tracker, Smart Watches for Women Men with 24/7 Heart Rate/Blood Pressure/Blood Oxygen Monitor, Sleep T",
-   "prix_affiche": 49.99
   },
   {
    "asin": "B0GTBTZD2R",
@@ -13132,11 +13162,6 @@
    "prix_affiche": 84.99
   },
   {
-   "asin": "B0DFHF9DBS",
-   "titre": "Coreykin 45W USB C Charger for Samsung Galaxy, 2 Pack Super Fast Charging Wall Charger Blocks with 2 x 10FT USB C to US",
-   "prix_affiche": 23.74
-  },
-  {
    "asin": "B0BBYNPV33",
    "titre": "Breville Breville BES876BSS Barista Express Impress, Brushed Stainless Steel | Craft café-quality lattes and cappuccino",
    "prix_affiche": 879.99
@@ -17565,11 +17590,6 @@
    "asin": "B0DFK42525",
    "titre": "Sonos Sonos Sub 4 - Wireless Subwoofer - Black | Dual Force-Canceling Woofers | Deep, Dynamic Bass | Works with Arc,",
    "prix_affiche": 969.0
-  },
-  {
-   "asin": "B09JDMZ8X4",
-   "titre": "Hasbro Gaming Bop It! Extreme Electronic Game for 1 or More Players, Fun Party Game for Kids Ages 8+, 4 Modes Including One-",
-   "prix_affiche": 32.63
   },
   {
    "asin": "B0FJ8Y22F8",
